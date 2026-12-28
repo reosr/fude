@@ -42,7 +42,7 @@ type SswMaterial = {
     explanation: string;
     examples: SswVocab[];
   }[];
-  dialogue: {
+  dialogues: {
     title: string;
     context: string;
     lines: {
@@ -52,7 +52,7 @@ type SswMaterial = {
       romaji: string;
       meaning: string;
     }[];
-  };
+  }[];
 };
 
 type Question = {
@@ -263,32 +263,38 @@ function SswFieldStudy({ fieldId }: { fieldId: string }) {
       {material && (
         <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
           <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Percakapan</h2>
-          <p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-gold-bright))]">
-            {material.dialogue.title}
-          </p>
-          <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
-            {material.dialogue.context}
-          </p>
-          <div className="mt-4 grid gap-2">
-            {material.dialogue.lines.map((line, index) => (
-              <div
-                key={`${index}-${line.jp}`}
-                className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
-              >
-                <p
-                  className="text-[10px] font-bold uppercase tracking-[0.12em] text-[rgb(var(--fp-gold))]"
-                  dangerouslySetInnerHTML={{ __html: line.speaker }}
-                />
-                <p
-                  className="mt-1 font-mincho text-base leading-loose text-[rgb(var(--fp-text))]"
-                  dangerouslySetInnerHTML={{ __html: line.jp }}
-                />
-                <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
-                  {line.reading} ・ {line.romaji}
+          <div className="mt-4 grid gap-5">
+            {material.dialogues.map((dialogue) => (
+              <div key={dialogue.title}>
+                <p className="text-sm font-semibold text-[rgb(var(--fp-gold-bright))]">
+                  {dialogue.title}
                 </p>
                 <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
-                  {line.meaning}
+                  {dialogue.context}
                 </p>
+                <div className="mt-3 grid gap-2">
+                  {dialogue.lines.map((line, index) => (
+                    <div
+                      key={`${index}-${line.jp}`}
+                      className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
+                    >
+                      <p
+                        className="text-[10px] font-bold uppercase tracking-[0.12em] text-[rgb(var(--fp-gold))]"
+                        dangerouslySetInnerHTML={{ __html: line.speaker }}
+                      />
+                      <p
+                        className="mt-1 font-mincho text-base leading-loose text-[rgb(var(--fp-text))]"
+                        dangerouslySetInnerHTML={{ __html: line.jp }}
+                      />
+                      <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
+                        {line.reading} ・ {line.romaji}
+                      </p>
+                      <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
+                        {line.meaning}
+                      </p>
+                    </div>
+                  ))}
+                </div>
               </div>
             ))}
           </div>

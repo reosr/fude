@@ -43,49 +43,134 @@
             "meaning": "Hati-hati dengan pijakan kaki."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>手伝<rt>てつだ</rt></ruby>います。",
+        "reading": "〜をてつだいます。",
+        "romaji": "... o tetsudaimasu",
+        "meaning": "Membantu ...",
+        "explanation": "Dipakai untuk menyatakan membantu pengguna layanan melakukan aktivitas sehari-hari.",
+        "examples": [
+          {
+            "word": "<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>手伝<rt>てつだ</rt></ruby>います。",
+            "reading": "しょくじをてつだいます。",
+            "romaji": "shokuji o tetsudaimasu",
+            "meaning": "Membantu makan."
+          },
+          {
+            "word": "<ruby>着替<rt>きが</rt></ruby>えを<ruby>手伝<rt>てつだ</rt></ruby>います。",
+            "reading": "きがえをてつだいます。",
+            "romaji": "kigae o tetsudaimasu",
+            "meaning": "Membantu berganti pakaian."
+          }
+        ]
+      },
+      {
+        "pattern": "〜したほうがいいです。",
+        "reading": "〜したほうがいいです。",
+        "romaji": "... shita hou ga ii desu",
+        "meaning": "Sebaiknya ...",
+        "explanation": "Memberi saran kepada rekan kerja atau keluarga pengguna layanan tentang tindakan yang baik dilakukan.",
+        "examples": [
+          {
+            "word": "<ruby>水分<rt>すいぶん</rt></ruby>を<ruby>取<rt>と</rt></ruby>ったほうがいいです。",
+            "reading": "すいぶんをとったほうがいいです。",
+            "romaji": "suibun o totta hou ga ii desu",
+            "meaning": "Sebaiknya minum air."
+          },
+          {
+            "word": "<ruby>医者<rt>いしゃ</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>したほうがいいです。",
+            "reading": "いしゃにそうだんしたほうがいいです。",
+            "romaji": "isha ni soudan shita hou ga ii desu",
+            "meaning": "Sebaiknya berkonsultasi dengan dokter."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Serah terima shift",
-      "context": "Pagi hari sebelum sarapan, dua perawat lansia bertukar informasi.",
-      "lines": [
-        {
-          "speaker": "スタッフA",
-          "jp": "おはようございます。<ruby>夜<rt>よる</rt></ruby>はどうでしたか。",
-          "reading": "おはようございます。よるはどうでしたか。",
-          "romaji": "ohayou gozaimasu. yoru wa dou deshita ka",
-          "meaning": "Selamat pagi. Bagaimana semalam?"
-        },
-        {
-          "speaker": "スタッフB",
-          "jp": "よく<ruby>眠<rt>ねむ</rt></ruby>れていました。<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>体温<rt>たいおん</rt></ruby>を<ruby>測<rt>はか</rt></ruby>ります。",
-          "reading": "よくねむれていました。あさごはんのまえにたいおんをはかります。",
-          "romaji": "yoku nemurete imashita. asagohan no mae ni taion o hakarimasu",
-          "meaning": "Tidur dengan nyenyak. Sebelum sarapan saya ukur suhu tubuh."
-        },
-        {
-          "speaker": "スタッフA",
-          "jp": "わかりました。<ruby>食<rt>しょく</rt></ruby><ruby>事<rt>じ</rt></ruby><ruby>介助<rt>かいじょ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>がやります。",
-          "reading": "わかりました。しょくじかいじょはわたしがやります。",
-          "romaji": "wakarimashita. shokuji kaijo wa watashi ga yarimasu",
-          "meaning": "Baik. Bantuan makan saya yang lakukan."
-        },
-        {
-          "speaker": "スタッフB",
-          "jp": "ありがとうございます。<ruby>車椅子<rt>くるまいす</rt></ruby>は<ruby>準備<rt>じゅんび</rt></ruby>しておきます。",
-          "reading": "ありがとうございます。くるまいすはじゅんびしておきます。",
-          "romaji": "arigatou gozaimasu. kurumaisu wa junbi shite okimasu",
-          "meaning": "Terima kasih. Kursi rodanya saya siapkan."
-        },
-        {
-          "speaker": "スタッフA",
-          "jp": "よろしくお<ruby>願<rt>ねが</rt></ruby>いします。<ruby>転倒<rt>てんとう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけましょう。",
-          "reading": "よろしくおねがいします。てんとうにきをつけましょう。",
-          "romaji": "yoroshiku onegaishimasu. tentou ni ki o tsukemashou",
-          "meaning": "Baik, tolong dibantu. Mari hati-hati terhadap risiko jatuh."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Serah terima shift",
+        "context": "Pagi hari sebelum sarapan, dua perawat lansia bertukar informasi.",
+        "lines": [
+          {
+            "speaker": "スタッフA",
+            "jp": "おはようございます。<ruby>夜<rt>よる</rt></ruby>はどうでしたか。",
+            "reading": "おはようございます。よるはどうでしたか。",
+            "romaji": "ohayou gozaimasu. yoru wa dou deshita ka",
+            "meaning": "Selamat pagi. Bagaimana semalam?"
+          },
+          {
+            "speaker": "スタッフB",
+            "jp": "よく<ruby>眠<rt>ねむ</rt></ruby>れていました。<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>体温<rt>たいおん</rt></ruby>を<ruby>測<rt>はか</rt></ruby>ります。",
+            "reading": "よくねむれていました。あさごはんのまえにたいおんをはかります。",
+            "romaji": "yoku nemurete imashita. asagohan no mae ni taion o hakarimasu",
+            "meaning": "Tidur dengan nyenyak. Sebelum sarapan saya ukur suhu tubuh."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "わかりました。<ruby>食<rt>しょく</rt></ruby><ruby>事<rt>じ</rt></ruby><ruby>介助<rt>かいじょ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>がやります。",
+            "reading": "わかりました。しょくじかいじょはわたしがやります。",
+            "romaji": "wakarimashita. shokuji kaijo wa watashi ga yarimasu",
+            "meaning": "Baik. Bantuan makan saya yang lakukan."
+          },
+          {
+            "speaker": "スタッフB",
+            "jp": "ありがとうございます。<ruby>車椅子<rt>くるまいす</rt></ruby>は<ruby>準備<rt>じゅんび</rt></ruby>しておきます。",
+            "reading": "ありがとうございます。くるまいすはじゅんびしておきます。",
+            "romaji": "arigatou gozaimasu. kurumaisu wa junbi shite okimasu",
+            "meaning": "Terima kasih. Kursi rodanya saya siapkan."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "よろしくお<ruby>願<rt>ねが</rt></ruby>いします。<ruby>転倒<rt>てんとう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけましょう。",
+            "reading": "よろしくおねがいします。てんとうにきをつけましょう。",
+            "romaji": "yoroshiku onegaishimasu. tentou ni ki o tsukemashou",
+            "meaning": "Baik, tolong dibantu. Mari hati-hati terhadap risiko jatuh."
+          }
+        ]
+      },
+      {
+        "title": "Latihan berjalan",
+        "context": "Pagi hari di koridor panti, staf mendampingi pengguna layanan berjalan pelan-pelan.",
+        "lines": [
+          {
+            "speaker": "スタッフA",
+            "jp": "<ruby>田中<rt>たなか</rt></ruby>さん、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>歩<rt>ある</rt></ruby>きましょうか。",
+            "reading": "たなかさん、いっしょにあるきましょうか。",
+            "romaji": "tanaka-san, issho ni arukimashou ka",
+            "meaning": "Tn. Tanaka, mari berjalan bersama-sama."
+          },
+          {
+            "speaker": "<ruby>利用者<rt>りようしゃ</rt></ruby>",
+            "jp": "はい、お<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "はい、おねがいします。",
+            "romaji": "hai, onegaishimasu",
+            "meaning": "Ya, tolong."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "ゆっくりでいいですよ。<ruby>足元<rt>あしもと</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+            "reading": "ゆっくりでいいですよ。あしもとにきをつけてください。",
+            "romaji": "yukkuri de ii desu yo. ashimoto ni ki o tsukete kudasai",
+            "meaning": "Pelan-pelan saja. Hati-hati dengan pijakan kaki."
+          },
+          {
+            "speaker": "<ruby>利用者<rt>りようしゃ</rt></ruby>",
+            "jp": "ありがとうございます。<ruby>少<rt>すこ</rt></ruby>し<ruby>疲<rt>つか</rt></ruby>れました。",
+            "reading": "ありがとうございます。すこしつかれました。",
+            "romaji": "arigatou gozaimasu. sukoshi tsukaremashita",
+            "meaning": "Terima kasih. Sedikit lelah."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "では、<ruby>椅子<rt>いす</rt></ruby>で<ruby>休<rt>やす</rt></ruby>みましょう。<ruby>水分<rt>すいぶん</rt></ruby>を<ruby>取<rt>と</rt></ruby>ってください。",
+            "reading": "では、いすでやすみましょう。すいぶんをとってください。",
+            "romaji": "dewa, isu de yasumimashou. suibun o totte kudasai",
+            "meaning": "Kalau begitu, mari istirahat di kursi. Tolong minum air."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "cleaning",
@@ -131,49 +216,134 @@
             "meaning": "Botol plastik dan kaleng dikumpulkan terpisah."
           }
         ]
+      },
+      {
+        "pattern": "〜に〜を<ruby>補充<rt>ほじゅう</rt></ruby>します。",
+        "reading": "〜に〜をほじゅうします。",
+        "romaji": "... ni ... o hojuu shimasu",
+        "meaning": "Mengisi ... ke ...",
+        "explanation": "Dipakai untuk menyebut pengisian ulang perlengkapan seperti tisu atau sabun.",
+        "examples": [
+          {
+            "word": "トイレにトイレットペーパーを<ruby>補充<rt>ほじゅう</rt></ruby>します。",
+            "reading": "トイレにトイレットペーパーをほじゅうします。",
+            "romaji": "toire ni toirettopeepaa o hojuu shimasu",
+            "meaning": "Mengisi tisu toilet di toilet."
+          },
+          {
+            "word": "<ruby>洗面所<rt>せんめんじょ</rt></ruby>に<ruby>石鹸<rt>せっけん</rt></ruby>を<ruby>補充<rt>ほじゅう</rt></ruby>します。",
+            "reading": "せんめんじょにせっけんをほじゅうします。",
+            "romaji": "senmenjo ni sekken o hojuu shimasu",
+            "meaning": "Mengisi sabun di tempat cuci muka."
+          }
+        ]
+      },
+      {
+        "pattern": "〜が<ruby>終<rt>お</rt></ruby>わったら〜ます。",
+        "reading": "〜がおわったら〜ます。",
+        "romaji": "... ga owattara ...masu",
+        "meaning": "Setelah ... selesai, ...",
+        "explanation": "Menyatakan urutan pekerjaan setelah satu tugas selesai.",
+        "examples": [
+          {
+            "word": "<ruby>掃除<rt>そうじ</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら<ruby>報告<rt>ほうこく</rt></ruby>します。",
+            "reading": "そうじがおわったらほうこくします。",
+            "romaji": "souji ga owattara houkoku shimasu",
+            "meaning": "Setelah bersih-bersih selesai, melapor."
+          },
+          {
+            "word": "ゴミ<ruby>出<rt>だ</rt></ruby>しが<ruby>終<rt>お</rt></ruby>わったら<ruby>鍵<rt>かぎ</rt></ruby>をかけます。",
+            "reading": "ゴミだしがおわったらかぎをかけます。",
+            "romaji": "gomidashi ga owattara kagi o kakemasu",
+            "meaning": "Setelah membuang sampah selesai, mengunci."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Pembersihan pagi",
-      "context": "Sebelum gedung dibuka, dua petugas membagi area kerja.",
-      "lines": [
-        {
-          "speaker": "スタッフA",
-          "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はどこから<ruby>掃除<rt>そうじ</rt></ruby>しますか。",
-          "reading": "おはようございます。きょうはどこからそうじしますか。",
-          "romaji": "ohayou gozaimasu. kyou wa doko kara souji shimasu ka",
-          "meaning": "Selamat pagi. Hari ini mulai bersih-bersih dari mana?"
-        },
-        {
-          "speaker": "スタッフB",
-          "jp": "まず<ruby>廊下<rt>ろうか</rt></ruby>と<ruby>階段<rt>かいだん</rt></ruby>を<ruby>清掃<rt>せいそう</rt></ruby>します。",
-          "reading": "まずろうかとかいだんをせいそうします。",
-          "romaji": "mazu rouka to kaidan o seisou shimasu",
-          "meaning": "Pertama bersihkan koridor dan tangga."
-        },
-        {
-          "speaker": "スタッフA",
-          "jp": "では、<ruby>私<rt>わたし</rt></ruby>は<ruby>洗面所<rt>せんめんじょ</rt></ruby>を<ruby>消毒<rt>しょうどく</rt></ruby>します。",
-          "reading": "では、わたしはせんめんじょをしょうどくします。",
-          "romaji": "dewa, watashi wa senmenjo o shoudoku shimasu",
-          "meaning": "Kalau begitu, saya desinfeksi tempat cuci muka."
-        },
-        {
-          "speaker": "スタッフB",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>換気<rt>かんき</rt></ruby>も<ruby>忘<rt>わす</rt></ruby>れないでください。",
-          "reading": "おねがいします。かんきもわすれないでください。",
-          "romaji": "onegaishimasu. kanki mo wasurenai de kudasai",
-          "meaning": "Silakan. Jangan lupa ventilasinya juga."
-        },
-        {
-          "speaker": "スタッフA",
-          "jp": "はい、<ruby>終<rt>お</rt></ruby>わったら<ruby>報告<rt>ほうこく</rt></ruby>します。",
-          "reading": "はい、おわったらほうこくします。",
-          "romaji": "hai, owattara houkoku shimasu",
-          "meaning": "Baik, setelah selesai saya lapor."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Pembersihan pagi",
+        "context": "Sebelum gedung dibuka, dua petugas membagi area kerja.",
+        "lines": [
+          {
+            "speaker": "スタッフA",
+            "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はどこから<ruby>掃除<rt>そうじ</rt></ruby>しますか。",
+            "reading": "おはようございます。きょうはどこからそうじしますか。",
+            "romaji": "ohayou gozaimasu. kyou wa doko kara souji shimasu ka",
+            "meaning": "Selamat pagi. Hari ini mulai bersih-bersih dari mana?"
+          },
+          {
+            "speaker": "スタッフB",
+            "jp": "まず<ruby>廊下<rt>ろうか</rt></ruby>と<ruby>階段<rt>かいだん</rt></ruby>を<ruby>清掃<rt>せいそう</rt></ruby>します。",
+            "reading": "まずろうかとかいだんをせいそうします。",
+            "romaji": "mazu rouka to kaidan o seisou shimasu",
+            "meaning": "Pertama bersihkan koridor dan tangga."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "では、<ruby>私<rt>わたし</rt></ruby>は<ruby>洗面所<rt>せんめんじょ</rt></ruby>を<ruby>消毒<rt>しょうどく</rt></ruby>します。",
+            "reading": "では、わたしはせんめんじょをしょうどくします。",
+            "romaji": "dewa, watashi wa senmenjo o shoudoku shimasu",
+            "meaning": "Kalau begitu, saya desinfeksi tempat cuci muka."
+          },
+          {
+            "speaker": "スタッフB",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>換気<rt>かんき</rt></ruby>も<ruby>忘<rt>わす</rt></ruby>れないでください。",
+            "reading": "おねがいします。かんきもわすれないでください。",
+            "romaji": "onegaishimasu. kanki mo wasurenai de kudasai",
+            "meaning": "Silakan. Jangan lupa ventilasinya juga."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "はい、<ruby>終<rt>お</rt></ruby>わったら<ruby>報告<rt>ほうこく</rt></ruby>します。",
+            "reading": "はい、おわったらほうこくします。",
+            "romaji": "hai, owattara houkoku shimasu",
+            "meaning": "Baik, setelah selesai saya lapor."
+          }
+        ]
+      },
+      {
+        "title": "Tumpahan di lobi",
+        "context": "Di lobi gedung, dua petugas menemukan air tumpah di lantai.",
+        "lines": [
+          {
+            "speaker": "スタッフA",
+            "jp": "ロビーに<ruby>水<rt>みず</rt></ruby>がこぼれていますね。",
+            "reading": "ロビーにみずがこぼれていますね。",
+            "romaji": "robii ni mizu ga koborete imasu ne",
+            "meaning": "Di lobi ada air tumpah, ya."
+          },
+          {
+            "speaker": "スタッフB",
+            "jp": "そうですね。すぐに<ruby>拭<rt>ふ</rt></ruby>きましょう。",
+            "reading": "そうですね。すぐにふきましょう。",
+            "romaji": "sou desu ne. sugu ni fukimashou",
+            "meaning": "Benar. Mari segera dilap."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "モップと<ruby>雑巾<rt>ぞうきん</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってきます。",
+            "reading": "モップとぞうきんをもってきます。",
+            "romaji": "moppu to zoukin o motte kimasu",
+            "meaning": "Saya ambil mop dan lap."
+          },
+          {
+            "speaker": "スタッフB",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>滑<rt>すべ</rt></ruby>りやすいので、<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
+            "reading": "おねがいします。すべりやすいので、ちゅういしてください。",
+            "romaji": "onegaishimasu. suberiyasui node, chuui shite kudasai",
+            "meaning": "Silakan. Karena licin, hati-hati."
+          },
+          {
+            "speaker": "スタッフA",
+            "jp": "はい。<ruby>拭<rt>ふ</rt></ruby>いたあとに、<ruby>清掃中<rt>せいそうちゅう</rt></ruby>の<ruby>表示<rt>ひょうじ</rt></ruby>を<ruby>置<rt>お</rt></ruby>きます。",
+            "reading": "はい。ふいたあとに、せいそうちゅうのひょうじをおきます。",
+            "romaji": "hai. fuita ato ni, seisouchuu no hyouji o okimasu",
+            "meaning": "Ya. Setelah dilap, saya pasang tanda sedang dibersihkan."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "seizou",
@@ -219,49 +389,134 @@
             "meaning": "Mengoperasikan mesin sesuai prosedur."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>使<rt>つか</rt></ruby>って〜ます。",
+        "reading": "〜をつかって〜ます。",
+        "romaji": "... o tsukatte ...masu",
+        "meaning": "Menggunakan ... untuk ...",
+        "explanation": "Menyebut alat yang digunakan dalam pekerjaan produksi.",
+        "examples": [
+          {
+            "word": "<ruby>工具<rt>こうぐ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てます。",
+            "reading": "こうぐをつかってぶひんをくみたてます。",
+            "romaji": "kougu o tsukatte buhin o kumitatemasu",
+            "meaning": "Menggunakan perkakas untuk merakit komponen."
+          },
+          {
+            "word": "はかりを<ruby>使<rt>つか</rt></ruby>って<ruby>重<rt>おも</rt></ruby>さを<ruby>測<rt>はか</rt></ruby>ります。",
+            "reading": "はかりをつかっておもさをはかります。",
+            "romaji": "hakari o tsukatte omosa o hakarimasu",
+            "meaning": "Menggunakan timbangan untuk mengukur berat."
+          }
+        ]
+      },
+      {
+        "pattern": "〜てはいけません。",
+        "reading": "〜てはいけません。",
+        "romaji": "... te wa ikemasen",
+        "meaning": "Tidak boleh ...",
+        "explanation": "Larangan keras terhadap tindakan yang berbahaya atau melanggar prosedur.",
+        "examples": [
+          {
+            "word": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かしたまま<ruby>離<rt>はな</rt></ruby>れてはいけません。",
+            "reading": "きかいをうごかしたままはなれてはいけません。",
+            "romaji": "kikai o ugokashita mama hanarete wa ikemasen",
+            "meaning": "Tidak boleh meninggalkan mesin dalam keadaan menyala."
+          },
+          {
+            "word": "<ruby>保護眼鏡<rt>ほごめがね</rt></ruby>なしで<ruby>作業<rt>さぎょう</rt></ruby>してはいけません。",
+            "reading": "ほごめがねなしでさぎょうしてはいけません。",
+            "romaji": "hogo megane nashi de sagyou shite wa ikemasen",
+            "meaning": "Tidak boleh bekerja tanpa kacamata pelindung."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Pemeriksaan produk",
-      "context": "Dua pekerja memeriksa produk sebelum dikirim.",
-      "lines": [
-        {
-          "speaker": "リーダー",
-          "jp": "<ruby>製品<rt>せいひん</rt></ruby>の<ruby>検査<rt>けんさ</rt></ruby>は<ruby>終<rt>お</rt></ruby>わりましたか。",
-          "reading": "せいひんのけんさはおわりましたか。",
-          "romaji": "seihin no kensa wa owarimashita ka",
-          "meaning": "Apakah pemeriksaan produk sudah selesai?"
-        },
-        {
-          "speaker": "スタッフ",
-          "jp": "はい、<ruby>異常<rt>いじょう</rt></ruby>はありませんでした。",
-          "reading": "はい、いじょうはありませんでした。",
-          "romaji": "hai, ijou wa arimasen deshita",
-          "meaning": "Ya, tidak ada kelainan."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "<ruby>保護眼鏡<rt>ほごめがね</rt></ruby>は<ruby>着<rt>つ</rt></ruby>けていますか。",
-          "reading": "ほごめがねはつけていますか。",
-          "romaji": "hogo megane wa tsukete imasu ka",
-          "meaning": "Apakah kacamata pelindung sudah dipakai?"
-        },
-        {
-          "speaker": "スタッフ",
-          "jp": "はい、<ruby>着<rt>つ</rt></ruby>けています。<ruby>出荷<rt>しゅっか</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>をします。",
-          "reading": "はい、つけています。しゅっかのじゅんびをします。",
-          "romaji": "hai, tsukete imasu. shukka no junbi o shimasu",
-          "meaning": "Ya, sudah. Saya siapkan pengirimannya."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>数量<rt>すうりょう</rt></ruby>も<ruby>確認<rt>かくにん</rt></ruby>してください。",
-          "reading": "おねがいします。すうりょうもかくにんしてください。",
-          "romaji": "onegaishimasu. suuryou mo kakunin shite kudasai",
-          "meaning": "Silakan. Tolong periksa jumlahnya juga."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Pemeriksaan produk",
+        "context": "Dua pekerja memeriksa produk sebelum dikirim.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>製品<rt>せいひん</rt></ruby>の<ruby>検査<rt>けんさ</rt></ruby>は<ruby>終<rt>お</rt></ruby>わりましたか。",
+            "reading": "せいひんのけんさはおわりましたか。",
+            "romaji": "seihin no kensa wa owarimashita ka",
+            "meaning": "Apakah pemeriksaan produk sudah selesai?"
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "はい、<ruby>異常<rt>いじょう</rt></ruby>はありませんでした。",
+            "reading": "はい、いじょうはありませんでした。",
+            "romaji": "hai, ijou wa arimasen deshita",
+            "meaning": "Ya, tidak ada kelainan."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>保護眼鏡<rt>ほごめがね</rt></ruby>は<ruby>着<rt>つ</rt></ruby>けていますか。",
+            "reading": "ほごめがねはつけていますか。",
+            "romaji": "hogo megane wa tsukete imasu ka",
+            "meaning": "Apakah kacamata pelindung sudah dipakai?"
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "はい、<ruby>着<rt>つ</rt></ruby>けています。<ruby>出荷<rt>しゅっか</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>をします。",
+            "reading": "はい、つけています。しゅっかのじゅんびをします。",
+            "romaji": "hai, tsukete imasu. shukka no junbi o shimasu",
+            "meaning": "Ya, sudah. Saya siapkan pengirimannya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>数量<rt>すうりょう</rt></ruby>も<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "reading": "おねがいします。すうりょうもかくにんしてください。",
+            "romaji": "onegaishimasu. suuryou mo kakunin shite kudasai",
+            "meaning": "Silakan. Tolong periksa jumlahnya juga."
+          }
+        ]
+      },
+      {
+        "title": "Produk cacat",
+        "context": "Di lini produksi, pemimpin tim menemukan komponen yang cacat.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "この<ruby>部品<rt>ぶひん</rt></ruby>、<ruby>傷<rt>きず</rt></ruby>がありますね。",
+            "reading": "このぶひん、きずがありますね。",
+            "romaji": "kono buhin, kizu ga arimasu ne",
+            "meaning": "Komponen ini ada goresan, ya."
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "すみません、<ruby>確認<rt>かくにん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りませんでした。",
+            "reading": "すみません、かくにんがたりませんでした。",
+            "romaji": "sumimasen, kakunin ga tarimasen deshita",
+            "meaning": "Maaf, pengecekan saya kurang."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>不良品<rt>ふりょうひん</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れてください。",
+            "reading": "ふりょうひんはべつのはこにいれてください。",
+            "romaji": "furyouhin wa betsu no hako ni irete kudasai",
+            "meaning": "Tolong masukkan produk cacat ke kotak terpisah."
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "わかりました。<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べます。",
+            "reading": "わかりました。げんいんをしらべます。",
+            "romaji": "wakarimashita. gen'in o shirabemasu",
+            "meaning": "Baik. Saya selidiki penyebabnya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>次<rt>つぎ</rt></ruby>から<ruby>気<rt>き</rt></ruby>をつけましょう。",
+            "reading": "おねがいします。つぎからきをつけましょう。",
+            "romaji": "onegaishimasu. tsugi kara ki o tsukemashou",
+            "meaning": "Silakan. Mulai berikutnya kita berhati-hati."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "kensetsu",
@@ -307,49 +562,134 @@
             "meaning": "Jangan melepas helm."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>確認<rt>かくにん</rt></ruby>しながら〜ます。",
+        "reading": "〜をかくにんしながら〜ます。",
+        "romaji": "... o kakunin shinagara ...masu",
+        "meaning": "Sambil memeriksa ..., ...",
+        "explanation": "Menyatakan pekerjaan dilakukan sambil melakukan pengecekan keselamatan.",
+        "examples": [
+          {
+            "word": "<ruby>周<rt>まわ</rt></ruby>りを<ruby>確認<rt>かくにん</rt></ruby>しながら<ruby>運転<rt>うんてん</rt></ruby>します。",
+            "reading": "まわりをかくにんしながらうんてんします。",
+            "romaji": "mawari o kakunin shinagara unten shimasu",
+            "meaning": "Mengemudikan alat sambil memeriksa sekitar."
+          },
+          {
+            "word": "<ruby>足場<rt>あしば</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しながら<ruby>登<rt>のぼ</rt></ruby>ります。",
+            "reading": "あしばをかくにんしながらのぼります。",
+            "romaji": "ashiba o kakunin shinagara noborimasu",
+            "meaning": "Menaiki perancah sambil memeriksa pijakan."
+          }
+        ]
+      },
+      {
+        "pattern": "〜に<ruby>乗<rt>の</rt></ruby>って〜ます。",
+        "reading": "〜にのって〜ます。",
+        "romaji": "... ni notte ...masu",
+        "meaning": "Naik ... lalu ...",
+        "explanation": "Dipakai untuk menyebut pekerjaan yang dilakukan di atas alat berat atau kendaraan kerja.",
+        "examples": [
+          {
+            "word": "<ruby>重機<rt>じゅうき</rt></ruby>に<ruby>乗<rt>の</rt></ruby>って<ruby>土<rt>つち</rt></ruby>を<ruby>掘<rt>ほ</rt></ruby>ります。",
+            "reading": "じゅうきにのってつちをほります。",
+            "romaji": "juuki ni notte tsuchi o horimasu",
+            "meaning": "Naik alat berat lalu menggali tanah."
+          },
+          {
+            "word": "<ruby>高所作業車<rt>こうしょさぎょうしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>って<ruby>作業<rt>さぎょう</rt></ruby>します。",
+            "reading": "こうしょさぎょうしゃにのってさぎょうします。",
+            "romaji": "kousho sagyousha ni notte sagyou shimasu",
+            "meaning": "Naik kendaraan kerja ketinggian lalu bekerja."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Sebelum mulai kerja",
-      "context": "Pagi hari di lokasi proyek, sebelum pekerjaan dimulai.",
-      "lines": [
-        {
-          "speaker": "リーダー",
-          "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>します。",
-          "reading": "おはようございます。きょうのさぎょうをせつめいします。",
-          "romaji": "ohayou gozaimasu. kyou no sagyou o setsumei shimasu",
-          "meaning": "Selamat pagi. Saya jelaskan pekerjaan hari ini."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "よろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
-          "reading": "よろしくおねがいします。",
-          "romaji": "yoroshiku onegaishimasu",
-          "meaning": "Baik, mohon bimbingannya."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "<ruby>図面<rt>ずめん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから<ruby>資材<rt>しざい</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>びます。",
-          "reading": "ずめんをかくにんしてからしざいをはこびます。",
-          "romaji": "zumen o kakunin shite kara shizai o hakobimasu",
-          "meaning": "Setelah memeriksa gambar, kita angkut material."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "<ruby>高所<rt>こうしょ</rt></ruby>では<ruby>安全帯<rt>あんぜんたい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>いますね。",
-          "reading": "こうしょではあんぜんたいをつかいますね。",
-          "romaji": "kousho de wa anzentai o tsukaimasu ne",
-          "meaning": "Di ketinggian saya pakai sabuk pengaman, ya."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "はい。<ruby>危険<rt>きけん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>には<ruby>近<rt>ちか</rt></ruby>づかないでください。",
-          "reading": "はい。きけんなばしょにはちかづかないでください。",
-          "romaji": "hai. kiken na basho ni wa chikazukanaide kudasai",
-          "meaning": "Ya. Jangan mendekati tempat berbahaya."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Sebelum mulai kerja",
+        "context": "Pagi hari di lokasi proyek, sebelum pekerjaan dimulai.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>します。",
+            "reading": "おはようございます。きょうのさぎょうをせつめいします。",
+            "romaji": "ohayou gozaimasu. kyou no sagyou o setsumei shimasu",
+            "meaning": "Selamat pagi. Saya jelaskan pekerjaan hari ini."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "よろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "よろしくおねがいします。",
+            "romaji": "yoroshiku onegaishimasu",
+            "meaning": "Baik, mohon bimbingannya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>図面<rt>ずめん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してから<ruby>資材<rt>しざい</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>びます。",
+            "reading": "ずめんをかくにんしてからしざいをはこびます。",
+            "romaji": "zumen o kakunin shite kara shizai o hakobimasu",
+            "meaning": "Setelah memeriksa gambar, kita angkut material."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "<ruby>高所<rt>こうしょ</rt></ruby>では<ruby>安全帯<rt>あんぜんたい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>いますね。",
+            "reading": "こうしょではあんぜんたいをつかいますね。",
+            "romaji": "kousho de wa anzentai o tsukaimasu ne",
+            "meaning": "Di ketinggian saya pakai sabuk pengaman, ya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "はい。<ruby>危険<rt>きけん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>には<ruby>近<rt>ちか</rt></ruby>づかないでください。",
+            "reading": "はい。きけんなばしょにはちかづかないでください。",
+            "romaji": "hai. kiken na basho ni wa chikazukanaide kudasai",
+            "meaning": "Ya. Jangan mendekati tempat berbahaya."
+          }
+        ]
+      },
+      {
+        "title": "Menggali tanah",
+        "context": "Sebelum menggali, pemimpin tim dan pekerja memeriksa area kerja.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>地面<rt>じめん</rt></ruby>を<ruby>掘<rt>ほ</rt></ruby>ります。",
+            "reading": "きょうはじめんをほります。",
+            "romaji": "kyou wa jimen o horimasu",
+            "meaning": "Hari ini kita menggali tanah."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。ショベルカーを<ruby>使<rt>つか</rt></ruby>いますか。",
+            "reading": "わかりました。ショベルカーをつかいますか。",
+            "romaji": "wakarimashita. shoberukaa o tsukaimasu ka",
+            "meaning": "Baik. Apakah memakai ekskavator?"
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "はい。でも、<ruby>先<rt>さき</rt></ruby>に<ruby>地下<rt>ちか</rt></ruby>の<ruby>配管<rt>はいかん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "reading": "はい。でも、さきにちかのはいかんをかくにんしてください。",
+            "romaji": "hai. demo, saki ni chika no haikan o kakunin shite kudasai",
+            "meaning": "Ya. Tapi, periksa dulu pipa di bawah tanah."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "はい、<ruby>確認<rt>かくにん</rt></ruby>しました。ここは<ruby>安全<rt>あんぜん</rt></ruby>ですね。",
+            "reading": "はい、かくにんしました。ここはあんぜんですね。",
+            "romaji": "hai, kakunin shimashita. koko wa anzen desu ne",
+            "meaning": "Ya, sudah diperiksa. Di sini aman, ya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "よし、<ruby>始<rt>はじ</rt></ruby>めましょう。<ruby>周<rt>まわ</rt></ruby>りに<ruby>人<rt>ひと</rt></ruby>がいないか<ruby>見<rt>み</rt></ruby>てください。",
+            "reading": "よし、はじめましょう。まわりにひとがいないかみてください。",
+            "romaji": "yoshi, hajimemashou. mawari ni hito ga inai ka mite kudasai",
+            "meaning": "Baik, mari mulai. Tolong lihat apakah ada orang di sekitar."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "zousen",
@@ -395,49 +735,134 @@
             "meaning": "Memotong material baja dengan mesin."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てます。",
+        "reading": "〜をくみたてます。",
+        "romaji": "... o kumitatemasu",
+        "meaning": "Merakit ...",
+        "explanation": "Menyebut pekerjaan merakit bagian-bagian kapal.",
+        "examples": [
+          {
+            "word": "<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てます。",
+            "reading": "ぶひんをくみたてます。",
+            "romaji": "buhin o kumitatemasu",
+            "meaning": "Merakit komponen."
+          },
+          {
+            "word": "<ruby>鉄骨<rt>てっこつ</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てます。",
+            "reading": "てっこつをくみたてます。",
+            "romaji": "tekkotsu o kumitatemasu",
+            "meaning": "Merakit rangka baja."
+          }
+        ]
+      },
+      {
+        "pattern": "〜を<ruby>塗<rt>ぬ</rt></ruby>ります。",
+        "reading": "〜をぬります。",
+        "romaji": "... o nurimasu",
+        "meaning": "Mengecat / melapisi ...",
+        "explanation": "Menyebut pekerjaan mengecat atau melapisi permukaan kapal.",
+        "examples": [
+          {
+            "word": "<ruby>船<rt>ふね</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>に<ruby>塗料<rt>とりょう</rt></ruby>を<ruby>塗<rt>ぬ</rt></ruby>ります。",
+            "reading": "ふねのそこにとりょうをぬります。",
+            "romaji": "fune no soko ni toryou o nurimasu",
+            "meaning": "Mengecat dasar kapal dengan cat."
+          },
+          {
+            "word": "<ruby>鉄板<rt>てっぱん</rt></ruby>に<ruby>錆止<rt>さびど</rt></ruby>めを<ruby>塗<rt>ぬ</rt></ruby>ります。",
+            "reading": "てっぱんにさびどめをぬります。",
+            "romaji": "teppan ni sabidome o nurimasu",
+            "meaning": "Melapisi pelat besi dengan cat anti-karat."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Pengecekan sebelum mengelas",
-      "context": "Dua pekerja menyiapkan pelat besi di galangan kapal.",
-      "lines": [
-        {
-          "speaker": "リーダー",
-          "jp": "<ruby>鉄板<rt>てっぱん</rt></ruby>の<ruby>寸法<rt>すんぽう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しましたか。",
-          "reading": "てっぱんのすんぽうをかくにんしましたか。",
-          "romaji": "teppan no sunpou o kakunin shimashita ka",
-          "meaning": "Apakah ukuran pelat besi sudah diperiksa?"
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "はい、<ruby>図面<rt>ずめん</rt></ruby>どおりです。",
-          "reading": "はい、ずめんどおりです。",
-          "romaji": "hai, zumen doori desu",
-          "meaning": "Ya, sesuai gambar."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "では、<ruby>溶接<rt>ようせつ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。<ruby>保護眼鏡<rt>ほごめがね</rt></ruby>を<ruby>着<rt>つ</rt></ruby>けてください。",
-          "reading": "では、ようせつをはじめます。ほごめがねをつけてください。",
-          "romaji": "dewa, yousetsu o hajimemasu. hogo megane o tsukete kudasai",
-          "meaning": "Kalau begitu, mulai mengelas. Pakai kacamata pelindung."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "わかりました。<ruby>火花<rt>ひばな</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>します。",
-          "reading": "わかりました。ひばなにちゅういします。",
-          "romaji": "wakarimashita. hibana ni chuui shimasu",
-          "meaning": "Baik. Saya hati-hati dengan percikan api."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "<ruby>終<rt>お</rt></ruby>わったら<ruby>検査<rt>けんさ</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
-          "reading": "おわったらけんさをおねがいします。",
-          "romaji": "owattara kensa o onegaishimasu",
-          "meaning": "Setelah selesai, tolong lakukan pemeriksaan."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Pengecekan sebelum mengelas",
+        "context": "Dua pekerja menyiapkan pelat besi di galangan kapal.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>鉄板<rt>てっぱん</rt></ruby>の<ruby>寸法<rt>すんぽう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しましたか。",
+            "reading": "てっぱんのすんぽうをかくにんしましたか。",
+            "romaji": "teppan no sunpou o kakunin shimashita ka",
+            "meaning": "Apakah ukuran pelat besi sudah diperiksa?"
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "はい、<ruby>図面<rt>ずめん</rt></ruby>どおりです。",
+            "reading": "はい、ずめんどおりです。",
+            "romaji": "hai, zumen doori desu",
+            "meaning": "Ya, sesuai gambar."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "では、<ruby>溶接<rt>ようせつ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。<ruby>保護眼鏡<rt>ほごめがね</rt></ruby>を<ruby>着<rt>つ</rt></ruby>けてください。",
+            "reading": "では、ようせつをはじめます。ほごめがねをつけてください。",
+            "romaji": "dewa, yousetsu o hajimemasu. hogo megane o tsukete kudasai",
+            "meaning": "Kalau begitu, mulai mengelas. Pakai kacamata pelindung."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。<ruby>火花<rt>ひばな</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>します。",
+            "reading": "わかりました。ひばなにちゅういします。",
+            "romaji": "wakarimashita. hibana ni chuui shimasu",
+            "meaning": "Baik. Saya hati-hati dengan percikan api."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>終<rt>お</rt></ruby>わったら<ruby>検査<rt>けんさ</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "おわったらけんさをおねがいします。",
+            "romaji": "owattara kensa o onegaishimasu",
+            "meaning": "Setelah selesai, tolong lakukan pemeriksaan."
+          }
+        ]
+      },
+      {
+        "title": "Di ruang mesin kapal",
+        "context": "Dua pekerja memeriksa mesin kapal di ruang mesin yang sempit.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "エンジンの<ruby>点検<rt>てんけん</rt></ruby>はどうですか。",
+            "reading": "エンジンのてんけんはどうですか。",
+            "romaji": "enjin no tenken wa dou desu ka",
+            "meaning": "Bagaimana pemeriksaan mesinnya?"
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "オイルが<ruby>少<rt>すく</rt></ruby>ないです。<ruby>交換<rt>こうかん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>ですね。",
+            "reading": "オイルがすくないです。こうかんがひつようですね。",
+            "romaji": "oiru ga sukunai desu. koukan ga hitsuyou desu ne",
+            "meaning": "Olinya sedikit. Perlu diganti, ya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "そうですね。<ruby>先<rt>さき</rt></ruby>に<ruby>配管<rt>はいかん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "reading": "そうですね。さきにはいかんをかくにんしてください。",
+            "romaji": "sou desu ne. saki ni haikan o kakunin shite kudasai",
+            "meaning": "Benar. Periksa dulu pipanya."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。<ruby>工具<rt>こうぐ</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってきます。",
+            "reading": "わかりました。こうぐをもってきます。",
+            "romaji": "wakarimashita. kougu o motte kimasu",
+            "meaning": "Baik. Saya ambil perkakas."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>狭<rt>せま</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>なので、<ruby>頭<rt>あたま</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+            "reading": "おねがいします。せまいばしょなので、あたまにきをつけてください。",
+            "romaji": "onegaishimasu. semai basho nano de, atama ni ki o tsukete kudasai",
+            "meaning": "Silakan. Karena tempatnya sempit, hati-hati dengan kepala."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "jidousha-seibi",
@@ -483,49 +908,134 @@
             "meaning": "Memeriksa kondisi aki."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>点検<rt>てんけん</rt></ruby>します。",
+        "reading": "〜をてんけんします。",
+        "romaji": "... o tenken shimasu",
+        "meaning": "Memeriksa ...",
+        "explanation": "Menyebut pemeriksaan rutin pada kendaraan untuk memastikan kondisinya.",
+        "examples": [
+          {
+            "word": "ブレーキを<ruby>点検<rt>てんけん</rt></ruby>します。",
+            "reading": "ブレーキをてんけんします。",
+            "romaji": "bureeki o tenken shimasu",
+            "meaning": "Memeriksa rem."
+          },
+          {
+            "word": "タイヤの<ruby>空気圧<rt>くうきあつ</rt></ruby>を<ruby>点検<rt>てんけん</rt></ruby>します。",
+            "reading": "タイヤのくうきあつをてんけんします。",
+            "romaji": "taiya no kuukiatsu o tenken shimasu",
+            "meaning": "Memeriksa tekanan udara ban."
+          }
+        ]
+      },
+      {
+        "pattern": "〜ておきます。",
+        "reading": "〜ておきます。",
+        "romaji": "... te okimasu",
+        "meaning": "Melakukan ... terlebih dahulu",
+        "explanation": "Menyatakan tindakan yang dilakukan sebagai persiapan sebelum kendaraan diserahkan.",
+        "examples": [
+          {
+            "word": "オイルを<ruby>交換<rt>こうかん</rt></ruby>しておきます。",
+            "reading": "オイルをこうかんしておきます。",
+            "romaji": "oiru o koukan shite okimasu",
+            "meaning": "Mengganti oli terlebih dahulu."
+          },
+          {
+            "word": "<ruby>工具<rt>こうぐ</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>しておきます。",
+            "reading": "こうぐをよういしておきます。",
+            "romaji": "kougu o youi shite okimasu",
+            "meaning": "Menyiapkan perkakas terlebih dahulu."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Servis mobil",
-      "context": "Mekanik melayani pelanggan yang ingin servis mobil.",
-      "lines": [
-        {
-          "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
-          "jp": "すみません、オイルを<ruby>交換<rt>こうかん</rt></ruby>してください。",
-          "reading": "すみません、オイルをこうかんしてください。",
-          "romaji": "sumimasen, oiru o koukan shite kudasai",
-          "meaning": "Permisi, tolong ganti oli."
-        },
-        {
-          "speaker": "<ruby>整備士<rt>せいびし</rt></ruby>",
-          "jp": "かしこまりました。タイヤも<ruby>点検<rt>てんけん</rt></ruby>しましょうか。",
-          "reading": "かしこまりました。タイヤもてんけんしましょうか。",
-          "romaji": "kashikomarimashita. taiya mo tenken shimashou ka",
-          "meaning": "Baik. Apakah ban juga diperiksa?"
-        },
-        {
-          "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
-          "jp": "はい、お<ruby>願<rt>ねが</rt></ruby>いします。ブレーキも<ruby>見<rt>み</rt></ruby>てください。",
-          "reading": "はい、おねがいします。ブレーキもみてください。",
-          "romaji": "hai, onegaishimasu. bureeki mo mite kudasai",
-          "meaning": "Ya, tolong. Rem juga diperiksa."
-        },
-        {
-          "speaker": "<ruby>整備士<rt>せいびし</rt></ruby>",
-          "jp": "わかりました。<ruby>空気圧<rt>くうきあつ</rt></ruby>も<ruby>確認<rt>かくにん</rt></ruby>します。",
-          "reading": "わかりました。くうきあつもかくにんします。",
-          "romaji": "wakarimashita. kuukiatsu mo kakunin shimasu",
-          "meaning": "Baik. Tekanan udara juga saya periksa."
-        },
-        {
-          "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
-          "jp": "ありがとうございます。<ruby>終<rt>お</rt></ruby>わったら<ruby>連絡<rt>れんらく</rt></ruby>してください。",
-          "reading": "ありがとうございます。おわったられんらくしてください。",
-          "romaji": "arigatou gozaimasu. owattara renraku shite kudasai",
-          "meaning": "Terima kasih. Kalau selesai, tolong hubungi saya."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Servis mobil",
+        "context": "Mekanik melayani pelanggan yang ingin servis mobil.",
+        "lines": [
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "すみません、オイルを<ruby>交換<rt>こうかん</rt></ruby>してください。",
+            "reading": "すみません、オイルをこうかんしてください。",
+            "romaji": "sumimasen, oiru o koukan shite kudasai",
+            "meaning": "Permisi, tolong ganti oli."
+          },
+          {
+            "speaker": "<ruby>整備士<rt>せいびし</rt></ruby>",
+            "jp": "かしこまりました。タイヤも<ruby>点検<rt>てんけん</rt></ruby>しましょうか。",
+            "reading": "かしこまりました。タイヤもてんけんしましょうか。",
+            "romaji": "kashikomarimashita. taiya mo tenken shimashou ka",
+            "meaning": "Baik. Apakah ban juga diperiksa?"
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "はい、お<ruby>願<rt>ねが</rt></ruby>いします。ブレーキも<ruby>見<rt>み</rt></ruby>てください。",
+            "reading": "はい、おねがいします。ブレーキもみてください。",
+            "romaji": "hai, onegaishimasu. bureeki mo mite kudasai",
+            "meaning": "Ya, tolong. Rem juga diperiksa."
+          },
+          {
+            "speaker": "<ruby>整備士<rt>せいびし</rt></ruby>",
+            "jp": "わかりました。<ruby>空気圧<rt>くうきあつ</rt></ruby>も<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "reading": "わかりました。くうきあつもかくにんします。",
+            "romaji": "wakarimashita. kuukiatsu mo kakunin shimasu",
+            "meaning": "Baik. Tekanan udara juga saya periksa."
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "ありがとうございます。<ruby>終<rt>お</rt></ruby>わったら<ruby>連絡<rt>れんらく</rt></ruby>してください。",
+            "reading": "ありがとうございます。おわったられんらくしてください。",
+            "romaji": "arigatou gozaimasu. owattara renraku shite kudasai",
+            "meaning": "Terima kasih. Kalau selesai, tolong hubungi saya."
+          }
+        ]
+      },
+      {
+        "title": "Serah terima kendaraan",
+        "context": "Di bengkel, dua mekanik membahas hasil pemeriksaan mobil pelanggan.",
+        "lines": [
+          {
+            "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+            "jp": "<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>車<rt>くるま</rt></ruby>、<ruby>点検<rt>てんけん</rt></ruby>は<ruby>終<rt>お</rt></ruby>わりましたか。",
+            "reading": "たなかさんのくるま、てんけんはおわりましたか。",
+            "romaji": "tanaka-san no kuruma, tenken wa owarimashita ka",
+            "meaning": "Mobil Tn. Tanaka, pemeriksaannya sudah selesai?"
+          },
+          {
+            "speaker": "<ruby>整備士<rt>せいびし</rt></ruby>",
+            "jp": "はい、ブレーキとタイヤを<ruby>点検<rt>てんけん</rt></ruby>しました。",
+            "reading": "はい、ブレーキとタイヤをてんけんしました。",
+            "romaji": "hai, bureeki to taiya o tenken shimashita",
+            "meaning": "Ya, rem dan ban sudah diperiksa."
+          },
+          {
+            "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+            "jp": "<ruby>異常<rt>いじょう</rt></ruby>はありましたか。",
+            "reading": "いじょうはありましたか。",
+            "romaji": "ijou wa arimashita ka",
+            "meaning": "Apakah ada kelainan?"
+          },
+          {
+            "speaker": "<ruby>整備士<rt>せいびし</rt></ruby>",
+            "jp": "タイヤが<ruby>古<rt>ふる</rt></ruby>いので、<ruby>交換<rt>こうかん</rt></ruby>したほうがいいです。",
+            "reading": "タイヤがふるいので、こうかんしたほうがいいです。",
+            "romaji": "taiya ga furui node, koukan shita hou ga ii desu",
+            "meaning": "Karena bannya sudah tua, sebaiknya diganti."
+          },
+          {
+            "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+            "jp": "わかりました。お<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>説明<rt>せつめい</rt></ruby>しておきます。",
+            "reading": "わかりました。おきゃくさんにせつめいしておきます。",
+            "romaji": "wakarimashita. okyaku-san ni setsumei shite okimasu",
+            "meaning": "Baik. Saya jelaskan dulu kepada pelanggan."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "koukuu",
@@ -571,49 +1081,134 @@
             "meaning": "Keberangkatan terlambat 30 menit."
           }
         ]
+      },
+      {
+        "pattern": "〜をお<ruby>預<rt>あず</rt></ruby>かりします。",
+        "reading": "〜をおあずかりします。",
+        "romaji": "... o oazukari shimasu",
+        "meaning": "Menerima ...",
+        "explanation": "Ungkapan petugas saat menerima barang atau dokumen dari penumpang.",
+        "examples": [
+          {
+            "word": "お<ruby>荷物<rt>にもつ</rt></ruby>をお<ruby>預<rt>あず</rt></ruby>かりします。",
+            "reading": "おにもつをおあずかりします。",
+            "romaji": "onimotsu o oazukari shimasu",
+            "meaning": "Kami terima barang bawaan Anda."
+          },
+          {
+            "word": "パスポートをお<ruby>預<rt>あず</rt></ruby>かりします。",
+            "reading": "パスポートをおあずかりします。",
+            "romaji": "pasupooto o oazukari shimasu",
+            "meaning": "Kami terima paspor Anda."
+          }
+        ]
+      },
+      {
+        "pattern": "〜までお<ruby>待<rt>ま</rt></ruby>ちください。",
+        "reading": "〜までおまちください。",
+        "romaji": "... made omachi kudasai",
+        "meaning": "Mohon menunggu sampai ...",
+        "explanation": "Meminta penumpang menunggu hingga waktu tertentu dengan sopan.",
+        "examples": [
+          {
+            "word": "<ruby>出発<rt>しゅっぱつ</rt></ruby>までお<ruby>待<rt>ま</rt></ruby>ちください。",
+            "reading": "しゅっぱつまでおまちください。",
+            "romaji": "shuppatsu made omachi kudasai",
+            "meaning": "Mohon menunggu sampai keberangkatan."
+          },
+          {
+            "word": "お<ruby>呼<rt>よ</rt></ruby>びするまでお<ruby>待<rt>ま</rt></ruby>ちください。",
+            "reading": "およびするまでおまちください。",
+            "romaji": "oyobi suru made omachi kudasai",
+            "meaning": "Mohon menunggu sampai dipanggil."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Membantu penumpang di bandara",
-      "context": "Petugas bandara membantu penumpang yang mencari gerbang boarding.",
-      "lines": [
-        {
-          "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
-          "jp": "お<ruby>荷物<rt>にもつ</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ちしましょうか。",
-          "reading": "おにもつをおもちしましょうか。",
-          "romaji": "onimotsu o omochi shimashou ka",
-          "meaning": "Boleh saya bantu membawa barang Anda?"
-        },
-        {
-          "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
-          "jp": "ありがとうございます。<ruby>搭乗口<rt>とうじょうぐち</rt></ruby>はどこですか。",
-          "reading": "ありがとうございます。とうじょうぐちはどこですか。",
-          "romaji": "arigatou gozaimasu. toujou guchi wa doko desu ka",
-          "meaning": "Terima kasih. Gerbang boarding di mana?"
-        },
-        {
-          "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
-          "jp": "<ruby>三番<rt>さんばん</rt></ruby>です。こちらへどうぞ。",
-          "reading": "さんばんです。こちらへどうぞ。",
-          "romaji": "sanban desu. kochira e douzo",
-          "meaning": "Nomor tiga. Silakan lewat sini."
-        },
-        {
-          "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
-          "jp": "<ruby>車椅子<rt>くるまいす</rt></ruby>を<ruby>使<rt>つか</rt></ruby>っていますが、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。",
-          "reading": "くるまいすをつかっていますが、だいじょうぶですか。",
-          "romaji": "kurumaisu o tsukatte imasu ga, daijoubu desu ka",
-          "meaning": "Saya memakai kursi roda, apakah tidak masalah?"
-        },
-        {
-          "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
-          "jp": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。ゆっくり<ruby>行<rt>い</rt></ruby>きましょう。",
-          "reading": "はい、だいじょうぶです。ゆっくりいきましょう。",
-          "romaji": "hai, daijoubu desu. yukkuri ikimashou",
-          "meaning": "Ya, tidak masalah. Mari pelan-pelan."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Membantu penumpang di bandara",
+        "context": "Petugas bandara membantu penumpang yang mencari gerbang boarding.",
+        "lines": [
+          {
+            "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
+            "jp": "お<ruby>荷物<rt>にもつ</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ちしましょうか。",
+            "reading": "おにもつをおもちしましょうか。",
+            "romaji": "onimotsu o omochi shimashou ka",
+            "meaning": "Boleh saya bantu membawa barang Anda?"
+          },
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "ありがとうございます。<ruby>搭乗口<rt>とうじょうぐち</rt></ruby>はどこですか。",
+            "reading": "ありがとうございます。とうじょうぐちはどこですか。",
+            "romaji": "arigatou gozaimasu. toujou guchi wa doko desu ka",
+            "meaning": "Terima kasih. Gerbang boarding di mana?"
+          },
+          {
+            "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
+            "jp": "<ruby>三番<rt>さんばん</rt></ruby>です。こちらへどうぞ。",
+            "reading": "さんばんです。こちらへどうぞ。",
+            "romaji": "sanban desu. kochira e douzo",
+            "meaning": "Nomor tiga. Silakan lewat sini."
+          },
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "<ruby>車椅子<rt>くるまいす</rt></ruby>を<ruby>使<rt>つか</rt></ruby>っていますが、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。",
+            "reading": "くるまいすをつかっていますが、だいじょうぶですか。",
+            "romaji": "kurumaisu o tsukatte imasu ga, daijoubu desu ka",
+            "meaning": "Saya memakai kursi roda, apakah tidak masalah?"
+          },
+          {
+            "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
+            "jp": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。ゆっくり<ruby>行<rt>い</rt></ruby>きましょう。",
+            "reading": "はい、だいじょうぶです。ゆっくりいきましょう。",
+            "romaji": "hai, daijoubu desu. yukkuri ikimashou",
+            "meaning": "Ya, tidak masalah. Mari pelan-pelan."
+          }
+        ]
+      },
+      {
+        "title": "Pemeriksaan barang bawaan",
+        "context": "Petugas bandara memeriksa dokumen dan barang bawaan penumpang.",
+        "lines": [
+          {
+            "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
+            "jp": "パスポートと<ruby>航空券<rt>こうくうけん</rt></ruby>を<ruby>見<rt>み</rt></ruby>せてください。",
+            "reading": "パスポートとこうくうけんをみせてください。",
+            "romaji": "pasupooto to koukuuken o misete kudasai",
+            "meaning": "Tolong tunjukkan paspor dan tiket pesawat."
+          },
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "はい、どうぞ。<ruby>荷物<rt>にもつ</rt></ruby>はここに<ruby>置<rt>お</rt></ruby>きますか。",
+            "reading": "はい、どうぞ。にもつはここにおきますか。",
+            "romaji": "hai, douzo. nimotsu wa koko ni okimasu ka",
+            "meaning": "Ya, silakan. Barang bawaan ditaruh di sini?"
+          },
+          {
+            "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
+            "jp": "はい、こちらに<ruby>置<rt>お</rt></ruby>いてください。お<ruby>預<rt>あず</rt></ruby>かりします。",
+            "reading": "はい、こちらにおいてください。おあずかりします。",
+            "romaji": "hai, kochira ni oite kudasai. oazukari shimasu",
+            "meaning": "Ya, taruh di sini. Kami terima."
+          },
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "このかばんは<ruby>機内<rt>きない</rt></ruby>に<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>けますか。",
+            "reading": "このかばんはきないにもっていけますか。",
+            "romaji": "kono kaban wa kinai ni motte ikemasu ka",
+            "meaning": "Tas ini bisa dibawa ke kabin?"
+          },
+          {
+            "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
+            "jp": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。<ruby>搭乗<rt>とうじょう</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>までお<ruby>待<rt>ま</rt></ruby>ちください。",
+            "reading": "はい、だいじょうぶです。とうじょうのじかんまでおまちください。",
+            "romaji": "hai, daijoubu desu. toujou no jikan made omachi kudasai",
+            "meaning": "Ya, boleh. Mohon menunggu sampai waktu boarding."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "shukuhaku",
@@ -659,49 +1254,134 @@
             "meaning": "Di mana resepsionis?"
           }
         ]
+      },
+      {
+        "pattern": "〜をご<ruby>用意<rt>ようい</rt></ruby>しております。",
+        "reading": "〜をごよういしております。",
+        "romaji": "... o goyoui shite orimasu",
+        "meaning": "Kami menyediakan ...",
+        "explanation": "Ungkapan staf hotel untuk memberi tahu fasilitas atau barang yang sudah tersedia.",
+        "examples": [
+          {
+            "word": "お<ruby>水<rt>みず</rt></ruby>をご<ruby>用意<rt>ようい</rt></ruby>しております。",
+            "reading": "おみずをごよういしております。",
+            "romaji": "omizu o goyoui shite orimasu",
+            "meaning": "Kami menyediakan air minum."
+          },
+          {
+            "word": "タオルをご<ruby>用意<rt>ようい</rt></ruby>しております。",
+            "reading": "タオルをごよういしております。",
+            "romaji": "taoru o goyoui shite orimasu",
+            "meaning": "Kami menyediakan handuk."
+          }
+        ]
+      },
+      {
+        "pattern": "〜は〜<ruby>時<rt>じ</rt></ruby>までです。",
+        "reading": "〜は〜じまでです。",
+        "romaji": "... wa ...ji made desu",
+        "meaning": "... sampai jam ...",
+        "explanation": "Memberi tahu batas waktu layanan hotel kepada tamu.",
+        "examples": [
+          {
+            "word": "<ruby>朝食<rt>ちょうしょく</rt></ruby>は<ruby>九時<rt>くじ</rt></ruby>までです。",
+            "reading": "ちょうしょくはくじまでです。",
+            "romaji": "choushoku wa kuji made desu",
+            "meaning": "Sarapan sampai jam sembilan."
+          },
+          {
+            "word": "チェックアウトは<ruby>十時<rt>じゅうじ</rt></ruby>までです。",
+            "reading": "チェックアウトはじゅうじまでです。",
+            "romaji": "chekkuauto wa juuji made desu",
+            "meaning": "Check-out sampai jam sepuluh."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Check-in di hotel",
-      "context": "Tamu datang ke resepsionis untuk check-in.",
-      "lines": [
-        {
-          "speaker": "スタッフ",
-          "jp": "いらっしゃいませ。チェックインですか。",
-          "reading": "いらっしゃいませ。チェックインですか。",
-          "romaji": "irasshaimase. chekkuin desu ka",
-          "meaning": "Selamat datang. Apakah ingin check-in?"
-        },
-        {
-          "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
-          "jp": "はい、<ruby>予約<rt>よやく</rt></ruby>しています。<ruby>田中<rt>たなか</rt></ruby>です。",
-          "reading": "はい、よやくしています。たなかです。",
-          "romaji": "hai, yoyaku shite imasu. tanaka desu",
-          "meaning": "Ya, saya sudah reservasi. Tanaka."
-        },
-        {
-          "speaker": "スタッフ",
-          "jp": "<ruby>田中<rt>たなか</rt></ruby><ruby>様<rt>さま</rt></ruby>ですね。お<ruby>部屋<rt>へや</rt></ruby>は<ruby>三階<rt>さんがい</rt></ruby>です。",
-          "reading": "たなかさまですね。おへやはさんがいです。",
-          "romaji": "tanaka-sama desu ne. oheya wa sangai desu",
-          "meaning": "Tn. Tanaka, ya. Kamar Anda di lantai tiga."
-        },
-        {
-          "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
-          "jp": "<ruby>朝食<rt>ちょうしょく</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>からですか。",
-          "reading": "ちょうしょくはなんじからですか。",
-          "romaji": "choushoku wa nanji kara desu ka",
-          "meaning": "Sarapan mulai jam berapa?"
-        },
-        {
-          "speaker": "スタッフ",
-          "jp": "<ruby>七時<rt>しちじ</rt></ruby>からです。<ruby>大浴場<rt>だいよくじょう</rt></ruby>は<ruby>一階<rt>いっかい</rt></ruby>にあります。",
-          "reading": "しちじからです。だいよくじょうはいっかいにあります。",
-          "romaji": "shichiji kara desu. daiyokujou wa ikkai ni arimasu",
-          "meaning": "Mulai jam tujuh. Pemandian umum ada di lantai satu."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Check-in di hotel",
+        "context": "Tamu datang ke resepsionis untuk check-in.",
+        "lines": [
+          {
+            "speaker": "スタッフ",
+            "jp": "いらっしゃいませ。チェックインですか。",
+            "reading": "いらっしゃいませ。チェックインですか。",
+            "romaji": "irasshaimase. chekkuin desu ka",
+            "meaning": "Selamat datang. Apakah ingin check-in?"
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "はい、<ruby>予約<rt>よやく</rt></ruby>しています。<ruby>田中<rt>たなか</rt></ruby>です。",
+            "reading": "はい、よやくしています。たなかです。",
+            "romaji": "hai, yoyaku shite imasu. tanaka desu",
+            "meaning": "Ya, saya sudah reservasi. Tanaka."
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "<ruby>田中<rt>たなか</rt></ruby><ruby>様<rt>さま</rt></ruby>ですね。お<ruby>部屋<rt>へや</rt></ruby>は<ruby>三階<rt>さんがい</rt></ruby>です。",
+            "reading": "たなかさまですね。おへやはさんがいです。",
+            "romaji": "tanaka-sama desu ne. oheya wa sangai desu",
+            "meaning": "Tn. Tanaka, ya. Kamar Anda di lantai tiga."
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "<ruby>朝食<rt>ちょうしょく</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>からですか。",
+            "reading": "ちょうしょくはなんじからですか。",
+            "romaji": "choushoku wa nanji kara desu ka",
+            "meaning": "Sarapan mulai jam berapa?"
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "<ruby>七時<rt>しちじ</rt></ruby>からです。<ruby>大浴場<rt>だいよくじょう</rt></ruby>は<ruby>一階<rt>いっかい</rt></ruby>にあります。",
+            "reading": "しちじからです。だいよくじょうはいっかいにあります。",
+            "romaji": "shichiji kara desu. daiyokujou wa ikkai ni arimasu",
+            "meaning": "Mulai jam tujuh. Pemandian umum ada di lantai satu."
+          }
+        ]
+      },
+      {
+        "title": "Fasilitas pemandian",
+        "context": "Tamu bertanya kepada staf hotel tentang pemandian umum.",
+        "lines": [
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "すみません、お<ruby>風呂<rt>ふろ</rt></ruby>は<ruby>何階<rt>なんがい</rt></ruby>ですか。",
+            "reading": "すみません、おふろはなんがいですか。",
+            "romaji": "sumimasen, ofuro wa nangai desu ka",
+            "meaning": "Permisi, pemandian ada di lantai berapa?"
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "<ruby>大浴場<rt>だいよくじょう</rt></ruby>は<ruby>地下<rt>ちか</rt></ruby><ruby>一階<rt>いっかい</rt></ruby>にございます。",
+            "reading": "だいよくじょうはちかいっかいにございます。",
+            "romaji": "daiyokujou wa chika ikkai ni gozaimasu",
+            "meaning": "Pemandian umum ada di lantai satu basement."
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "<ruby>何時<rt>なんじ</rt></ruby>まで<ruby>入<rt>はい</rt></ruby>れますか。",
+            "reading": "なんじまではいれますか。",
+            "romaji": "nanji made hairemasu ka",
+            "meaning": "Sampai jam berapa bisa masuk?"
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "<ruby>夜中<rt>よなか</rt></ruby><ruby>二時<rt>にじ</rt></ruby>までです。タオルはお<ruby>部屋<rt>へや</rt></ruby>にございます。",
+            "reading": "よなかにじまでです。タオルはおへやにございます。",
+            "romaji": "yonaka niji made desu. taoru wa oheya ni gozaimasu",
+            "meaning": "Sampai jam dua malam. Handuk ada di kamar Anda."
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "わかりました。ありがとうございます。",
+            "reading": "わかりました。ありがとうございます。",
+            "romaji": "wakarimashita. arigatou gozaimasu",
+            "meaning": "Baik. Terima kasih."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "unsou",
@@ -747,49 +1427,134 @@
             "meaning": "Berhati-hati agar sering melihat lampu lalu lintas."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>みます。",
+        "reading": "〜をつみこみます。",
+        "romaji": "... o tsumikomimasu",
+        "meaning": "Memuat ... ke kendaraan",
+        "explanation": "Menyebut pekerjaan memuat barang ke truk atau kendaraan pengangkut.",
+        "examples": [
+          {
+            "word": "<ruby>荷物<rt>にもつ</rt></ruby>をトラックに<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>みます。",
+            "reading": "にもつをトラックにつみこみます。",
+            "romaji": "nimotsu o torakku ni tsumikomimasu",
+            "meaning": "Memuat barang ke truk."
+          },
+          {
+            "word": "<ruby>箱<rt>はこ</rt></ruby>を<ruby>車<rt>くるま</rt></ruby>に<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>みます。",
+            "reading": "はこをくるまにつみこみます。",
+            "romaji": "hako o kuruma ni tsumikomimasu",
+            "meaning": "Memuat kotak ke kendaraan."
+          }
+        ]
+      },
+      {
+        "pattern": "〜まで<ruby>届<rt>とど</rt></ruby>けます。",
+        "reading": "〜までとどけます。",
+        "romaji": "... made todokemasu",
+        "meaning": "Mengantar ... sampai ...",
+        "explanation": "Menyatakan tujuan pengiriman barang.",
+        "examples": [
+          {
+            "word": "<ruby>大阪<rt>おおさか</rt></ruby>まで<ruby>届<rt>とど</rt></ruby>けます。",
+            "reading": "おおさかまでとどけます。",
+            "romaji": "oosaka made todokemasu",
+            "meaning": "Mengantar sampai Osaka."
+          },
+          {
+            "word": "<ruby>工場<rt>こうじょう</rt></ruby>まで<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>届<rt>とど</rt></ruby>けます。",
+            "reading": "こうじょうまでにもつをとどけます。",
+            "romaji": "koujou made nimotsu o todokemasu",
+            "meaning": "Mengantar barang sampai pabrik."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Sebelum berangkat",
-      "context": "Pagi hari di garasi, dua pengemudi truk memeriksa kendaraan sebelum berangkat.",
-      "lines": [
-        {
-          "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
-          "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>配送<rt>はいそう</rt></ruby>ルートを<ruby>確認<rt>かくにん</rt></ruby>しましたか。",
-          "reading": "おはようございます。きょうのはいそうルートをかくにんしましたか。",
-          "romaji": "ohayou gozaimasu. kyou no haisou ruuto o kakunin shimashita ka",
-          "meaning": "Selamat pagi. Apakah rute pengiriman hari ini sudah diperiksa?"
-        },
-        {
-          "speaker": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
-          "jp": "はい、<ruby>確認<rt>かくにん</rt></ruby>しました。<ruby>出発<rt>しゅっぱつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にタイヤを<ruby>点検<rt>てんけん</rt></ruby>します。",
-          "reading": "はい、かくにんしました。しゅっぱつのまえにタイヤをてんけんします。",
-          "romaji": "hai, kakunin shimashita. shuppatsu no mae ni taiya o tenken shimasu",
-          "meaning": "Ya, sudah. Sebelum berangkat saya periksa ban."
-        },
-        {
-          "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>みはもう<ruby>終<rt>お</rt></ruby>わりましたか。",
-          "reading": "おねがいします。つみこみはもうおわりましたか。",
-          "romaji": "onegaishimasu. tsumikomi wa mou owarimashita ka",
-          "meaning": "Silakan. Apakah pemuatan barang sudah selesai?"
-        },
-        {
-          "speaker": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
-          "jp": "はい、<ruby>終<rt>お</rt></ruby>わりました。<ruby>安全運転<rt>あんぜんうんてん</rt></ruby>するように<ruby>気<rt>き</rt></ruby>をつけます。",
-          "reading": "はい、おわりました。あんぜんうんてんするようにきをつけます。",
-          "romaji": "hai, owarimashita. anzen unten suru you ni ki o tsukemasu",
-          "meaning": "Ya, sudah. Saya akan berhati-hati agar berkendara aman."
-        },
-        {
-          "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
-          "jp": "はい、<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>走<rt>はし</rt></ruby>ってください。",
-          "reading": "はい、じかんによゆうをもってはしってください。",
-          "romaji": "hai, jikan ni yoyuu o motte hashitte kudasai",
-          "meaning": "Ya, berkendaralah dengan cukup waktu."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Sebelum berangkat",
+        "context": "Pagi hari di garasi, dua pengemudi truk memeriksa kendaraan sebelum berangkat.",
+        "lines": [
+          {
+            "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+            "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>配送<rt>はいそう</rt></ruby>ルートを<ruby>確認<rt>かくにん</rt></ruby>しましたか。",
+            "reading": "おはようございます。きょうのはいそうルートをかくにんしましたか。",
+            "romaji": "ohayou gozaimasu. kyou no haisou ruuto o kakunin shimashita ka",
+            "meaning": "Selamat pagi. Apakah rute pengiriman hari ini sudah diperiksa?"
+          },
+          {
+            "speaker": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
+            "jp": "はい、<ruby>確認<rt>かくにん</rt></ruby>しました。<ruby>出発<rt>しゅっぱつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にタイヤを<ruby>点検<rt>てんけん</rt></ruby>します。",
+            "reading": "はい、かくにんしました。しゅっぱつのまえにタイヤをてんけんします。",
+            "romaji": "hai, kakunin shimashita. shuppatsu no mae ni taiya o tenken shimasu",
+            "meaning": "Ya, sudah. Sebelum berangkat saya periksa ban."
+          },
+          {
+            "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>みはもう<ruby>終<rt>お</rt></ruby>わりましたか。",
+            "reading": "おねがいします。つみこみはもうおわりましたか。",
+            "romaji": "onegaishimasu. tsumikomi wa mou owarimashita ka",
+            "meaning": "Silakan. Apakah pemuatan barang sudah selesai?"
+          },
+          {
+            "speaker": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
+            "jp": "はい、<ruby>終<rt>お</rt></ruby>わりました。<ruby>安全運転<rt>あんぜんうんてん</rt></ruby>するように<ruby>気<rt>き</rt></ruby>をつけます。",
+            "reading": "はい、おわりました。あんぜんうんてんするようにきをつけます。",
+            "romaji": "hai, owarimashita. anzen unten suru you ni ki o tsukemasu",
+            "meaning": "Ya, sudah. Saya akan berhati-hati agar berkendara aman."
+          },
+          {
+            "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+            "jp": "はい、<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>走<rt>はし</rt></ruby>ってください。",
+            "reading": "はい、じかんによゆうをもってはしってください。",
+            "romaji": "hai, jikan ni yoyuu o motte hashitte kudasai",
+            "meaning": "Ya, berkendaralah dengan cukup waktu."
+          }
+        ]
+      },
+      {
+        "title": "Serah terima barang di tujuan",
+        "context": "Pengemudi truk menyerahkan barang kiriman kepada pegawai toko.",
+        "lines": [
+          {
+            "speaker": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
+            "jp": "<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってきました。",
+            "reading": "ちゅうもんのにもつをもってきました。",
+            "romaji": "chuumon no nimotsu o motte kimashita",
+            "meaning": "Saya membawa barang pesanan."
+          },
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "ありがとうございます。ここに<ruby>置<rt>お</rt></ruby>いてください。",
+            "reading": "ありがとうございます。ここにおいてください。",
+            "romaji": "arigatou gozaimasu. koko ni oite kudasai",
+            "meaning": "Terima kasih. Tolong taruh di sini."
+          },
+          {
+            "speaker": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
+            "jp": "<ruby>全部<rt>ぜんぶ</rt></ruby>で<ruby>五箱<rt>ごはこ</rt></ruby>です。<ruby>確認<rt>かくにん</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "ぜんぶでごはこです。かくにんをおねがいします。",
+            "romaji": "zenbu de gohako desu. kakunin o onegaishimasu",
+            "meaning": "Totalnya lima kotak. Mohon diperiksa."
+          },
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "はい、<ruby>五箱<rt>ごはこ</rt></ruby>ですね。<ruby>伝票<rt>でんぴょう</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "はい、ごはこですね。でんぴょうをおねがいします。",
+            "romaji": "hai, gohako desu ne. denpyou o onegaishimasu",
+            "meaning": "Ya, lima kotak. Mohon surat jalannya."
+          },
+          {
+            "speaker": "<ruby>運転手<rt>うんてんしゅ</rt></ruby>",
+            "jp": "はい、どうぞ。サインをお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "はい、どうぞ。サインをおねがいします。",
+            "romaji": "hai, douzo. sain o onegaishimasu",
+            "meaning": "Ya, silakan. Mohon tanda tangan."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tetsudou",
@@ -835,49 +1600,134 @@
             "meaning": "Menempelkan kartu ke gerbang tiket otomatis."
           }
         ]
+      },
+      {
+        "pattern": "〜が<ruby>参<rt>まい</rt></ruby>ります。",
+        "reading": "〜がまいります。",
+        "romaji": "... ga mairimasu",
+        "meaning": "... akan datang",
+        "explanation": "Digunakan dalam pengumuman bahwa kereta akan segera tiba.",
+        "examples": [
+          {
+            "word": "まもなく<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>参<rt>まい</rt></ruby>ります。",
+            "reading": "まもなくでんしゃがまいります。",
+            "romaji": "mamonaku densha ga mairimasu",
+            "meaning": "Kereta akan segera tiba."
+          },
+          {
+            "word": "<ruby>二番線<rt>にばんせん</rt></ruby>に<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>参<rt>まい</rt></ruby>ります。",
+            "reading": "にばんせんにでんしゃがまいります。",
+            "romaji": "nibansen ni densha ga mairimasu",
+            "meaning": "Kereta akan tiba di jalur dua."
+          }
+        ]
+      },
+      {
+        "pattern": "〜をご<ruby>利用<rt>りよう</rt></ruby>ください。",
+        "reading": "〜をごりようください。",
+        "romaji": "... o goriyou kudasai",
+        "meaning": "Silakan gunakan ...",
+        "explanation": "Menyarankan penumpang menggunakan jalur, lift, atau kereta tertentu.",
+        "examples": [
+          {
+            "word": "エレベーターをご<ruby>利用<rt>りよう</rt></ruby>ください。",
+            "reading": "エレベーターをごりようください。",
+            "romaji": "erebeetaa o goriyou kudasai",
+            "meaning": "Silakan gunakan lift."
+          },
+          {
+            "word": "こちらの<ruby>改札口<rt>かいさつぐち</rt></ruby>をご<ruby>利用<rt>りよう</rt></ruby>ください。",
+            "reading": "こちらのかいさつぐちをごりようください。",
+            "romaji": "kochira no kaisatsuguchi o goriyou kudasai",
+            "meaning": "Silakan gunakan gerbang tiket ini."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Di stasiun",
-      "context": "Petugas stasiun membantu penumpang di dekat gerbang tiket.",
-      "lines": [
-        {
-          "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
-          "jp": "すみません、<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>拝見<rt>はいけん</rt></ruby>します。",
-          "reading": "すみません、きっぷをはいけんします。",
-          "romaji": "sumimasen, kippu o haiken shimasu",
-          "meaning": "Permisi, saya periksa tiketnya."
-        },
-        {
-          "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
-          "jp": "はい、これです。この<ruby>電車<rt>でんしゃ</rt></ruby>はどこで<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えますか。",
-          "reading": "はい、これです。このでんしゃはどこでのりかえますか。",
-          "romaji": "hai, kore desu. kono densha wa doko de norikaemasu ka",
-          "meaning": "Ya, ini. Kereta ini pindah di mana?"
-        },
-        {
-          "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
-          "jp": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えてください。<ruby>改札口<rt>かいさつぐち</rt></ruby>を<ruby>出<rt>で</rt></ruby>て<ruby>右<rt>みぎ</rt></ruby>です。",
-          "reading": "つぎのえきでのりかえてください。かいさつぐちをでてみぎです。",
-          "romaji": "tsugi no eki de norikaete kudasai. kaisatsuguchi o dete migi desu",
-          "meaning": "Silakan pindah di stasiun berikutnya. Keluar dari gerbang tiket lalu ke kanan."
-        },
-        {
-          "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
-          "jp": "わかりました。この<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>自動改札<rt>じどうかいさつ</rt></ruby>に<ruby>通<rt>とお</rt></ruby>しますか。",
-          "reading": "わかりました。このきっぷをじどうかいさつにとおしますか。",
-          "romaji": "wakarimashita. kono kippu o jidou kaisatsu ni tooshimasu ka",
-          "meaning": "Baik. Apakah tiket ini dimasukkan ke gerbang otomatis?"
-        },
-        {
-          "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
-          "jp": "はい、そうです。<ruby>線路<rt>せんろ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
-          "reading": "はい、そうです。せんろにはいらないでください。",
-          "romaji": "hai, sou desu. senro ni hairanaide kudasai",
-          "meaning": "Ya, benar. Jangan masuk ke rel kereta."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Di stasiun",
+        "context": "Petugas stasiun membantu penumpang di dekat gerbang tiket.",
+        "lines": [
+          {
+            "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
+            "jp": "すみません、<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>拝見<rt>はいけん</rt></ruby>します。",
+            "reading": "すみません、きっぷをはいけんします。",
+            "romaji": "sumimasen, kippu o haiken shimasu",
+            "meaning": "Permisi, saya periksa tiketnya."
+          },
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "はい、これです。この<ruby>電車<rt>でんしゃ</rt></ruby>はどこで<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えますか。",
+            "reading": "はい、これです。このでんしゃはどこでのりかえますか。",
+            "romaji": "hai, kore desu. kono densha wa doko de norikaemasu ka",
+            "meaning": "Ya, ini. Kereta ini pindah di mana?"
+          },
+          {
+            "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
+            "jp": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えてください。<ruby>改札口<rt>かいさつぐち</rt></ruby>を<ruby>出<rt>で</rt></ruby>て<ruby>右<rt>みぎ</rt></ruby>です。",
+            "reading": "つぎのえきでのりかえてください。かいさつぐちをでてみぎです。",
+            "romaji": "tsugi no eki de norikaete kudasai. kaisatsuguchi o dete migi desu",
+            "meaning": "Silakan pindah di stasiun berikutnya. Keluar dari gerbang tiket lalu ke kanan."
+          },
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "わかりました。この<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>自動改札<rt>じどうかいさつ</rt></ruby>に<ruby>通<rt>とお</rt></ruby>しますか。",
+            "reading": "わかりました。このきっぷをじどうかいさつにとおしますか。",
+            "romaji": "wakarimashita. kono kippu o jidou kaisatsu ni tooshimasu ka",
+            "meaning": "Baik. Apakah tiket ini dimasukkan ke gerbang otomatis?"
+          },
+          {
+            "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
+            "jp": "はい、そうです。<ruby>線路<rt>せんろ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
+            "reading": "はい、そうです。せんろにはいらないでください。",
+            "romaji": "hai, sou desu. senro ni hairanaide kudasai",
+            "meaning": "Ya, benar. Jangan masuk ke rel kereta."
+          }
+        ]
+      },
+      {
+        "title": "Keterlambatan kereta",
+        "context": "Penumpang bertanya kepada petugas stasiun tentang kereta yang terlambat.",
+        "lines": [
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "すみません、<ruby>次<rt>つぎ</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>ですか。",
+            "reading": "すみません、つぎのでんしゃはなんじですか。",
+            "romaji": "sumimasen, tsugi no densha wa nanji desu ka",
+            "meaning": "Permisi, kereta berikutnya jam berapa?"
+          },
+          {
+            "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
+            "jp": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>十時<rt>じゅうじ</rt></ruby><ruby>十分<rt>じゅっぷん</rt></ruby>です。",
+            "reading": "つぎのでんしゃはじゅうじじゅっぷんです。",
+            "romaji": "tsugi no densha wa juuji juppun desu",
+            "meaning": "Kereta berikutnya jam sepuluh lewat sepuluh menit."
+          },
+          {
+            "speaker": "<ruby>乗客<rt>じょうきゃく</rt></ruby>",
+            "jp": "<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れていますね。",
+            "reading": "すこしおくれていますね。",
+            "romaji": "sukoshi okurete imasu ne",
+            "meaning": "Sedikit terlambat, ya."
+          },
+          {
+            "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
+            "jp": "はい、<ruby>事故<rt>じこ</rt></ruby>で<ruby>十分<rt>じゅっぷん</rt></ruby><ruby>遅<rt>おく</rt></ruby>れています。",
+            "reading": "はい、じこでじゅっぷんおくれています。",
+            "romaji": "hai, jiko de juppun okurete imasu",
+            "meaning": "Ya, karena kecelakaan terlambat sepuluh menit."
+          },
+          {
+            "speaker": "<ruby>駅員<rt>えきいん</rt></ruby>",
+            "jp": "お<ruby>急<rt>いそ</rt></ruby>ぎの<ruby>方<rt>かた</rt></ruby>は、<ruby>地下鉄<rt>ちかてつ</rt></ruby>をご<ruby>利用<rt>りよう</rt></ruby>ください。",
+            "reading": "おいそぎのかたは、ちかてつをごりようください。",
+            "romaji": "oisogi no kata wa, chikatetsu o goriyou kudasai",
+            "meaning": "Yang terburu-buru, silakan gunakan kereta bawah tanah."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "nougyou",
@@ -923,49 +1773,134 @@
             "meaning": "Karena cuacanya bagus, saya menanam bibit."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>収穫<rt>しゅうかく</rt></ruby>します。",
+        "reading": "〜をしゅうかくします。",
+        "romaji": "... o shuukaku shimasu",
+        "meaning": "Memanen ...",
+        "explanation": "Menyebut pekerjaan memanen hasil pertanian.",
+        "examples": [
+          {
+            "word": "トマトを<ruby>収穫<rt>しゅうかく</rt></ruby>します。",
+            "reading": "トマトをしゅうかくします。",
+            "romaji": "tomato o shuukaku shimasu",
+            "meaning": "Memanen tomat."
+          },
+          {
+            "word": "<ruby>稲<rt>いね</rt></ruby>を<ruby>収穫<rt>しゅうかく</rt></ruby>します。",
+            "reading": "いねをしゅうかくします。",
+            "romaji": "ine o shuukaku shimasu",
+            "meaning": "Memanen padi."
+          }
+        ]
+      },
+      {
+        "pattern": "〜に<ruby>水<rt>みず</rt></ruby>をやります。",
+        "reading": "〜にみずをやります。",
+        "romaji": "... ni mizu o yarimasu",
+        "meaning": "Menyiram ... dengan air",
+        "explanation": "Menyebut pekerjaan menyiram tanaman.",
+        "examples": [
+          {
+            "word": "<ruby>野菜<rt>やさい</rt></ruby>に<ruby>水<rt>みず</rt></ruby>をやります。",
+            "reading": "やさいにみずをやります。",
+            "romaji": "yasai ni mizu o yarimasu",
+            "meaning": "Menyiram sayuran."
+          },
+          {
+            "word": "<ruby>花<rt>はな</rt></ruby>に<ruby>水<rt>みず</rt></ruby>をやります。",
+            "reading": "はなにみずをやります。",
+            "romaji": "hana ni mizu o yarimasu",
+            "meaning": "Menyiram bunga."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Panen sayuran",
-      "context": "Pagi hari di ladang, pemimpin tim memberi instruksi kepada pekerja.",
-      "lines": [
-        {
-          "speaker": "リーダー",
-          "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はトマトを<ruby>収穫<rt>しゅうかく</rt></ruby>します。",
-          "reading": "おはようございます。きょうはトマトをしゅうかくします。",
-          "romaji": "ohayou gozaimasu. kyou wa tomato o shuukaku shimasu",
-          "meaning": "Selamat pagi. Hari ini kita panen tomat."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "わかりました。<ruby>収穫<rt>しゅうかく</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にハウスの<ruby>温度<rt>おんど</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しますか。",
-          "reading": "わかりました。しゅうかくのまえにハウスのおんどをかくにんしますか。",
-          "romaji": "wakarimashita. shuukaku no mae ni hausu no ondo o kakunin shimasu ka",
-          "meaning": "Baik. Sebelum panen, apakah suhu rumah plastik perlu diperiksa?"
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "はい、お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>暑<rt>あつ</rt></ruby>いので、<ruby>水分<rt>すいぶん</rt></ruby>を<ruby>取<rt>と</rt></ruby>ってください。",
-          "reading": "はい、おねがいします。あついので、すいぶんをとってください。",
-          "romaji": "hai, onegaishimasu. atsui node, suibun o totte kudasai",
-          "meaning": "Ya, silakan. Karena panas, minumlah cukup air."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "わかりました。<ruby>終<rt>お</rt></ruby>わったら、<ruby>次<rt>つぎ</rt></ruby>の<ruby>畑<rt>はたけ</rt></ruby>に<ruby>苗<rt>なえ</rt></ruby>を<ruby>植<rt>う</rt></ruby>えます。",
-          "reading": "わかりました。おわったら、つぎのはたけになえをうえます。",
-          "romaji": "wakarimashita. owattara, tsugi no hatake ni nae o uemasu",
-          "meaning": "Baik. Setelah selesai, saya tanam bibit di ladang berikutnya."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>天気<rt>てんき</rt></ruby>が<ruby>晴<rt>は</rt></ruby>れているので、<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>進<rt>すす</rt></ruby>みますね。",
-          "reading": "おねがいします。てんきがはれているので、さぎょうがすすみますね。",
-          "romaji": "onegaishimasu. tenki ga harete iru node, sagyou ga susumimasu ne",
-          "meaning": "Silakan. Karena cuacanya cerah, pekerjaan jadi lancar, ya."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Panen sayuran",
+        "context": "Pagi hari di ladang, pemimpin tim memberi instruksi kepada pekerja.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はトマトを<ruby>収穫<rt>しゅうかく</rt></ruby>します。",
+            "reading": "おはようございます。きょうはトマトをしゅうかくします。",
+            "romaji": "ohayou gozaimasu. kyou wa tomato o shuukaku shimasu",
+            "meaning": "Selamat pagi. Hari ini kita panen tomat."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。<ruby>収穫<rt>しゅうかく</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にハウスの<ruby>温度<rt>おんど</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しますか。",
+            "reading": "わかりました。しゅうかくのまえにハウスのおんどをかくにんしますか。",
+            "romaji": "wakarimashita. shuukaku no mae ni hausu no ondo o kakunin shimasu ka",
+            "meaning": "Baik. Sebelum panen, apakah suhu rumah plastik perlu diperiksa?"
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "はい、お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>暑<rt>あつ</rt></ruby>いので、<ruby>水分<rt>すいぶん</rt></ruby>を<ruby>取<rt>と</rt></ruby>ってください。",
+            "reading": "はい、おねがいします。あついので、すいぶんをとってください。",
+            "romaji": "hai, onegaishimasu. atsui node, suibun o totte kudasai",
+            "meaning": "Ya, silakan. Karena panas, minumlah cukup air."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。<ruby>終<rt>お</rt></ruby>わったら、<ruby>次<rt>つぎ</rt></ruby>の<ruby>畑<rt>はたけ</rt></ruby>に<ruby>苗<rt>なえ</rt></ruby>を<ruby>植<rt>う</rt></ruby>えます。",
+            "reading": "わかりました。おわったら、つぎのはたけになえをうえます。",
+            "romaji": "wakarimashita. owattara, tsugi no hatake ni nae o uemasu",
+            "meaning": "Baik. Setelah selesai, saya tanam bibit di ladang berikutnya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>天気<rt>てんき</rt></ruby>が<ruby>晴<rt>は</rt></ruby>れているので、<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>進<rt>すす</rt></ruby>みますね。",
+            "reading": "おねがいします。てんきがはれているので、さぎょうがすすみますね。",
+            "romaji": "onegaishimasu. tenki ga harete iru node, sagyou ga susumimasu ne",
+            "meaning": "Silakan. Karena cuacanya cerah, pekerjaan jadi lancar, ya."
+          }
+        ]
+      },
+      {
+        "title": "Menyiram bibit",
+        "context": "Pekerja dan pemimpin tim memeriksa bibit di ladang yang mulai kering.",
+        "lines": [
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "リーダー、この<ruby>畑<rt>はたけ</rt></ruby>の<ruby>苗<rt>なえ</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さいですね。",
+            "reading": "リーダー、このはたけのなえがちいさいですね。",
+            "romaji": "riidaa, kono hatake no nae ga chiisai desu ne",
+            "meaning": "Pemimpin, bibit di ladang ini kecil-kecil, ya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "そうですね。<ruby>水<rt>みず</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないかもしれません。",
+            "reading": "そうですね。みずがたりないかもしれません。",
+            "romaji": "sou desu ne. mizu ga tarinai kamo shiremasen",
+            "meaning": "Benar. Mungkin airnya kurang."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "では、<ruby>多<rt>おお</rt></ruby>めに<ruby>水<rt>みず</rt></ruby>をやりますか。",
+            "reading": "では、おおめにみずをやりますか。",
+            "romaji": "dewa, oome ni mizu o yarimasu ka",
+            "meaning": "Kalau begitu, saya siram lebih banyak?"
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "はい、お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>雑草<rt>ざっそう</rt></ruby>も<ruby>取<rt>と</rt></ruby>ってください。",
+            "reading": "はい、おねがいします。ざっそうもとってください。",
+            "romaji": "hai, onegaishimasu. zassou mo totte kudasai",
+            "meaning": "Ya, silakan. Tolong cabut juga rumput liarnya."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。<ruby>終<rt>お</rt></ruby>わったら<ruby>報告<rt>ほうこく</rt></ruby>します。",
+            "reading": "わかりました。おわったらほうこくします。",
+            "romaji": "wakarimashita. owattara houkoku shimasu",
+            "meaning": "Baik. Setelah selesai saya lapor."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gyogyou",
@@ -1011,49 +1946,134 @@
             "meaning": "Karena angin kencang, tidak bisa menarik jaring."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>分<rt>わ</rt></ruby>けます。",
+        "reading": "〜をわけます。",
+        "romaji": "... o wakemasu",
+        "meaning": "Memisahkan ...",
+        "explanation": "Menyebut pekerjaan memisahkan hasil tangkapan berdasarkan ukuran atau jenis.",
+        "examples": [
+          {
+            "word": "<ruby>魚<rt>さかな</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きさで<ruby>分<rt>わ</rt></ruby>けます。",
+            "reading": "さかなをおおきさでわけます。",
+            "romaji": "sakana o ookisa de wakemasu",
+            "meaning": "Memisahkan ikan berdasarkan ukuran."
+          },
+          {
+            "word": "<ruby>種類<rt>しゅるい</rt></ruby>で<ruby>魚<rt>さかな</rt></ruby>を<ruby>分<rt>わ</rt></ruby>けます。",
+            "reading": "しゅるいでさかなをわけます。",
+            "romaji": "shurui de sakana o wakemasu",
+            "meaning": "Memisahkan ikan berdasarkan jenisnya."
+          }
+        ]
+      },
+      {
+        "pattern": "〜に<ruby>戻<rt>もど</rt></ruby>ります。",
+        "reading": "〜にもどります。",
+        "romaji": "... ni modorimasu",
+        "meaning": "Kembali ke ...",
+        "explanation": "Menyatakan kembali ke pelabuhan atau tempat semula.",
+        "examples": [
+          {
+            "word": "<ruby>港<rt>みなと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>ります。",
+            "reading": "みなとにもどります。",
+            "romaji": "minato ni modorimasu",
+            "meaning": "Kembali ke pelabuhan."
+          },
+          {
+            "word": "<ruby>昼<rt>ひる</rt></ruby>までに<ruby>港<rt>みなと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>ります。",
+            "reading": "ひるまでにみなとにもどります。",
+            "romaji": "hiru made ni minato ni modorimasu",
+            "meaning": "Kembali ke pelabuhan sebelum tengah hari."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Di kapal ikan",
-      "context": "Pagi hari sebelum berangkat melaut, kapten kapal berbicara dengan awak kapal.",
-      "lines": [
-        {
-          "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
-          "jp": "おはよう。<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がいいので、<ruby>早<rt>はや</rt></ruby>く<ruby>出<rt>で</rt></ruby>ます。",
-          "reading": "おはよう。きょうはてんきがいいので、はやくでます。",
-          "romaji": "ohayou. kyou wa tenki ga ii node, hayaku demasu",
-          "meaning": "Selamat pagi. Karena cuaca bagus, kita berangkat lebih awal."
-        },
-        {
-          "speaker": "<ruby>乗組員<rt>のりくみいん</rt></ruby>",
-          "jp": "わかりました。<ruby>氷<rt>こおり</rt></ruby>を<ruby>船<rt>ふね</rt></ruby>に<ruby>入<rt>い</rt></ruby>れておきます。",
-          "reading": "わかりました。こおりをふねにいれておきます。",
-          "romaji": "wakarimashita. koori o fune ni irete okimasu",
-          "meaning": "Baik. Saya siapkan es di kapal."
-        },
-        {
-          "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>網<rt>あみ</rt></ruby>の<ruby>点検<rt>てんけん</rt></ruby>もしましたか。",
-          "reading": "おねがいします。あみのてんけんもしましたか。",
-          "romaji": "onegaishimasu. ami no tenken mo shimashita ka",
-          "meaning": "Silakan. Apakah jaring juga sudah diperiksa?"
-        },
-        {
-          "speaker": "<ruby>乗組員<rt>のりくみいん</rt></ruby>",
-          "jp": "はい、<ruby>点検<rt>てんけん</rt></ruby>しました。<ruby>安全<rt>あんぜん</rt></ruby>のためにライフジャケットを<ruby>着<rt>き</rt></ruby>ます。",
-          "reading": "はい、てんけんしました。あんぜんのためにライフジャケットをきます。",
-          "romaji": "hai, tenken shimashita. anzen no tame ni raifu jaketto o kimasu",
-          "meaning": "Ya, sudah diperiksa. Demi keselamatan, saya pakai pelampung."
-        },
-        {
-          "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
-          "jp": "よし、<ruby>出発<rt>しゅっぱつ</rt></ruby>します。<ruby>波<rt>なみ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけましょう。",
-          "reading": "よし、しゅっぱつします。なみにきをつけましょう。",
-          "romaji": "yoshi, shuppatsu shimasu. nami ni ki o tsukemashou",
-          "meaning": "Baik, kita berangkat. Mari hati-hati dengan ombak."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Di kapal ikan",
+        "context": "Pagi hari sebelum berangkat melaut, kapten kapal berbicara dengan awak kapal.",
+        "lines": [
+          {
+            "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
+            "jp": "おはよう。<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がいいので、<ruby>早<rt>はや</rt></ruby>く<ruby>出<rt>で</rt></ruby>ます。",
+            "reading": "おはよう。きょうはてんきがいいので、はやくでます。",
+            "romaji": "ohayou. kyou wa tenki ga ii node, hayaku demasu",
+            "meaning": "Selamat pagi. Karena cuaca bagus, kita berangkat lebih awal."
+          },
+          {
+            "speaker": "<ruby>乗組員<rt>のりくみいん</rt></ruby>",
+            "jp": "わかりました。<ruby>氷<rt>こおり</rt></ruby>を<ruby>船<rt>ふね</rt></ruby>に<ruby>入<rt>い</rt></ruby>れておきます。",
+            "reading": "わかりました。こおりをふねにいれておきます。",
+            "romaji": "wakarimashita. koori o fune ni irete okimasu",
+            "meaning": "Baik. Saya siapkan es di kapal."
+          },
+          {
+            "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>網<rt>あみ</rt></ruby>の<ruby>点検<rt>てんけん</rt></ruby>もしましたか。",
+            "reading": "おねがいします。あみのてんけんもしましたか。",
+            "romaji": "onegaishimasu. ami no tenken mo shimashita ka",
+            "meaning": "Silakan. Apakah jaring juga sudah diperiksa?"
+          },
+          {
+            "speaker": "<ruby>乗組員<rt>のりくみいん</rt></ruby>",
+            "jp": "はい、<ruby>点検<rt>てんけん</rt></ruby>しました。<ruby>安全<rt>あんぜん</rt></ruby>のためにライフジャケットを<ruby>着<rt>き</rt></ruby>ます。",
+            "reading": "はい、てんけんしました。あんぜんのためにライフジャケットをきます。",
+            "romaji": "hai, tenken shimashita. anzen no tame ni raifu jaketto o kimasu",
+            "meaning": "Ya, sudah diperiksa. Demi keselamatan, saya pakai pelampung."
+          },
+          {
+            "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
+            "jp": "よし、<ruby>出発<rt>しゅっぱつ</rt></ruby>します。<ruby>波<rt>なみ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけましょう。",
+            "reading": "よし、しゅっぱつします。なみにきをつけましょう。",
+            "romaji": "yoshi, shuppatsu shimasu. nami ni ki o tsukemashou",
+            "meaning": "Baik, kita berangkat. Mari hati-hati dengan ombak."
+          }
+        ]
+      },
+      {
+        "title": "Kembali ke pelabuhan",
+        "context": "Di kapal yang sedang menuju pelabuhan, kapten dan awak membahas hasil tangkapan.",
+        "lines": [
+          {
+            "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
+            "jp": "<ruby>今日<rt>きょう</rt></ruby>はよく<ruby>釣<rt>つ</rt></ruby>れましたね。",
+            "reading": "きょうはよくつれましたね。",
+            "romaji": "kyou wa yoku tsuremashita ne",
+            "meaning": "Hari ini hasil tangkapannya banyak, ya."
+          },
+          {
+            "speaker": "<ruby>乗組員<rt>のりくみいん</rt></ruby>",
+            "jp": "はい、<ruby>魚<rt>さかな</rt></ruby>がたくさんあります。",
+            "reading": "はい、さかながたくさんあります。",
+            "romaji": "hai, sakana ga takusan arimasu",
+            "meaning": "Ya, ikannya banyak."
+          },
+          {
+            "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
+            "jp": "<ruby>港<rt>みなと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>ったら、<ruby>大<rt>おお</rt></ruby>きさで<ruby>分<rt>わ</rt></ruby>けましょう。",
+            "reading": "みなとにもどったら、おおきさでわけましょう。",
+            "romaji": "minato ni modottara, ookisa de wakemashou",
+            "meaning": "Setelah kembali ke pelabuhan, mari pisahkan berdasarkan ukuran."
+          },
+          {
+            "speaker": "<ruby>乗組員<rt>のりくみいん</rt></ruby>",
+            "jp": "わかりました。<ruby>氷<rt>こおり</rt></ruby>を<ruby>足<rt>た</rt></ruby>しますか。",
+            "reading": "わかりました。こおりをたしますか。",
+            "romaji": "wakarimashita. koori o tashimasu ka",
+            "meaning": "Baik. Apakah esnya ditambah?"
+          },
+          {
+            "speaker": "<ruby>船長<rt>せんちょう</rt></ruby>",
+            "jp": "はい、お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>鮮度<rt>せんど</rt></ruby>が<ruby>大事<rt>だいじ</rt></ruby>ですから。",
+            "reading": "はい、おねがいします。せんどがだいじですから。",
+            "romaji": "hai, onegaishimasu. sendo ga daiji desu kara",
+            "meaning": "Ya, silakan. Karena kesegaran itu penting."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "shokuhin",
@@ -1099,49 +2119,134 @@
             "meaning": "Sebelum dikirim, memeriksa tanggal kedaluwarsa."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>混<rt>ま</rt></ruby>ぜます。",
+        "reading": "〜をまぜます。",
+        "romaji": "... o mazemasu",
+        "meaning": "Mencampur ...",
+        "explanation": "Menyebut pekerjaan mencampur bahan makanan sesuai resep.",
+        "examples": [
+          {
+            "word": "<ruby>小麦粉<rt>こむぎこ</rt></ruby>と<ruby>砂糖<rt>さとう</rt></ruby>を<ruby>混<rt>ま</rt></ruby>ぜます。",
+            "reading": "こむぎことさとうをまぜます。",
+            "romaji": "komugiko to satou o mazemasu",
+            "meaning": "Mencampur tepung terigu dan gula."
+          },
+          {
+            "word": "スープの<ruby>材料<rt>ざいりょう</rt></ruby>をよく<ruby>混<rt>ま</rt></ruby>ぜます。",
+            "reading": "スープのざいりょうをよくまぜます。",
+            "romaji": "suupu no zairyou o yoku mazemasu",
+            "meaning": "Mencampur bahan sup dengan rata."
+          }
+        ]
+      },
+      {
+        "pattern": "〜を<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れます。",
+        "reading": "〜をれいぞうこにいれます。",
+        "romaji": "... o reizouko ni iremasu",
+        "meaning": "Memasukkan ... ke kulkas",
+        "explanation": "Menyebut pekerjaan menyimpan bahan atau produk di ruang pendingin.",
+        "examples": [
+          {
+            "word": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れます。",
+            "reading": "やさいをれいぞうこにいれます。",
+            "romaji": "yasai o reizouko ni iremasu",
+            "meaning": "Memasukkan sayuran ke kulkas."
+          },
+          {
+            "word": "<ruby>肉<rt>にく</rt></ruby>を<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れます。",
+            "reading": "にくをれいぞうこにいれます。",
+            "romaji": "niku o reizouko ni iremasu",
+            "meaning": "Memasukkan daging ke kulkas."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Sebelum memulai produksi",
-      "context": "Di ruang produksi, pemimpin tim memeriksa kesiapan pekerja sebelum bekerja.",
-      "lines": [
-        {
-          "speaker": "リーダー",
-          "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。",
-          "reading": "おはようございます。きょうのさぎょうをはじめます。",
-          "romaji": "ohayou gozaimasu. kyou no sagyou o hajimemasu",
-          "meaning": "Selamat pagi. Kita mulai pekerjaan hari ini."
-        },
-        {
-          "speaker": "スタッフ",
-          "jp": "はい。<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
-          "reading": "はい。さぎょうのまえにてをあらいます。",
-          "romaji": "hai. sagyou no mae ni te o araimasu",
-          "meaning": "Ya. Sebelum bekerja, saya cuci tangan."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>帽子<rt>ぼうし</rt></ruby>とマスクも<ruby>着<rt>つ</rt></ruby>けてください。",
-          "reading": "おねがいします。ぼうしとマスクもつけてください。",
-          "romaji": "onegaishimasu. boushi to masuku mo tsukete kudasai",
-          "meaning": "Silakan. Pakai topi dan masker juga."
-        },
-        {
-          "speaker": "スタッフ",
-          "jp": "わかりました。<ruby>包装<rt>ほうそう</rt></ruby>が<ruby>破<rt>やぶ</rt></ruby>れていないか<ruby>確認<rt>かくにん</rt></ruby>します。",
-          "reading": "わかりました。ほうそうがやぶれていないかかくにんします。",
-          "romaji": "wakarimashita. housou ga yaburete inai ka kakunin shimasu",
-          "meaning": "Baik. Saya periksa apakah kemasan tidak rusak."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "はい、<ruby>異物<rt>いぶつ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていないかも<ruby>確認<rt>かくにん</rt></ruby>してください。",
-          "reading": "はい、いぶつがはいっていないかもかくにんしてください。",
-          "romaji": "hai, ibutsu ga haitte inai ka mo kakunin shite kudasai",
-          "meaning": "Ya, tolong periksa juga apakah ada benda asing yang masuk."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Sebelum memulai produksi",
+        "context": "Di ruang produksi, pemimpin tim memeriksa kesiapan pekerja sebelum bekerja.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。",
+            "reading": "おはようございます。きょうのさぎょうをはじめます。",
+            "romaji": "ohayou gozaimasu. kyou no sagyou o hajimemasu",
+            "meaning": "Selamat pagi. Kita mulai pekerjaan hari ini."
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "はい。<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
+            "reading": "はい。さぎょうのまえにてをあらいます。",
+            "romaji": "hai. sagyou no mae ni te o araimasu",
+            "meaning": "Ya. Sebelum bekerja, saya cuci tangan."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>帽子<rt>ぼうし</rt></ruby>とマスクも<ruby>着<rt>つ</rt></ruby>けてください。",
+            "reading": "おねがいします。ぼうしとマスクもつけてください。",
+            "romaji": "onegaishimasu. boushi to masuku mo tsukete kudasai",
+            "meaning": "Silakan. Pakai topi dan masker juga."
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "わかりました。<ruby>包装<rt>ほうそう</rt></ruby>が<ruby>破<rt>やぶ</rt></ruby>れていないか<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "reading": "わかりました。ほうそうがやぶれていないかかくにんします。",
+            "romaji": "wakarimashita. housou ga yaburete inai ka kakunin shimasu",
+            "meaning": "Baik. Saya periksa apakah kemasan tidak rusak."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "はい、<ruby>異物<rt>いぶつ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていないかも<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "reading": "はい、いぶつがはいっていないかもかくにんしてください。",
+            "romaji": "hai, ibutsu ga haitte inai ka mo kakunin shite kudasai",
+            "meaning": "Ya, tolong periksa juga apakah ada benda asing yang masuk."
+          }
+        ]
+      },
+      {
+        "title": "Pemeriksaan suhu",
+        "context": "Di ruang produksi, pemimpin tim memeriksa kesiapan bahan sebelum mulai.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>は<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。",
+            "reading": "れいぞうこのおんどはだいじょうぶですか。",
+            "romaji": "reizouko no ondo wa daijoubu desu ka",
+            "meaning": "Apakah suhu kulkas aman?"
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "はい、<ruby>五度<rt>ごど</rt></ruby>です。",
+            "reading": "はい、ごどです。",
+            "romaji": "hai, godo desu",
+            "meaning": "Ya, lima derajat."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "わかりました。<ruby>材料<rt>ざいりょう</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>そろっていますか。",
+            "reading": "わかりました。ざいりょうはぜんぶそろっていますか。",
+            "romaji": "wakarimashita. zairyou wa zenbu sorotte imasu ka",
+            "meaning": "Baik. Apakah semua bahannya sudah lengkap?"
+          },
+          {
+            "speaker": "スタッフ",
+            "jp": "はい、<ruby>小麦粉<rt>こむぎこ</rt></ruby>と<ruby>砂糖<rt>さとう</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>しました。",
+            "reading": "はい、こむぎことさとうをよういしました。",
+            "romaji": "hai, komugiko to satou o youi shimashita",
+            "meaning": "Ya, tepung terigu dan gula sudah disiapkan."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "では、<ruby>混<rt>ま</rt></ruby>ぜ<ruby>始<rt>はじ</rt></ruby>めましょう。<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ってください。",
+            "reading": "では、まぜはじめましょう。てをあらってください。",
+            "romaji": "dewa, maze hajimemashou. te o aratte kudasai",
+            "meaning": "Kalau begitu, mari mulai mencampur. Tolong cuci tangan."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "gaishoku",
@@ -1187,49 +2292,134 @@
             "meaning": "Tolong beri air. Terima kasih."
           }
         ]
+      },
+      {
+        "pattern": "〜をお<ruby>持<rt>も</rt></ruby>ちしました。",
+        "reading": "〜をおもちしました。",
+        "romaji": "... o omochi shimashita",
+        "meaning": "... sudah kami bawa",
+        "explanation": "Ungkapan staf saat mengantarkan pesanan ke meja tamu.",
+        "examples": [
+          {
+            "word": "ラーメンをお<ruby>持<rt>も</rt></ruby>ちしました。",
+            "reading": "ラーメンをおもちしました。",
+            "romaji": "raamen o omochi shimashita",
+            "meaning": "Ramen sudah kami bawa."
+          },
+          {
+            "word": "お<ruby>水<rt>みず</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ちしました。",
+            "reading": "おみずをおもちしました。",
+            "romaji": "omizu o omochi shimashita",
+            "meaning": "Air sudah kami bawa."
+          }
+        ]
+      },
+      {
+        "pattern": "〜がおすすめです。",
+        "reading": "〜がおすすめです。",
+        "romaji": "... ga osusume desu",
+        "meaning": "... adalah rekomendasi",
+        "explanation": "Merekomendasikan menu atau hidangan kepada tamu.",
+        "examples": [
+          {
+            "word": "この<ruby>料理<rt>りょうり</rt></ruby>がおすすめです。",
+            "reading": "このりょうりがおすすめです。",
+            "romaji": "kono ryouri ga osusume desu",
+            "meaning": "Hidangan ini adalah rekomendasi."
+          },
+          {
+            "word": "<ruby>季節<rt>きせつ</rt></ruby>の<ruby>魚<rt>さかな</rt></ruby>がおすすめです。",
+            "reading": "きせつのさかながおすすめです。",
+            "romaji": "kisetsu no sakana ga osusume desu",
+            "meaning": "Ikan musiman adalah rekomendasi."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Melayani tamu di restoran",
-      "context": "Staf restoran melayani tamu yang baru datang dan siap memesan.",
-      "lines": [
-        {
-          "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
-          "jp": "いらっしゃいませ。<ruby>何名様<rt>なんめいさま</rt></ruby>ですか。",
-          "reading": "いらっしゃいませ。なんめいさまですか。",
-          "romaji": "irasshaimase. nanmei-sama desu ka",
-          "meaning": "Selamat datang. Berapa orang?"
-        },
-        {
-          "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
-          "jp": "<ruby>二人<rt>ふたり</rt></ruby>です。<ruby>窓<rt>まど</rt></ruby>の<ruby>席<rt>せき</rt></ruby>でお<ruby>願<rt>ねが</rt></ruby>いします。",
-          "reading": "ふたりです。まどのせきでおねがいします。",
-          "romaji": "futari desu. mado no seki de onegaishimasu",
-          "meaning": "Dua orang. Tolong meja dekat jendela."
-        },
-        {
-          "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
-          "jp": "かしこまりました。こちらへどうぞ。ご<ruby>注文<rt>ちゅうもん</rt></ruby>はお<ruby>決<rt>き</rt></ruby>まりですか。",
-          "reading": "かしこまりました。こちらへどうぞ。ごちゅうもんはおきまりですか。",
-          "romaji": "kashikomarimashita. kochira e douzo. gochuumon wa okimari desu ka",
-          "meaning": "Baik. Silakan ke sini. Apakah pesanan sudah diputuskan?"
-        },
-        {
-          "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
-          "jp": "はい、ラーメンを<ruby>一<rt>ひと</rt></ruby>つでお<ruby>願<rt>ねが</rt></ruby>いします。",
-          "reading": "はい、ラーメンをひとつでおねがいします。",
-          "romaji": "hai, raamen o hitotsu de onegaishimasu",
-          "meaning": "Ya, tolong satu ramen."
-        },
-        {
-          "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
-          "jp": "ラーメン<ruby>一<rt>ひと</rt></ruby>つですね。<ruby>少々<rt>しょうしょう</rt></ruby>お<ruby>待<rt>ま</rt></ruby>ちください。",
-          "reading": "ラーメンひとつですね。しょうしょうおまちください。",
-          "romaji": "raamen hitotsu desu ne. shoushou omachi kudasai",
-          "meaning": "Satu ramen, ya. Mohon tunggu sebentar."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Melayani tamu di restoran",
+        "context": "Staf restoran melayani tamu yang baru datang dan siap memesan.",
+        "lines": [
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "いらっしゃいませ。<ruby>何名様<rt>なんめいさま</rt></ruby>ですか。",
+            "reading": "いらっしゃいませ。なんめいさまですか。",
+            "romaji": "irasshaimase. nanmei-sama desu ka",
+            "meaning": "Selamat datang. Berapa orang?"
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "<ruby>二人<rt>ふたり</rt></ruby>です。<ruby>窓<rt>まど</rt></ruby>の<ruby>席<rt>せき</rt></ruby>でお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "ふたりです。まどのせきでおねがいします。",
+            "romaji": "futari desu. mado no seki de onegaishimasu",
+            "meaning": "Dua orang. Tolong meja dekat jendela."
+          },
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "かしこまりました。こちらへどうぞ。ご<ruby>注文<rt>ちゅうもん</rt></ruby>はお<ruby>決<rt>き</rt></ruby>まりですか。",
+            "reading": "かしこまりました。こちらへどうぞ。ごちゅうもんはおきまりですか。",
+            "romaji": "kashikomarimashita. kochira e douzo. gochuumon wa okimari desu ka",
+            "meaning": "Baik. Silakan ke sini. Apakah pesanan sudah diputuskan?"
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "はい、ラーメンを<ruby>一<rt>ひと</rt></ruby>つでお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "はい、ラーメンをひとつでおねがいします。",
+            "romaji": "hai, raamen o hitotsu de onegaishimasu",
+            "meaning": "Ya, tolong satu ramen."
+          },
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "ラーメン<ruby>一<rt>ひと</rt></ruby>つですね。<ruby>少々<rt>しょうしょう</rt></ruby>お<ruby>待<rt>ま</rt></ruby>ちください。",
+            "reading": "ラーメンひとつですね。しょうしょうおまちください。",
+            "romaji": "raamen hitotsu desu ne. shoushou omachi kudasai",
+            "meaning": "Satu ramen, ya. Mohon tunggu sebentar."
+          }
+        ]
+      },
+      {
+        "title": "Membayar di kasir",
+        "context": "Tamu selesai makan dan ingin membayar di kasir restoran.",
+        "lines": [
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "お<ruby>料理<rt>りょうり</rt></ruby>はいかがでしたか。",
+            "reading": "おりょうりはいかがでしたか。",
+            "romaji": "oryouri wa ikaga deshita ka",
+            "meaning": "Bagaimana makanannya tadi?"
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "とてもおいしかったです。お<ruby>会計<rt>かいけい</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "とてもおいしかったです。おかいけいをおねがいします。",
+            "romaji": "totemo oishikatta desu. okaikei o onegaishimasu",
+            "meaning": "Sangat enak. Saya mau bayar."
+          },
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "ありがとうございます。<ruby>二千円<rt>にせんえん</rt></ruby>になります。",
+            "reading": "ありがとうございます。にせんえんになります。",
+            "romaji": "arigatou gozaimasu. nisen'en ni narimasu",
+            "meaning": "Terima kasih. Totalnya dua ribu yen."
+          },
+          {
+            "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
+            "jp": "カードで<ruby>払<rt>はら</rt></ruby>えますか。",
+            "reading": "カードではらえますか。",
+            "romaji": "kaado de haraemasu ka",
+            "meaning": "Apakah bisa bayar dengan kartu?"
+          },
+          {
+            "speaker": "<ruby>店員<rt>てんいん</rt></ruby>",
+            "jp": "はい、こちらでお<ruby>願<rt>ねが</rt></ruby>いします。",
+            "reading": "はい、こちらでおねがいします。",
+            "romaji": "hai, kochira de onegaishimasu",
+            "meaning": "Ya, silakan di sini."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ringyou",
@@ -1275,49 +2465,134 @@
             "meaning": "Mengangkut kayu gelondongan sampai tempat yang ditentukan."
           }
         ]
+      },
+      {
+        "pattern": "〜ないように<ruby>注意<rt>ちゅうい</rt></ruby>します。",
+        "reading": "〜ないようにちゅういします。",
+        "romaji": "... nai you ni chuui shimasu",
+        "meaning": "Berhati-hati agar tidak ...",
+        "explanation": "Mengingatkan rekan kerja agar menghindari hal yang berbahaya di hutan.",
+        "examples": [
+          {
+            "word": "<ruby>木<rt>き</rt></ruby>が<ruby>倒<rt>たお</rt></ruby>れる<ruby>方向<rt>ほうこう</rt></ruby>に<ruby>立<rt>た</rt></ruby>たないように<ruby>注意<rt>ちゅうい</rt></ruby>します。",
+            "reading": "きがたおれるほうこうにたたないようにちゅういします。",
+            "romaji": "ki ga taoreru houkou ni tatanai you ni chuui shimasu",
+            "meaning": "Berhati-hati agar tidak berdiri di arah tumbangnya pohon."
+          },
+          {
+            "word": "<ruby>足<rt>あし</rt></ruby>を<ruby>取<rt>と</rt></ruby>られないように<ruby>注意<rt>ちゅうい</rt></ruby>します。",
+            "reading": "あしをとられないようにちゅういします。",
+            "romaji": "ashi o torarenai you ni chuui shimasu",
+            "meaning": "Berhati-hati agar kaki tidak tersangkut."
+          }
+        ]
+      },
+      {
+        "pattern": "〜を<ruby>片付<rt>かたづ</rt></ruby>けます。",
+        "reading": "〜をかたづけます。",
+        "romaji": "... o katazukemasu",
+        "meaning": "Membereskan ...",
+        "explanation": "Menyebut pekerjaan membereskan peralatan atau sisa kayu setelah bekerja.",
+        "examples": [
+          {
+            "word": "<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>片付<rt>かたづ</rt></ruby>けます。",
+            "reading": "どうぐをかたづけます。",
+            "romaji": "dougu o katazukemasu",
+            "meaning": "Membereskan peralatan."
+          },
+          {
+            "word": "<ruby>切<rt>き</rt></ruby>った<ruby>枝<rt>えだ</rt></ruby>を<ruby>片付<rt>かたづ</rt></ruby>けます。",
+            "reading": "きったえだをかたづけます。",
+            "romaji": "kitta eda o katazukemasu",
+            "meaning": "Membereskan ranting yang sudah dipotong."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Penebangan pohon",
-      "context": "Pagi hari di area hutan, pemimpin tim memberi arahan sebelum penebangan.",
-      "lines": [
-        {
-          "speaker": "リーダー",
-          "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はこの<ruby>木<rt>き</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
-          "reading": "おはようございます。きょうはこのきをきります。",
-          "romaji": "ohayou gozaimasu. kyou wa kono ki o kirimasu",
-          "meaning": "Selamat pagi. Hari ini kita menebang pohon ini."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "わかりました。<ruby>切<rt>き</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>周<rt>まわ</rt></ruby>りを<ruby>確認<rt>かくにん</rt></ruby>します。",
-          "reading": "わかりました。きるまえにまわりをかくにんします。",
-          "romaji": "wakarimashita. kiru mae ni mawari o kakunin shimasu",
-          "meaning": "Baik. Sebelum menebang, saya periksa sekitar."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。ヘルメットと<ruby>手袋<rt>てぶくろ</rt></ruby>を<ruby>着<rt>つ</rt></ruby>けてください。",
-          "reading": "おねがいします。ヘルメットとてぶくろをつけてください。",
-          "romaji": "onegaishimasu. herumetto to tebukuro o tsukete kudasai",
-          "meaning": "Silakan. Pakai helm dan sarung tangan."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "はい、<ruby>着<rt>つ</rt></ruby>けました。<ruby>切<rt>き</rt></ruby>った<ruby>木<rt>き</rt></ruby>をトラックで<ruby>運搬<rt>うんぱん</rt></ruby>します。",
-          "reading": "はい、つけました。きったきをトラックでうんぱんします。",
-          "romaji": "hai, tsukemashita. kitta ki o torakku de unpan shimasu",
-          "meaning": "Ya, sudah. Saya angkut pohon yang ditebang dengan truk."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "わかりました。<ruby>斜面<rt>しゃめん</rt></ruby>では<ruby>足元<rt>あしもと</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
-          "reading": "わかりました。しゃめんではあしもとにきをつけてください。",
-          "romaji": "wakarimashita. shamen de wa ashimoto ni ki o tsukete kudasai",
-          "meaning": "Baik. Di lereng, hati-hati dengan pijakan kaki."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Penebangan pohon",
+        "context": "Pagi hari di area hutan, pemimpin tim memberi arahan sebelum penebangan.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はこの<ruby>木<rt>き</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
+            "reading": "おはようございます。きょうはこのきをきります。",
+            "romaji": "ohayou gozaimasu. kyou wa kono ki o kirimasu",
+            "meaning": "Selamat pagi. Hari ini kita menebang pohon ini."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。<ruby>切<rt>き</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>周<rt>まわ</rt></ruby>りを<ruby>確認<rt>かくにん</rt></ruby>します。",
+            "reading": "わかりました。きるまえにまわりをかくにんします。",
+            "romaji": "wakarimashita. kiru mae ni mawari o kakunin shimasu",
+            "meaning": "Baik. Sebelum menebang, saya periksa sekitar."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。ヘルメットと<ruby>手袋<rt>てぶくろ</rt></ruby>を<ruby>着<rt>つ</rt></ruby>けてください。",
+            "reading": "おねがいします。ヘルメットとてぶくろをつけてください。",
+            "romaji": "onegaishimasu. herumetto to tebukuro o tsukete kudasai",
+            "meaning": "Silakan. Pakai helm dan sarung tangan."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "はい、<ruby>着<rt>つ</rt></ruby>けました。<ruby>切<rt>き</rt></ruby>った<ruby>木<rt>き</rt></ruby>をトラックで<ruby>運搬<rt>うんぱん</rt></ruby>します。",
+            "reading": "はい、つけました。きったきをトラックでうんぱんします。",
+            "romaji": "hai, tsukemashita. kitta ki o torakku de unpan shimasu",
+            "meaning": "Ya, sudah. Saya angkut pohon yang ditebang dengan truk."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "わかりました。<ruby>斜面<rt>しゃめん</rt></ruby>では<ruby>足元<rt>あしもと</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+            "reading": "わかりました。しゃめんではあしもとにきをつけてください。",
+            "romaji": "wakarimashita. shamen de wa ashimoto ni ki o tsukete kudasai",
+            "meaning": "Baik. Di lereng, hati-hati dengan pijakan kaki."
+          }
+        ]
+      },
+      {
+        "title": "Setelah penebangan",
+        "context": "Di hutan, pemimpin tim dan pekerja berbicara setelah beberapa pohon ditebang.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>作業<rt>さぎょう</rt></ruby>はどうですか。",
+            "reading": "さぎょうはどうですか。",
+            "romaji": "sagyou wa dou desu ka",
+            "meaning": "Bagaimana pekerjaannya?"
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "<ruby>木<rt>き</rt></ruby>を<ruby>三本<rt>さんぼん</rt></ruby><ruby>切<rt>き</rt></ruby>りました。",
+            "reading": "きをさんぼんきりました。",
+            "romaji": "ki o sanbon kirimashita",
+            "meaning": "Sudah menebang tiga pohon."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>結構<rt>けっこう</rt></ruby>です。<ruby>切<rt>き</rt></ruby>った<ruby>木<rt>き</rt></ruby>はどこに<ruby>置<rt>お</rt></ruby>きますか。",
+            "reading": "けっこうです。きったきはどこにおきますか。",
+            "romaji": "kekkou desu. kitta ki wa doko ni okimasu ka",
+            "meaning": "Bagus. Pohon yang ditebang ditaruh di mana?"
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "<ruby>道<rt>みち</rt></ruby>の<ruby>脇<rt>わき</rt></ruby>に<ruby>置<rt>お</rt></ruby>いて、あとでトラックで<ruby>運搬<rt>うんぱん</rt></ruby>します。",
+            "reading": "みちのわきにおいて、あとでトラックでうんぱんします。",
+            "romaji": "michi no waki ni oite, ato de torakku de unpan shimasu",
+            "meaning": "Ditaruh di pinggir jalan, nanti diangkut dengan truk."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "わかりました。<ruby>枝<rt>えだ</rt></ruby>を<ruby>片付<rt>かたづ</rt></ruby>けてから<ruby>休<rt>やす</rt></ruby>みましょう。",
+            "reading": "わかりました。えだをかたづけてからやすみましょう。",
+            "romaji": "wakarimashita. eda o katazukete kara yasumimashou",
+            "meaning": "Baik. Setelah membereskan ranting, mari istirahat."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "mokuzai",
@@ -1363,48 +2638,133 @@
             "meaning": "Mengukur ketebalan kayu."
           }
         ]
+      },
+      {
+        "pattern": "〜を<ruby>乾燥<rt>かんそう</rt></ruby>させます。",
+        "reading": "〜をかんそうさせます。",
+        "romaji": "... o kansou sasemasu",
+        "meaning": "Mengeringkan ...",
+        "explanation": "Menyebut proses pengeringan kayu sebelum diproses lebih lanjut.",
+        "examples": [
+          {
+            "word": "<ruby>木材<rt>もくざい</rt></ruby>を<ruby>機械<rt>きかい</rt></ruby>で<ruby>乾燥<rt>かんそう</rt></ruby>させます。",
+            "reading": "もくざいをきかいでかんそうさせます。",
+            "romaji": "mokuzai o kikai de kansou sasemasu",
+            "meaning": "Mengeringkan kayu dengan mesin."
+          },
+          {
+            "word": "<ruby>板<rt>いた</rt></ruby>を<ruby>乾燥<rt>かんそう</rt></ruby>させます。",
+            "reading": "いたをかんそうさせます。",
+            "romaji": "ita o kansou sasemasu",
+            "meaning": "Mengeringkan papan."
+          }
+        ]
+      },
+      {
+        "pattern": "〜を<ruby>磨<rt>みが</rt></ruby>きます。",
+        "reading": "〜をみがきます。",
+        "romaji": "... o migakimasu",
+        "meaning": "Menghaluskan ...",
+        "explanation": "Menyebut pekerjaan menghaluskan permukaan kayu.",
+        "examples": [
+          {
+            "word": "<ruby>板<rt>いた</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>きます。",
+            "reading": "いたのひょうめんをみがきます。",
+            "romaji": "ita no hyoumen o migakimasu",
+            "meaning": "Menghaluskan permukaan papan."
+          },
+          {
+            "word": "<ruby>木材<rt>もくざい</rt></ruby>を<ruby>紙<rt>かみ</rt></ruby>やすりで<ruby>磨<rt>みが</rt></ruby>きます。",
+            "reading": "もくざいをかみやすりでみがきます。",
+            "romaji": "mokuzai o kamiyasuri de migakimasu",
+            "meaning": "Menghaluskan kayu dengan amplas kertas."
+          }
+        ]
       }
     ],
-    "dialogue": {
-      "title": "Memproses kayu",
-      "context": "Di pabrik kayu, pemimpin tim memeriksa pekerjaan sebelum kayu dipotong.",
-      "lines": [
-        {
-          "speaker": "リーダー",
-          "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はこの<ruby>木材<rt>もくざい</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
-          "reading": "おはようございます。きょうはこのもくざいをきります。",
-          "romaji": "ohayou gozaimasu. kyou wa kono mokuzai o kirimasu",
-          "meaning": "Selamat pagi. Hari ini kita memotong kayu ini."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "わかりました。<ruby>先<rt>さき</rt></ruby>に<ruby>板<rt>いた</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さを<ruby>測<rt>はか</rt></ruby>ります。",
-          "reading": "わかりました。さきにいたのながさをはかります。",
-          "romaji": "wakarimashita. saki ni ita no nagasa o hakarimasu",
-          "meaning": "Baik. Saya ukur dulu panjang papannya."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>埃<rt>ほこり</rt></ruby>を<ruby>吸<rt>す</rt></ruby>わないようにマスクを<ruby>着<rt>つ</rt></ruby>けてください。",
-          "reading": "おねがいします。ほこりをすわないようにマスクをつけてください。",
-          "romaji": "onegaishimasu. hokori o suwanai you ni masuku o tsukete kudasai",
-          "meaning": "Silakan. Pakai masker agar tidak menghirup debu."
-        },
-        {
-          "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-          "jp": "はい、<ruby>着<rt>つ</rt></ruby>けています。<ruby>機械<rt>きかい</rt></ruby>で<ruby>木材<rt>もくざい</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
-          "reading": "はい、つけています。きかいでもくざいをきります。",
-          "romaji": "hai, tsukete imasu. kikai de mokuzai o kirimasu",
-          "meaning": "Ya, sudah. Saya potong kayu dengan mesin."
-        },
-        {
-          "speaker": "リーダー",
-          "jp": "わかりました。<ruby>終<rt>お</rt></ruby>わったら<ruby>機械<rt>きかい</rt></ruby>の<ruby>電源<rt>でんげん</rt></ruby>を<ruby>切<rt>き</rt></ruby>ってください。",
-          "reading": "わかりました。おわったらきかいのでんげんをきってください。",
-          "romaji": "wakarimashita. owattara kikai no dengen o kitte kudasai",
-          "meaning": "Baik. Setelah selesai, matikan sumber listrik mesinnya."
-        }
-      ]
-    }
+    "dialogues": [
+      {
+        "title": "Memproses kayu",
+        "context": "Di pabrik kayu, pemimpin tim memeriksa pekerjaan sebelum kayu dipotong.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>はこの<ruby>木材<rt>もくざい</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
+            "reading": "おはようございます。きょうはこのもくざいをきります。",
+            "romaji": "ohayou gozaimasu. kyou wa kono mokuzai o kirimasu",
+            "meaning": "Selamat pagi. Hari ini kita memotong kayu ini."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。<ruby>先<rt>さき</rt></ruby>に<ruby>板<rt>いた</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さを<ruby>測<rt>はか</rt></ruby>ります。",
+            "reading": "わかりました。さきにいたのながさをはかります。",
+            "romaji": "wakarimashita. saki ni ita no nagasa o hakarimasu",
+            "meaning": "Baik. Saya ukur dulu panjang papannya."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>埃<rt>ほこり</rt></ruby>を<ruby>吸<rt>す</rt></ruby>わないようにマスクを<ruby>着<rt>つ</rt></ruby>けてください。",
+            "reading": "おねがいします。ほこりをすわないようにマスクをつけてください。",
+            "romaji": "onegaishimasu. hokori o suwanai you ni masuku o tsukete kudasai",
+            "meaning": "Silakan. Pakai masker agar tidak menghirup debu."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "はい、<ruby>着<rt>つ</rt></ruby>けています。<ruby>機械<rt>きかい</rt></ruby>で<ruby>木材<rt>もくざい</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
+            "reading": "はい、つけています。きかいでもくざいをきります。",
+            "romaji": "hai, tsukete imasu. kikai de mokuzai o kirimasu",
+            "meaning": "Ya, sudah. Saya potong kayu dengan mesin."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "わかりました。<ruby>終<rt>お</rt></ruby>わったら<ruby>機械<rt>きかい</rt></ruby>の<ruby>電源<rt>でんげん</rt></ruby>を<ruby>切<rt>き</rt></ruby>ってください。",
+            "reading": "わかりました。おわったらきかいのでんげんをきってください。",
+            "romaji": "wakarimashita. owattara kikai no dengen o kitte kudasai",
+            "meaning": "Baik. Setelah selesai, matikan sumber listrik mesinnya."
+          }
+        ]
+      },
+      {
+        "title": "Pengiriman produk kayu",
+        "context": "Di pabrik kayu, pemimpin tim memeriksa kesiapan pengiriman produk.",
+        "lines": [
+          {
+            "speaker": "リーダー",
+            "jp": "<ruby>製品<rt>せいひん</rt></ruby>の<ruby>箱詰<rt>はこづ</rt></ruby>めは<ruby>終<rt>お</rt></ruby>わりましたか。",
+            "reading": "せいひんのはこづめはおわりましたか。",
+            "romaji": "seihin no hakozume wa owarimashita ka",
+            "meaning": "Pengemasan produk sudah selesai?"
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "はい、あと<ruby>少<rt>すこ</rt></ruby>しです。",
+            "reading": "はい、あとすこしです。",
+            "romaji": "hai, ato sukoshi desu",
+            "meaning": "Ya, tinggal sedikit lagi."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>出荷<rt>しゅっか</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>数量<rt>すうりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+            "reading": "おねがいします。しゅっかのまえにすうりょうをかくにんしてください。",
+            "romaji": "onegaishimasu. shukka no mae ni suuryou o kakunin shite kudasai",
+            "meaning": "Silakan. Sebelum dikirim, tolong periksa jumlahnya."
+          },
+          {
+            "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+            "jp": "わかりました。もう<ruby>一度<rt>いちど</rt></ruby>、<ruby>数<rt>かず</rt></ruby>を<ruby>数<rt>かぞ</rt></ruby>えます。",
+            "reading": "わかりました。もういちど、かずをかぞえます。",
+            "romaji": "wakarimashita. mou ichido, kazu o kazoemasu",
+            "meaning": "Baik. Saya hitung jumlahnya sekali lagi."
+          },
+          {
+            "speaker": "リーダー",
+            "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>終<rt>お</rt></ruby>わったらトラックに<ruby>積<rt>つ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>みましょう。",
+            "reading": "おねがいします。おわったらトラックにつみこみましょう。",
+            "romaji": "onegaishimasu. owattara torakku ni tsumikomimashou",
+            "meaning": "Silakan. Setelah selesai, mari muat ke truk."
+          }
+        ]
+      }
+    ]
   }
 ]
