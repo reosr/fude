@@ -24,6 +24,7 @@ import PwaRegister from "@/components/PwaRegister";
 import ThemeBackdrop from "@/components/ThemeBackdrop";
 import DeviceTierMarker from "@/components/DeviceTierMarker";
 import SiteFooter from "@/components/SiteFooter";
+import AdsterraGlobalBanner from "@/components/AdsterraGlobalBanner";
 
 
 // Font untuk tulisan Jepang (kanji/kana)
@@ -138,6 +139,9 @@ export default function RootLayout({
               <main className="fude-main-content flex-1 overflow-x-clip pb-[calc(6.5rem+env(safe-area-inset-bottom,0px))] md:pb-32">
                 <div className="fude-main-inner max-w-6xl mx-auto px-4 pt-16 pb-4 md:p-8">
                   {children}
+                  <Suspense fallback={null}>
+                    <AdsterraGlobalBanner />
+                  </Suspense>
                   <SiteFooter />
                 </div>
               </main>
