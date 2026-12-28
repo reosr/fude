@@ -444,6 +444,8 @@ export default function HomeGacha() {
   const lite = usePerfTier() === "low";
   const [tokens, setTokens] = useState(0);
   const [phase, setPhase] = useState<Phase>("idle");
+  // Permintaan roll sedang dikirim ke server (sebelum fase charging dimulai).
+  const [rolling, setRolling] = useState(false);
   // `queue` = urutan hadiah yang ditampilkan satu per satu, `revealIndex` = hadiah yang sedang tampil.
   // `rewards` = semua hasil satu roll (dipakai untuk ringkasan).
   const [queue, setQueue] = useState<GachaReward[]>([]);
@@ -586,7 +588,7 @@ export default function HomeGacha() {
 
 
   const handleRoll = (count: PullCount) => {
-    if (phase !== "idle" || rollInFlightRef.current) return;
+    if (phase !== "idle" || rolling || rollInFlightRef.current) return;
 
     // Tamu tidak bisa memanggil gacha: hadiah lokal tidak resmi dan tidak
     // tersimpan ke akun. Admin tetap bebas.
@@ -598,6 +600,7 @@ export default function HomeGacha() {
       return;
     }
     rollInFlightRef.current = true;
+    setRolling(true);
 
     void (async () => {
       const rollId =
@@ -633,6 +636,7 @@ export default function HomeGacha() {
           releaseServerGachaXp?.();
           serverEconomyRollRef.current = false;
           rollInFlightRef.current = false;
+          setRolling(false);
           return;
         }
       } else {
@@ -646,6 +650,7 @@ export default function HomeGacha() {
               text: `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). Selesaikan materi untuk mendapatkan token.`,
             });
             rollInFlightRef.current = false;
+            setRolling(false);
             return;
           }
 
@@ -654,6 +659,7 @@ export default function HomeGacha() {
           if (!spent) {
             setTokens(getFudeTokens());
             rollInFlightRef.current = false;
+            setRolling(false);
             return;
           }
           setTokens(getFudeTokens());
@@ -669,6 +675,7 @@ export default function HomeGacha() {
       }
 
       rollInFlightRef.current = false;
+      setRolling(false);
       rollIdRef.current = rollId;
       rewardsRef.current = picked;
       burstedRef.current = false;
@@ -1119,14 +1126,23 @@ export default function HomeGacha() {
                 className="relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
               >
                 {/* Pelat gelap di tengah supaya angka token tidak tertutup garis bintang */}
+                {rolling && (
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-5 animate-spin rounded-full border-2 border-transparent border-t-[#F5D88E] motion-reduce:animate-none"
+                  />
+                )}
                 <button
                   type="button"
                   onClick={() => handleRoll(pullCount)}
-                  disabled={phase !== "idle"}
+                  disabled={phase !== "idle" || rolling}
+                  aria-busy={rolling}
                   aria-label={
-                    isAdmin
-                      ? `Panggil ${pullCount}x gacha (gratis admin)`
-                      : `Panggil ${pullCount}x gacha (${pullCount} token, saldo ${tokens})`
+                    rolling
+                      ? "Memanggil gacha"
+                      : isAdmin
+                        ? `Panggil ${pullCount}x gacha (gratis admin)`
+                        : `Panggil ${pullCount}x gacha (${pullCount} token, saldo ${tokens})`
                   }
                   className="group/medal relative flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm transition duration-300 hover:border-[#F5D88E]/80 hover:shadow-[inset_0_0_18px_rgba(0,0,0,0.75),0_0_30px_-6px_rgba(245,216,142,0.55)] active:scale-95 active:border-[#FFE9A8] active:shadow-[inset_0_0_22px_rgba(184,134,11,0.25),0_0_36px_-4px_rgba(255,233,168,0.8)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:cursor-wait disabled:opacity-70 motion-reduce:transition-none sm:h-20 sm:w-20"
                 >
@@ -1181,7 +1197,7 @@ export default function HomeGacha() {
                           setPullCount(count);
                           saveFudeProfile({ gachaPullCount: count });
                         }}
-                        disabled={phase !== "idle"}
+                        disabled={phase !== "idle" || rolling}
                         className={
                           "min-w-11 rounded-full px-3 py-1 text-[11px] font-black leading-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:opacity-60 motion-reduce:transition-none " +
                           (active
@@ -1198,13 +1214,13 @@ export default function HomeGacha() {
                 <OptionSwitch
                   checked={skipAll}
                   onChange={toggleSkipAll}
-                  disabled={phase !== "idle"}
+                  disabled={phase !== "idle" || rolling}
                   icon={<FastForward size={14} className={skipAll ? "fill-current" : ""} aria-hidden="true" />}
                   label="Lewati animasi"
                 />
               </div>
-              <span className="text-[10px] font-semibold text-[#B5B0A7]">
-                {phase !== "idle"
+              <span className="text-[10px] font-semibold text-[#B5B0A7]" role={rolling ? "status" : undefined}>
+                {phase !== "idle" || rolling
                   ? "Memanggil…"
                   : isAdmin
                     ? `Panggil ${pullCount}x · Gratis (admin)`

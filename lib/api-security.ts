@@ -200,16 +200,18 @@ async function trySupabaseLimit(
       },
     ];
 
-    for (const bucket of buckets) {
-      const { data: allowed, error } = await client.rpc("fude_analytics_rate_limit", {
-        p_bucket_key: bucket.key,
-        p_limit: bucket.limit,
-        p_window_seconds: bucket.windowSeconds,
-      });
+    const results = await Promise.all(
+      buckets.map((bucket) =>
+        client.rpc("fude_analytics_rate_limit", {
+          p_bucket_key: bucket.key,
+          p_limit: bucket.limit,
+          p_window_seconds: bucket.windowSeconds,
+        })
+      )
+    );
 
-      if (error) return null; // Fallback to in-memory.
-      if (allowed !== true) return false; // Rate limited.
-    }
+    if (results.some((result) => result.error)) return null; // Fallback to in-memory.
+    if (results.some((result) => result.data !== true)) return false; // Rate limited.
 
     return true;
   } catch {

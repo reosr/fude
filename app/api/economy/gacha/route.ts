@@ -103,13 +103,13 @@ async function commitAdminGacha({
 }
 
 export async function POST(request: Request) {
-  const limited = await enforceApiRateLimit(request, "economy-gacha", {
+  const limitedPromise = enforceApiRateLimit(request, "economy-gacha", {
     perMinute: 20,
     perHour: 200,
   });
-  if (limited) return limited;
-
   const userId = await getSessionUserId();
+  const limited = await limitedPromise;
+  if (limited) return limited;
   if (!userId) return jsonError(401, "AUTH_REQUIRED");
 
   const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
@@ -123,10 +123,14 @@ export async function POST(request: Request) {
 
   try {
     const service = createEconomyServiceClient();
-    const { data: ownedRows, error: ownedError } = await service
-      .from("fude_owned_frames")
-      .select("frame_id")
-      .eq("user_id", userId);
+    const [ownedResult, adminStatus] = await Promise.all([
+      service
+        .from("fude_owned_frames")
+        .select("frame_id")
+        .eq("user_id", userId),
+      isEconomyAdmin(userId),
+    ]);
+    const { data: ownedRows, error: ownedError } = ownedResult;
 
     if (ownedError) return jsonError(503, "GACHA_FAILED");
 
@@ -157,7 +161,7 @@ export async function POST(request: Request) {
 
     // Admin memakai token tak terbatas: hadiah tetap disimpan ke akun, tetapi
     // token tidak dicek dan tidak dipotong.
-    if (await isEconomyAdmin(userId)) {
+    if (adminStatus) {
       const adminEconomy = await commitAdminGacha({
         service,
         userId,
