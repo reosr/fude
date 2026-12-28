@@ -28,6 +28,7 @@ type SswField = {
   title: string;
   href: string;
   vocab: SswVocab[];
+  phrases: SswVocab[];
 };
 
 type Question = {
@@ -176,6 +177,9 @@ function SswFieldStudy({ fieldId }: { fieldId: string }) {
             <span className="rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] px-3 py-1 text-[rgb(var(--fp-muted))]">
               {field.vocab.length} kata
             </span>
+            <span className="rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] px-3 py-1 text-[rgb(var(--fp-muted))]">
+              {field.phrases.length} frasa
+            </span>
             <span className={completed ? "rounded-full border border-[rgb(var(--fp-success-border)/0.4)] bg-[#269B70]/10 px-3 py-1 text-[rgb(var(--fp-success))]" : "rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] px-3 py-1 text-[rgb(var(--fp-muted))]"}>
               {completed ? "Selesai" : "Belum selesai"}
             </span>
@@ -201,6 +205,29 @@ function SswFieldStudy({ fieldId }: { fieldId: string }) {
                 </p>
               </div>
               <p className="text-right text-xs text-[rgb(var(--fp-muted))]">
+                {item.meaning}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+        <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Frasa</h2>
+        <div className="mt-4 grid gap-2">
+          {field.phrases.map((item) => (
+            <div
+              key={item.word + item.meaning}
+              className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
+            >
+              <p
+                className="font-mincho text-base leading-loose text-[rgb(var(--fp-text))]"
+                dangerouslySetInnerHTML={{ __html: item.word }}
+              />
+              <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
+                {item.reading} ・ {item.romaji}
+              </p>
+              <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
                 {item.meaning}
               </p>
             </div>

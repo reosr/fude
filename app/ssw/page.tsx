@@ -3,12 +3,22 @@
 import Link from "next/link";
 import {
   ArrowRight,
+  Building2,
+  Car,
   CheckCircle2,
+  CookingPot,
   Factory,
+  Fish,
   HardHat,
   HeartPulse,
   Hotel,
+  Plane,
+  Ship,
   Sprout,
+  TrainFront,
+  TreePine,
+  Trees,
+  Truck,
   Utensils,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -24,17 +34,28 @@ type SswField = {
   title: string;
   href: string;
   vocab: unknown[];
+  phrases: unknown[];
 };
 
 const FIELDS = sswVocabData as SswField[];
 
 const FIELD_ICONS: Record<string, LucideIcon> = {
   kaigo: HeartPulse,
-  gaishoku: Utensils,
-  nougyou: Sprout,
+  cleaning: Building2,
+  seizou: Factory,
   kensetsu: HardHat,
+  zousen: Ship,
+  "jidousha-seibi": Car,
+  koukuu: Plane,
   shukuhaku: Hotel,
-  shokuhin: Factory,
+  unsou: Truck,
+  tetsudou: TrainFront,
+  nougyou: Sprout,
+  gyogyou: Fish,
+  shokuhin: CookingPot,
+  gaishoku: Utensils,
+  ringyou: Trees,
+  mokuzai: TreePine,
 };
 
 export default function SswPage() {
