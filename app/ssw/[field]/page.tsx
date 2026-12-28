@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck } from "lucide-react";
 import BackButton from "@/components/BackButton";
 import sswVocabData from "@/data/ssw-vocab.json";
 import {
+  countSswVocab,
   findSswMaterial,
   isSswChapterComplete,
 } from "@/lib/ssw-materials";
@@ -85,7 +86,7 @@ function SswFieldChapters({ fieldId }: { fieldId: string }) {
               {totalChapters} bab
             </span>
             <span className="rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] px-3 py-1 text-[rgb(var(--fp-muted))]">
-              {field.vocab.length} kata
+              {countSswVocab(material)} kata
             </span>
             <span
               className={
@@ -166,6 +167,26 @@ function SswFieldChapters({ fieldId }: { fieldId: string }) {
           );
         })}
       </div>
+
+      <Link
+        href={`/ssw/${field.id}/tes`}
+        className="group flex items-center gap-4 rounded-2xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.08)] p-4 transition-colors hover:border-[rgb(var(--fp-gold)/0.55)] hover:bg-[rgb(var(--fp-gold)/0.14)]"
+      >
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.12)] text-[rgb(var(--fp-gold-bright))]">
+          <ClipboardCheck size={22} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-base font-bold text-[rgb(var(--fp-text))]">
+            Tes akhir bidang
+          </span>
+          <span className="mt-1 block text-[11px] text-[rgb(var(--fp-muted))]">
+            20 soal
+          </span>
+        </span>
+        <span className="shrink-0 text-[rgb(var(--fp-gold-bright))]">
+          <ArrowRight size={18} className="transition-transform group-hover:translate-x-0.5" />
+        </span>
+      </Link>
     </div>
   );
 }

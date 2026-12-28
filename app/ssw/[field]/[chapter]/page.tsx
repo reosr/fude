@@ -19,6 +19,11 @@ import {
   type SswMaterial,
   type SswWord,
 } from "@/lib/ssw-materials";
+import {
+  buildSswQuiz,
+  patternAsWord,
+  type SswQuizQuestion,
+} from "@/lib/ssw-quiz";
 import { completeSswChapter, useStudyProgress } from "@/lib/study-progress";
 
 type SswField = {
@@ -32,52 +37,10 @@ type SswField = {
   phrases: SswWord[];
 };
 
-type Question = {
-  answer: string;
-  options: string[];
-  item: SswWord;
-};
+type Question = SswQuizQuestion;
 
 const FIELDS = sswVocabData as SswField[];
 const QUIZ_SIZE = 10;
-
-function hashSeed(text: string): number {
-  let hash = 2166136261;
-  for (let i = 0; i < text.length; i += 1) {
-    hash ^= text.charCodeAt(i);
-    hash = Math.imul(hash, 16777619);
-  }
-  return hash >>> 0;
-}
-
-function mulberry32(seed: number): () => number {
-  let value = seed;
-  return () => {
-    value |= 0;
-    value = (value + 0x6d2b79f5) | 0;
-    let t = Math.imul(value ^ (value >>> 15), 1 | value);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-function shuffle<T>(list: readonly T[], rand: () => number): T[] {
-  const next = [...list];
-  for (let i = next.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(rand() * (i + 1));
-    [next[i], next[j]] = [next[j], next[i]];
-  }
-  return next;
-}
-
-function patternAsWord(pattern: SswChapter["patterns"][number]): SswWord {
-  return {
-    word: pattern.pattern,
-    reading: pattern.reading,
-    romaji: pattern.romaji,
-    meaning: pattern.meaning,
-  };
-}
 
 function buildQuiz(
   field: SswField,
@@ -85,7 +48,6 @@ function buildQuiz(
   chapter: SswChapter,
   round: number
 ): Question[] {
-  const rand = mulberry32(hashSeed(`${field.id}:${chapter.id}:${round}`));
   const chapterItems: SswWord[] = [
     ...chapter.vocab,
     ...chapter.patterns.map(patternAsWord),
@@ -94,25 +56,11 @@ function buildQuiz(
     ...field.vocab,
     ...material.chapters.flatMap((item) => item.patterns.map(patternAsWord)),
   ];
-  const picked = shuffle(
-    chapterItems.map((_, index) => index),
-    rand
-  ).slice(0, Math.min(QUIZ_SIZE, chapterItems.length));
-
-  return picked.map((index) => {
-    const item = chapterItems[index];
-    const wrongMeanings: string[] = [];
-    for (const candidate of shuffle(fieldPool, rand)) {
-      if (candidate.meaning === item.meaning) continue;
-      if (wrongMeanings.includes(candidate.meaning)) continue;
-      wrongMeanings.push(candidate.meaning);
-      if (wrongMeanings.length === 3) break;
-    }
-    return {
-      item,
-      answer: item.meaning,
-      options: shuffle([item.meaning, ...wrongMeanings], rand),
-    };
+  return buildSswQuiz({
+    seed: `${field.id}:${chapter.id}:${round}`,
+    pool: chapterItems,
+    distractors: fieldPool,
+    size: QUIZ_SIZE,
   });
 }
 
@@ -412,6 +360,14 @@ function SswChapterStudy({
                   className="inline-flex items-center gap-2 rounded-xl bg-[rgb(var(--fp-gold))] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-bg))] transition-colors hover:bg-[rgb(var(--fp-gold-bright))]"
                 >
                   Bab berikutnya <ArrowRight size={14} />
+                </Link>
+              )}
+              {isLastChapter && (
+                <Link
+                  href={`/ssw/${field.id}/tes`}
+                  className="inline-flex items-center gap-2 rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.12)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))] transition-colors hover:bg-[rgb(var(--fp-gold)/0.22)]"
+                >
+                  Tes akhir bidang
                 </Link>
               )}
               <Link

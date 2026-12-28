@@ -53,6 +53,10 @@ export function findSswMaterial(fieldId: string): SswMaterial | undefined {
   return SSW_MATERIALS.find((item) => item.id === fieldId);
 }
 
+export function countSswVocab(material: SswMaterial): number {
+  return material.chapters.reduce((total, chapter) => total + chapter.vocab.length, 0);
+}
+
 export function sswChapterKey(fieldId: string, chapterId: string): string {
   return `${fieldId}:${chapterId}`;
 }
