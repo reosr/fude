@@ -54,6 +54,13 @@ export type SswWorkCase = {
   handling: string;
 };
 
+export type SswTerm = {
+  word: string;
+  reading: string;
+  romaji: string;
+  meaning: string;
+};
+
 export type SswWork = {
   goal: string;
   steps: SswWorkStep[];
@@ -62,6 +69,7 @@ export type SswWork = {
   knowledge: SswWorkKnowledge[];
   cases: SswWorkCase[];
   etiquette: string[];
+  terms: SswTerm[];
   quiz: SswWorkQuizItem[];
 };
 

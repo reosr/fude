@@ -2,7 +2,13 @@
 
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  CheckCircle2,
+  ClipboardCheck,
+  Languages,
+} from "lucide-react";
 import BackButton from "@/components/BackButton";
 import sswVocabData from "@/data/ssw-vocab.json";
 import {
@@ -168,6 +174,26 @@ function SswFieldChapters({ fieldId }: { fieldId: string }) {
           );
         })}
       </div>
+
+      <Link
+        href={`/ssw/${field.id}/istilah`}
+        className="group flex items-center gap-4 rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 transition-colors hover:border-[rgb(var(--fp-gold)/0.45)] hover:bg-[rgb(var(--fp-card-raised)/0.8)]"
+      >
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.10)] text-[rgb(var(--fp-gold-bright))]">
+          <Languages size={22} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-base font-bold text-[rgb(var(--fp-text))]">
+            Istilah teknis
+          </span>
+          <span className="mt-1 block text-[11px] text-[rgb(var(--fp-muted))]">
+            {material.chapters.reduce((sum, chapter) => sum + chapter.work.terms.length, 0)} istilah · 8 bab
+          </span>
+        </span>
+        <span className="shrink-0 text-[rgb(var(--fp-gold-bright))]">
+          <ArrowRight size={18} className="transition-transform group-hover:translate-x-0.5" />
+        </span>
+      </Link>
 
       <Link
         href={`/ssw/${field.id}/tes`}

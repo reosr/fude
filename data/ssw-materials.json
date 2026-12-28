@@ -324,6 +324,38 @@
               "answer": 3,
               "exp": "Horenso berarti melapor dan mengonsultasikan segera saat ada keadaan tidak biasa, bukan menunda."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>権利擁護<rt>けんりようご</rt></ruby>",
+              "reading": "けんりようご",
+              "romaji": "kenriyougo",
+              "meaning": "Advokasi hak pengguna layanan"
+            },
+            {
+              "word": "<ruby>尊厳<rt>そんげん</rt></ruby>",
+              "reading": "そんげん",
+              "romaji": "songen",
+              "meaning": "Martabat pengguna layanan"
+            },
+            {
+              "word": "<ruby>個別<rt>こべつ</rt></ruby>ケア",
+              "reading": "こべつケア",
+              "romaji": "kobetsukea",
+              "meaning": "Perawatan sesuai kebutuhan individu"
+            },
+            {
+              "word": "<ruby>生活支援<rt>せいかつしえん</rt></ruby>",
+              "reading": "せいかつしえん",
+              "romaji": "seikatsushien",
+              "meaning": "Dukungan kehidupan sehari-hari"
+            },
+            {
+              "word": "<ruby>秘密保持<rt>ひみつほじ</rt></ruby>",
+              "reading": "ひみつほじ",
+              "romaji": "himitsuhoji",
+              "meaning": "Kewajiban menjaga kerahasiaan data pengguna"
+            }
           ]
         }
       },
@@ -649,6 +681,38 @@
               "answer": 2,
               "exp": "Alat bantu harus sesuai kondisi dan kebutuhan pengguna layanan agar aman dan efektif."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>自立支援<rt>じりつしえん</rt></ruby>",
+              "reading": "じりつしえん",
+              "romaji": "jiritsushien",
+              "meaning": "Dukungan kemandirian pengguna"
+            },
+            {
+              "word": "<ruby>関節<rt>かんせつ</rt></ruby>",
+              "reading": "かんせつ",
+              "romaji": "kansetsu",
+              "meaning": "Sendi"
+            },
+            {
+              "word": "<ruby>筋力低下<rt>きんりょくていか</rt></ruby>",
+              "reading": "きんりょくていか",
+              "romaji": "kinryokuteika",
+              "meaning": "Penurunan kekuatan otot"
+            },
+            {
+              "word": "<ruby>体位変換<rt>たいいへんかん</rt></ruby>",
+              "reading": "たいいへんかん",
+              "romaji": "taihenkan",
+              "meaning": "Mengubah posisi tubuh di tempat tidur"
+            },
+            {
+              "word": "<ruby>離床<rt>りしょう</rt></ruby>",
+              "reading": "りしょう",
+              "romaji": "rishou",
+              "meaning": "Bangun dari tempat tidur"
+            }
           ]
         }
       },
@@ -971,6 +1035,44 @@
               ],
               "answer": 3,
               "exp": "Tidak bisa bersuara adalah tanda sumbatan berat; bantuan dan pertolongan segera diperlukan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>嚥下<rt>えんげ</rt></ruby>",
+              "reading": "えんげ",
+              "romaji": "enge",
+              "meaning": "Menelan"
+            },
+            {
+              "word": "<ruby>誤嚥<rt>ごえん</rt></ruby>",
+              "reading": "ごえん",
+              "romaji": "goen",
+              "meaning": "Salah telan, makanan masuk saluran napas"
+            },
+            {
+              "word": "<ruby>口腔内<rt>こうくうない</rt></ruby>",
+              "reading": "こうくうない",
+              "romaji": "koukuunai",
+              "meaning": "Rongga mulut"
+            },
+            {
+              "word": "<ruby>与薬<rt>よやく</rt></ruby>",
+              "reading": "よやく",
+              "romaji": "yoyaku",
+              "meaning": "Pemberian obat kepada pengguna"
+            },
+            {
+              "word": "<ruby>食欲<rt>しょくよく</rt></ruby>",
+              "reading": "しょくよく",
+              "romaji": "shokuyoku",
+              "meaning": "Nafsu makan"
+            },
+            {
+              "word": "<ruby>脱水<rt>だっすい</rt></ruby>",
+              "reading": "だっすい",
+              "romaji": "dassui",
+              "meaning": "Dehidrasi, kekurangan cairan tubuh"
             }
           ]
         }
@@ -1295,6 +1397,38 @@
               "answer": 0,
               "exp": "Laporan harus memuat fakta yang terukur dan waktu kejadian, bukan kesan samar."
             }
+          ],
+          "terms": [
+            {
+              "word": "バイタルサイン",
+              "reading": "バイタルサイン",
+              "romaji": "baitarusain",
+              "meaning": "Tanda-tanda vital"
+            },
+            {
+              "word": "<ruby>既往歴<rt>きおうれき</rt></ruby>",
+              "reading": "きおうれき",
+              "romaji": "kioureki",
+              "meaning": "Riwayat penyakit"
+            },
+            {
+              "word": "<ruby>容体<rt>ようだい</rt></ruby>",
+              "reading": "ようだい",
+              "romaji": "youdai",
+              "meaning": "Kondisi atau keadaan pengguna"
+            },
+            {
+              "word": "<ruby>連絡帳<rt>れんらくちょう</rt></ruby>",
+              "reading": "れんらくちょう",
+              "romaji": "renrakuchou",
+              "meaning": "Buku komunikasi dengan keluarga"
+            },
+            {
+              "word": "<ruby>同意<rt>どうい</rt></ruby>",
+              "reading": "どうい",
+              "romaji": "doui",
+              "meaning": "Persetujuan"
+            }
           ]
         }
       },
@@ -1607,6 +1741,44 @@
               "answer": 2,
               "exp": "Setiap petugas mengikuti perannya dalam rencana evakuasi untuk membawa pengguna layanan ke tempat aman."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>救命<rt>きゅうめい</rt></ruby>",
+              "reading": "きゅうめい",
+              "romaji": "kyuumei",
+              "meaning": "Penyelamatan jiwa"
+            },
+            {
+              "word": "<ruby>心肺停止<rt>しんぱいていし</rt></ruby>",
+              "reading": "しんぱいていし",
+              "romaji": "shinpaiteishi",
+              "meaning": "Henti jantung dan pernapasan"
+            },
+            {
+              "word": "<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>",
+              "reading": "おうきゅうしょち",
+              "romaji": "oukyuushochi",
+              "meaning": "Pertolongan pertama"
+            },
+            {
+              "word": "<ruby>避難経路<rt>ひなんけいろ</rt></ruby>",
+              "reading": "ひなんけいろ",
+              "romaji": "hinankeiro",
+              "meaning": "Jalur evakuasi"
+            },
+            {
+              "word": "<ruby>点呼<rt>てんこ</rt></ruby>",
+              "reading": "てんこ",
+              "romaji": "tenko",
+              "meaning": "Pemeriksaan kehadiran atau apel"
+            },
+            {
+              "word": "<ruby>初期消火<rt>しょきしょうか</rt></ruby>",
+              "reading": "しょきしょうか",
+              "romaji": "shokishouka",
+              "meaning": "Pemadaman api awal"
+            }
           ]
         }
       },
@@ -1917,6 +2089,44 @@
               ],
               "answer": 2,
               "exp": "Air hangat sekitar 38-40 derajat nyaman dan mengurangi risiko luka bakar atau pusing."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>浴槽<rt>よくそう</rt></ruby>",
+              "reading": "よくそう",
+              "romaji": "yokusou",
+              "meaning": "Bak mandi"
+            },
+            {
+              "word": "<ruby>皮膚<rt>ひふ</rt></ruby>",
+              "reading": "ひふ",
+              "romaji": "hifu",
+              "meaning": "Kulit"
+            },
+            {
+              "word": "<ruby>保湿剤<rt>ほしつざい</rt></ruby>",
+              "reading": "ほしつざい",
+              "romaji": "hoshitsuzai",
+              "meaning": "Krim atau lotion pelembap"
+            },
+            {
+              "word": "<ruby>浴室<rt>よくしつ</rt></ruby>",
+              "reading": "よくしつ",
+              "romaji": "yokushitsu",
+              "meaning": "Kamar mandi"
+            },
+            {
+              "word": "すべり<ruby>止<rt>ど</rt></ruby>め",
+              "reading": "すべりどめ",
+              "romaji": "suberidome",
+              "meaning": "Pencegah tergelincir"
+            },
+            {
+              "word": "<ruby>褥瘡<rt>じょくそう</rt></ruby>",
+              "reading": "じょくそう",
+              "romaji": "jokusou",
+              "meaning": "Luka dekubitus akibat tekanan"
             }
           ]
         }
@@ -2229,6 +2439,44 @@
               "answer": 1,
               "exp": "Perubahan yang memburuk bisa menjadi tanda masalah fisik seperti infeksi atau dehidrasi dan perlu dievaluasi."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>対応<rt>たいおう</rt></ruby>",
+              "reading": "たいおう",
+              "romaji": "taiou",
+              "meaning": "Penanganan atau respons"
+            },
+            {
+              "word": "<ruby>見当識<rt>けんとうしき</rt></ruby>",
+              "reading": "けんとうしき",
+              "romaji": "kentoushiki",
+              "meaning": "Orientasi waktu, tempat, dan orang"
+            },
+            {
+              "word": "<ruby>短期記憶<rt>たんききおく</rt></ruby>",
+              "reading": "たんききおく",
+              "romaji": "tankikioku",
+              "meaning": "Memori jangka pendek"
+            },
+            {
+              "word": "<ruby>暴言<rt>ぼうげん</rt></ruby>",
+              "reading": "ぼうげん",
+              "romaji": "bougen",
+              "meaning": "Kata-kata kasar atau makian"
+            },
+            {
+              "word": "<ruby>行動観察<rt>こうどうかんさつ</rt></ruby>",
+              "reading": "こうどうかんさつ",
+              "romaji": "koudoukansatsu",
+              "meaning": "Observasi perilaku pengguna"
+            },
+            {
+              "word": "<ruby>施設<rt>しせつ</rt></ruby>",
+              "reading": "しせつ",
+              "romaji": "shisetsu",
+              "meaning": "Fasilitas atau panti perawatan"
+            }
           ]
         }
       },
@@ -2539,6 +2787,38 @@
               ],
               "answer": 0,
               "exp": "Kejujuran dan serah terima yang jelas mencegah alat kotor dipakai untuk pengguna layanan berikutnya."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>事故防止<rt>じこぼうし</rt></ruby>",
+              "reading": "じこぼうし",
+              "romaji": "jikoboushi",
+              "meaning": "Pencegahan kecelakaan"
+            },
+            {
+              "word": "<ruby>清掃<rt>せいそう</rt></ruby>",
+              "reading": "せいそう",
+              "romaji": "seisou",
+              "meaning": "Pembersihan"
+            },
+            {
+              "word": "<ruby>保守<rt>ほしゅ</rt></ruby>",
+              "reading": "ほしゅ",
+              "romaji": "hoshu",
+              "meaning": "Perawatan dan pemeliharaan"
+            },
+            {
+              "word": "<ruby>巡視<rt>じゅんし</rt></ruby>",
+              "reading": "じゅんし",
+              "romaji": "junshi",
+              "meaning": "Pemeriksaan keliling"
+            },
+            {
+              "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+              "reading": "れんらく",
+              "romaji": "renraku",
+              "meaning": "Pemberitahuan atau komunikasi"
             }
           ]
         }
@@ -2856,6 +3136,44 @@
               "answer": 3,
               "exp": "Titik sentuh tinggi menjadi tempat perpindahan kuman sehingga perlu perhatian lebih sering."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>拭<rt>ふ</rt></ruby>き<ruby>掃除<rt>そうじ</rt></ruby>",
+              "reading": "ふきそうじ",
+              "romaji": "fukisouji",
+              "meaning": "Mengelap atau mengepel area"
+            },
+            {
+              "word": "<ruby>清掃用具<rt>せいそうようぐ</rt></ruby>",
+              "reading": "せいそうようぐ",
+              "romaji": "seisouyougu",
+              "meaning": "Peralatan kebersihan"
+            },
+            {
+              "word": "<ruby>分別<rt>ぶんべつ</rt></ruby>",
+              "reading": "ぶんべつ",
+              "romaji": "bunbetsu",
+              "meaning": "Pemilahan sampah"
+            },
+            {
+              "word": "<ruby>可燃<rt>かねん</rt></ruby>ゴミ",
+              "reading": "かねんゴミ",
+              "romaji": "kanengomi",
+              "meaning": "Sampah mudah terbakar"
+            },
+            {
+              "word": "<ruby>不燃<rt>ふねん</rt></ruby>ゴミ",
+              "reading": "ふねんゴミ",
+              "romaji": "funengomi",
+              "meaning": "Sampah tidak mudah terbakar"
+            },
+            {
+              "word": "<ruby>集積所<rt>しゅうせきじょ</rt></ruby>",
+              "reading": "しゅうせきじょ",
+              "romaji": "shuusekijo",
+              "meaning": "Tempat pengumpulan sampah"
+            }
           ]
         }
       },
@@ -3163,6 +3481,44 @@
               "answer": 0,
               "exp": "Setiap bahan kimia punya cara penanganan berbeda; petunjuk produk dan APD harus diikuti."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>補充<rt>ほじゅう</rt></ruby>",
+              "reading": "ほじゅう",
+              "romaji": "hojuu",
+              "meaning": "Pengisian ulang perlengkapan"
+            },
+            {
+              "word": "ペーパータオル",
+              "reading": "ペーパータオル",
+              "romaji": "peepaa taoru",
+              "meaning": "Tisu kertas"
+            },
+            {
+              "word": "トイレットペーパー",
+              "reading": "トイレットペーパー",
+              "romaji": "toireetto peepaa",
+              "meaning": "Kertas toilet"
+            },
+            {
+              "word": "<ruby>備品<rt>びひん</rt></ruby>",
+              "reading": "びひん",
+              "romaji": "bihin",
+              "meaning": "Perlengkapan dan persediaan"
+            },
+            {
+              "word": "こぼれ",
+              "reading": "こぼれ",
+              "romaji": "kobore",
+              "meaning": "Tumpahan"
+            },
+            {
+              "word": "<ruby>吸水<rt>きゅうすい</rt></ruby>",
+              "reading": "きゅうすい",
+              "romaji": "kyuusui",
+              "meaning": "Penyerapan air"
+            }
           ]
         }
       },
@@ -3465,6 +3821,38 @@
               ],
               "answer": 2,
               "exp": "Pembersih asam dapat merusak logam tertentu sehingga pemilihan bahan harus sesuai material."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>薄<rt>うす</rt></ruby>める",
+              "reading": "うすめる",
+              "romaji": "usumeru",
+              "meaning": "Mengencerkan cairan"
+            },
+            {
+              "word": "<ruby>濃度<rt>のうど</rt></ruby>",
+              "reading": "のうど",
+              "romaji": "noudo",
+              "meaning": "Konsentrasi larutan"
+            },
+            {
+              "word": "<ruby>原液<rt>げんえき</rt></ruby>",
+              "reading": "げんえき",
+              "romaji": "gen'eki",
+              "meaning": "Cairan pekat sebelum diencerkan"
+            },
+            {
+              "word": "<ruby>保護手袋<rt>ほごてぶくろ</rt></ruby>",
+              "reading": "ほごてぶくろ",
+              "romaji": "hogotebukuro",
+              "meaning": "Sarung tangan pelindung"
+            },
+            {
+              "word": "<ruby>注意事項<rt>ちゅういじこう</rt></ruby>",
+              "reading": "ちゅういじこう",
+              "romaji": "chuuijikou",
+              "meaning": "Hal-hal yang perlu diperhatikan"
             }
           ]
         }
@@ -3772,6 +4160,44 @@
               ],
               "answer": 0,
               "exp": "Catatan lengkap memudahkan tim menindaklanjuti dan mengevaluasi keluhan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>洗剤<rt>せんざい</rt></ruby><ruby>置<rt>お</rt></ruby>き<ruby>場<rt>ば</rt></ruby>",
+              "reading": "せんざいおきば",
+              "romaji": "senzaiokiba",
+              "meaning": "Tempat penyimpanan deterjen"
+            },
+            {
+              "word": "<ruby>用具庫<rt>ようぐこ</rt></ruby>",
+              "reading": "ようぐこ",
+              "romaji": "youguko",
+              "meaning": "Gudang peralatan kebersihan"
+            },
+            {
+              "word": "<ruby>点灯<rt>てんとう</rt></ruby>",
+              "reading": "てんとう",
+              "romaji": "tentou",
+              "meaning": "Menyalakan lampu"
+            },
+            {
+              "word": "<ruby>苦情<rt>くじょう</rt></ruby>",
+              "reading": "くじょう",
+              "romaji": "kujou",
+              "meaning": "Keluhan penghuni gedung"
+            },
+            {
+              "word": "<ruby>作業着<rt>さぎょうぎ</rt></ruby>",
+              "reading": "さぎょうぎ",
+              "romaji": "sagyougi",
+              "meaning": "Pakaian kerja"
+            },
+            {
+              "word": "<ruby>安全靴<rt>あんぜんぐつ</rt></ruby>",
+              "reading": "あんぜんぐつ",
+              "romaji": "anzengutsu",
+              "meaning": "Sepatu keselamatan"
             }
           ]
         }
@@ -4084,6 +4510,38 @@
               "answer": 1,
               "exp": "Bau bisa berasal dari saluran lantai yang kering atau kotoran di sekitar toilet, bukan hanya mangkuknya."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>便座<rt>べんざ</rt></ruby>",
+              "reading": "べんざ",
+              "romaji": "benza",
+              "meaning": "Dudukan toilet"
+            },
+            {
+              "word": "<ruby>尿石<rt>にょうせき</rt></ruby>",
+              "reading": "にょうせき",
+              "romaji": "nyouseki",
+              "meaning": "Kerak urin pada toilet"
+            },
+            {
+              "word": "<ruby>掃除用<rt>そうじよう</rt></ruby>ブラシ",
+              "reading": "そうじようブラシ",
+              "romaji": "soujiyou burashi",
+              "meaning": "Sikat pembersih toilet"
+            },
+            {
+              "word": "<ruby>洗浄<rt>せんじょう</rt></ruby>",
+              "reading": "せんじょう",
+              "romaji": "senjou",
+              "meaning": "Pembilasan atau pencucian"
+            },
+            {
+              "word": "<ruby>防臭<rt>ぼうしゅう</rt></ruby>",
+              "reading": "ぼうしゅう",
+              "romaji": "boushuu",
+              "meaning": "Pencegahan bau tidak sedap"
+            }
           ]
         }
       },
@@ -4394,6 +4852,38 @@
               ],
               "answer": 1,
               "exp": "Tangga harus stabil dan terkunci sebelum dinaiki agar tidak jatuh."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>安全帯<rt>あんぜんたい</rt></ruby>",
+              "reading": "あんぜんたい",
+              "romaji": "anzentai",
+              "meaning": "Tali pengaman tubuh untuk ketinggian"
+            },
+            {
+              "word": "<ruby>窓<rt>まど</rt></ruby>ガラス",
+              "reading": "まどガラス",
+              "romaji": "madogarasu",
+              "meaning": "Kaca jendela"
+            },
+            {
+              "word": "<ruby>水滴<rt>すいてき</rt></ruby>",
+              "reading": "すいてき",
+              "romaji": "suiteki",
+              "meaning": "Tetesan air"
+            },
+            {
+              "word": "<ruby>落下<rt>らっか</rt></ruby>",
+              "reading": "らっか",
+              "romaji": "rakka",
+              "meaning": "Jatuh atau jatuhnya benda"
+            },
+            {
+              "word": "<ruby>高所<rt>こうしょ</rt></ruby><ruby>作業<rt>さぎょう</rt></ruby>",
+              "reading": "こうしょさぎょう",
+              "romaji": "koshosagyou",
+              "meaning": "Pekerjaan di ketinggian"
             }
           ]
         }
@@ -4706,6 +5196,38 @@
               "answer": 1,
               "exp": "Bahan kimia dalam baterai berisiko bocor, panas, dan mencemari lingkungan bila tercampur sampah biasa."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>資源<rt>しげん</rt></ruby>ゴミ",
+              "reading": "しげんゴミ",
+              "romaji": "shigengomi",
+              "meaning": "Sampah daur ulang"
+            },
+            {
+              "word": "<ruby>古紙<rt>こし</rt></ruby>",
+              "reading": "こし",
+              "romaji": "koshi",
+              "meaning": "Kertas bekas"
+            },
+            {
+              "word": "<ruby>有害<rt>ゆうがい</rt></ruby>ゴミ",
+              "reading": "ゆうがいゴミ",
+              "romaji": "yuugaigomi",
+              "meaning": "Sampah berbahaya"
+            },
+            {
+              "word": "<ruby>回収<rt>かいしゅう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+              "reading": "かいしゅうび",
+              "romaji": "kaishuubi",
+              "meaning": "Hari pengambilan sampah"
+            },
+            {
+              "word": "<ruby>分別<rt>ぶんべつ</rt></ruby><ruby>表<rt>ひょう</rt></ruby>",
+              "reading": "ぶんべつひょう",
+              "romaji": "bunbetsuhyou",
+              "meaning": "Tabel atau panduan pemilahan sampah"
+            }
           ]
         }
       },
@@ -5016,6 +5538,38 @@
               ],
               "answer": 1,
               "exp": "Tanda yang tertinggal membuat pengguna gedung ragu dan bisa menganggap area selalu licin."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>引<rt>ひ</rt></ruby>き<ruby>継<rt>つ</rt></ruby>ぎ",
+              "reading": "ひきつぎ",
+              "romaji": "hikitsugi",
+              "meaning": "Serah terima antar shift"
+            },
+            {
+              "word": "<ruby>改善<rt>かいぜん</rt></ruby><ruby>提案<rt>ていあん</rt></ruby>",
+              "reading": "かいぜんていあん",
+              "romaji": "kaizenteian",
+              "meaning": "Usulan perbaikan"
+            },
+            {
+              "word": "<ruby>優先順位<rt>ゆうせんじゅんい</rt></ruby>",
+              "reading": "ゆうせんじゅんい",
+              "romaji": "yuusenjun'i",
+              "meaning": "Urutan prioritas pekerjaan"
+            },
+            {
+              "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+              "reading": "かくにん",
+              "romaji": "kakunin",
+              "meaning": "Konfirmasi atau pengecekan"
+            },
+            {
+              "word": "<ruby>満足度<rt>まんぞくど</rt></ruby>",
+              "reading": "まんぞくど",
+              "romaji": "manzokudo",
+              "meaning": "Tingkat kepuasan pengguna gedung"
             }
           ]
         }
@@ -5330,6 +5884,38 @@
               "answer": 2,
               "exp": "Urutan proses dirancang agar tiap tahap menyiapkan kondisi yang benar untuk tahap berikutnya."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+              "reading": "かくにん",
+              "romaji": "kakunin",
+              "meaning": "Pemeriksaan/pemastian sebelum kerja"
+            },
+            {
+              "word": "<ruby>仕様書<rt>しようしょ</rt></ruby>",
+              "reading": "しようしょ",
+              "romaji": "shiyousho",
+              "meaning": "Lembar spesifikasi produk"
+            },
+            {
+              "word": "<ruby>品番<rt>ひんばん</rt></ruby>",
+              "reading": "ひんばん",
+              "romaji": "hinban",
+              "meaning": "Nomor/model produk"
+            },
+            {
+              "word": "ロット",
+              "reading": "ロット",
+              "romaji": "rotto",
+              "meaning": "Lot produksi"
+            },
+            {
+              "word": "<ruby>作業標準<rt>さぎょうひょうじゅん</rt></ruby>",
+              "reading": "さぎょうひょうじゅん",
+              "romaji": "sagyouhyoujun",
+              "meaning": "Standar kerja baku"
+            }
           ]
         }
       },
@@ -5638,6 +6224,44 @@
               "answer": 2,
               "exp": "Percikan gerinda panas dan cepat, sehingga arahnya harus menjauhi tubuh dan bahan yang mudah terbakar."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>溶接機<rt>ようせつき</rt></ruby>",
+              "reading": "ようせつき",
+              "romaji": "yousetsuki",
+              "meaning": "Mesin las"
+            },
+            {
+              "word": "<ruby>溶接<rt>ようせつ</rt></ruby><ruby>棒<rt>ぼう</rt></ruby>",
+              "reading": "ようせつぼう",
+              "romaji": "yousetsubou",
+              "meaning": "Elektroda/kawat las"
+            },
+            {
+              "word": "<ruby>保護具<rt>ほごぐ</rt></ruby>",
+              "reading": "ほごぐ",
+              "romaji": "hogogu",
+              "meaning": "Alat pelindung diri"
+            },
+            {
+              "word": "<ruby>火傷<rt>やけど</rt></ruby>",
+              "reading": "やけど",
+              "romaji": "yakedo",
+              "meaning": "Luka bakar"
+            },
+            {
+              "word": "<ruby>換気<rt>かんき</rt></ruby>",
+              "reading": "かんき",
+              "romaji": "kanki",
+              "meaning": "Ventilasi/penghawaan"
+            },
+            {
+              "word": "<ruby>作業服<rt>さぎょうふく</rt></ruby>",
+              "reading": "さぎょうふく",
+              "romaji": "sagyoufuku",
+              "meaning": "Pakaian kerja"
+            }
           ]
         }
       },
@@ -5945,6 +6569,44 @@
               "answer": 1,
               "exp": "Pemeriksaan di setiap tahap mencegah banyak produk menjadi cacat sekaligus."
             }
+          ],
+          "terms": [
+            {
+              "word": "ノギス",
+              "reading": "ノギス",
+              "romaji": "nogisu",
+              "meaning": "Jangka sorong"
+            },
+            {
+              "word": "マイクロメーター",
+              "reading": "マイクロメーター",
+              "romaji": "maikuromeetaa",
+              "meaning": "Mikrometer, alat ukur presisi"
+            },
+            {
+              "word": "<ruby>公差<rt>こうさ</rt></ruby>",
+              "reading": "こうさ",
+              "romaji": "kousa",
+              "meaning": "Toleransi ukuran"
+            },
+            {
+              "word": "<ruby>手<rt>て</rt></ruby><ruby>直<rt>なお</rt></ruby>し",
+              "reading": "てなおし",
+              "romaji": "tenaoshi",
+              "meaning": "Perbaikan/pengerjaan ulang"
+            },
+            {
+              "word": "<ruby>品質管理<rt>ひんしつかんり</rt></ruby>",
+              "reading": "ひんしつかんり",
+              "romaji": "hinshitsukanri",
+              "meaning": "Kendali mutu"
+            },
+            {
+              "word": "<ruby>定規<rt>じょうぎ</rt></ruby>",
+              "reading": "じょうぎ",
+              "romaji": "jougi",
+              "meaning": "Penggaris"
+            }
           ]
         }
       },
@@ -6251,6 +6913,44 @@
               ],
               "answer": 2,
               "exp": "Permukaan produk yang bersih dan bebas minyak merupakan bagian dari standar mutu."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>清掃<rt>せいそう</rt></ruby>",
+              "reading": "せいそう",
+              "romaji": "seisou",
+              "meaning": "Pembersihan area kerja"
+            },
+            {
+              "word": "<ruby>異物<rt>いぶつ</rt></ruby>",
+              "reading": "いぶつ",
+              "romaji": "ibutsu",
+              "meaning": "Benda asing/kotoran"
+            },
+            {
+              "word": "<ruby>苦情<rt>くじょう</rt></ruby>",
+              "reading": "くじょう",
+              "romaji": "kujou",
+              "meaning": "Keluhan pelanggan"
+            },
+            {
+              "word": "<ruby>対応<rt>たいおう</rt></ruby>",
+              "reading": "たいおう",
+              "romaji": "taiou",
+              "meaning": "Penanganan/merespons"
+            },
+            {
+              "word": "ラベル",
+              "reading": "ラベル",
+              "romaji": "raberu",
+              "meaning": "Label pengiriman"
+            },
+            {
+              "word": "<ruby>台車<rt>だいしゃ</rt></ruby>",
+              "reading": "だいしゃ",
+              "romaji": "daisha",
+              "meaning": "Troli pengangkut barang"
             }
           ]
         }
@@ -6560,6 +7260,38 @@
               "answer": 1,
               "exp": "Pelumas yang berlebih atau salah jenis bisa merusak komponen dan mengotori area kerja."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>給油<rt>きゅうゆ</rt></ruby>",
+              "reading": "きゅうゆ",
+              "romaji": "kyuuyu",
+              "meaning": "Pengisian oli/pelumasan"
+            },
+            {
+              "word": "<ruby>潤滑油<rt>じゅんかつゆ</rt></ruby>",
+              "reading": "じゅんかつゆ",
+              "romaji": "junkatsuyu",
+              "meaning": "Oli pelumas"
+            },
+            {
+              "word": "<ruby>点検表<rt>てんけんひょう</rt></ruby>",
+              "reading": "てんけんひょう",
+              "romaji": "tenkenhyou",
+              "meaning": "Lembar ceklis inspeksi"
+            },
+            {
+              "word": "<ruby>振動<rt>しんどう</rt></ruby>",
+              "reading": "しんどう",
+              "romaji": "shindou",
+              "meaning": "Getaran mesin"
+            },
+            {
+              "word": "<ruby>温度<rt>おんど</rt></ruby>",
+              "reading": "おんど",
+              "romaji": "ondo",
+              "meaning": "Suhu mesin"
+            }
           ]
         }
       },
@@ -6863,6 +7595,38 @@
               ],
               "answer": 1,
               "exp": "Area yang tertata mengurangi bahaya fisik dan memudahkan jalur penyelamatan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>躾<rt>しつけ</rt></ruby>",
+              "reading": "しつけ",
+              "romaji": "shitsuke",
+              "meaning": "Disiplin/kebiasaan 5S"
+            },
+            {
+              "word": "<ruby>置<rt>お</rt></ruby>き<ruby>場<rt>ば</rt></ruby>",
+              "reading": "おきば",
+              "romaji": "okiba",
+              "meaning": "Tempat penempatan barang"
+            },
+            {
+              "word": "<ruby>区分<rt>くぶん</rt></ruby>",
+              "reading": "くぶん",
+              "romaji": "kubun",
+              "meaning": "Pengelompokan/pembagian"
+            },
+            {
+              "word": "<ruby>片<rt>かた</rt></ruby><ruby>付<rt>づ</rt></ruby>け",
+              "reading": "かたづけ",
+              "romaji": "katazuke",
+              "meaning": "Pemberesan area kerja"
+            },
+            {
+              "word": "<ruby>表示板<rt>ひょうじばん</rt></ruby>",
+              "reading": "ひょうじばん",
+              "romaji": "hyoujiban",
+              "meaning": "Papan penanda"
             }
           ]
         }
@@ -7171,6 +7935,38 @@
               "answer": 2,
               "exp": "Keluhan sebaiknya diteruskan melalui jalur yang tepat agar bisa diselesaikan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>申<rt>もう</rt></ruby>し<ruby>送<rt>おく</rt></ruby>り",
+              "reading": "もうしおくり",
+              "romaji": "moushiokuri",
+              "meaning": "Serah terima info antar-shift"
+            },
+            {
+              "word": "<ruby>報告書<rt>ほうこくしょ</rt></ruby>",
+              "reading": "ほうこくしょ",
+              "romaji": "houkokusho",
+              "meaning": "Laporan tertulis"
+            },
+            {
+              "word": "<ruby>連絡先<rt>れんらくさき</rt></ruby>",
+              "reading": "れんらくさき",
+              "romaji": "renrakusaki",
+              "meaning": "Kontak yang dapat dihubungi"
+            },
+            {
+              "word": "<ruby>朝礼<rt>ちょうれい</rt></ruby>",
+              "reading": "ちょうれい",
+              "romaji": "chourei",
+              "meaning": "Apel pagi"
+            },
+            {
+              "word": "<ruby>引継書<rt>ひきつぎしょ</rt></ruby>",
+              "reading": "ひきつぎしょ",
+              "romaji": "hikitsugisho",
+              "meaning": "Catatan serah terima"
+            }
           ]
         }
       },
@@ -7477,6 +8273,44 @@
               ],
               "answer": 3,
               "exp": "Keberhasilan perbaikan diukur dari hasil nyata, bukan dari besarnya perubahan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>改善<rt>かいぜん</rt></ruby><ruby>活動<rt>かつどう</rt></ruby>",
+              "reading": "かいぜんかつどう",
+              "romaji": "kaizenkatsudou",
+              "meaning": "Kegiatan perbaikan berkelanjutan"
+            },
+            {
+              "word": "<ruby>効率<rt>こうりつ</rt></ruby><ruby>化<rt>か</rt></ruby>",
+              "reading": "こうりつか",
+              "romaji": "kouritsuka",
+              "meaning": "Peningkatan efisiensi"
+            },
+            {
+              "word": "<ruby>目標<rt>もくひょう</rt></ruby><ruby>達成<rt>たっせい</rt></ruby>",
+              "reading": "もくひょうたっせい",
+              "romaji": "mokuhyoutassei",
+              "meaning": "Pencapaian target"
+            },
+            {
+              "word": "<ruby>原因<rt>げんいん</rt></ruby><ruby>分析<rt>ぶんせき</rt></ruby>",
+              "reading": "げんいんぶんせき",
+              "romaji": "gen'inbunseki",
+              "meaning": "Analisis akar penyebab"
+            },
+            {
+              "word": "<ruby>生産<rt>せいさん</rt></ruby><ruby>性<rt>せい</rt></ruby>",
+              "reading": "せいさんせい",
+              "romaji": "seisansei",
+              "meaning": "Produktivitas"
+            },
+            {
+              "word": "<ruby>見<rt>み</rt></ruby><ruby>直<rt>なお</rt></ruby>し",
+              "reading": "みなおし",
+              "romaji": "minaoshi",
+              "meaning": "Peninjauan ulang"
             }
           ]
         }
@@ -7809,6 +8643,38 @@
               "answer": 1,
               "exp": "Warna terang dan pita reflektif membuat pekerja mudah terlihat di sekitar kendaraan dan alat berat."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>立入禁止<rt>たちいりきんし</rt></ruby>",
+              "reading": "たちいりきんし",
+              "romaji": "tachiirikinshi",
+              "meaning": "Dilarang masuk"
+            },
+            {
+              "word": "<ruby>保護眼鏡<rt>ほごめがね</rt></ruby>",
+              "reading": "ほごめがね",
+              "romaji": "hogomegane",
+              "meaning": "Kacamata pelindung"
+            },
+            {
+              "word": "<ruby>防塵<rt>ぼうじん</rt></ruby>マスク",
+              "reading": "ぼうじんマスク",
+              "romaji": "boujin masuku",
+              "meaning": "Masker anti debu"
+            },
+            {
+              "word": "<ruby>安全標識<rt>あんぜんひょうしき</rt></ruby>",
+              "reading": "あんぜんひょうしき",
+              "romaji": "anzenhyoushiki",
+              "meaning": "Rambu keselamatan"
+            },
+            {
+              "word": "<ruby>作業着<rt>さぎょうぎ</rt></ruby>",
+              "reading": "さぎょうぎ",
+              "romaji": "sagyougi",
+              "meaning": "Pakaian kerja"
+            }
           ]
         }
       },
@@ -8135,6 +9001,44 @@
               "answer": 0,
               "exp": "Patok dan benang menjadi panduan agar galian tidak melenceng dari gambar kerja."
             }
+          ],
+          "terms": [
+            {
+              "word": "バックホウ",
+              "reading": "バックホウ",
+              "romaji": "bakkuhou",
+              "meaning": "Ekskavator/backhoe"
+            },
+            {
+              "word": "<ruby>埋<rt>う</rt></ruby>め<ruby>戻<rt>もど</rt></ruby>し",
+              "reading": "うめもどし",
+              "romaji": "umemodoshi",
+              "meaning": "Pengurugan kembali"
+            },
+            {
+              "word": "<ruby>土砂<rt>どしゃ</rt></ruby>",
+              "reading": "どしゃ",
+              "romaji": "dosha",
+              "meaning": "Tanah/material galian"
+            },
+            {
+              "word": "<ruby>法面<rt>のりめん</rt></ruby>",
+              "reading": "のりめん",
+              "romaji": "norimen",
+              "meaning": "Lereng/talud galian"
+            },
+            {
+              "word": "<ruby>地盤<rt>じばん</rt></ruby>",
+              "reading": "じばん",
+              "romaji": "jiban",
+              "meaning": "Lapisan/daya dukung tanah"
+            },
+            {
+              "word": "<ruby>崩壊<rt>ほうかい</rt></ruby>",
+              "reading": "ほうかい",
+              "romaji": "houkai",
+              "meaning": "Longsor/keruntuhan"
+            }
           ]
         }
       },
@@ -8454,6 +9358,38 @@
               ],
               "answer": 0,
               "exp": "Kebocoran yang tidak ditangani bisa memperburuk kerusakan dan menimbulkan bahaya saat alat beroperasi."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>誘導<rt>ゆうどう</rt></ruby>",
+              "reading": "ゆうどう",
+              "romaji": "yuudou",
+              "meaning": "Pemanduan/arahan"
+            },
+            {
+              "word": "<ruby>有資格者<rt>ゆうしかくしゃ</rt></ruby>",
+              "reading": "ゆうしかくしゃ",
+              "romaji": "yuushikakusha",
+              "meaning": "Tenaga kerja bersertifikat"
+            },
+            {
+              "word": "<ruby>免許<rt>めんきょ</rt></ruby>",
+              "reading": "めんきょ",
+              "romaji": "menkyo",
+              "meaning": "Lisensi/surat izin"
+            },
+            {
+              "word": "<ruby>合図者<rt>あいずしゃ</rt></ruby>",
+              "reading": "あいずしゃ",
+              "romaji": "aizusha",
+              "meaning": "Petugas pemberi isyarat"
+            },
+            {
+              "word": "<ruby>点検表<rt>てんけんひょう</rt></ruby>",
+              "reading": "てんけんひょう",
+              "romaji": "tenkenhyou",
+              "meaning": "Lembar ceklis inspeksi"
             }
           ]
         }
@@ -8775,6 +9711,44 @@
               "answer": 0,
               "exp": "Papan yang bergeser bisa terlepas dan membuat pekerja terjatuh, jadi perancah harus diperbaiki dulu."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>足場板<rt>あしばいた</rt></ruby>",
+              "reading": "あしばいた",
+              "romaji": "ashibaita",
+              "meaning": "Papan lantai perancah"
+            },
+            {
+              "word": "<ruby>安全帯<rt>あんぜんたい</rt></ruby>",
+              "reading": "あんぜんたい",
+              "romaji": "anzentai",
+              "meaning": "Sabuk pengaman"
+            },
+            {
+              "word": "<ruby>昇降<rt>しょうこう</rt></ruby>",
+              "reading": "しょうこう",
+              "romaji": "shoukou",
+              "meaning": "Naik-turun (tangga/alat)"
+            },
+            {
+              "word": "<ruby>墜落<rt>ついらく</rt></ruby>",
+              "reading": "ついらく",
+              "romaji": "tsuiraku",
+              "meaning": "Jatuh dari ketinggian"
+            },
+            {
+              "word": "<ruby>差<rt>さ</rt></ruby>し<ruby>金<rt>がね</rt></ruby>",
+              "reading": "さしがね",
+              "romaji": "sashigane",
+              "meaning": "Siku tukang/kemudi"
+            },
+            {
+              "word": "<ruby>仮<rt>かり</rt></ruby><ruby>置<rt>お</rt></ruby>き",
+              "reading": "かりおき",
+              "romaji": "karioki",
+              "meaning": "Penempatan sementara"
+            }
           ]
         }
       },
@@ -9082,6 +10056,44 @@
               ],
               "answer": 3,
               "exp": "Membongkar bekisting terlalu cepat bisa membuat beton retak atau runtuh karena belum cukup kuat."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>生<rt>なま</rt></ruby>コン",
+              "reading": "なまコン",
+              "romaji": "namakon",
+              "meaning": "Beton siap pakai"
+            },
+            {
+              "word": "<ruby>型枠<rt>かたわく</rt></ruby><ruby>組<rt>ぐみ</rt></ruby>",
+              "reading": "かたわくぐみ",
+              "romaji": "katawakugumi",
+              "meaning": "Pemasangan bekisting"
+            },
+            {
+              "word": "<ruby>脱型<rt>だっけい</rt></ruby>",
+              "reading": "だっけい",
+              "romaji": "dakkei",
+              "meaning": "Pembongkaran bekisting"
+            },
+            {
+              "word": "<ruby>散水<rt>さんすい</rt></ruby>",
+              "reading": "さんすい",
+              "romaji": "sansui",
+              "meaning": "Penyiraman air"
+            },
+            {
+              "word": "<ruby>打継目<rt>うちつぎめ</rt></ruby>",
+              "reading": "うちつぎめ",
+              "romaji": "uchitsugime",
+              "meaning": "Sambungan pengecoran"
+            },
+            {
+              "word": "<ruby>締<rt>しめ</rt></ruby><ruby>固<rt>かた</rt></ruby>め",
+              "reading": "しめかため",
+              "romaji": "shimekatame",
+              "meaning": "Pemadatan beton"
             }
           ]
         }
@@ -9391,6 +10403,44 @@
               "answer": 3,
               "exp": "Pengambilan di luar jam layanan perlu persetujuan agar tetap tercatat dan aman."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>工具<rt>こうぐ</rt></ruby>",
+              "reading": "こうぐ",
+              "romaji": "kougu",
+              "meaning": "Perkakas"
+            },
+            {
+              "word": "<ruby>電動<rt>でんどう</rt></ruby><ruby>工具<rt>こうぐ</rt></ruby>",
+              "reading": "でんどうこうぐ",
+              "romaji": "dendoukougu",
+              "meaning": "Perkakas listrik"
+            },
+            {
+              "word": "<ruby>工具<rt>こうぐ</rt></ruby><ruby>棚<rt>だな</rt></ruby>",
+              "reading": "こうぐだな",
+              "romaji": "kougudana",
+              "meaning": "Rak perkakas"
+            },
+            {
+              "word": "<ruby>棚<rt>たな</rt></ruby><ruby>卸<rt>おろ</rt></ruby>し",
+              "reading": "たなおろし",
+              "romaji": "tanaoroshi",
+              "meaning": "Stock opname"
+            },
+            {
+              "word": "<ruby>保管場所<rt>ほかんばしょ</rt></ruby>",
+              "reading": "ほかんばしょ",
+              "romaji": "hokanbasho",
+              "meaning": "Tempat penyimpanan"
+            },
+            {
+              "word": "<ruby>入出庫<rt>にゅうしゅっこ</rt></ruby>",
+              "reading": "にゅうしゅっこ",
+              "romaji": "nyuushukko",
+              "meaning": "Barang masuk dan keluar"
+            }
           ]
         }
       },
@@ -9699,6 +10749,44 @@
               "answer": 3,
               "exp": "Lokasi yang diamankan mencegah korban tambahan dan laporan memastikan penyebabnya diperiksa."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>事故事例<rt>じこじれい</rt></ruby>",
+              "reading": "じこじれい",
+              "romaji": "jikojirei",
+              "meaning": "Contoh kasus kecelakaan"
+            },
+            {
+              "word": "<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>",
+              "reading": "おうきゅうしょち",
+              "romaji": "oukyuushochi",
+              "meaning": "Pertolongan pertama"
+            },
+            {
+              "word": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>",
+              "reading": "きゅうきゅうしゃ",
+              "romaji": "kyuukyuusha",
+              "meaning": "Ambulans"
+            },
+            {
+              "word": "<ruby>現場<rt>げんば</rt></ruby><ruby>責任者<rt>せきにんしゃ</rt></ruby>",
+              "reading": "げんばせきにんしゃ",
+              "romaji": "genbasekininsha",
+              "meaning": "Penanggung jawab lapangan"
+            },
+            {
+              "word": "<ruby>安全巡視<rt>あんぜんじゅんし</rt></ruby>",
+              "reading": "あんぜんじゅんし",
+              "romaji": "anzenjunshi",
+              "meaning": "Patroli keselamatan"
+            },
+            {
+              "word": "<ruby>作業中止<rt>さぎょうちゅうし</rt></ruby>",
+              "reading": "さぎょうちゅうし",
+              "romaji": "sagyoushuushi",
+              "meaning": "Penghentian pekerjaan"
+            }
           ]
         }
       },
@@ -10005,6 +11093,44 @@
               ],
               "answer": 3,
               "exp": "Menutupi kekurangan memindahkan masalah dan merusak kepercayaan pemilik di kemudian hari."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>竣工検査<rt>しゅんこうけんさ</rt></ruby>",
+              "reading": "しゅんこうけんさ",
+              "romaji": "shunkoukensa",
+              "meaning": "Pemeriksaan akhir proyek"
+            },
+            {
+              "word": "<ruby>是正処置<rt>ぜせいしょち</rt></ruby>",
+              "reading": "ぜせいしょち",
+              "romaji": "zeseishochi",
+              "meaning": "Tindakan koreksi"
+            },
+            {
+              "word": "<ruby>引渡書<rt>ひきわたししょ</rt></ruby>",
+              "reading": "ひきわたししょ",
+              "romaji": "hikiwatashisho",
+              "meaning": "Berita acara serah terima"
+            },
+            {
+              "word": "<ruby>施主<rt>せしゅ</rt></ruby>",
+              "reading": "せしゅ",
+              "romaji": "seshu",
+              "meaning": "Pemilik proyek/pemberi kerja"
+            },
+            {
+              "word": "<ruby>検査記録<rt>けんさきろく</rt></ruby>",
+              "reading": "けんさきろく",
+              "romaji": "kensakiroku",
+              "meaning": "Catatan hasil pemeriksaan"
+            },
+            {
+              "word": "<ruby>完成図<rt>かんせいず</rt></ruby>",
+              "reading": "かんせいず",
+              "romaji": "kanseizu",
+              "meaning": "Gambar akhir (as-built)"
             }
           ]
         }
@@ -10319,6 +11445,38 @@
               "answer": 2,
               "exp": "Panas yang terkumpul di satu sisi membuat pelat melengkung; pengelasan bergantian menyebarkan panas."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>切断<rt>せつだん</rt></ruby>",
+              "reading": "せつだん",
+              "romaji": "setsudan",
+              "meaning": "Pemotongan pelat baja atau logam"
+            },
+            {
+              "word": "<ruby>溶接面<rt>ようせつめん</rt></ruby>",
+              "reading": "ようせつめん",
+              "romaji": "yousetsumen",
+              "meaning": "Masker pelindung wajah saat mengelas"
+            },
+            {
+              "word": "<ruby>溶接棒<rt>ようせつぼう</rt></ruby>",
+              "reading": "ようせつぼう",
+              "romaji": "yousetsubou",
+              "meaning": "Elektroda atau kawat pengisi las"
+            },
+            {
+              "word": "<ruby>火傷<rt>やけど</rt></ruby>",
+              "reading": "やけど",
+              "romaji": "yakedo",
+              "meaning": "Luka bakar akibat percikan api las"
+            },
+            {
+              "word": "ヒューム",
+              "reading": "ヒューム",
+              "romaji": "hyuumu",
+              "meaning": "Asap uap berbahaya dari proses las"
+            }
           ]
         }
       },
@@ -10626,6 +11784,38 @@
               ],
               "answer": 1,
               "exp": "Gasket menutup celah antara dua permukaan sehingga cairan atau gas tidak lolos."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>組立<rt>くみたて</rt></ruby>",
+              "reading": "くみたて",
+              "romaji": "kumitate",
+              "meaning": "Perakitan komponen mesin kapal"
+            },
+            {
+              "word": "<ruby>錆<rt>さび</rt></ruby>",
+              "reading": "さび",
+              "romaji": "sabi",
+              "meaning": "Karat pada permukaan pelat logam"
+            },
+            {
+              "word": "<ruby>塗料<rt>とりょう</rt></ruby>",
+              "reading": "とりょう",
+              "romaji": "toryou",
+              "meaning": "Cat atau bahan pelapis permukaan"
+            },
+            {
+              "word": "<ruby>配線<rt>はいせん</rt></ruby>",
+              "reading": "はいせん",
+              "romaji": "haisen",
+              "meaning": "Pemasangan kabel instalasi listrik"
+            },
+            {
+              "word": "<ruby>潤滑油<rt>じゅんかつゆ</rt></ruby>",
+              "reading": "じゅんかつゆ",
+              "romaji": "junkatsuyu",
+              "meaning": "Oli pelumas untuk mesin kapal"
             }
           ]
         }
@@ -10935,6 +12125,38 @@
               "answer": 1,
               "exp": "Titik jangkar harus mampu menahan beban jatuh; mengait pada benda rapuh justru membahayakan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>立入禁止<rt>たちいりきんし</rt></ruby>",
+              "reading": "たちいりきんし",
+              "romaji": "tachiirikinshi",
+              "meaning": "Larangan masuk ke area berbahaya"
+            },
+            {
+              "word": "<ruby>酸欠<rt>さんけつ</rt></ruby>",
+              "reading": "さんけつ",
+              "romaji": "sanketsu",
+              "meaning": "Kekurangan oksigen di ruang tertutup"
+            },
+            {
+              "word": "<ruby>換気<rt>かんき</rt></ruby>",
+              "reading": "かんき",
+              "romaji": "kanki",
+              "meaning": "Pertukaran udara agar ruang kerja aman"
+            },
+            {
+              "word": "<ruby>監督<rt>かんとく</rt></ruby>",
+              "reading": "かんとく",
+              "romaji": "kantoku",
+              "meaning": "Pengawas yang mengatur jalannya pekerjaan"
+            },
+            {
+              "word": "<ruby>手順<rt>てじゅん</rt></ruby>",
+              "reading": "てじゅん",
+              "romaji": "tejun",
+              "meaning": "Urutan langkah kerja yang benar"
+            }
           ]
         }
       },
@@ -11242,6 +12464,38 @@
               ],
               "answer": 1,
               "exp": "Pemeriksaan setelah aliran dibuka memastikan sambungan rapat dan katup bekerja dengan benar."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>義務<rt>ぎむ</rt></ruby>",
+              "reading": "ぎむ",
+              "romaji": "gimu",
+              "meaning": "Kewajiban yang harus dipatuhi pekerja"
+            },
+            {
+              "word": "<ruby>水密<rt>すいみつ</rt></ruby>",
+              "reading": "すいみつ",
+              "romaji": "suimitsu",
+              "meaning": "Kedap air pada sambungan pelat kapal"
+            },
+            {
+              "word": "<ruby>変形<rt>へんけい</rt></ruby>",
+              "reading": "へんけい",
+              "romaji": "henkei",
+              "meaning": "Distorsi atau perubahan bentuk akibat panas las"
+            },
+            {
+              "word": "<ruby>溶接士<rt>ようせつし</rt></ruby>",
+              "reading": "ようせつし",
+              "romaji": "yousetsushi",
+              "meaning": "Juru las yang bersertifikat"
+            },
+            {
+              "word": "<ruby>報告書<rt>ほうこくしょ</rt></ruby>",
+              "reading": "ほうこくしょ",
+              "romaji": "houkokusho",
+              "meaning": "Laporan tertulis hasil pemeriksaan"
             }
           ]
         }
@@ -11551,6 +12805,38 @@
               "answer": 2,
               "exp": "Katup yang dibuka saat pekerjaan berlangsung dapat menyemburkan fluida bertekanan ke pekerja."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>継手<rt>つぎて</rt></ruby>",
+              "reading": "つぎて",
+              "romaji": "tsugite",
+              "meaning": "Sambungan pipa atau fitting"
+            },
+            {
+              "word": "<ruby>漏洩<rt>ろうえい</rt></ruby>",
+              "reading": "ろうえい",
+              "romaji": "rouei",
+              "meaning": "Kebocoran gas atau cairan dari sambungan"
+            },
+            {
+              "word": "<ruby>圧力<rt>あつりょく</rt></ruby>",
+              "reading": "あつりょく",
+              "romaji": "atsuryoku",
+              "meaning": "Tekanan di dalam pipa atau katup"
+            },
+            {
+              "word": "<ruby>蒸気<rt>じょうき</rt></ruby>",
+              "reading": "じょうき",
+              "romaji": "jouki",
+              "meaning": "Uap panas yang mengalir di pipa"
+            },
+            {
+              "word": "<ruby>点検<rt>てんけん</rt></ruby>",
+              "reading": "てんけん",
+              "romaji": "tenken",
+              "meaning": "Pemeriksaan rutin pipa dan katup"
+            }
           ]
         }
       },
@@ -11858,6 +13144,38 @@
               ],
               "answer": 1,
               "exp": "Sling yang rusak bisa putus kapan saja, jadi beban harus segera diturunkan dengan aman."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>玉掛<rt>たまかけ</rt></ruby>",
+              "reading": "たまかけ",
+              "romaji": "tamakake",
+              "meaning": "Pemasangan tali sling pada beban angkat"
+            },
+            {
+              "word": "<ruby>無線<rt>むせん</rt></ruby>",
+              "reading": "むせん",
+              "romaji": "musen",
+              "meaning": "Radio untuk komunikasi operator dan pemandu"
+            },
+            {
+              "word": "<ruby>吊荷<rt>つりに</rt></ruby>",
+              "reading": "つりに",
+              "romaji": "tsurini",
+              "meaning": "Beban yang sedang digantung derek"
+            },
+            {
+              "word": "<ruby>退避<rt>たいひ</rt></ruby>",
+              "reading": "たいひ",
+              "romaji": "taihi",
+              "meaning": "Menjauh dari area ayunan beban"
+            },
+            {
+              "word": "<ruby>巻上<rt>まきあげ</rt></ruby>",
+              "reading": "まきあげ",
+              "romaji": "makiage",
+              "meaning": "Pengangkatan beban dengan derek atau winch"
             }
           ]
         }
@@ -12167,6 +13485,38 @@
               "answer": 1,
               "exp": "Karbon monoksida tidak berwarna dan tidak berbau, tetapi berbahaya bila terhirup."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>試運転<rt>しうんてん</rt></ruby>",
+              "reading": "しうんてん",
+              "romaji": "shiunten",
+              "meaning": "Uji coba operasi mesin sebelum serah terima"
+            },
+            {
+              "word": "<ruby>回転数<rt>かいてんすう</rt></ruby>",
+              "reading": "かいてんすう",
+              "romaji": "kaitensuu",
+              "meaning": "Jumlah putaran mesin per menit"
+            },
+            {
+              "word": "<ruby>温度<rt>おんど</rt></ruby>",
+              "reading": "おんど",
+              "romaji": "ondo",
+              "meaning": "Suhu bagian mesin saat diuji"
+            },
+            {
+              "word": "<ruby>排気<rt>はいき</rt></ruby>",
+              "reading": "はいき",
+              "romaji": "haiki",
+              "meaning": "Gas buang hasil pembakaran mesin"
+            },
+            {
+              "word": "<ruby>不具合<rt>ふぐあい</rt></ruby>",
+              "reading": "ふぐあい",
+              "romaji": "fuguai",
+              "meaning": "Ketidaknormalan fungsi mesin yang ditemukan"
+            }
           ]
         }
       },
@@ -12474,6 +13824,38 @@
               ],
               "answer": 0,
               "exp": "Oli yang teroksidasi pada kain menumpuk panas dan dapat menyala sendiri bila ditumpuk."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>初期消火<rt>しょきしょうか</rt></ruby>",
+              "reading": "しょきしょうか",
+              "romaji": "shokishouka",
+              "meaning": "Pemadaman api pada tahap awal kebakaran"
+            },
+            {
+              "word": "<ruby>通報<rt>つうほう</rt></ruby>",
+              "reading": "つうほう",
+              "romaji": "tsuuhou",
+              "meaning": "Pemberitahuan darurat kepada petugas"
+            },
+            {
+              "word": "<ruby>避難訓練<rt>ひなんくんれん</rt></ruby>",
+              "reading": "ひなんくんれん",
+              "romaji": "hinankunren",
+              "meaning": "Latihan evakuasi berkala di galangan"
+            },
+            {
+              "word": "<ruby>消火栓<rt>しょうかせん</rt></ruby>",
+              "reading": "しょうかせん",
+              "romaji": "shoukasen",
+              "meaning": "Hidran sebagai sumber air pemadam"
+            },
+            {
+              "word": "<ruby>整理整頓<rt>せいりせいとん</rt></ruby>",
+              "reading": "せいりせいとん",
+              "romaji": "seiriseiton",
+              "meaning": "Penataan dan kerapian area kerja"
             }
           ]
         }
@@ -12787,6 +14169,38 @@
               "answer": 1,
               "exp": "Pengencangan sesuai urutan dan torsi menjaga permukaan tetap rata dan rapat."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>分解<rt>ぶんかい</rt></ruby>",
+              "reading": "ぶんかい",
+              "romaji": "bunkai",
+              "meaning": "Melepas komponen untuk mencari penyebab kerusakan"
+            },
+            {
+              "word": "トルク",
+              "reading": "トルク",
+              "romaji": "toruku",
+              "meaning": "Besaran kekencangan baut sesuai spesifikasi"
+            },
+            {
+              "word": "<ruby>給油<rt>きゅうゆ</rt></ruby>",
+              "reading": "きゅうゆ",
+              "romaji": "kyuuyu",
+              "meaning": "Pengisian oli atau pelumas ke mesin"
+            },
+            {
+              "word": "<ruby>診断<rt>しんだん</rt></ruby>",
+              "reading": "しんだん",
+              "romaji": "shindan",
+              "meaning": "Langkah menentukan sumber kerusakan"
+            },
+            {
+              "word": "<ruby>摩耗<rt>まもう</rt></ruby>",
+              "reading": "まもう",
+              "romaji": "mamou",
+              "meaning": "Keausan pada permukaan komponen"
+            }
           ]
         }
       },
@@ -13093,6 +14507,38 @@
               ],
               "answer": 0,
               "exp": "Kebersihan kendaraan saat diserahkan mencerminkan mutu pekerjaan bengkel."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>日常点検<rt>にちじょうてんけん</rt></ruby>",
+              "reading": "にちじょうてんけん",
+              "romaji": "nichijoutenken",
+              "meaning": "Pemeriksaan harian kendaraan sebelum dipakai"
+            },
+            {
+              "word": "<ruby>灯火<rt>とうか</rt></ruby>",
+              "reading": "とうか",
+              "romaji": "touka",
+              "meaning": "Lampu dan alat penerangan kendaraan"
+            },
+            {
+              "word": "<ruby>空気圧<rt>くうきあつ</rt></ruby>",
+              "reading": "くうきあつ",
+              "romaji": "kuukiatsu",
+              "meaning": "Tekanan udara pada ban"
+            },
+            {
+              "word": "<ruby>洗車<rt>せんしゃ</rt></ruby>",
+              "reading": "せんしゃ",
+              "romaji": "sensha",
+              "meaning": "Pencucian kendaraan sebelum diserahkan"
+            },
+            {
+              "word": "<ruby>試運転<rt>しうんてん</rt></ruby>",
+              "reading": "しうんてん",
+              "romaji": "shiunten",
+              "meaning": "Uji jalan singkat setelah pemeriksaan"
             }
           ]
         }
@@ -13401,6 +14847,38 @@
               "answer": 2,
               "exp": "Pekerjaan tambahan di luar keselamatan wajib memerlukan persetujuan pelanggan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>見積書<rt>みつもりしょ</rt></ruby>",
+              "reading": "みつもりしょ",
+              "romaji": "mitsumorisho",
+              "meaning": "Dokumen rincian perkiraan biaya perbaikan"
+            },
+            {
+              "word": "<ruby>作業<rt>さぎょう</rt></ruby>",
+              "reading": "さぎょう",
+              "romaji": "sagyou",
+              "meaning": "Pekerjaan perbaikan yang akan dilakukan"
+            },
+            {
+              "word": "<ruby>期間<rt>きかん</rt></ruby>",
+              "reading": "きかん",
+              "romaji": "kikan",
+              "meaning": "Lama waktu pengerjaan yang dibutuhkan"
+            },
+            {
+              "word": "<ruby>代車<rt>だいしゃ</rt></ruby>",
+              "reading": "だいしゃ",
+              "romaji": "daisha",
+              "meaning": "Kendaraan pinjaman selama mobil diperbaiki"
+            },
+            {
+              "word": "<ruby>保証<rt>ほしょう</rt></ruby>",
+              "reading": "ほしょう",
+              "romaji": "hoshou",
+              "meaning": "Jaminan atas hasil perbaikan atau part"
+            }
           ]
         }
       },
@@ -13707,6 +15185,32 @@
               ],
               "answer": 1,
               "exp": "Temuan yang belum diperbaiki tetap perlu dicatat dan disampaikan agar pelanggan bisa menindaklanjuti."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>整備記録簿<rt>せいびきろくぼ</rt></ruby>",
+              "reading": "せいびきろくぼ",
+              "romaji": "seibikirokubo",
+              "meaning": "Buku catatan riwayat servis kendaraan"
+            },
+            {
+              "word": "<ruby>点検項目<rt>てんけんこうもく</rt></ruby>",
+              "reading": "てんけんこうもく",
+              "romaji": "tenkenkoumoku",
+              "meaning": "Daftar hal yang diperiksa saat servis"
+            },
+            {
+              "word": "<ruby>交換時期<rt>こうかんじき</rt></ruby>",
+              "reading": "こうかんじき",
+              "romaji": "koukanjiki",
+              "meaning": "Perkiraan waktu part harus diganti"
+            },
+            {
+              "word": "<ruby>次回<rt>じかい</rt></ruby>",
+              "reading": "じかい",
+              "romaji": "jikai",
+              "meaning": "Jadwal servis berikutnya untuk pelanggan"
             }
           ]
         }
@@ -14015,6 +15519,38 @@
               "answer": 1,
               "exp": "Keluhan yang belum terulang tetap perlu digali detailnya agar diagnosis lebih tepat."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>問診<rt>もんしん</rt></ruby>",
+              "reading": "もんしん",
+              "romaji": "monshin",
+              "meaning": "Tanya jawab awal tentang keluhan kendaraan"
+            },
+            {
+              "word": "<ruby>症状<rt>しょうじょう</rt></ruby>",
+              "reading": "しょうじょう",
+              "romaji": "shoujou",
+              "meaning": "Gejala kerusakan yang dirasakan pengemudi"
+            },
+            {
+              "word": "<ruby>受付票<rt>うけつけひょう</rt></ruby>",
+              "reading": "うけつけひょう",
+              "romaji": "uketsukehou",
+              "meaning": "Formulir penerimaan servis pelanggan"
+            },
+            {
+              "word": "<ruby>納車<rt>のうしゃ</rt></ruby>",
+              "reading": "のうしゃ",
+              "romaji": "nousha",
+              "meaning": "Penyerahan kendaraan kembali ke pelanggan"
+            },
+            {
+              "word": "<ruby>予約<rt>よやく</rt></ruby>",
+              "reading": "よやく",
+              "romaji": "yoyaku",
+              "meaning": "Pemesanan jadwal servis lebih dulu"
+            }
           ]
         }
       },
@@ -14321,6 +15857,38 @@
               ],
               "answer": 0,
               "exp": "Kode menunjukkan area masalah; pemeriksaan fisik tetap diperlukan sebelum mengganti komponen."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>測定<rt>そくてい</rt></ruby>",
+              "reading": "そくてい",
+              "romaji": "sokutei",
+              "meaning": "Pengukuran nilai tegangan atau hambatan"
+            },
+            {
+              "word": "<ruby>短絡<rt>たんらく</rt></ruby>",
+              "reading": "たんらく",
+              "romaji": "tanraku",
+              "meaning": "Hubungan pendek arus listrik"
+            },
+            {
+              "word": "<ruby>断線<rt>だんせん</rt></ruby>",
+              "reading": "だんせん",
+              "romaji": "dansen",
+              "meaning": "Kabel putus sehingga arus tidak mengalir"
+            },
+            {
+              "word": "<ruby>抵抗<rt>ていこう</rt></ruby>",
+              "reading": "ていこう",
+              "romaji": "teikou",
+              "meaning": "Hambatan listrik yang diukur dengan tester"
+            },
+            {
+              "word": "<ruby>回路図<rt>かいろず</rt></ruby>",
+              "reading": "かいろず",
+              "romaji": "kairozu",
+              "meaning": "Gambar skema rangkaian kelistrikan"
             }
           ]
         }
@@ -14629,6 +16197,38 @@
               "answer": 2,
               "exp": "Stok minimum menjadi tanda kapan harus memesan ulang sebelum parts benar-benar habis."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>定期交換<rt>ていきこうかん</rt></ruby>",
+              "reading": "ていきこうかん",
+              "romaji": "teikikoukan",
+              "meaning": "Penggantian part sesuai jadwal perawatan berkala"
+            },
+            {
+              "word": "<ruby>在庫管理<rt>ざいこかんり</rt></ruby>",
+              "reading": "ざいこかんり",
+              "romaji": "zaikokanri",
+              "meaning": "Pengelolaan jumlah suku cadang di gudang"
+            },
+            {
+              "word": "<ruby>発注<rt>はっちゅう</rt></ruby>",
+              "reading": "はっちゅう",
+              "romaji": "hatchuu",
+              "meaning": "Pemesanan suku cadang ke pemasok"
+            },
+            {
+              "word": "<ruby>棚卸<rt>たなおろし</rt></ruby>",
+              "reading": "たなおろし",
+              "romaji": "tanaoroshi",
+              "meaning": "Penghitungan ulang stok barang"
+            },
+            {
+              "word": "<ruby>使用限度<rt>しようげんど</rt></ruby>",
+              "reading": "しようげんど",
+              "romaji": "shiyougendo",
+              "meaning": "Batas pemakaian part sebelum harus diganti"
+            }
           ]
         }
       },
@@ -14936,6 +16536,38 @@
               ],
               "answer": 2,
               "exp": "Baterai yang rusak berisiko terbakar atau meledak, sehingga penanganannya harus dilakukan oleh pihak terlatih."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>感電<rt>かんでん</rt></ruby>",
+              "reading": "かんでん",
+              "romaji": "kanden",
+              "meaning": "Sengatan listrik akibat menyentuh bagian bertegangan"
+            },
+            {
+              "word": "<ruby>絶縁<rt>ぜつえん</rt></ruby>",
+              "reading": "ぜつえん",
+              "romaji": "zetsuen",
+              "meaning": "Lapisan pelindung agar arus tidak mengalir ke tubuh"
+            },
+            {
+              "word": "<ruby>保護具<rt>ほごぐ</rt></ruby>",
+              "reading": "ほごぐ",
+              "romaji": "hogogu",
+              "meaning": "Alat pelindung diri saat bekerja"
+            },
+            {
+              "word": "<ruby>電源遮断<rt>でんげんしゃだん</rt></ruby>",
+              "reading": "でんげんしゃだん",
+              "romaji": "dengenshadan",
+              "meaning": "Memutus aliran listrik sebelum mulai bekerja"
+            },
+            {
+              "word": "<ruby>作業主任者<rt>さぎょうしゅにんしゃ</rt></ruby>",
+              "reading": "さぎょうしゅにんしゃ",
+              "romaji": "sagyoushuninsha",
+              "meaning": "Penanggung jawab keselamatan pekerjaan bertegangan tinggi"
             }
           ]
         }
@@ -15249,6 +16881,44 @@
               "answer": 1,
               "exp": "Menutup pembicaraan dengan menawarkan bantuan lanjutan membuat penumpang merasa diperhatikan dan memastikan tidak ada kebutuhan yang terlewat."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>待合室<rt>まちあいしつ</rt></ruby>",
+              "reading": "まちあいしつ",
+              "romaji": "machiaishitsu",
+              "meaning": "Ruang tunggu"
+            },
+            {
+              "word": "<ruby>案内放送<rt>あんないほうそう</rt></ruby>",
+              "reading": "あんないほうそう",
+              "romaji": "annai housou",
+              "meaning": "Pengumuman panduan"
+            },
+            {
+              "word": "<ruby>掲示板<rt>けいじばん</rt></ruby>",
+              "reading": "けいじばん",
+              "romaji": "keijiban",
+              "meaning": "Papan informasi"
+            },
+            {
+              "word": "<ruby>係員<rt>かかりいん</rt></ruby>",
+              "reading": "かかりいん",
+              "romaji": "kakariin",
+              "meaning": "Petugas"
+            },
+            {
+              "word": "<ruby>運航状況<rt>うんこうじょうきょう</rt></ruby>",
+              "reading": "うんこうじょうきょう",
+              "romaji": "unkou joukyou",
+              "meaning": "Status operasi penerbangan"
+            },
+            {
+              "word": "<ruby>定刻<rt>ていこく</rt></ruby>",
+              "reading": "ていこく",
+              "romaji": "teikoku",
+              "meaning": "Tepat sesuai jadwal"
+            }
           ]
         }
       },
@@ -15555,6 +17225,44 @@
               ],
               "answer": 2,
               "exp": "Menghentikan penyerahan dan mencocokkan label dengan tiket mencegah bagasi salah pemilik sebelum masuk ke ruang sortir."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>受託手荷物<rt>じゅたくてにもつ</rt></ruby>",
+              "reading": "じゅたくてにもつ",
+              "romaji": "jutaku tenimotsu",
+              "meaning": "Bagasi yang dititipkan"
+            },
+            {
+              "word": "<ruby>預<rt>あず</rt></ruby>かり<ruby>札<rt>ふだ</rt></ruby>",
+              "reading": "あずかりふだ",
+              "romaji": "azukari fuda",
+              "meaning": "Label pengambilan bagasi"
+            },
+            {
+              "word": "<ruby>超過手荷物<rt>ちょうかてにもつ</rt></ruby>",
+              "reading": "ちょうかてにもつ",
+              "romaji": "chouka tenimotsu",
+              "meaning": "Bagasi kelebihan berat"
+            },
+            {
+              "word": "<ruby>重量制限<rt>じゅうりょうせいげん</rt></ruby>",
+              "reading": "じゅうりょうせいげん",
+              "romaji": "juuryou seigen",
+              "meaning": "Batas berat bagasi"
+            },
+            {
+              "word": "<ruby>貨物室<rt>かもつしつ</rt></ruby>",
+              "reading": "かもつしつ",
+              "romaji": "kamotsushitsu",
+              "meaning": "Ruang kargo pesawat"
+            },
+            {
+              "word": "<ruby>手荷物引換証<rt>てにもつひきかえしょう</rt></ruby>",
+              "reading": "てにもつひきかえしょう",
+              "romaji": "tenimotsu hikikaeshou",
+              "meaning": "Tanda terima pengambilan bagasi"
             }
           ]
         }
@@ -15863,6 +17571,44 @@
               "answer": 0,
               "exp": "Peralatan yang siap dan perlengkapan yang tersedia memastikan pemeriksaan berjalan lancar dan aman sejak penumpang pertama masuk."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>手荷物検査<rt>てにもつけんさ</rt></ruby>",
+              "reading": "てにもつけんさ",
+              "romaji": "tenimotsu kensa",
+              "meaning": "Pemeriksaan barang bawaan"
+            },
+            {
+              "word": "<ruby>刃物<rt>はもの</rt></ruby>",
+              "reading": "はもの",
+              "romaji": "hamono",
+              "meaning": "Benda tajam"
+            },
+            {
+              "word": "<ruby>爆発物<rt>ばくはつぶつ</rt></ruby>",
+              "reading": "ばくはつぶつ",
+              "romaji": "bakuhatsubutsu",
+              "meaning": "Bahan peledak"
+            },
+            {
+              "word": "<ruby>所持品<rt>しょじひん</rt></ruby>",
+              "reading": "しょじひん",
+              "romaji": "shojihin",
+              "meaning": "Barang bawaan pribadi"
+            },
+            {
+              "word": "<ruby>検査員<rt>けんさいん</rt></ruby>",
+              "reading": "けんさいん",
+              "romaji": "kensain",
+              "meaning": "Petugas pemeriksa"
+            },
+            {
+              "word": "ライター",
+              "reading": "ライター",
+              "romaji": "raitaa",
+              "meaning": "Pemantik api"
+            }
           ]
         }
       },
@@ -16169,6 +17915,44 @@
               ],
               "answer": 3,
               "exp": "Genangan air, kabel, dan barang di lantai dapat membuat roda tersangkut atau tergelincir sehingga penumpang berisiko cedera."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>介助<rt>かいじょ</rt></ruby>",
+              "reading": "かいじょ",
+              "romaji": "kaijo",
+              "meaning": "Bantuan atau pendampingan"
+            },
+            {
+              "word": "スロープ",
+              "reading": "スロープ",
+              "romaji": "suroopu",
+              "meaning": "Jalur landai untuk kursi roda"
+            },
+            {
+              "word": "<ruby>優先<rt>ゆうせん</rt></ruby>レーン",
+              "reading": "ゆうせんレーン",
+              "romaji": "yuusen reen",
+              "meaning": "Jalur prioritas"
+            },
+            {
+              "word": "<ruby>事前連絡<rt>じぜんれんらく</rt></ruby>",
+              "reading": "じぜんれんらく",
+              "romaji": "jizen renraku",
+              "meaning": "Pemberitahuan sebelumnya"
+            },
+            {
+              "word": "<ruby>多目的<rt>たもくてき</rt></ruby>トイレ",
+              "reading": "たもくてきトイレ",
+              "romaji": "tamokuteki toire",
+              "meaning": "Toilet serbaguna"
+            },
+            {
+              "word": "<ruby>高齢者<rt>こうれいしゃ</rt></ruby>",
+              "reading": "こうれいしゃ",
+              "romaji": "koureisha",
+              "meaning": "Lansia"
             }
           ]
         }
@@ -16477,6 +18261,44 @@
               "answer": 3,
               "exp": "Sarung tangan melindungi tangan dari risiko tertusuk benda tajam atau terkontaminasi kotoran saat memungut sampah."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>毛布<rt>もうふ</rt></ruby>",
+              "reading": "もうふ",
+              "romaji": "moufu",
+              "meaning": "Selimut"
+            },
+            {
+              "word": "シートベルト",
+              "reading": "シートベルト",
+              "romaji": "shiitoberuto",
+              "meaning": "Sabuk pengaman"
+            },
+            {
+              "word": "<ruby>救命胴衣<rt>きゅうめいどうい</rt></ruby>",
+              "reading": "きゅうめいどうい",
+              "romaji": "kyuumei doui",
+              "meaning": "Rompi pelampung"
+            },
+            {
+              "word": "<ruby>洗剤<rt>せんざい</rt></ruby>",
+              "reading": "せんざい",
+              "romaji": "senzai",
+              "meaning": "Detergen atau cairan pembersih"
+            },
+            {
+              "word": "ヘッドレストカバー",
+              "reading": "ヘッドレストカバー",
+              "romaji": "heddoresuto kabaa",
+              "meaning": "Sarung sandaran kepala"
+            },
+            {
+              "word": "<ruby>客室乗務員<rt>きゃくしつじょうむいん</rt></ruby>",
+              "reading": "きゃくしつじょうむいん",
+              "romaji": "kyakushitsu joumuin",
+              "meaning": "Pramugari atau pramugara"
+            }
           ]
         }
       },
@@ -16783,6 +18605,44 @@
               ],
               "answer": 1,
               "exp": "Belt yang bergerak dapat menjepit atau menyeret petugas, sehingga pengambilan bagasi harus melalui jalur resmi."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>遺失物<rt>いしつぶつ</rt></ruby>",
+              "reading": "いしつぶつ",
+              "romaji": "ishitsubutsu",
+              "meaning": "Barang hilang atau tertinggal"
+            },
+            {
+              "word": "<ruby>補償金<rt>ほしょうきん</rt></ruby>",
+              "reading": "ほしょうきん",
+              "romaji": "hoshoukin",
+              "meaning": "Uang ganti rugi"
+            },
+            {
+              "word": "<ruby>照合<rt>しょうごう</rt></ruby>",
+              "reading": "しょうごう",
+              "romaji": "shougou",
+              "meaning": "Pencocokan data atau barang"
+            },
+            {
+              "word": "<ruby>搭乗券<rt>とうじょうけん</rt></ruby>",
+              "reading": "とうじょうけん",
+              "romaji": "toujouken",
+              "meaning": "Tiket naik pesawat"
+            },
+            {
+              "word": "<ruby>手荷物<rt>てにもつ</rt></ruby>タグ",
+              "reading": "てにもつタグ",
+              "romaji": "tenimotsu tagu",
+              "meaning": "Label bagasi"
+            },
+            {
+              "word": "<ruby>報告書<rt>ほうこくしょ</rt></ruby>",
+              "reading": "ほうこくしょ",
+              "romaji": "houkokusho",
+              "meaning": "Laporan tertulis"
             }
           ]
         }
@@ -17091,6 +18951,44 @@
               "answer": 2,
               "exp": "Petugas harus proaktif memastikan penumpang tidak tertinggal, terutama setelah perubahan gerbang yang mendadak."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>搭乗開始<rt>とうじょうかいし</rt></ruby>",
+              "reading": "とうじょうかいし",
+              "romaji": "toujou kaishi",
+              "meaning": "Mulai naik pesawat"
+            },
+            {
+              "word": "<ruby>出発時刻<rt>しゅっぱつじこく</rt></ruby>",
+              "reading": "しゅっぱつじこく",
+              "romaji": "shuppatsu jikoku",
+              "meaning": "Waktu keberangkatan"
+            },
+            {
+              "word": "<ruby>発着表示<rt>はっちゃくひょうじ</rt></ruby>",
+              "reading": "はっちゃくひょうじ",
+              "romaji": "hatchaku hyouji",
+              "meaning": "Papan informasi kedatangan dan keberangkatan"
+            },
+            {
+              "word": "<ruby>遅延理由<rt>ちえんりゆう</rt></ruby>",
+              "reading": "ちえんりゆう",
+              "romaji": "chien riyuu",
+              "meaning": "Alasan keterlambatan"
+            },
+            {
+              "word": "<ruby>案内表示<rt>あんないひょうじ</rt></ruby>",
+              "reading": "あんないひょうじ",
+              "romaji": "annai hyouji",
+              "meaning": "Papan atau tanda petunjuk"
+            },
+            {
+              "word": "<ruby>呼<rt>よ</rt></ruby>び<ruby>出<rt>だ</rt></ruby>し",
+              "reading": "よびだし",
+              "romaji": "yobidashi",
+              "meaning": "Pemanggilan penumpang"
+            }
           ]
         }
       },
@@ -17397,6 +19295,44 @@
               ],
               "answer": 1,
               "exp": "Kartu bagasi yang tercatat pada penerbangan lanjutan memastikan bagasi dipindahkan ke pesawat yang benar dan tidak tertinggal di bandara transit."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>代替便<rt>だいたいびん</rt></ruby>",
+              "reading": "だいたいびん",
+              "romaji": "daitai bin",
+              "meaning": "Penerbangan pengganti"
+            },
+            {
+              "word": "<ruby>乗継券<rt>のりつぎけん</rt></ruby>",
+              "reading": "のりつぎけん",
+              "romaji": "noritsugiken",
+              "meaning": "Tiket sambungan transit"
+            },
+            {
+              "word": "<ruby>乗継時間<rt>のりつぎじかん</rt></ruby>",
+              "reading": "のりつぎじかん",
+              "romaji": "noritsugi jikan",
+              "meaning": "Waktu transit"
+            },
+            {
+              "word": "<ruby>入国審査<rt>にゅうこくしんさ</rt></ruby>",
+              "reading": "にゅうこくしんさ",
+              "romaji": "nyuukoku shinsa",
+              "meaning": "Pemeriksaan imigrasi"
+            },
+            {
+              "word": "<ruby>税関申告<rt>ぜいかんしんこく</rt></ruby>",
+              "reading": "ぜいかんしんこく",
+              "romaji": "zeikan shinkoku",
+              "meaning": "Pernyataan bea cukai"
+            },
+            {
+              "word": "<ruby>国際線<rt>こくさいせん</rt></ruby>",
+              "reading": "こくさいせん",
+              "romaji": "kokusaisen",
+              "meaning": "Penerbangan internasional"
             }
           ]
         }
@@ -17728,6 +19664,44 @@
               "answer": 0,
               "exp": "Menanyakan dengan sopan apakah penjelasan sudah jelas memastikan tamu memahami informasi tanpa merasa diremehkan."
             }
+          ],
+          "terms": [
+            {
+              "word": "ロビー",
+              "reading": "ロビー",
+              "romaji": "robii",
+              "meaning": "Lobi hotel"
+            },
+            {
+              "word": "<ruby>売店<rt>ばいてん</rt></ruby>",
+              "reading": "ばいてん",
+              "romaji": "baiten",
+              "meaning": "Toko kecil di dalam hotel"
+            },
+            {
+              "word": "<ruby>部屋番号<rt>へやばんごう</rt></ruby>",
+              "reading": "へやばんごう",
+              "romaji": "heyabangou",
+              "meaning": "Nomor kamar"
+            },
+            {
+              "word": "<ruby>営業時間<rt>えいぎょうじかん</rt></ruby>",
+              "reading": "えいぎょうじかん",
+              "romaji": "eigyou jikan",
+              "meaning": "Jam operasional"
+            },
+            {
+              "word": "<ruby>自動販売機<rt>じどうはんばいき</rt></ruby>",
+              "reading": "じどうはんばいき",
+              "romaji": "jidouhanbaiki",
+              "meaning": "Mesin penjual minuman otomatis"
+            },
+            {
+              "word": "エレベーター",
+              "reading": "エレベーター",
+              "romaji": "erebeetaa",
+              "meaning": "Lift"
+            }
           ]
         }
       },
@@ -18053,6 +20027,44 @@
               "answer": 3,
               "exp": "Jam buka, batas waktu, dan aturan pemakaian membantu tamu menggunakan fasilitas dengan aman dan nyaman."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>洗面所<rt>せんめんじょ</rt></ruby>",
+              "reading": "せんめんじょ",
+              "romaji": "senmenjo",
+              "meaning": "Tempat cuci muka dan wastafel"
+            },
+            {
+              "word": "<ruby>鏡<rt>かがみ</rt></ruby>",
+              "reading": "かがみ",
+              "romaji": "kagami",
+              "meaning": "Cermin"
+            },
+            {
+              "word": "ドライヤー",
+              "reading": "ドライヤー",
+              "romaji": "doraiyaa",
+              "meaning": "Pengering rambut"
+            },
+            {
+              "word": "<ruby>電気<rt>でんき</rt></ruby>ケトル",
+              "reading": "でんきケトル",
+              "romaji": "denki ketoru",
+              "meaning": "Teko listrik"
+            },
+            {
+              "word": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>",
+              "reading": "れいぞうこ",
+              "romaji": "reizouko",
+              "meaning": "Kulkas"
+            },
+            {
+              "word": "<ruby>延長料金<rt>えんちょうりょうきん</rt></ruby>",
+              "reading": "えんちょうりょうきん",
+              "romaji": "enchou ryoukin",
+              "meaning": "Biaya perpanjangan waktu"
+            }
           ]
         }
       },
@@ -18371,6 +20383,44 @@
               ],
               "answer": 0,
               "exp": "Meminta izin dan mengikuti aturan hotel menghormati privasi tamu serta melindungi petugas dari kesalahpahaman."
+            }
+          ],
+          "terms": [
+            {
+              "word": "ルームサービス",
+              "reading": "ルームサービス",
+              "romaji": "ruumusaabisu",
+              "meaning": "Layanan kamar"
+            },
+            {
+              "word": "<ruby>領収書<rt>りょうしゅうしょ</rt></ruby>",
+              "reading": "りょうしゅうしょ",
+              "romaji": "ryoushuusho",
+              "meaning": "Kuitansi pembayaran"
+            },
+            {
+              "word": "ルームキー",
+              "reading": "ルームキー",
+              "romaji": "ruumukii",
+              "meaning": "Kartu kunci kamar"
+            },
+            {
+              "word": "<ruby>内線<rt>ないせん</rt></ruby>",
+              "reading": "ないせん",
+              "romaji": "naisen",
+              "meaning": "Telepon ekstensi internal"
+            },
+            {
+              "word": "<ruby>交換<rt>こうかん</rt></ruby>",
+              "reading": "こうかん",
+              "romaji": "koukan",
+              "meaning": "Penukaran barang"
+            },
+            {
+              "word": "<ruby>追加料金<rt>ついかりょうきん</rt></ruby>",
+              "reading": "ついかりょうきん",
+              "romaji": "tsuika ryoukin",
+              "meaning": "Biaya tambahan"
             }
           ]
         }
@@ -18691,6 +20741,44 @@
               "answer": 3,
               "exp": "Mengingatkan lokasi yang sering terlewat membantu tamu memeriksa ulang dan mengurangi kejadian barang tertinggal."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>遺失物<rt>いしつぶつ</rt></ruby>",
+              "reading": "いしつぶつ",
+              "romaji": "ishitsubutsu",
+              "meaning": "Barang tertinggal atau hilang"
+            },
+            {
+              "word": "<ruby>精算<rt>せいさん</rt></ruby>",
+              "reading": "せいさん",
+              "romaji": "seisan",
+              "meaning": "Penyesuaian pembayaran"
+            },
+            {
+              "word": "<ruby>延泊<rt>えんぱく</rt></ruby>",
+              "reading": "えんぱく",
+              "romaji": "enpaku",
+              "meaning": "Perpanjangan menginap"
+            },
+            {
+              "word": "<ruby>荷物<rt>にもつ</rt></ruby><ruby>預<rt>あず</rt></ruby>かり",
+              "reading": "にもつあずかり",
+              "romaji": "nimotsu azukari",
+              "meaning": "Titip barang"
+            },
+            {
+              "word": "ルームチェック",
+              "reading": "ルームチェック",
+              "romaji": "ruumuchekku",
+              "meaning": "Pemeriksaan kamar setelah tamu keluar"
+            },
+            {
+              "word": "<ruby>鍵返却<rt>かぎへんきゃく</rt></ruby>",
+              "reading": "かぎへんきゃく",
+              "romaji": "kagi henkyaku",
+              "meaning": "Pengembalian kunci kamar"
+            }
           ]
         }
       },
@@ -18997,6 +21085,44 @@
               ],
               "answer": 0,
               "exp": "Pencampuran bahan kimia tertentu dapat menimbulkan reaksi berbahaya, termasuk gas yang beracun."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>掃除機<rt>そうじき</rt></ruby>",
+              "reading": "そうじき",
+              "romaji": "soujiki",
+              "meaning": "Penyedot debu"
+            },
+            {
+              "word": "<ruby>洗剤<rt>せんざい</rt></ruby>",
+              "reading": "せんざい",
+              "romaji": "senzai",
+              "meaning": "Detergen atau cairan pembersih"
+            },
+            {
+              "word": "ゴミ<ruby>袋<rt>ぶくろ</rt></ruby>",
+              "reading": "ゴミぶくろ",
+              "romaji": "gomibukuro",
+              "meaning": "Kantong sampah"
+            },
+            {
+              "word": "<ruby>点検表<rt>てんけんひょう</rt></ruby>",
+              "reading": "てんけんひょう",
+              "romaji": "tenkenhyou",
+              "meaning": "Lembar pemeriksaan"
+            },
+            {
+              "word": "カーテン",
+              "reading": "カーテン",
+              "romaji": "kaaten",
+              "meaning": "Gorden"
+            },
+            {
+              "word": "<ruby>窓<rt>まど</rt></ruby>",
+              "reading": "まど",
+              "romaji": "mado",
+              "meaning": "Jendela"
             }
           ]
         }
@@ -19305,6 +21431,44 @@
               "answer": 2,
               "exp": "Meminta maaf, menarik kembali nampan yang salah, dan memeriksa catatan adalah langkah awal untuk membetulkan kesalahan dengan cepat."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>配膳<rt>はいぜん</rt></ruby>",
+              "reading": "はいぜん",
+              "romaji": "haizen",
+              "meaning": "Penyajian atau pengantaran makanan"
+            },
+            {
+              "word": "<ruby>食器<rt>しょっき</rt></ruby>",
+              "reading": "しょっき",
+              "romaji": "shokki",
+              "meaning": "Peralatan makan"
+            },
+            {
+              "word": "トレー",
+              "reading": "トレー",
+              "romaji": "toree",
+              "meaning": "Baki"
+            },
+            {
+              "word": "おしぼり",
+              "reading": "おしぼり",
+              "romaji": "oshibori",
+              "meaning": "Handuk basah"
+            },
+            {
+              "word": "<ruby>会計<rt>かいけい</rt></ruby>",
+              "reading": "かいけい",
+              "romaji": "kaikei",
+              "meaning": "Pembayaran tagihan"
+            },
+            {
+              "word": "<ruby>注文票<rt>ちゅうもんひょう</rt></ruby>",
+              "reading": "ちゅうもんひょう",
+              "romaji": "chuumonhyou",
+              "meaning": "Bon pesanan"
+            }
           ]
         }
       },
@@ -19612,6 +21776,44 @@
               "answer": 3,
               "exp": "Dokumentasi dan laporan ke supervisor diperlukan untuk dasar biaya pembersihan, sedangkan penjelasan sopan menjaga hubungan baik dengan tamu."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>車椅子<rt>くるまいす</rt></ruby>",
+              "reading": "くるまいす",
+              "romaji": "kurumaisu",
+              "meaning": "Kursi roda"
+            },
+            {
+              "word": "<ruby>手<rt>て</rt></ruby>すり",
+              "reading": "てすり",
+              "romaji": "tesuri",
+              "meaning": "Pegangan tangan"
+            },
+            {
+              "word": "バリアフリー",
+              "reading": "バリアフリー",
+              "romaji": "bariafurii",
+              "meaning": "Bebas hambatan"
+            },
+            {
+              "word": "<ruby>部屋替<rt>へやが</rt></ruby>え",
+              "reading": "へやがえ",
+              "romaji": "heyagae",
+              "meaning": "Pindah kamar"
+            },
+            {
+              "word": "<ruby>低層階<rt>ていそうかい</rt></ruby>",
+              "reading": "ていそうかい",
+              "romaji": "teisoukai",
+              "meaning": "Lantai bawah"
+            },
+            {
+              "word": "<ruby>隣室<rt>りんしつ</rt></ruby>",
+              "reading": "りんしつ",
+              "romaji": "rinshitsu",
+              "meaning": "Kamar sebelah"
+            }
           ]
         }
       },
@@ -19918,6 +22120,44 @@
               ],
               "answer": 3,
               "exp": "Jalur evakuasi harus selalu bebas hambatan; temuan dilaporkan dan barang dipindahkan agar tidak menghalangi evakuasi saat darurat."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>避難経路<rt>ひなんけいろ</rt></ruby>",
+              "reading": "ひなんけいろ",
+              "romaji": "hinankeiro",
+              "meaning": "Jalur evakuasi"
+            },
+            {
+              "word": "<ruby>非常灯<rt>ひじょうとう</rt></ruby>",
+              "reading": "ひじょうとう",
+              "romaji": "hijoutou",
+              "meaning": "Lampu darurat"
+            },
+            {
+              "word": "<ruby>防火扉<rt>ぼうかど</rt></ruby>",
+              "reading": "ぼうかど",
+              "romaji": "boukado",
+              "meaning": "Pintu tahan api"
+            },
+            {
+              "word": "<ruby>安否確認<rt>あんぴかくにん</rt></ruby>",
+              "reading": "あんぴかくにん",
+              "romaji": "anpi kakunin",
+              "meaning": "Konfirmasi keselamatan tamu"
+            },
+            {
+              "word": "<ruby>点呼<rt>てんこ</rt></ruby>",
+              "reading": "てんこ",
+              "romaji": "tenko",
+              "meaning": "Apel atau pemeriksaan kehadiran"
+            },
+            {
+              "word": "<ruby>応急処置<rt>おうきゅうしょち</rt></ruby>",
+              "reading": "おうきゅうしょち",
+              "romaji": "oukyuushochi",
+              "meaning": "Pertolongan pertama"
             }
           ]
         }
@@ -20231,6 +22471,44 @@
               "answer": 0,
               "exp": "Catatan waktu kerja membantu perusahaan mengatur jadwal dan mencegah kelelahan berlebih."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>点呼<rt>てんこ</rt></ruby>",
+              "reading": "てんこ",
+              "romaji": "tenko",
+              "meaning": "Apel atau pemeriksaan pengemudi sebelum dan sesudah kerja"
+            },
+            {
+              "word": "アルコールチェック",
+              "reading": "アルコールチェック",
+              "romaji": "arukooru chekku",
+              "meaning": "Pemeriksaan kadar alkohol sebelum mengemudi"
+            },
+            {
+              "word": "<ruby>健康状態<rt>けんこうじょうたい</rt></ruby>",
+              "reading": "けんこうじょうたい",
+              "romaji": "kenkoujoutai",
+              "meaning": "Kondisi kesehatan pengemudi"
+            },
+            {
+              "word": "<ruby>免許証<rt>めんきょしょう</rt></ruby>",
+              "reading": "めんきょしょう",
+              "romaji": "menkyoshou",
+              "meaning": "Surat izin mengemudi"
+            },
+            {
+              "word": "<ruby>車間距離<rt>しゃかんきょり</rt></ruby>",
+              "reading": "しゃかんきょり",
+              "romaji": "shakankyori",
+              "meaning": "Jarak aman antar kendaraan"
+            },
+            {
+              "word": "シートベルト",
+              "reading": "シートベルト",
+              "romaji": "shiitoberuto",
+              "meaning": "Sabuk pengaman"
+            }
           ]
         }
       },
@@ -20537,6 +22815,44 @@
               "answer": 2,
               "exp": "Barang rusak atau basah harus dipisahkan dan dilaporkan agar tidak menimbulkan klaim di kemudian hari."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>積荷<rt>つみに</rt></ruby>",
+              "reading": "つみに",
+              "romaji": "tsumini",
+              "meaning": "Muatan barang di kendaraan"
+            },
+            {
+              "word": "<ruby>固縛<rt>こばく</rt></ruby>",
+              "reading": "こばく",
+              "romaji": "kobaku",
+              "meaning": "Pengikatan muatan agar tidak bergeser"
+            },
+            {
+              "word": "<ruby>荷受<rt>にう</rt></ruby>け",
+              "reading": "にうけ",
+              "romaji": "niuke",
+              "meaning": "Penerimaan barang dari pengirim"
+            },
+            {
+              "word": "<ruby>送<rt>おく</rt></ruby>り<ruby>状<rt>じょう</rt></ruby>",
+              "reading": "おくりじょう",
+              "romaji": "okurijou",
+              "meaning": "Surat pengantar barang"
+            },
+            {
+              "word": "<ruby>着荷<rt>ちゃっか</rt></ruby>",
+              "reading": "ちゃっか",
+              "romaji": "chakka",
+              "meaning": "Tibanya barang di tujuan"
+            },
+            {
+              "word": "<ruby>保冷車<rt>ほれいしゃ</rt></ruby>",
+              "reading": "ほれいしゃ",
+              "romaji": "horeisha",
+              "meaning": "Kendaraan berpendingin untuk barang segar"
+            }
           ]
         }
       },
@@ -20839,6 +23155,44 @@
               "answer": 2,
               "exp": "Pemeriksaan akhir dan laporan memastikan tidak ada barang tertinggal dan pekerjaan tercatat."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>納品先<rt>のうひんさき</rt></ruby>",
+              "reading": "のうひんさき",
+              "romaji": "nouhinsaki",
+              "meaning": "Tempat atau alamat tujuan pengiriman"
+            },
+            {
+              "word": "<ruby>納品書<rt>のうひんしょ</rt></ruby>",
+              "reading": "のうひんしょ",
+              "romaji": "nouhinsho",
+              "meaning": "Surat bukti penyerahan barang"
+            },
+            {
+              "word": "<ruby>降車<rt>こうしゃ</rt></ruby>",
+              "reading": "こうしゃ",
+              "romaji": "kousha",
+              "meaning": "Turun dari kendaraan"
+            },
+            {
+              "word": "サイドブレーキ",
+              "reading": "サイドブレーキ",
+              "romaji": "saidobureeki",
+              "meaning": "Rem tangan"
+            },
+            {
+              "word": "<ruby>駐車禁止<rt>ちゅうしゃきんし</rt></ruby>",
+              "reading": "ちゅうしゃきんし",
+              "romaji": "chuushakinshi",
+              "meaning": "Larangan parkir"
+            },
+            {
+              "word": "<ruby>施錠<rt>せじょう</rt></ruby>",
+              "reading": "せじょう",
+              "romaji": "sejou",
+              "meaning": "Mengunci kendaraan atau pintu"
+            }
           ]
         }
       },
@@ -21140,6 +23494,44 @@
               ],
               "answer": 0,
               "exp": "Catatan jam kerja membantu mengatur ritme kerja dan mencegah kecelakaan akibat kelelahan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>一時停止<rt>いちじていし</rt></ruby>",
+              "reading": "いちじていし",
+              "romaji": "ichijiteishi",
+              "meaning": "Berhenti sejenak di rambu stop"
+            },
+            {
+              "word": "<ruby>速度超過<rt>そくどちょうか</rt></ruby>",
+              "reading": "そくどちょうか",
+              "romaji": "sokudochouka",
+              "meaning": "Melebihi batas kecepatan"
+            },
+            {
+              "word": "<ruby>飲酒運転<rt>いんしゅうんてん</rt></ruby>",
+              "reading": "いんしゅうんてん",
+              "romaji": "inshuunten",
+              "meaning": "Mengemudi dalam keadaan mabuk"
+            },
+            {
+              "word": "<ruby>運行管理者<rt>うんこうかんりしゃ</rt></ruby>",
+              "reading": "うんこうかんりしゃ",
+              "romaji": "unkoukanrisha",
+              "meaning": "Manajer operasional kendaraan"
+            },
+            {
+              "word": "<ruby>交通違反<rt>こうつういはん</rt></ruby>",
+              "reading": "こうつういはん",
+              "romaji": "koutsuuihan",
+              "meaning": "Pelanggaran lalu lintas"
+            },
+            {
+              "word": "<ruby>過積載<rt>かせきさい</rt></ruby>",
+              "reading": "かせきさい",
+              "romaji": "kasekisai",
+              "meaning": "Memuat barang melebihi batas"
             }
           ]
         }
@@ -21447,6 +23839,38 @@
               "answer": 3,
               "exp": "Informasi serah terima yang lengkap mencegah barang tertinggal atau salah proses di shift berikutnya."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>入荷<rt>にゅうか</rt></ruby>",
+              "reading": "にゅうか",
+              "romaji": "nyuuka",
+              "meaning": "Barang masuk ke gudang"
+            },
+            {
+              "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>し",
+              "reading": "たなおろし",
+              "romaji": "tanaoroshi",
+              "meaning": "Pemeriksaan jumlah barang di gudang"
+            },
+            {
+              "word": "バーコード",
+              "reading": "バーコード",
+              "romaji": "baakoodo",
+              "meaning": "Kode batang pada barang"
+            },
+            {
+              "word": "<ruby>在庫管理<rt>ざいこかんり</rt></ruby>",
+              "reading": "ざいこかんり",
+              "romaji": "zaikokanri",
+              "meaning": "Pengelolaan stok barang"
+            },
+            {
+              "word": "ピッキング",
+              "reading": "ピッキング",
+              "romaji": "pikkingu",
+              "meaning": "Pengambilan barang sesuai pesanan"
+            }
           ]
         }
       },
@@ -21752,6 +24176,44 @@
               ],
               "answer": 2,
               "exp": "Semua lampu dan wiper harus diuji saat kendaraan berhenti agar aman dan hasilnya akurat."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>定期点検<rt>ていきてんけん</rt></ruby>",
+              "reading": "ていきてんけん",
+              "romaji": "teikitenken",
+              "meaning": "Pemeriksaan berkala kendaraan"
+            },
+            {
+              "word": "<ruby>点検整備<rt>てんけんせいび</rt></ruby>",
+              "reading": "てんけんせいび",
+              "romaji": "tenkenseibi",
+              "meaning": "Pemeriksaan dan perawatan kendaraan"
+            },
+            {
+              "word": "ファンベルト",
+              "reading": "ファンベルト",
+              "romaji": "fanberuto",
+              "meaning": "Sabuk kipas pendingin mesin"
+            },
+            {
+              "word": "タイヤ<ruby>空気圧<rt>くうきあつ</rt></ruby>",
+              "reading": "タイヤくうきあつ",
+              "romaji": "taiyakuukiatsu",
+              "meaning": "Tekanan udara ban"
+            },
+            {
+              "word": "オイル<ruby>交換<rt>こうかん</rt></ruby>",
+              "reading": "オイルこうかん",
+              "romaji": "oirukoukan",
+              "meaning": "Penggantian oli mesin"
+            },
+            {
+              "word": "<ruby>運転日報<rt>うんてんにっぽう</rt></ruby>",
+              "reading": "うんてんにっぽう",
+              "romaji": "untennippou",
+              "meaning": "Laporan harian pengemudi"
             }
           ]
         }
@@ -22063,6 +24525,44 @@
               "answer": 2,
               "exp": "Menjaga jarak dan mengurangi kecepatan mencegah tabrakan beruntun di area kerja jalan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>分岐点<rt>ぶんきてん</rt></ruby>",
+              "reading": "ぶんきてん",
+              "romaji": "bunkiten",
+              "meaning": "Titik percabangan jalan"
+            },
+            {
+              "word": "<ruby>追<rt>お</rt></ruby>い<ruby>越<rt>こ</rt></ruby>し",
+              "reading": "おいこし",
+              "romaji": "oikoshi",
+              "meaning": "Mendahului kendaraan lain"
+            },
+            {
+              "word": "<ruby>通行止<rt>つうこうど</rt></ruby>め",
+              "reading": "つうこうどめ",
+              "romaji": "tsuukoudome",
+              "meaning": "Jalan ditutup untuk umum"
+            },
+            {
+              "word": "<ruby>迂回<rt>うかい</rt></ruby>",
+              "reading": "うかい",
+              "romaji": "ukai",
+              "meaning": "Memutar lewat jalan lain"
+            },
+            {
+              "word": "<ruby>出口<rt>でぐち</rt></ruby>",
+              "reading": "でぐち",
+              "romaji": "deguchi",
+              "meaning": "Pintu keluar jalan tol"
+            },
+            {
+              "word": "<ruby>車線<rt>しゃせん</rt></ruby>",
+              "reading": "しゃせん",
+              "romaji": "shasen",
+              "meaning": "Lajur jalan"
+            }
           ]
         }
       },
@@ -22372,6 +24872,44 @@
               ],
               "answer": 2,
               "exp": "Foto menjadi bukti objektif kondisi barang saat diterima atau ditolak."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>誤配<rt>ごはい</rt></ruby>",
+              "reading": "ごはい",
+              "romaji": "gohai",
+              "meaning": "Salah antar barang ke alamat lain"
+            },
+            {
+              "word": "<ruby>不在<rt>ふざい</rt></ruby>",
+              "reading": "ふざい",
+              "romaji": "fuzai",
+              "meaning": "Penerima tidak berada di tempat"
+            },
+            {
+              "word": "<ruby>代替品<rt>だいたいひん</rt></ruby>",
+              "reading": "だいたいひん",
+              "romaji": "daitaihin",
+              "meaning": "Barang pengganti"
+            },
+            {
+              "word": "<ruby>補償<rt>ほしょう</rt></ruby>",
+              "reading": "ほしょう",
+              "romaji": "hoshou",
+              "meaning": "Ganti rugi atas kerusakan atau kehilangan"
+            },
+            {
+              "word": "クレーム<ruby>対応<rt>たいおう</rt></ruby>",
+              "reading": "クレームたいおう",
+              "romaji": "kureemu taiou",
+              "meaning": "Penanganan keluhan pelanggan"
+            },
+            {
+              "word": "<ruby>荷物追跡<rt>にもつついせき</rt></ruby>",
+              "reading": "にもつついせき",
+              "romaji": "nimotsutsuiseki",
+              "meaning": "Pelacakan posisi kiriman"
             }
           ]
         }
@@ -22689,6 +25227,38 @@
               "answer": 2,
               "exp": "Mendahulukan penumpang turun menjaga pintu tetap lancar dan mencegah berebut."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>立入禁止<rt>たちいりきんし</rt></ruby>",
+              "reading": "たちいりきんし",
+              "romaji": "tachiirikinshi",
+              "meaning": "Dilarang masuk area tertentu"
+            },
+            {
+              "word": "ホームドア",
+              "reading": "ホームドア",
+              "romaji": "hoomudoa",
+              "meaning": "Pintu pengaman di tepi peron"
+            },
+            {
+              "word": "<ruby>踏切<rt>ふみきり</rt></ruby>",
+              "reading": "ふみきり",
+              "romaji": "fumikiri",
+              "meaning": "Perlintasan sebidang kereta dan jalan"
+            },
+            {
+              "word": "<ruby>切符売場<rt>きっぷうりば</rt></ruby>",
+              "reading": "きっぷうりば",
+              "romaji": "kippuuriba",
+              "meaning": "Loket penjualan tiket"
+            },
+            {
+              "word": "<ruby>駆<rt>か</rt></ruby>け<ruby>込<rt>こ</rt></ruby>み<ruby>乗車<rt>じょうしゃ</rt></ruby>",
+              "reading": "かけこみじょうしゃ",
+              "romaji": "kakekomijousha",
+              "meaning": "Naik kereta saat pintu hampir menutup"
+            }
           ]
         }
       },
@@ -22998,6 +25568,44 @@
               ],
               "answer": 0,
               "exp": "Penumpang lansia termasuk penerima layanan prioritas yang perlu dibantu."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>発車標<rt>はっしゃひょう</rt></ruby>",
+              "reading": "はっしゃひょう",
+              "romaji": "hasshahyou",
+              "meaning": "Papan informasi keberangkatan kereta"
+            },
+            {
+              "word": "<ruby>行先<rt>いきさき</rt></ruby>",
+              "reading": "いきさき",
+              "romaji": "ikisaki",
+              "meaning": "Tujuan kereta atau perjalanan"
+            },
+            {
+              "word": "<ruby>時刻表<rt>じこくひょう</rt></ruby>",
+              "reading": "じこくひょう",
+              "romaji": "jikokuhyou",
+              "meaning": "Jadwal keberangkatan dan kedatangan"
+            },
+            {
+              "word": "<ruby>種別<rt>しゅべつ</rt></ruby>",
+              "reading": "しゅべつ",
+              "romaji": "shubetsu",
+              "meaning": "Jenis kereta seperti lokal atau ekspres"
+            },
+            {
+              "word": "<ruby>快速<rt>かいそく</rt></ruby>",
+              "reading": "かいそく",
+              "romaji": "kaisoku",
+              "meaning": "Kereta cepat yang berhenti di sebagian stasiun"
+            },
+            {
+              "word": "<ruby>特急<rt>とっきゅう</rt></ruby>",
+              "reading": "とっきゅう",
+              "romaji": "tokkyuu",
+              "meaning": "Kereta ekspres terbatas"
             }
           ]
         }
@@ -23309,6 +25917,38 @@
               "answer": 0,
               "exp": "Permintaan sopan lebih mudah diterima dan tetap menjaga keselamatan penumpang."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>発車時刻<rt>はっしゃじこく</rt></ruby>",
+              "reading": "はっしゃじこく",
+              "romaji": "hasshajikoku",
+              "meaning": "Waktu keberangkatan kereta"
+            },
+            {
+              "word": "<ruby>停車駅<rt>ていしゃえき</rt></ruby>",
+              "reading": "ていしゃえき",
+              "romaji": "teishaeki",
+              "meaning": "Stasiun tempat kereta berhenti"
+            },
+            {
+              "word": "<ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れ",
+              "reading": "のりおくれ",
+              "romaji": "noriokure",
+              "meaning": "Ketinggalan kereta"
+            },
+            {
+              "word": "<ruby>案内板<rt>あんないばん</rt></ruby>",
+              "reading": "あんないばん",
+              "romaji": "annaiban",
+              "meaning": "Papan petunjuk atau informasi"
+            },
+            {
+              "word": "<ruby>点字<rt>てんじ</rt></ruby>ブロック",
+              "reading": "てんじブロック",
+              "romaji": "tenji burokku",
+              "meaning": "Ubin pemandu tunanetra di peron"
+            }
           ]
         }
       },
@@ -23618,6 +26258,44 @@
               ],
               "answer": 2,
               "exp": "Pemeriksaan yang tidak sungguh-sungguh dapat meloloskan kerusakan yang membahayakan operasi kereta."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>始業点検<rt>しぎょうてんけん</rt></ruby>",
+              "reading": "しぎょうてんけん",
+              "romaji": "shigyou tenken",
+              "meaning": "Pemeriksaan awal sebelum mulai kerja"
+            },
+            {
+              "word": "<ruby>車両基地<rt>しゃりょうきち</rt></ruby>",
+              "reading": "しゃりょうきち",
+              "romaji": "sharyou kichi",
+              "meaning": "Depo penyimpanan dan perawatan kereta"
+            },
+            {
+              "word": "<ruby>整備士<rt>せいびし</rt></ruby>",
+              "reading": "せいびし",
+              "romaji": "seibishi",
+              "meaning": "Teknisi perawatan kereta"
+            },
+            {
+              "word": "<ruby>試運転<rt>しうんてん</rt></ruby>",
+              "reading": "しうんてん",
+              "romaji": "shiunten",
+              "meaning": "Uji jalan kereta setelah perbaikan"
+            },
+            {
+              "word": "<ruby>指差喚呼<rt>しさかんこ</rt></ruby>",
+              "reading": "しさかんこ",
+              "romaji": "shisakanko",
+              "meaning": "Menunjuk dan memanggil untuk konfirmasi keselamatan"
+            },
+            {
+              "word": "<ruby>点検記録<rt>てんけんきろく</rt></ruby>",
+              "reading": "てんけんきろく",
+              "romaji": "tenkenkiroku",
+              "meaning": "Catatan hasil pemeriksaan"
             }
           ]
         }
@@ -23929,6 +26607,44 @@
               "answer": 1,
               "exp": "Membongkar mesin sendiri berbahaya dan bukan kewenangan petugas layanan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>硬貨<rt>こうか</rt></ruby>",
+              "reading": "こうか",
+              "romaji": "kouka",
+              "meaning": "Koin"
+            },
+            {
+              "word": "<ruby>紙幣<rt>しへい</rt></ruby>",
+              "reading": "しへい",
+              "romaji": "shihei",
+              "meaning": "Uang kertas"
+            },
+            {
+              "word": "<ruby>両替<rt>りょうがえ</rt></ruby>",
+              "reading": "りょうがえ",
+              "romaji": "ryougae",
+              "meaning": "Penukaran uang"
+            },
+            {
+              "word": "<ruby>精算機<rt>せいさんき</rt></ruby>",
+              "reading": "せいさんき",
+              "romaji": "seisanki",
+              "meaning": "Mesin pelunasan tarif tiket"
+            },
+            {
+              "word": "<ruby>定期券<rt>ていきけん</rt></ruby>",
+              "reading": "ていきけん",
+              "romaji": "teikiken",
+              "meaning": "Tiket langganan periode tertentu"
+            },
+            {
+              "word": "<ruby>回数券<rt>かいすうけん</rt></ruby>",
+              "reading": "かいすうけん",
+              "romaji": "kaisuuken",
+              "meaning": "Tiket paket beberapa lembar"
+            }
           ]
         }
       },
@@ -24238,6 +26954,38 @@
               ],
               "answer": 2,
               "exp": "Pegangan longgar berbahaya bagi penumpang sehingga harus segera ditandai dan diperbaiki petugas berwenang."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>火災報知器<rt>かさいほうちき</rt></ruby>",
+              "reading": "かさいほうちき",
+              "romaji": "kasai houchiki",
+              "meaning": "Alat pemberi tanda bahaya kebakaran"
+            },
+            {
+              "word": "<ruby>避難誘導<rt>ひなんゆうどう</rt></ruby>",
+              "reading": "ひなんゆうどう",
+              "romaji": "hinan yuudou",
+              "meaning": "Penggiringan penumpang saat evakuasi"
+            },
+            {
+              "word": "<ruby>消火栓<rt>しょうかせん</rt></ruby>",
+              "reading": "しょうかせん",
+              "romaji": "shoukasen",
+              "meaning": "Hidran kebakaran"
+            },
+            {
+              "word": "<ruby>点検表<rt>てんけんひょう</rt></ruby>",
+              "reading": "てんけんひょう",
+              "romaji": "tenkenhyou",
+              "meaning": "Lembar pemeriksaan fasilitas"
+            },
+            {
+              "word": "<ruby>防犯<rt>ぼうはん</rt></ruby>カメラ",
+              "reading": "ぼうはんカメラ",
+              "romaji": "bouhan kamera",
+              "meaning": "Kamera pengawas keamanan"
             }
           ]
         }
@@ -24549,6 +27297,38 @@
               "answer": 2,
               "exp": "Penjelasan yang faktual menjaga kepercayaan dan menghindari kesalahpahaman."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>遅延証明書<rt>ちえんしょうめいしょ</rt></ruby>",
+              "reading": "ちえんしょうめいしょ",
+              "romaji": "chien shoumeisho",
+              "meaning": "Surat keterangan keterlambatan kereta"
+            },
+            {
+              "word": "<ruby>入場制限<rt>にゅうじょうせいげん</rt></ruby>",
+              "reading": "にゅうじょうせいげん",
+              "romaji": "nyuujou seigen",
+              "meaning": "Pembatasan jumlah penumpang masuk"
+            },
+            {
+              "word": "<ruby>整列乗車<rt>せいれつじょうしゃ</rt></ruby>",
+              "reading": "せいれつじょうしゃ",
+              "romaji": "seiretsu jousha",
+              "meaning": "Antri berbaris saat naik kereta"
+            },
+            {
+              "word": "<ruby>駅員<rt>えきいん</rt></ruby>",
+              "reading": "えきいん",
+              "romaji": "ekiin",
+              "meaning": "Petugas stasiun"
+            },
+            {
+              "word": "<ruby>発車間隔<rt>はっしゃかんかく</rt></ruby>",
+              "reading": "はっしゃかんかく",
+              "romaji": "hassha kankaku",
+              "meaning": "Jarak waktu antar keberangkatan kereta"
+            }
           ]
         }
       },
@@ -24858,6 +27638,44 @@
               ],
               "answer": 0,
               "exp": "Serah terima informasi dan pencatatan kejadian penting untuk kelanjutan penanganan dan laporan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>意識不明<rt>いしきふめい</rt></ruby>",
+              "reading": "いしきふめい",
+              "romaji": "ishiki fumei",
+              "meaning": "Tidak sadarkan diri"
+            },
+            {
+              "word": "<ruby>搬送<rt>はんそう</rt></ruby>",
+              "reading": "はんそう",
+              "romaji": "hansou",
+              "meaning": "Pengangkutan korban ke rumah sakit"
+            },
+            {
+              "word": "けいれん",
+              "reading": "けいれん",
+              "romaji": "keiren",
+              "meaning": "Kejang"
+            },
+            {
+              "word": "<ruby>通報<rt>つうほう</rt></ruby>",
+              "reading": "つうほう",
+              "romaji": "tsuuhou",
+              "meaning": "Melaporkan keadaan darurat"
+            },
+            {
+              "word": "<ruby>止血<rt>しけつ</rt></ruby>",
+              "reading": "しけつ",
+              "romaji": "shiketsu",
+              "meaning": "Menghentikan pendarahan"
+            },
+            {
+              "word": "<ruby>心臓<rt>しんぞう</rt></ruby>マッサージ",
+              "reading": "しんぞうマッサージ",
+              "romaji": "shinzou massaaji",
+              "meaning": "Kompresi jantung atau CPR"
             }
           ]
         }
@@ -25190,6 +28008,44 @@
               "answer": 2,
               "exp": "Catatan penanaman menjadi dasar perkiraan umur panen, jadwal perawatan, dan kebutuhan tenaga kerja."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>苗床<rt>なえどこ</rt></ruby>",
+              "reading": "なえどこ",
+              "romaji": "naedoko",
+              "meaning": "Persemaian bibit tanaman"
+            },
+            {
+              "word": "<ruby>播種<rt>はしゅ</rt></ruby>",
+              "reading": "はしゅ",
+              "romaji": "hashu",
+              "meaning": "Penyemaian benih di lahan"
+            },
+            {
+              "word": "<ruby>田植機<rt>たうえき</rt></ruby>",
+              "reading": "たうえき",
+              "romaji": "taueki",
+              "meaning": "Mesin tanam padi"
+            },
+            {
+              "word": "<ruby>鍬<rt>くわ</rt></ruby>",
+              "reading": "くわ",
+              "romaji": "kuwa",
+              "meaning": "Cangkul untuk mengolah tanah"
+            },
+            {
+              "word": "<ruby>長靴<rt>ながぐつ</rt></ruby>",
+              "reading": "ながぐつ",
+              "romaji": "nagagutsu",
+              "meaning": "Sepatu boot kerja di sawah"
+            },
+            {
+              "word": "<ruby>畦<rt>あぜ</rt></ruby>",
+              "reading": "あぜ",
+              "romaji": "aze",
+              "meaning": "Pematang pemisah petak sawah"
+            }
           ]
         }
       },
@@ -25520,6 +28376,44 @@
               "answer": 2,
               "exp": "Kadar air harus seimbang; tanah terlalu basah membuat akar membusuk, sedangkan kekurangan air membuat tanaman layu."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>潅水<rt>かんすい</rt></ruby>",
+              "reading": "かんすい",
+              "romaji": "kansui",
+              "meaning": "Penyiraman tanaman"
+            },
+            {
+              "word": "<ruby>追肥<rt>ついひ</rt></ruby>",
+              "reading": "ついひ",
+              "romaji": "tsuihi",
+              "meaning": "Pemupukan susulan"
+            },
+            {
+              "word": "<ruby>病害虫<rt>びょうがいちゅう</rt></ruby>",
+              "reading": "びょうがいちゅう",
+              "romaji": "byougaichuu",
+              "meaning": "Hama dan penyakit tanaman"
+            },
+            {
+              "word": "<ruby>防除<rt>ぼうじょ</rt></ruby>",
+              "reading": "ぼうじょ",
+              "romaji": "boujo",
+              "meaning": "Pengendalian hama dan penyakit"
+            },
+            {
+              "word": "<ruby>熊手<rt>くまで</rt></ruby>",
+              "reading": "くまで",
+              "romaji": "kumade",
+              "meaning": "Garpu taman untuk mengumpulkan daun"
+            },
+            {
+              "word": "<ruby>果実<rt>かじつ</rt></ruby>",
+              "reading": "かじつ",
+              "romaji": "kajitsu",
+              "meaning": "Buah hasil panen"
+            }
           ]
         }
       },
@@ -25843,6 +28737,44 @@
               ],
               "answer": 2,
               "exp": "Parkir aman di tempat datar dengan rem tangan dan mesin mati mencegah traktor bergerak sendiri; catatan pemakaian diperlukan untuk perawatan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>耕耘機<rt>こううんき</rt></ruby>",
+              "reading": "こううんき",
+              "romaji": "kouunki",
+              "meaning": "Traktor pembajak pengolah tanah"
+            },
+            {
+              "word": "<ruby>運転免許<rt>うんてんめんきょ</rt></ruby>",
+              "reading": "うんてんめんきょ",
+              "romaji": "untenmenkyo",
+              "meaning": "Surat izin mengemudi"
+            },
+            {
+              "word": "<ruby>転倒<rt>てんとう</rt></ruby>",
+              "reading": "てんとう",
+              "romaji": "tentou",
+              "meaning": "Terjungkal atau terbalik"
+            },
+            {
+              "word": "<ruby>巻<rt>ま</rt></ruby>き<ruby>込<rt>こ</rt></ruby>まれ",
+              "reading": "まきこまれ",
+              "romaji": "makikomare",
+              "meaning": "Tersangkut bagian mesin yang berputar"
+            },
+            {
+              "word": "<ruby>作業機<rt>さぎょうき</rt></ruby>",
+              "reading": "さぎょうき",
+              "romaji": "sagyouki",
+              "meaning": "Mesin implement yang dipasang di traktor"
+            },
+            {
+              "word": "<ruby>安全確認<rt>あんぜんかくにん</rt></ruby>",
+              "reading": "あんぜんかくにん",
+              "romaji": "anzenkakunin",
+              "meaning": "Pengecekan keselamatan sekitar"
             }
           ]
         }
@@ -26168,6 +29100,38 @@
               "answer": 0,
               "exp": "Memasang perangkap dan mencabut bagian tanaman yang rusak adalah cara fisik yang aman untuk menekan hama sejak awal."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>雑草<rt>ざっそう</rt></ruby>",
+              "reading": "ざっそう",
+              "romaji": "zassou",
+              "meaning": "Gulma atau rumput liar"
+            },
+            {
+              "word": "<ruby>除草剤<rt>じょそうざい</rt></ruby>",
+              "reading": "じょそうざい",
+              "romaji": "josouzai",
+              "meaning": "Herbisida pembasmi gulma"
+            },
+            {
+              "word": "<ruby>農薬散布<rt>のうやくさんぷ</rt></ruby>",
+              "reading": "のうやくさんぷ",
+              "romaji": "nouyakusanpu",
+              "meaning": "Penyemprotan pestisida"
+            },
+            {
+              "word": "<ruby>防虫<rt>ぼうちゅう</rt></ruby>ネット",
+              "reading": "ぼうちゅうネット",
+              "romaji": "bouchuunetto",
+              "meaning": "Jaring pelindung dari serangga"
+            },
+            {
+              "word": "<ruby>被害<rt>ひがい</rt></ruby>",
+              "reading": "ひがい",
+              "romaji": "higai",
+              "meaning": "Kerusakan tanaman akibat hama"
+            }
           ]
         }
       },
@@ -26479,6 +29443,44 @@
               ],
               "answer": 1,
               "exp": "Kipas yang berbunyi tidak normal berisiko rusak atau memicu kebakaran; matikan bila aman, laporkan, dan pakai ventilasi alami sementara."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>湿度計<rt>しつどけい</rt></ruby>",
+              "reading": "しつどけい",
+              "romaji": "shitsudokei",
+              "meaning": "Alat pengukur kelembapan"
+            },
+            {
+              "word": "<ruby>加温<rt>かおん</rt></ruby>",
+              "reading": "かおん",
+              "romaji": "kaon",
+              "meaning": "Pemanasan ruang rumah kaca"
+            },
+            {
+              "word": "<ruby>保温<rt>ほおん</rt></ruby>",
+              "reading": "ほおん",
+              "romaji": "hoon",
+              "meaning": "Penjagaan suhu agar tetap hangat"
+            },
+            {
+              "word": "<ruby>遮光<rt>しゃこう</rt></ruby>",
+              "reading": "しゃこう",
+              "romaji": "shakou",
+              "meaning": "Peneduhan dari cahaya matahari berlebih"
+            },
+            {
+              "word": "<ruby>天窓<rt>てんまど</rt></ruby>",
+              "reading": "てんまど",
+              "romaji": "tenmado",
+              "meaning": "Jendela atap untuk sirkulasi udara"
+            },
+            {
+              "word": "<ruby>温度管理<rt>おんどかんり</rt></ruby>",
+              "reading": "おんどかんり",
+              "romaji": "ondokanri",
+              "meaning": "Pengaturan suhu ruangan"
             }
           ]
         }
@@ -26792,6 +29794,44 @@
               "answer": 0,
               "exp": "Dokumen pengiriman mencatat rincian barang sehingga dapat diverifikasi bila terjadi selisih atau keluhan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>段<rt>だん</rt></ruby>ボール",
+              "reading": "だんボール",
+              "romaji": "danbooru",
+              "meaning": "Kardus untuk mengemas hasil panen"
+            },
+            {
+              "word": "<ruby>規格<rt>きかく</rt></ruby>",
+              "reading": "きかく",
+              "romaji": "kikaku",
+              "meaning": "Standar ukuran dan mutu barang"
+            },
+            {
+              "word": "<ruby>等級<rt>とうきゅう</rt></ruby>",
+              "reading": "とうきゅう",
+              "romaji": "toukyuu",
+              "meaning": "Kelas mutu hasil panen"
+            },
+            {
+              "word": "<ruby>鮮度<rt>せんど</rt></ruby>",
+              "reading": "せんど",
+              "romaji": "sendo",
+              "meaning": "Tingkat kesegaran hasil panen"
+            },
+            {
+              "word": "<ruby>保冷<rt>ほれい</rt></ruby>",
+              "reading": "ほれい",
+              "romaji": "horei",
+              "meaning": "Penjagaan agar tetap dingin"
+            },
+            {
+              "word": "<ruby>送<rt>おく</rt></ruby>り<ruby>状<rt>じょう</rt></ruby>",
+              "reading": "おくりじょう",
+              "romaji": "okurijou",
+              "meaning": "Surat jalan pengiriman barang"
+            }
           ]
         }
       },
@@ -27104,6 +30144,44 @@
               "answer": 1,
               "exp": "Pakaian tipis dan longgar membantu penguapan keringat, sedangkan topi melindungi kepala dari sinar matahari langsung."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>紫外線<rt>しがいせん</rt></ruby>",
+              "reading": "しがいせん",
+              "romaji": "shigaisen",
+              "meaning": "Sinar ultraviolet matahari"
+            },
+            {
+              "word": "<ruby>経口補水液<rt>けいこうほすいえき</rt></ruby>",
+              "reading": "けいこうほすいえき",
+              "romaji": "keikouhosuieki",
+              "meaning": "Minuman oralit pengganti cairan"
+            },
+            {
+              "word": "<ruby>長袖<rt>ながそで</rt></ruby>",
+              "reading": "ながそで",
+              "romaji": "nagasode",
+              "meaning": "Baju lengan panjang"
+            },
+            {
+              "word": "<ruby>日除<rt>ひよ</rt></ruby>け",
+              "reading": "ひよけ",
+              "romaji": "hiyoke",
+              "meaning": "Peneduh dari sinar matahari"
+            },
+            {
+              "word": "<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>",
+              "reading": "きゅうけいじょ",
+              "romaji": "kyuukeijo",
+              "meaning": "Tempat istirahat pekerja"
+            },
+            {
+              "word": "<ruby>体調管理<rt>たいちょうかんり</rt></ruby>",
+              "reading": "たいちょうかんり",
+              "romaji": "taichoukanri",
+              "meaning": "Pengelolaan kondisi fisik"
+            }
           ]
         }
       },
@@ -27414,6 +30492,44 @@
               ],
               "answer": 1,
               "exp": "Catatan yang berkesinambungan memudahkan pemantauan hasil, evaluasi, dan kelanjutan pekerjaan antar shift."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>朝礼<rt>ちょうれい</rt></ruby>",
+              "reading": "ちょうれい",
+              "romaji": "chourei",
+              "meaning": "Apel pagi sebelum bekerja"
+            },
+            {
+              "word": "<ruby>作業日報<rt>さぎょうにっぽう</rt></ruby>",
+              "reading": "さぎょうにっぽう",
+              "romaji": "sagyounippou",
+              "meaning": "Laporan harian pekerjaan"
+            },
+            {
+              "word": "<ruby>報連相<rt>ほうれんそう</rt></ruby>",
+              "reading": "ほうれんそう",
+              "romaji": "hourensou",
+              "meaning": "Prinsip lapor, hubungi, konsultasi"
+            },
+            {
+              "word": "<ruby>指示<rt>しじ</rt></ruby>",
+              "reading": "しじ",
+              "romaji": "shiji",
+              "meaning": "Instruksi atau arahan kerja"
+            },
+            {
+              "word": "<ruby>班長<rt>はんちょう</rt></ruby>",
+              "reading": "はんちょう",
+              "romaji": "hanchou",
+              "meaning": "Kepala regu atau kelompok kerja"
+            },
+            {
+              "word": "<ruby>予定表<rt>よていひょう</rt></ruby>",
+              "reading": "よていひょう",
+              "romaji": "yoteihyou",
+              "meaning": "Tabel jadwal rencana kerja"
             }
           ]
         }
@@ -27732,6 +30848,44 @@
               "answer": 1,
               "exp": "Gelombang dapat menggeser barang longgar sehingga mengenai awak atau jatuh ke laut; mengikatnya mencegah bahaya tersebut."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>航海日誌<rt>こうかいにつし</rt></ruby>",
+              "reading": "こうかいにつし",
+              "romaji": "koukainisshi",
+              "meaning": "Buku catatan harian pelayaran"
+            },
+            {
+              "word": "<ruby>出港<rt>しゅっこう</rt></ruby>",
+              "reading": "しゅっこう",
+              "romaji": "shukkou",
+              "meaning": "Keberangkatan kapal dari pelabuhan"
+            },
+            {
+              "word": "<ruby>漁労<rt>ぎょろう</rt></ruby>",
+              "reading": "ぎょろう",
+              "romaji": "gyorou",
+              "meaning": "Kegiatan menangkap ikan"
+            },
+            {
+              "word": "<ruby>救命胴衣<rt>きゅうめいどうい</rt></ruby>",
+              "reading": "きゅうめいどうい",
+              "romaji": "kyuumeidoui",
+              "meaning": "Pelampung atau jaket penyelamat"
+            },
+            {
+              "word": "<ruby>魚艙<rt>ぎょそう</rt></ruby>",
+              "reading": "ぎょそう",
+              "romaji": "gyosou",
+              "meaning": "Ruang penyimpan ikan di dalam kapal"
+            },
+            {
+              "word": "<ruby>機関室<rt>きかんしつ</rt></ruby>",
+              "reading": "きかんしつ",
+              "romaji": "kikanshitsu",
+              "meaning": "Ruang mesin kapal"
+            }
           ]
         }
       },
@@ -28043,6 +31197,44 @@
               ],
               "answer": 3,
               "exp": "Dermaga licin dan dekat dengan air; bekerja sama serta berhati-hati mencegah terpeleset atau terjatuh."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>水揚<rt>みずあ</rt></ruby>げ<ruby>高<rt>だか</rt></ruby>",
+              "reading": "みずあげだか",
+              "romaji": "mizuagedaka",
+              "meaning": "Jumlah total hasil tangkapan"
+            },
+            {
+              "word": "<ruby>漁獲量<rt>ぎょかりょう</rt></ruby>",
+              "reading": "ぎょかりょう",
+              "romaji": "gyokaryou",
+              "meaning": "Banyaknya ikan yang ditangkap"
+            },
+            {
+              "word": "<ruby>鮮魚<rt>せんぎょ</rt></ruby>",
+              "reading": "せんぎょ",
+              "romaji": "sengyo",
+              "meaning": "Ikan segar"
+            },
+            {
+              "word": "<ruby>活魚<rt>かつぎょ</rt></ruby>",
+              "reading": "かつぎょ",
+              "romaji": "katsugyo",
+              "meaning": "Ikan hidup untuk dijual"
+            },
+            {
+              "word": "<ruby>箱詰<rt>はこづ</rt></ruby>め",
+              "reading": "はこづめ",
+              "romaji": "hakozume",
+              "meaning": "Pengemasan ikan ke dalam kotak"
+            },
+            {
+              "word": "<ruby>入札<rt>にゅうさつ</rt></ruby>",
+              "reading": "にゅうさつ",
+              "romaji": "nyuusatsu",
+              "meaning": "Lelang harga di pasar ikan"
             }
           ]
         }
@@ -28356,6 +31548,44 @@
               "answer": 2,
               "exp": "Kondisi laut bisa berbeda dari pelabuhan; keputusan berlayar ada pada kapten setelah mempertimbangkan semua informasi."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>気象<rt>きしょう</rt></ruby>",
+              "reading": "きしょう",
+              "romaji": "kishou",
+              "meaning": "Keadaan cuaca dan iklim"
+            },
+            {
+              "word": "<ruby>警報<rt>けいほう</rt></ruby>",
+              "reading": "けいほう",
+              "romaji": "keihou",
+              "meaning": "Peringatan cuaca buruk"
+            },
+            {
+              "word": "<ruby>波浪<rt>はろう</rt></ruby>",
+              "reading": "はろう",
+              "romaji": "harou",
+              "meaning": "Gelombang laut"
+            },
+            {
+              "word": "<ruby>風速<rt>ふうそく</rt></ruby>",
+              "reading": "ふうそく",
+              "romaji": "fuusoku",
+              "meaning": "Kecepatan angin"
+            },
+            {
+              "word": "<ruby>航行<rt>こうこう</rt></ruby>",
+              "reading": "こうこう",
+              "romaji": "koukou",
+              "meaning": "Pelayaran kapal"
+            },
+            {
+              "word": "<ruby>無線機<rt>むせんき</rt></ruby>",
+              "reading": "むせんき",
+              "romaji": "musenki",
+              "meaning": "Pesawat radio komunikasi kapal"
+            }
           ]
         }
       },
@@ -28667,6 +31897,44 @@
               ],
               "answer": 0,
               "exp": "Isyarat yang salah dipahami dapat membahayakan awak, sehingga pekerjaan harus dihentikan sampai jelas."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>投網<rt>とあみ</rt></ruby>",
+              "reading": "とあみ",
+              "romaji": "toami",
+              "meaning": "Jaring lempar"
+            },
+            {
+              "word": "<ruby>巻<rt>ま</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げ<ruby>機<rt>き</rt></ruby>",
+              "reading": "まきあげき",
+              "romaji": "makiageki",
+              "meaning": "Mesin penarik jaring"
+            },
+            {
+              "word": "<ruby>夾雑物<rt>きょうざつぶつ</rt></ruby>",
+              "reading": "きょうざつぶつ",
+              "romaji": "kyouzatsubutsu",
+              "meaning": "Benda asing yang ikut terjaring"
+            },
+            {
+              "word": "<ruby>指笛<rt>ゆびぶえ</rt></ruby>",
+              "reading": "ゆびぶえ",
+              "romaji": "yubibue",
+              "meaning": "Peluit jari sebagai isyarat"
+            },
+            {
+              "word": "<ruby>海中転落<rt>かいちゅうてんらく</rt></ruby>",
+              "reading": "かいちゅうてんらく",
+              "romaji": "kaichuutenraku",
+              "meaning": "Jatuh ke dalam laut"
+            },
+            {
+              "word": "<ruby>救命浮環<rt>きゅうめいうきわ</rt></ruby>",
+              "reading": "きゅうめいうきわ",
+              "romaji": "kyuumeiukiwa",
+              "meaning": "Pelampung penyelamat berbentuk lingkaran"
             }
           ]
         }
@@ -28980,6 +32248,44 @@
               "answer": 2,
               "exp": "Goresan dalam pada talenan menjadi tempat bakteri berlindung sehingga sulit dibersihkan dengan pencucian biasa."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>作業台<rt>さぎょうだい</rt></ruby>",
+              "reading": "さぎょうだい",
+              "romaji": "sagyoudai",
+              "meaning": "Meja kerja pengolahan ikan"
+            },
+            {
+              "word": "まな<ruby>板<rt>いた</rt></ruby>",
+              "reading": "まないた",
+              "romaji": "manaita",
+              "meaning": "Talenan tempat memotong ikan"
+            },
+            {
+              "word": "<ruby>塩素消毒<rt>えんそしょうどく</rt></ruby>",
+              "reading": "えんそしょうどく",
+              "romaji": "ensoshoudoku",
+              "meaning": "Desinfeksi dengan kaporit"
+            },
+            {
+              "word": "<ruby>異物混入<rt>いぶつこんにゅう</rt></ruby>",
+              "reading": "いぶつこんにゅう",
+              "romaji": "ibutsukonnyuu",
+              "meaning": "Masuknya benda asing ke produk"
+            },
+            {
+              "word": "<ruby>手袋交換<rt>てぶくろこうかん</rt></ruby>",
+              "reading": "てぶくろこうかん",
+              "romaji": "tebukurokoukan",
+              "meaning": "Penggantian sarung tangan"
+            },
+            {
+              "word": "<ruby>清掃<rt>せいそう</rt></ruby>",
+              "reading": "せいそう",
+              "romaji": "seisou",
+              "meaning": "Pembersihan ruang kerja"
+            }
           ]
         }
       },
@@ -29291,6 +32597,44 @@
               ],
               "answer": 2,
               "exp": "Produk yang memicu detektor harus dipisahkan dan ditelusuri agar produk berbahaya tidak sampai ke konsumen."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>三枚<rt>さんまい</rt></ruby>おろし",
+              "reading": "さんまいおろし",
+              "romaji": "sanmaioroshi",
+              "meaning": "Teknik memotong ikan menjadi tiga bagian"
+            },
+            {
+              "word": "<ruby>皮引<rt>かわひ</rt></ruby>き",
+              "reading": "かわひき",
+              "romaji": "kawahiki",
+              "meaning": "Menguliti ikan dengan pisau"
+            },
+            {
+              "word": "<ruby>背越<rt>せご</rt></ruby>し",
+              "reading": "せごし",
+              "romaji": "segoshi",
+              "meaning": "Teknik membelah ikan dari sisi punggung"
+            },
+            {
+              "word": "<ruby>計量器<rt>けいりょうき</rt></ruby>",
+              "reading": "けいりょうき",
+              "romaji": "keiryouki",
+              "meaning": "Alat timbang untuk menimbang ikan"
+            },
+            {
+              "word": "<ruby>鮮度検査<rt>せんどけんさ</rt></ruby>",
+              "reading": "せんどけんさ",
+              "romaji": "sendokensa",
+              "meaning": "Pemeriksaan kesegaran ikan"
+            },
+            {
+              "word": "<ruby>食品表示<rt>しょくひんひょうじ</rt></ruby>",
+              "reading": "しょくひんひょうじ",
+              "romaji": "shokuhinhyouji",
+              "meaning": "Label keterangan produk pangan"
             }
           ]
         }
@@ -29604,6 +32948,44 @@
               "answer": 2,
               "exp": "Lapisan es menghambat perpindahan panas sehingga pendinginan melemah; pembersihan dilakukan sesuai prosedur dan tanpa merusak permukaan pendingin."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>温度計<rt>おんどけい</rt></ruby>",
+              "reading": "おんどけい",
+              "romaji": "ondokei",
+              "meaning": "Alat pengukur suhu ruang penyimpanan"
+            },
+            {
+              "word": "<ruby>霜取<rt>しもと</rt></ruby>り",
+              "reading": "しもとり",
+              "romaji": "shimotori",
+              "meaning": "Pembersihan bunga es di freezer"
+            },
+            {
+              "word": "<ruby>温度記録<rt>おんどきろく</rt></ruby>",
+              "reading": "おんどきろく",
+              "romaji": "ondokiroku",
+              "meaning": "Pencatatan suhu penyimpanan"
+            },
+            {
+              "word": "<ruby>先入先出<rt>せんにゅうせんしゅつ</rt></ruby>",
+              "reading": "せんにゅうせんしゅつ",
+              "romaji": "sennyuusenshutsu",
+              "meaning": "Stok lama dikeluarkan lebih dulu"
+            },
+            {
+              "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>し",
+              "reading": "たなおろし",
+              "romaji": "tanaoroshi",
+              "meaning": "Pengecekan dan penghitungan stok"
+            },
+            {
+              "word": "<ruby>凍結<rt>とうけつ</rt></ruby>",
+              "reading": "とうけつ",
+              "romaji": "touketsu",
+              "meaning": "Pembekuan ikan"
+            }
           ]
         }
       },
@@ -29915,6 +33297,44 @@
               ],
               "answer": 2,
               "exp": "Penerangan yang cukup dan posisi tubuh yang aman mengurangi risiko terjatuh ke laut saat bekerja di tepi dermaga."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>救命具<rt>きゅうめいぐ</rt></ruby>",
+              "reading": "きゅうめいぐ",
+              "romaji": "kyuumeigu",
+              "meaning": "Peralatan keselamatan di dermaga"
+            },
+            {
+              "word": "<ruby>玉掛<rt>たまか</rt></ruby>け",
+              "reading": "たまかけ",
+              "romaji": "tamakake",
+              "meaning": "Pemasangan sling sebelum pengangkatan"
+            },
+            {
+              "word": "<ruby>安全帯<rt>あんぜんたい</rt></ruby>",
+              "reading": "あんぜんたい",
+              "romaji": "anzentai",
+              "meaning": "Tali pengaman tubuh saat bekerja"
+            },
+            {
+              "word": "<ruby>保護帽<rt>ほごぼう</rt></ruby>",
+              "reading": "ほごぼう",
+              "romaji": "hogobou",
+              "meaning": "Helm pelindung kepala"
+            },
+            {
+              "word": "<ruby>足元注意<rt>あしもとちゅうい</rt></ruby>",
+              "reading": "あしもとちゅうい",
+              "romaji": "ashimotochuui",
+              "meaning": "Hati-hati dengan pijakan kaki"
+            },
+            {
+              "word": "<ruby>立入禁止<rt>たちいりきんし</rt></ruby>",
+              "reading": "たちいりきんし",
+              "romaji": "tachiirikinshi",
+              "meaning": "Larangan masuk area berbahaya"
             }
           ]
         }
@@ -30246,6 +33666,38 @@
               "answer": 1,
               "exp": "Kuku panjang dan cat kuku dapat menyimpan kotoran atau terkelupas. Keduanya berisiko menjadi benda asing pada produk."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>受入検査<rt>うけいれけんさ</rt></ruby>",
+              "reading": "うけいれけんさ",
+              "romaji": "ukeirekensa",
+              "meaning": "Inspeksi bahan baku saat diterima"
+            },
+            {
+              "word": "<ruby>服装<rt>ふくそう</rt></ruby>",
+              "reading": "ふくそう",
+              "romaji": "fukusou",
+              "meaning": "Pakaian kerja dan kelengkapannya"
+            },
+            {
+              "word": "<ruby>点検<rt>てんけん</rt></ruby>",
+              "reading": "てんけん",
+              "romaji": "tenken",
+              "meaning": "Pemeriksaan atau pengecekan"
+            },
+            {
+              "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+              "reading": "かくにん",
+              "romaji": "kakunin",
+              "meaning": "Konfirmasi atau pengecekan ulang"
+            },
+            {
+              "word": "<ruby>始業前<rt>しぎょうまえ</rt></ruby>",
+              "reading": "しぎょうまえ",
+              "romaji": "shigyoumae",
+              "meaning": "Sebelum mulai bekerja"
+            }
           ]
         }
       },
@@ -30571,6 +34023,44 @@
               "answer": 1,
               "exp": "Adonan yang belum tercampur rata tidak memenuhi standar. Atasan perlu menilai penyebabnya dan memutuskan apakah pencampuran dilanjutkan atau tidak."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>配合<rt>はいごう</rt></ruby>",
+              "reading": "はいごう",
+              "romaji": "haigou",
+              "meaning": "Pencampuran bahan sesuai resep"
+            },
+            {
+              "word": "<ruby>攪拌<rt>かくはん</rt></ruby>",
+              "reading": "かくはん",
+              "romaji": "kakuhan",
+              "meaning": "Pengadukan adonan"
+            },
+            {
+              "word": "ミキサー",
+              "reading": "ミキサー",
+              "romaji": "mikisaa",
+              "meaning": "Mesin pengaduk bahan"
+            },
+            {
+              "word": "<ruby>発酵<rt>はっこう</rt></ruby>",
+              "reading": "はっこう",
+              "romaji": "hakkou",
+              "meaning": "Fermentasi adonan"
+            },
+            {
+              "word": "<ruby>保冷<rt>ほれい</rt></ruby>",
+              "reading": "ほれい",
+              "romaji": "horei",
+              "meaning": "Menjaga bahan tetap dingin"
+            },
+            {
+              "word": "<ruby>仕込<rt>しこ</rt></ruby>み",
+              "reading": "しこみ",
+              "romaji": "shikomi",
+              "meaning": "Persiapan bahan atau adonan"
+            }
           ]
         }
       },
@@ -30889,6 +34379,38 @@
               ],
               "answer": 2,
               "exp": "Sarung tangan yang sobek dapat kehilangan potongan kecil tanpa disadari. Potongan itu menjadi benda asing yang berbahaya bila ikut terkemas."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>個包装<rt>こほうそう</rt></ruby>",
+              "reading": "こほうそう",
+              "romaji": "kohousou",
+              "meaning": "Pengemasan per satuan kecil"
+            },
+            {
+              "word": "<ruby>密封<rt>みっぷう</rt></ruby>",
+              "reading": "みっぷう",
+              "romaji": "mippuu",
+              "meaning": "Penutupan rapat kedap udara"
+            },
+            {
+              "word": "<ruby>脱酸素剤<rt>だつさんそざい</rt></ruby>",
+              "reading": "だつさんそざい",
+              "romaji": "datsusansozai",
+              "meaning": "Penyerap oksigen dalam kemasan"
+            },
+            {
+              "word": "<ruby>印字<rt>いんじ</rt></ruby>",
+              "reading": "いんじ",
+              "romaji": "inji",
+              "meaning": "Pencetakan tanggal atau kode produksi"
+            },
+            {
+              "word": "<ruby>包材<rt>ほうざい</rt></ruby>",
+              "reading": "ほうざい",
+              "romaji": "houzai",
+              "meaning": "Bahan kemasan produk"
             }
           ]
         }
@@ -31209,6 +34731,38 @@
               "answer": 2,
               "exp": "Kantong kurang berat tidak memenuhi standar. Menyisihkan dan melaporkan penyebabnya mencegah produk cacat terkirim dan membantu perbaikan proses."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>工程<rt>こうてい</rt></ruby>",
+              "reading": "こうてい",
+              "romaji": "koutei",
+              "meaning": "Tahap atau urutan proses produksi"
+            },
+            {
+              "word": "<ruby>充填<rt>じゅうてん</rt></ruby>",
+              "reading": "じゅうてん",
+              "romaji": "juuten",
+              "meaning": "Pengisian produk ke dalam wadah"
+            },
+            {
+              "word": "<ruby>冷却<rt>れいきゃく</rt></ruby>",
+              "reading": "れいきゃく",
+              "romaji": "reikyaku",
+              "meaning": "Pendinginan produk setelah dipanaskan"
+            },
+            {
+              "word": "ロット",
+              "reading": "ロット",
+              "romaji": "rotto",
+              "meaning": "Kode kelompok produksi"
+            },
+            {
+              "word": "<ruby>手順<rt>てじゅん</rt></ruby>",
+              "reading": "てじゅん",
+              "romaji": "tejun",
+              "meaning": "Prosedur atau urutan kerja"
+            }
           ]
         }
       },
@@ -31515,6 +35069,38 @@
               ],
               "answer": 2,
               "exp": "Titik kendali kritis adalah tahap yang bila tidak dikendalikan dapat membuat bahaya lolos. Karena itu parameternya dipantau dan dicatat."
+            }
+          ],
+          "terms": [
+            {
+              "word": "ハサップ",
+              "reading": "ハサップ",
+              "romaji": "hasappu",
+              "meaning": "Sistem HACCP untuk keamanan pangan"
+            },
+            {
+              "word": "<ruby>入室<rt>にゅうしつ</rt></ruby>",
+              "reading": "にゅうしつ",
+              "romaji": "nyuushitsu",
+              "meaning": "Masuk ke ruang produksi higienis"
+            },
+            {
+              "word": "<ruby>健康管理<rt>けんこうかんり</rt></ruby>",
+              "reading": "けんこうかんり",
+              "romaji": "kenkoukanri",
+              "meaning": "Pengelolaan kesehatan pekerja"
+            },
+            {
+              "word": "<ruby>検便<rt>けんべん</rt></ruby>",
+              "reading": "けんべん",
+              "romaji": "kenben",
+              "meaning": "Pemeriksaan kesehatan bakteriologis pekerja"
+            },
+            {
+              "word": "<ruby>整理整頓<rt>せいりせいとん</rt></ruby>",
+              "reading": "せいりせいとん",
+              "romaji": "seiriseiton",
+              "meaning": "Kerapian dan penataan area kerja"
             }
           ]
         }
@@ -31823,6 +35409,44 @@
               "answer": 0,
               "exp": "Penyimpanan beku umumnya dijaga sekitar minus 18 derajat Celsius atau lebih rendah. Suhu yang lebih tinggi dari batas harus dilaporkan agar ditangani."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>常温<rt>じょうおん</rt></ruby>",
+              "reading": "じょうおん",
+              "romaji": "jouon",
+              "meaning": "Suhu ruangan biasa"
+            },
+            {
+              "word": "<ruby>冷暗所<rt>れいあんしょ</rt></ruby>",
+              "reading": "れいあんしょ",
+              "romaji": "reiansho",
+              "meaning": "Tempat penyimpanan sejuk dan gelap"
+            },
+            {
+              "word": "<ruby>湿度<rt>しつど</rt></ruby>",
+              "reading": "しつど",
+              "romaji": "shitsudo",
+              "meaning": "Kelembapan udara atau ruangan"
+            },
+            {
+              "word": "<ruby>温度帯<rt>おんどたい</rt></ruby>",
+              "reading": "おんどたい",
+              "romaji": "ondotai",
+              "meaning": "Zona atau rentang suhu penyimpanan"
+            },
+            {
+              "word": "<ruby>防虫<rt>ぼうちゅう</rt></ruby>",
+              "reading": "ぼうちゅう",
+              "romaji": "bouchuu",
+              "meaning": "Pencegahan masuknya serangga"
+            },
+            {
+              "word": "<ruby>保存料<rt>ほぞんりょう</rt></ruby>",
+              "reading": "ほぞんりょう",
+              "romaji": "hozonryou",
+              "meaning": "Bahan pengawet makanan"
+            }
           ]
         }
       },
@@ -32130,6 +35754,44 @@
               "answer": 2,
               "exp": "Peningkatan mendadak menandakan ada masalah proses. Pelaporan cepat memungkinkan atasan memeriksa mesin atau bahan sebelum lebih banyak produk rusak."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>外観<rt>がいかん</rt></ruby>",
+              "reading": "がいかん",
+              "romaji": "gaikan",
+              "meaning": "Tampilan luar atau penampakan produk"
+            },
+            {
+              "word": "<ruby>色<rt>いろ</rt></ruby>",
+              "reading": "いろ",
+              "romaji": "iro",
+              "meaning": "Warna produk"
+            },
+            {
+              "word": "<ruby>選別<rt>せんべつ</rt></ruby>",
+              "reading": "せんべつ",
+              "romaji": "senbetsu",
+              "meaning": "Pemilahan produk baik dan cacat"
+            },
+            {
+              "word": "<ruby>廃棄<rt>はいき</rt></ruby>",
+              "reading": "はいき",
+              "romaji": "haiki",
+              "meaning": "Pembuangan atau pemusnahan produk cacat"
+            },
+            {
+              "word": "<ruby>原因<rt>げんいん</rt></ruby>",
+              "reading": "げんいん",
+              "romaji": "gen'in",
+              "meaning": "Penyebab terjadinya cacat"
+            },
+            {
+              "word": "サンプル",
+              "reading": "サンプル",
+              "romaji": "sanpuru",
+              "meaning": "Sampel produk untuk pemeriksaan"
+            }
           ]
         }
       },
@@ -32436,6 +36098,44 @@
               ],
               "answer": 1,
               "exp": "Serah terima yang baik memuat status pekerjaan, stok, dan masalah agar shift berikutnya dapat melanjutkan tanpa kebingungan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>先入先出<rt>せんにゅうせんしゅつ</rt></ruby>",
+              "reading": "せんにゅうせんしゅつ",
+              "romaji": "sennyuu senshutsu",
+              "meaning": "Barang yang masuk lebih awal dikeluarkan lebih dulu"
+            },
+            {
+              "word": "<ruby>棚卸<rt>たなおろし</rt></ruby>",
+              "reading": "たなおろし",
+              "romaji": "tanaoroshi",
+              "meaning": "Pemeriksaan atau penghitungan stok gudang"
+            },
+            {
+              "word": "<ruby>返品<rt>へんぴん</rt></ruby>",
+              "reading": "へんぴん",
+              "romaji": "henpin",
+              "meaning": "Pengembalian barang ke pemasok atau gudang"
+            },
+            {
+              "word": "<ruby>検収<rt>けんしゅう</rt></ruby>",
+              "reading": "けんしゅう",
+              "romaji": "kenshuu",
+              "meaning": "Pemeriksaan barang yang diterima gudang"
+            },
+            {
+              "word": "ピッキング",
+              "reading": "ピッキング",
+              "romaji": "pikking",
+              "meaning": "Pengambilan barang sesuai pesanan"
+            },
+            {
+              "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+              "reading": "ほうこく",
+              "romaji": "houkoku",
+              "meaning": "Pelaporan hasil atau masalah kerja"
             }
           ]
         }
@@ -32767,6 +36467,38 @@
               "answer": 2,
               "exp": "Waktu masuk pesanan dibutuhkan untuk memantau keterlambatan dan menjaga agar hidangan sampai ke meja sesuai waktu yang wajar."
             }
+          ],
+          "terms": [
+            {
+              "word": "お<ruby>客様<rt>きゃくさま</rt></ruby>",
+              "reading": "おきゃくさま",
+              "romaji": "okyakusama",
+              "meaning": "Tamu atau pelanggan restoran"
+            },
+            {
+              "word": "<ruby>着席<rt>ちゃくせき</rt></ruby>",
+              "reading": "ちゃくせき",
+              "romaji": "chakuseki",
+              "meaning": "Duduk di tempat yang tersedia"
+            },
+            {
+              "word": "<ruby>復唱<rt>ふくしょう</rt></ruby>",
+              "reading": "ふくしょう",
+              "romaji": "fukushou",
+              "meaning": "Mengulang pesanan untuk memastikan"
+            },
+            {
+              "word": "テーブル",
+              "reading": "テーブル",
+              "romaji": "teeburu",
+              "meaning": "Meja makan tamu"
+            },
+            {
+              "word": "カウンター",
+              "reading": "カウンター",
+              "romaji": "kauntaa",
+              "meaning": "Meja atau kursi di depan dapur"
+            }
           ]
         }
       },
@@ -33092,6 +36824,44 @@
               "answer": 0,
               "exp": "Rekomendasi yang baik informatif dan singkat, tidak memaksa, dan memberi kesempatan tamu memutuskan sendiri."
             }
+          ],
+          "terms": [
+            {
+              "word": "おすすめ",
+              "reading": "おすすめ",
+              "romaji": "osusume",
+              "meaning": "Menu rekomendasi untuk tamu"
+            },
+            {
+              "word": "<ruby>現金<rt>げんきん</rt></ruby>",
+              "reading": "げんきん",
+              "romaji": "genkin",
+              "meaning": "Uang tunai"
+            },
+            {
+              "word": "クレジットカード",
+              "reading": "クレジットカード",
+              "romaji": "kurejitto kaado",
+              "meaning": "Kartu kredit"
+            },
+            {
+              "word": "お<ruby>釣<rt>つ</rt></ruby>り",
+              "reading": "おつり",
+              "romaji": "otsuri",
+              "meaning": "Uang kembalian"
+            },
+            {
+              "word": "レシート",
+              "reading": "レシート",
+              "romaji": "reshiito",
+              "meaning": "Struk pembayaran"
+            },
+            {
+              "word": "<ruby>提供<rt>ていきょう</rt></ruby>",
+              "reading": "ていきょう",
+              "romaji": "teikyou",
+              "meaning": "Penyajian pesanan kepada tamu"
+            }
           ]
         }
       },
@@ -33410,6 +37180,44 @@
               ],
               "answer": 2,
               "exp": "Tamu berhak memilih. Menawarkan dengan sopan tanpa tekanan membuat tamu nyaman, dan itu lebih penting daripada mengejar penjualan tambahan."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>主菜<rt>しゅさい</rt></ruby>",
+              "reading": "しゅさい",
+              "romaji": "shusai",
+              "meaning": "Hidangan utama"
+            },
+            {
+              "word": "<ruby>副菜<rt>ふくさい</rt></ruby>",
+              "reading": "ふくさい",
+              "romaji": "fukusai",
+              "meaning": "Hidangan pendamping"
+            },
+            {
+              "word": "<ruby>辛口<rt>からくち</rt></ruby>",
+              "reading": "からくち",
+              "romaji": "karakuchi",
+              "meaning": "Rasa pedas atau tajam"
+            },
+            {
+              "word": "<ruby>大盛<rt>おおも</rt></ruby>り",
+              "reading": "おおもり",
+              "romaji": "oomori",
+              "meaning": "Porsi besar"
+            },
+            {
+              "word": "トッピング",
+              "reading": "トッピング",
+              "romaji": "toppingu",
+              "meaning": "Tambahan pelengkap di atas makanan"
+            },
+            {
+              "word": "<ruby>単品<rt>たんぴん</rt></ruby>",
+              "reading": "たんぴん",
+              "romaji": "tanpin",
+              "meaning": "Dipesan terpisah tanpa paket"
             }
           ]
         }
@@ -33730,6 +37538,44 @@
               "answer": 1,
               "exp": "Catatan reservasi yang lengkap membantu tim menyiapkan meja, bahan, dan kebutuhan khusus sebelum jam kedatangan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>順番<rt>じゅんばん</rt></ruby>",
+              "reading": "じゅんばん",
+              "romaji": "junban",
+              "meaning": "Urutan giliran pesanan"
+            },
+            {
+              "word": "<ruby>待<rt>ま</rt></ruby>ち<ruby>時間<rt>じかん</rt></ruby>",
+              "reading": "まちじかん",
+              "romaji": "machijikan",
+              "meaning": "Waktu tunggu tamu"
+            },
+            {
+              "word": "<ruby>混雑<rt>こんざつ</rt></ruby>",
+              "reading": "こんざつ",
+              "romaji": "konzatsu",
+              "meaning": "Keadaan ramai atau padat"
+            },
+            {
+              "word": "<ruby>相席<rt>あいせき</rt></ruby>",
+              "reading": "あいせき",
+              "romaji": "aiseki",
+              "meaning": "Berbagi meja dengan tamu lain"
+            },
+            {
+              "word": "キャンセル",
+              "reading": "キャンセル",
+              "romaji": "kyanseru",
+              "meaning": "Pembatalan pesanan atau reservasi"
+            },
+            {
+              "word": "<ruby>遅延<rt>ちえん</rt></ruby>",
+              "reading": "ちえん",
+              "romaji": "chien",
+              "meaning": "Keterlambatan penyajian pesanan"
+            }
           ]
         }
       },
@@ -34038,6 +37884,44 @@
               "answer": 0,
               "exp": "Kompor yang menyala tanpa pengawasan berisiko menimbulkan kebakaran. Pekerja harus tetap berada di dekatnya atau mematikan api lebih dulu."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>下準備<rt>したじゅんび</rt></ruby>",
+              "reading": "したじゅんび",
+              "romaji": "shitajunbi",
+              "meaning": "Persiapan awal bahan masakan"
+            },
+            {
+              "word": "<ruby>火加減<rt>ひかげん</rt></ruby>",
+              "reading": "ひかげん",
+              "romaji": "hikagen",
+              "meaning": "Pengaturan besar api kompor"
+            },
+            {
+              "word": "<ruby>味付<rt>あじつ</rt></ruby>け",
+              "reading": "あじつけ",
+              "romaji": "ajitsuke",
+              "meaning": "Pembumbuan masakan"
+            },
+            {
+              "word": "ゆでる",
+              "reading": "ゆでる",
+              "romaji": "yuderu",
+              "meaning": "Merebus bahan makanan"
+            },
+            {
+              "word": "<ruby>油<rt>あぶら</rt></ruby>",
+              "reading": "あぶら",
+              "romaji": "abura",
+              "meaning": "Minyak untuk memasak"
+            },
+            {
+              "word": "<ruby>食中毒<rt>しょくちゅうどく</rt></ruby>",
+              "reading": "しょくちゅうどく",
+              "romaji": "shokuchuudoku",
+              "meaning": "Keracunan makanan"
+            }
           ]
         }
       },
@@ -34344,6 +38228,44 @@
               ],
               "answer": 0,
               "exp": "Sikap tenang mencegah situasi memburuk. Fokus pada penyelesaian membuat tamu merasa masalahnya ditangani dengan serius."
+            }
+          ],
+          "terms": [
+            {
+              "word": "お<ruby>詫<rt>わ</rt></ruby>び",
+              "reading": "おわび",
+              "romaji": "owabi",
+              "meaning": "Permintaan maaf kepada tamu"
+            },
+            {
+              "word": "<ruby>丁寧<rt>ていねい</rt></ruby>",
+              "reading": "ていねい",
+              "romaji": "teinei",
+              "meaning": "Sikap sopan dan teliti"
+            },
+            {
+              "word": "<ruby>返金<rt>へんきん</rt></ruby>",
+              "reading": "へんきん",
+              "romaji": "henkin",
+              "meaning": "Pengembalian uang tamu"
+            },
+            {
+              "word": "<ruby>改善<rt>かいぜん</rt></ruby>",
+              "reading": "かいぜん",
+              "romaji": "kaizen",
+              "meaning": "Perbaikan pelayanan"
+            },
+            {
+              "word": "<ruby>再発防止<rt>さいはつぼうし</rt></ruby>",
+              "reading": "さいはつぼうし",
+              "romaji": "saihatsuboushi",
+              "meaning": "Pencegahan agar masalah tidak terulang"
+            },
+            {
+              "word": "マニュアル",
+              "reading": "マニュアル",
+              "romaji": "manyuaru",
+              "meaning": "Buku panduan kerja"
             }
           ]
         }
@@ -34652,6 +38574,44 @@
               "answer": 2,
               "exp": "Cara pembayaran rombongan dikonfirmasi sejak awal. Pencatatan slip yang rapi memudahkan tagihan digabung maupun dipisah sesuai permintaan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>参加者<rt>さんかしゃ</rt></ruby>",
+              "reading": "さんかしゃ",
+              "romaji": "sankasha",
+              "meaning": "Peserta acara atau jamuan"
+            },
+            {
+              "word": "<ruby>乾杯<rt>かんぱい</rt></ruby>",
+              "reading": "かんぱい",
+              "romaji": "kanpai",
+              "meaning": "Bersulang bersama"
+            },
+            {
+              "word": "<ruby>人数<rt>にんずう</rt></ruby>",
+              "reading": "にんずう",
+              "romaji": "ninzuu",
+              "meaning": "Jumlah orang tamu"
+            },
+            {
+              "word": "<ruby>会場<rt>かいじょう</rt></ruby>",
+              "reading": "かいじょう",
+              "romaji": "kaijou",
+              "meaning": "Tempat atau ruang acara"
+            },
+            {
+              "word": "<ruby>予算<rt>よさん</rt></ruby>",
+              "reading": "よさん",
+              "romaji": "yosan",
+              "meaning": "Anggaran biaya jamuan"
+            },
+            {
+              "word": "<ruby>料理<rt>りょうり</rt></ruby>",
+              "reading": "りょうり",
+              "romaji": "ryouri",
+              "meaning": "Masakan atau hidangan"
+            }
           ]
         }
       },
@@ -34958,6 +38918,44 @@
               ],
               "answer": 0,
               "exp": "Penutupan restoran adalah tanggung jawab tim. Membantu rekan mempercepat selesainya pekerjaan dan menjaga kerja sama tetap baik."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>戸締<rt>とじ</rt></ruby>まり",
+              "reading": "とじまり",
+              "romaji": "tojimari",
+              "meaning": "Mengunci pintu dan jendela"
+            },
+            {
+              "word": "<ruby>消灯<rt>しょうとう</rt></ruby>",
+              "reading": "しょうとう",
+              "romaji": "shoutou",
+              "meaning": "Mematikan lampu"
+            },
+            {
+              "word": "<ruby>電源<rt>でんげん</rt></ruby>",
+              "reading": "でんげん",
+              "romaji": "dengen",
+              "meaning": "Sumber listrik peralatan"
+            },
+            {
+              "word": "<ruby>点検<rt>てんけん</rt></ruby>",
+              "reading": "てんけん",
+              "romaji": "tenken",
+              "meaning": "Pemeriksaan akhir sebelum tutup"
+            },
+            {
+              "word": "<ruby>引<rt>ひ</rt></ruby>き<ruby>継<rt>つ</rt></ruby>ぎ",
+              "reading": "ひきつぎ",
+              "romaji": "hikitsugi",
+              "meaning": "Serah terima antar shift"
+            },
+            {
+              "word": "<ruby>鍵<rt>かぎ</rt></ruby>",
+              "reading": "かぎ",
+              "romaji": "kagi",
+              "meaning": "Kunci pintu restoran"
             }
           ]
         }
@@ -35272,6 +39270,38 @@
               "answer": 2,
               "exp": "Takik rebah membuat ruang pada sisi arah rebah sehingga pohon condong dan jatuh ke arah yang direncanakan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>伐採<rt>ばっさい</rt></ruby>",
+              "reading": "ばっさい",
+              "romaji": "bassai",
+              "meaning": "Penebangan pohon"
+            },
+            {
+              "word": "<ruby>安全帯<rt>あんぜんたい</rt></ruby>",
+              "reading": "あんぜんたい",
+              "romaji": "anzentai",
+              "meaning": "Sabuk pengaman untuk kerja di ketinggian"
+            },
+            {
+              "word": "<ruby>森林<rt>しんりん</rt></ruby>",
+              "reading": "しんりん",
+              "romaji": "shinrin",
+              "meaning": "Hutan"
+            },
+            {
+              "word": "<ruby>受<rt>う</rt></ruby>け<ruby>口<rt>ぐち</rt></ruby>",
+              "reading": "うけぐち",
+              "romaji": "ukeguchi",
+              "meaning": "Takik rebah pada batang pohon"
+            },
+            {
+              "word": "<ruby>退避<rt>たいひ</rt></ruby>",
+              "reading": "たいひ",
+              "romaji": "taihi",
+              "meaning": "Mengungsi menjauh saat pohon rebah"
+            }
           ]
         }
       },
@@ -35580,6 +39610,38 @@
               "answer": 0,
               "exp": "Slash adalah sisa dahan, ranting, dan pucuk yang ditinggalkan setelah penebangan dan perlu dirapikan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>作業道<rt>さぎょうどう</rt></ruby>",
+              "reading": "さぎょうどう",
+              "romaji": "sagyou dou",
+              "meaning": "Jalan kerja di dalam hutan"
+            },
+            {
+              "word": "<ruby>危険予知<rt>きけんよち</rt></ruby>",
+              "reading": "きけんよち",
+              "romaji": "kiken yochi",
+              "meaning": "Perkiraan bahaya sebelum bekerja"
+            },
+            {
+              "word": "<ruby>玉切<rt>たまぎ</rt></ruby>り",
+              "reading": "たまぎり",
+              "romaji": "tamagiri",
+              "meaning": "Memotong batang menjadi potongan pendek"
+            },
+            {
+              "word": "<ruby>枝払<rt>えだばら</rt></ruby>い",
+              "reading": "えだばらい",
+              "romaji": "edabarai",
+              "meaning": "Pemangkasan dahan"
+            },
+            {
+              "word": "<ruby>防護<rt>ぼうご</rt></ruby>メガネ",
+              "reading": "ぼうごメガネ",
+              "romaji": "bougo megane",
+              "meaning": "Kacamata pelindung"
+            }
           ]
         }
       },
@@ -35886,6 +39948,38 @@
               ],
               "answer": 2,
               "exp": "Pekerja harus menjauh dari jalur kendaraan dan memastikan komunikasi dengan pengemudi untuk menghindari tertabrak."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>植栽<rt>しょくさい</rt></ruby>",
+              "reading": "しょくさい",
+              "romaji": "shokusai",
+              "meaning": "Penanaman bibit"
+            },
+            {
+              "word": "<ruby>地<rt>じ</rt></ruby><ruby>拵<rt>ごしら</rt></ruby>え",
+              "reading": "じごしらえ",
+              "romaji": "jigoshirae",
+              "meaning": "Penyiapan lahan tanam"
+            },
+            {
+              "word": "<ruby>保育<rt>ほよう</rt></ruby>",
+              "reading": "ほよう",
+              "romaji": "hoyou",
+              "meaning": "Pemeliharaan tanaman muda"
+            },
+            {
+              "word": "<ruby>成長<rt>せいちょう</rt></ruby>",
+              "reading": "せいちょう",
+              "romaji": "seichou",
+              "meaning": "Pertumbuhan tanaman"
+            },
+            {
+              "word": "<ruby>活着<rt>かっちゃく</rt></ruby>",
+              "reading": "かっちゃく",
+              "romaji": "katchaku",
+              "meaning": "Bibit berakar dan tumbuh normal"
             }
           ]
         }
@@ -36199,6 +40293,38 @@
               "answer": 1,
               "exp": "Semua orang harus berada di luar area rebah; pekerjaan dihentikan sementara sampai jalur aman."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>伐倒<rt>ばっとう</rt></ruby>",
+              "reading": "ばっとう",
+              "romaji": "battou",
+              "meaning": "Menebang pohon hingga rebah"
+            },
+            {
+              "word": "<ruby>作業許可<rt>さぎょうきょか</rt></ruby>",
+              "reading": "さぎょうきょか",
+              "romaji": "sagyou kyoka",
+              "meaning": "Izin kerja"
+            },
+            {
+              "word": "<ruby>立入禁止<rt>たちいりきんし</rt></ruby>",
+              "reading": "たちいりきんし",
+              "romaji": "tachiiri kinshi",
+              "meaning": "Dilarang masuk"
+            },
+            {
+              "word": "<ruby>樹高<rt>じゅこう</rt></ruby>",
+              "reading": "じゅこう",
+              "romaji": "jukou",
+              "meaning": "Tinggi pohon"
+            },
+            {
+              "word": "クサビ",
+              "reading": "クサビ",
+              "romaji": "kusabi",
+              "meaning": "Baji untuk mengarahkan rebahnya pohon"
+            }
           ]
         }
       },
@@ -36510,6 +40636,38 @@
               ],
               "answer": 0,
               "exp": "Rumput liar menyaingi pohon muda dalam memperoleh air, unsur hara, dan cahaya."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>除伐<rt>じょばつ</rt></ruby>",
+              "reading": "じょばつ",
+              "romaji": "jobatsu",
+              "meaning": "Penebasan tanaman pengganggu"
+            },
+            {
+              "word": "つる<ruby>切<rt>き</rt></ruby>り",
+              "reading": "つるきり",
+              "romaji": "tsurukiri",
+              "meaning": "Pemotongan tumbuhan merambat"
+            },
+            {
+              "word": "<ruby>森林整備<rt>しんりんせいび</rt></ruby>",
+              "reading": "しんりんせいび",
+              "romaji": "shinrin seibi",
+              "meaning": "Penataan dan perawatan hutan"
+            },
+            {
+              "word": "<ruby>選木<rt>せんぼく</rt></ruby>",
+              "reading": "せんぼく",
+              "romaji": "senboku",
+              "meaning": "Pemilihan pohon yang akan dijarangkan"
+            },
+            {
+              "word": "<ruby>間伐率<rt>かんばつりつ</rt></ruby>",
+              "reading": "かんばつりつ",
+              "romaji": "kanbatsuritsu",
+              "meaning": "Persentase pohon yang dijarangkan"
             }
           ]
         }
@@ -36823,6 +40981,38 @@
               "answer": 2,
               "exp": "Bahan bakar harus diisi saat mesin dingin, memakai corong, dan jauh dari api untuk mencegah kebakaran."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>目立<rt>めだ</rt></ruby>て",
+              "reading": "めだて",
+              "romaji": "medate",
+              "meaning": "Pengasahan mata rantai gergaji"
+            },
+            {
+              "word": "ガイドバー",
+              "reading": "ガイドバー",
+              "romaji": "gaido baa",
+              "meaning": "Pemandu bilah gergaji mesin"
+            },
+            {
+              "word": "チェーンブレーキ",
+              "reading": "チェーンブレーキ",
+              "romaji": "cheen bureeki",
+              "meaning": "Rem rantai gergaji mesin"
+            },
+            {
+              "word": "エアフィルター",
+              "reading": "エアフィルター",
+              "romaji": "ea firutaa",
+              "meaning": "Saringan udara mesin"
+            },
+            {
+              "word": "<ruby>試運転<rt>しうんてん</rt></ruby>",
+              "reading": "しうんてん",
+              "romaji": "shiunten",
+              "meaning": "Uji coba mesin sebelum dipakai"
+            }
           ]
         }
       },
@@ -37135,6 +41325,38 @@
               "answer": 1,
               "exp": "Ikatan yang kendor harus segera diperbaiki di tempat aman sebelum perjalanan dilanjutkan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>積載量<rt>せきさいりょう</rt></ruby>",
+              "reading": "せきさいりょう",
+              "romaji": "sekisairyou",
+              "meaning": "Kapasitas muatan kendaraan"
+            },
+            {
+              "word": "<ruby>過積載<rt>かせきさい</rt></ruby>",
+              "reading": "かせきさい",
+              "romaji": "kasekisai",
+              "meaning": "Muatan melebihi kapasitas"
+            },
+            {
+              "word": "<ruby>荷<rt>に</rt></ruby><ruby>崩<rt>くず</rt></ruby>れ",
+              "reading": "にくずれ",
+              "romaji": "nikuzure",
+              "meaning": "Muatan bergeser atau roboh"
+            },
+            {
+              "word": "<ruby>荷締<rt>にし</rt></ruby>め",
+              "reading": "にしめ",
+              "romaji": "nishime",
+              "meaning": "Pengikatan muatan dengan tali"
+            },
+            {
+              "word": "<ruby>大型<rt>おおがた</rt></ruby>トラック",
+              "reading": "おおがたトラック",
+              "romaji": "oogata torakku",
+              "meaning": "Truk besar pengangkut kayu"
+            }
           ]
         }
       },
@@ -37446,6 +41668,38 @@
               ],
               "answer": 2,
               "exp": "Pencatatan segera mencegah kesalahan data yang nantinya memengaruhi laporan dan perhitungan kerja."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>土砂災害<rt>どしゃさいがい</rt></ruby>",
+              "reading": "どしゃさいがい",
+              "romaji": "doshasaigai",
+              "meaning": "Bencana longsor dan banjir lumpur"
+            },
+            {
+              "word": "<ruby>強風<rt>きょうふう</rt></ruby>",
+              "reading": "きょうふう",
+              "romaji": "kyoufuu",
+              "meaning": "Angin kencang"
+            },
+            {
+              "word": "<ruby>視界不良<rt>しかいふりょう</rt></ruby>",
+              "reading": "しかいふりょう",
+              "romaji": "shikai furyou",
+              "meaning": "Jarak pandang buruk"
+            },
+            {
+              "word": "<ruby>落石<rt>らくせき</rt></ruby>",
+              "reading": "らくせき",
+              "romaji": "rakuseki",
+              "meaning": "Batu jatuh dari lereng"
+            },
+            {
+              "word": "<ruby>作業中止<rt>さぎょうちゅうし</rt></ruby>",
+              "reading": "さぎょうちゅうし",
+              "romaji": "sagyou chuushi",
+              "meaning": "Penghentian pekerjaan"
             }
           ]
         }
@@ -37764,6 +42018,38 @@
               "answer": 1,
               "exp": "Kain yang longgar dapat tersangkut pada bagian berputar dan menarik tangan ke arah mata pisau."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>横切<rt>よこぎ</rt></ruby>り",
+              "reading": "よこぎり",
+              "romaji": "yokogiri",
+              "meaning": "Pemotongan melintang serat kayu"
+            },
+            {
+              "word": "<ruby>縦切<rt>たてぎ</rt></ruby>り",
+              "reading": "たてぎり",
+              "romaji": "tategiri",
+              "meaning": "Pembelahan searah serat kayu"
+            },
+            {
+              "word": "<ruby>墨付<rt>すみつ</rt></ruby>け",
+              "reading": "すみつけ",
+              "romaji": "sumitsuke",
+              "meaning": "Penandaan garis potong pada kayu"
+            },
+            {
+              "word": "メジャー",
+              "reading": "メジャー",
+              "romaji": "mejaa",
+              "meaning": "Meteran gulung"
+            },
+            {
+              "word": "<ruby>厚<rt>あつ</rt></ruby>み",
+              "reading": "あつみ",
+              "romaji": "atsumi",
+              "meaning": "Ketebalan kayu"
+            }
           ]
         }
       },
@@ -38075,6 +42361,38 @@
               ],
               "answer": 3,
               "exp": "Produk lembap dapat berjamur dan rusak dalam kemasan; pengiriman harus dihentikan sampai kondisinya diperbaiki."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>天然乾燥<rt>てんねんかんそう</rt></ruby>",
+              "reading": "てんねんかんそう",
+              "romaji": "tennen kansou",
+              "meaning": "Pengeringan alami dengan udara"
+            },
+            {
+              "word": "<ruby>研磨<rt>けんま</rt></ruby>",
+              "reading": "けんま",
+              "romaji": "kenma",
+              "meaning": "Pengamplasan atau penghalusan"
+            },
+            {
+              "word": "<ruby>面取<rt>めんと</rt></ruby>り",
+              "reading": "めんとり",
+              "romaji": "mentori",
+              "meaning": "Penghalusan sudut atau tepi"
+            },
+            {
+              "word": "<ruby>検品<rt>けんぴん</rt></ruby>",
+              "reading": "けんぴん",
+              "romaji": "kenpin",
+              "meaning": "Pemeriksaan mutu produk"
+            },
+            {
+              "word": "<ruby>梱包<rt>こんぽう</rt></ruby>",
+              "reading": "こんぽう",
+              "romaji": "konpou",
+              "meaning": "Pengemasan barang sebelum kirim"
             }
           ]
         }
@@ -38388,6 +42706,38 @@
               "answer": 2,
               "exp": "Lem PVAc atau lem putih umum digunakan untuk furnitur dan produk kayu dalam ruangan."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>接着<rt>せっちゃく</rt></ruby>",
+              "reading": "せっちゃく",
+              "romaji": "setchaku",
+              "meaning": "Perekatan dengan lem"
+            },
+            {
+              "word": "<ruby>圧縮<rt>あっしゅく</rt></ruby>",
+              "reading": "あっしゅく",
+              "romaji": "asshuku",
+              "meaning": "Penekanan saat pengepresan"
+            },
+            {
+              "word": "クランプ",
+              "reading": "クランプ",
+              "romaji": "kuranpu",
+              "meaning": "Alat penjepit saat merekatkan"
+            },
+            {
+              "word": "<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>て",
+              "reading": "くみたて",
+              "romaji": "kumitate",
+              "meaning": "Perakitan komponen"
+            },
+            {
+              "word": "<ruby>釘打<rt>くぎう</rt></ruby>ち",
+              "reading": "くぎうち",
+              "romaji": "kugiuchi",
+              "meaning": "Pemakuan dengan palu atau mesin"
+            }
           ]
         }
       },
@@ -38699,6 +43049,38 @@
               ],
               "answer": 2,
               "exp": "Kejujuran dan perbaikan cara kerja lebih penting daripada menutupi kesalahan agar masalah tidak terulang."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>不良品<rt>ふりょうひん</rt></ruby>",
+              "reading": "ふりょうひん",
+              "romaji": "furyouhin",
+              "meaning": "Produk cacat"
+            },
+            {
+              "word": "<ruby>手直<rt>てなお</rt></ruby>し",
+              "reading": "てなおし",
+              "romaji": "tenaoshi",
+              "meaning": "Perbaikan atau pengerjaan ulang"
+            },
+            {
+              "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+              "reading": "ほうこく",
+              "romaji": "houkoku",
+              "meaning": "Pelaporan hasil kerja"
+            },
+            {
+              "word": "<ruby>再検査<rt>さいけんさ</rt></ruby>",
+              "reading": "さいけんさ",
+              "romaji": "saikensa",
+              "meaning": "Pemeriksaan ulang"
+            },
+            {
+              "word": "<ruby>作業手順<rt>さぎょうてじゅん</rt></ruby>",
+              "reading": "さぎょうてじゅん",
+              "romaji": "sagyou tejun",
+              "meaning": "Urutan langkah kerja"
             }
           ]
         }
@@ -39012,6 +43394,38 @@
               "answer": 0,
               "exp": "Pola potong yang baik menghasilkan lebih banyak papan bernilai dan mengurangi sisa kayu yang terbuang."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>木取<rt>きど</rt></ruby>り",
+              "reading": "きどり",
+              "romaji": "kidori",
+              "meaning": "Penentuan pola potong pada kayu"
+            },
+            {
+              "word": "<ruby>反<rt>そ</rt></ruby>り",
+              "reading": "そり",
+              "romaji": "sori",
+              "meaning": "Kayu melengkung memanjang"
+            },
+            {
+              "word": "ねじれ",
+              "reading": "ねじれ",
+              "romaji": "nejire",
+              "meaning": "Kayu terpuntir"
+            },
+            {
+              "word": "<ruby>含水率<rt>がんすいりつ</rt></ruby>",
+              "reading": "がんすいりつ",
+              "romaji": "gansuiritsu",
+              "meaning": "Kadar air dalam kayu"
+            },
+            {
+              "word": "<ruby>板材<rt>いたざい</rt></ruby>",
+              "reading": "いたざい",
+              "romaji": "itazai",
+              "meaning": "Kayu papan olahan"
+            }
           ]
         }
       },
@@ -39323,6 +43737,38 @@
               ],
               "answer": 1,
               "exp": "Uji potong pada sisa kayu memastikan penyetelan sudah benar sebelum memproses bahan produk."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>削<rt>けず</rt></ruby>り<ruby>出<rt>だ</rt></ruby>し",
+              "reading": "けずりだし",
+              "romaji": "kezuridashi",
+              "meaning": "Pembentukan awal dengan penyerutan"
+            },
+            {
+              "word": "<ruby>刃物台<rt>はものだい</rt></ruby>",
+              "reading": "はものだい",
+              "romaji": "hamonodai",
+              "meaning": "Dudukan mata pisau mesin serut"
+            },
+            {
+              "word": "<ruby>切込<rt>きりこ</rt></ruby>み",
+              "reading": "きりこみ",
+              "romaji": "kirikomi",
+              "meaning": "Kedalaman pemakanan pisau"
+            },
+            {
+              "word": "<ruby>送<rt>そう</rt></ruby>り",
+              "reading": "そうり",
+              "romaji": "souri",
+              "meaning": "Kecepatan pemasukan kayu ke mesin"
+            },
+            {
+              "word": "<ruby>空転<rt>くうてん</rt></ruby>",
+              "reading": "くうてん",
+              "romaji": "kuuten",
+              "meaning": "Mesin berputar tanpa beban kayu"
             }
           ]
         }
@@ -39636,6 +44082,38 @@
               "answer": 2,
               "exp": "Kecepatan rendah dan klakson memberikan waktu bagi pekerja untuk menjauh dan menjaga forklift tetap stabil."
             }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>積付<rt>つみつ</rt></ruby>け",
+              "reading": "つみつけ",
+              "romaji": "tsumitsuke",
+              "meaning": "Penataan barang di atas palet"
+            },
+            {
+              "word": "<ruby>段積<rt>だんづ</rt></ruby>み",
+              "reading": "だんづみ",
+              "romaji": "danzumi",
+              "meaning": "Penumpukan kayu bertingkat"
+            },
+            {
+              "word": "<ruby>崩<rt>くず</rt></ruby>れ",
+              "reading": "くずれ",
+              "romaji": "kuzure",
+              "meaning": "Tumpukan roboh"
+            },
+            {
+              "word": "<ruby>通路<rt>つうろ</rt></ruby>",
+              "reading": "つうろ",
+              "romaji": "tsuuro",
+              "meaning": "Lorong atau jalur jalan"
+            },
+            {
+              "word": "<ruby>表示<rt>ひょうじ</rt></ruby>",
+              "reading": "ひょうじ",
+              "romaji": "hyouji",
+              "meaning": "Label penanda pada barang"
+            }
           ]
         }
       },
@@ -39947,6 +44425,38 @@
               ],
               "answer": 3,
               "exp": "5S membiasakan kerapian dan ketertiban yang membantu mencegah kecelakaan serta meningkatkan efisiensi."
+            }
+          ],
+          "terms": [
+            {
+              "word": "<ruby>局所排気<rt>きょくしょはいき</rt></ruby>",
+              "reading": "きょくしょはいき",
+              "romaji": "kyokusho haiki",
+              "meaning": "Penghisapan debu setempat"
+            },
+            {
+              "word": "<ruby>粉塵爆発<rt>ふんじんばくはつ</rt></ruby>",
+              "reading": "ふんじんばくはつ",
+              "romaji": "funjin bakuhatsu",
+              "meaning": "Ledakan akibat debu kayu"
+            },
+            {
+              "word": "<ruby>火気厳禁<rt>かきげんきん</rt></ruby>",
+              "reading": "かきげんきん",
+              "romaji": "kaki genkin",
+              "meaning": "Dilarang keras api"
+            },
+            {
+              "word": "<ruby>保護<rt>ほご</rt></ruby>メガネ",
+              "reading": "ほごメガネ",
+              "romaji": "hogo megane",
+              "meaning": "Kacamata pelindung debu"
+            },
+            {
+              "word": "<ruby>清掃<rt>せいそう</rt></ruby>",
+              "reading": "せいそう",
+              "romaji": "seisou",
+              "meaning": "Pembersihan area kerja"
             }
           ]
         }

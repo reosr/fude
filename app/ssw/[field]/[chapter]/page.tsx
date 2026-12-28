@@ -266,6 +266,31 @@ function SswChapterStudy({
       </section>
 
       <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+        <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Istilah teknis</h2>
+        <div className="mt-4 grid gap-2 sm:grid-cols-2">
+          {chapter.work.terms.map((item) => (
+            <div
+              key={item.reading}
+              className="flex items-start justify-between gap-3 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
+            >
+              <div className="min-w-0">
+                <p
+                  className="font-mincho text-base leading-relaxed text-[rgb(var(--fp-text))]"
+                  dangerouslySetInnerHTML={{ __html: item.word }}
+                />
+                <p className="mt-0.5 text-[11px] text-[rgb(var(--fp-muted))]">
+                  {item.romaji}
+                </p>
+              </div>
+              <p className="shrink-0 basis-[45%] text-right text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                {item.meaning}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Studi kasus</h2>
         <div className="mt-4 grid gap-3">
           {chapter.work.cases.map((item, index) => (
