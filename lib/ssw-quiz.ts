@@ -1,10 +1,21 @@
-import type { SswChapter, SswWord } from "./ssw-materials";
+import type { SswChapter, SswMaterial, SswWord } from "./ssw-materials";
 
-export type SswQuizQuestion = {
+export type SswWordQuestion = {
+  kind: "word";
   answer: string;
   options: string[];
   item: SswWord;
 };
+
+export type SswWorkQuestion = {
+  kind: "work";
+  prompt: string;
+  answer: string;
+  options: string[];
+  explanation: string;
+};
+
+export type SswQuizQuestion = SswWordQuestion | SswWorkQuestion;
 
 function hashSeed(text: string): number {
   let hash = 2166136261;
@@ -44,7 +55,7 @@ export function patternAsWord(pattern: SswChapter["patterns"][number]): SswWord 
   };
 }
 
-export function buildSswQuiz({
+export function buildWordQuestions({
   seed,
   pool,
   distractors,
@@ -54,7 +65,7 @@ export function buildSswQuiz({
   pool: SswWord[];
   distractors: SswWord[];
   size: number;
-}): SswQuizQuestion[] {
+}): SswWordQuestion[] {
   const rand = mulberry32(hashSeed(seed));
   const picked = shuffle(pool, rand).slice(0, Math.min(size, pool.length));
 
@@ -67,9 +78,103 @@ export function buildSswQuiz({
       if (wrongMeanings.length === 3) break;
     }
     return {
+      kind: "word" as const,
       item,
       answer: item.meaning,
       options: shuffle([item.meaning, ...wrongMeanings], rand),
     };
   });
+}
+
+export function workQuestionsFromChapter(chapter: SswChapter): SswWorkQuestion[] {
+  return (chapter.work?.quiz ?? []).map((item) => ({
+    kind: "work" as const,
+    prompt: item.q,
+    options: item.options,
+    answer: item.options[item.answer] ?? "",
+    explanation: item.exp,
+  }));
+}
+
+function fieldDistractorPool(
+  fieldVocab: SswWord[],
+  material: SswMaterial
+): SswWord[] {
+  return [
+    ...fieldVocab,
+    ...material.chapters.flatMap((chapter) => chapter.patterns.map(patternAsWord)),
+  ];
+}
+
+export function buildChapterQuiz({
+  fieldId,
+  fieldVocab,
+  material,
+  chapter,
+  round,
+  wordCount = 6,
+}: {
+  fieldId: string;
+  fieldVocab: SswWord[];
+  material: SswMaterial;
+  chapter: SswChapter;
+  round: number;
+  wordCount?: number;
+}): SswQuizQuestion[] {
+  const work = workQuestionsFromChapter(chapter);
+  const chapterItems: SswWord[] = [
+    ...chapter.vocab,
+    ...chapter.patterns.map(patternAsWord),
+  ];
+  const words = buildWordQuestions({
+    seed: `${fieldId}:${chapter.id}:${round}:words`,
+    pool: chapterItems,
+    distractors: fieldDistractorPool(fieldVocab, material),
+    size: wordCount,
+  });
+  const rand = mulberry32(hashSeed(`${fieldId}:${chapter.id}:${round}:mixed`));
+  return shuffle([...work, ...words], rand);
+}
+
+export function buildFieldTestQuiz({
+  fieldId,
+  fieldVocab,
+  material,
+  round,
+  workCount = 10,
+  wordCount = 10,
+}: {
+  fieldId: string;
+  fieldVocab: SswWord[];
+  material: SswMaterial;
+  round: number;
+  workCount?: number;
+  wordCount?: number;
+}): SswQuizQuestion[] {
+  const allWork = material.chapters.flatMap(workQuestionsFromChapter);
+  const workRand = mulberry32(hashSeed(`${fieldId}:tes:${round}:work`));
+  const work = shuffle(allWork, workRand).slice(0, Math.min(workCount, allWork.length));
+
+  const pool: SswWord[] = [];
+  const seen = new Set<string>();
+  for (const item of [
+    ...fieldVocab,
+    ...material.chapters.flatMap((chapter) => [
+      ...chapter.vocab,
+      ...chapter.patterns.map(patternAsWord),
+    ]),
+  ]) {
+    const key = `${item.reading}:${item.meaning}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    pool.push(item);
+  }
+  const words = buildWordQuestions({
+    seed: `${fieldId}:tes:${round}:words`,
+    pool,
+    distractors: pool,
+    size: wordCount,
+  });
+  const rand = mulberry32(hashSeed(`${fieldId}:tes:${round}:mixed`));
+  return shuffle([...work, ...words], rand);
 }

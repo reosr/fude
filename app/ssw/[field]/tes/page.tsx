@@ -7,11 +7,7 @@ import { ArrowLeft, CheckCircle2, RotateCcw, X } from "lucide-react";
 import BackButton from "@/components/BackButton";
 import sswVocabData from "@/data/ssw-vocab.json";
 import { findSswMaterial, type SswWord } from "@/lib/ssw-materials";
-import {
-  buildSswQuiz,
-  patternAsWord,
-  type SswQuizQuestion,
-} from "@/lib/ssw-quiz";
+import { buildFieldTestQuiz, type SswQuizQuestion } from "@/lib/ssw-quiz";
 
 type SswField = {
   id: string;
@@ -23,29 +19,17 @@ type SswField = {
 };
 
 const FIELDS = sswVocabData as SswField[];
-const TEST_SIZE = 20;
 
 function buildTest(field: SswField, round: number): SswQuizQuestion[] {
   const material = findSswMaterial(field.id);
   if (!material) return [];
-  const pool: SswWord[] = [
-    ...field.vocab,
-    ...material.chapters.flatMap((chapter) => [
-      ...chapter.vocab,
-      ...chapter.patterns.map(patternAsWord),
-    ]),
-  ];
-  const distinct = new Map<string, SswWord>();
-  for (const item of pool) {
-    const key = `${item.reading}:${item.meaning}`;
-    if (!distinct.has(key)) distinct.set(key, item);
-  }
-  const items = [...distinct.values()];
-  return buildSswQuiz({
-    seed: `${field.id}:tes:${round}`,
-    pool: items,
-    distractors: items,
-    size: TEST_SIZE,
+  return buildFieldTestQuiz({
+    fieldId: field.id,
+    fieldVocab: field.vocab,
+    material,
+    round,
+    workCount: 12,
+    wordCount: 8,
   });
 }
 
@@ -169,12 +153,18 @@ function SswFieldTest({ fieldId }: { fieldId: string }) {
             <div className="mt-4">
               <div className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-5 text-center">
                 <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-muted))]">
-                  Arti dari
+                  {current.kind === "work" ? "Prosedur kerja" : "Arti dari"}
                 </p>
-                <p
-                  className="mt-2 font-mincho text-3xl text-[rgb(var(--fp-text))] sm:text-4xl"
-                  dangerouslySetInnerHTML={{ __html: current.item.word }}
-                />
+                {current.kind === "work" ? (
+                  <p className="mt-2 text-base font-semibold leading-relaxed text-[rgb(var(--fp-text))] sm:text-lg">
+                    {current.prompt}
+                  </p>
+                ) : (
+                  <p
+                    className="mt-2 font-mincho text-3xl text-[rgb(var(--fp-text))] sm:text-4xl"
+                    dangerouslySetInnerHTML={{ __html: current.item.word }}
+                  />
+                )}
               </div>
 
               <div className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -207,15 +197,26 @@ function SswFieldTest({ fieldId }: { fieldId: string }) {
 
               {selected !== null && (
                 <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-                  <p className={`text-xs font-semibold ${selected === current.answer ? "text-[rgb(var(--fp-success))]" : "text-[rgb(var(--fp-accent))]"}`}>
-                    {selected === current.answer
-                      ? `Benar · ${current.item.reading} (${current.item.romaji})`
-                      : `Jawaban: ${current.answer} · ${current.item.reading} (${current.item.romaji})`}
-                  </p>
+                  <div className="min-w-0 grow basis-full sm:basis-0">
+                    <p className={`text-xs font-semibold ${selected === current.answer ? "text-[rgb(var(--fp-success))]" : "text-[rgb(var(--fp-accent))]"}`}>
+                      {current.kind === "work"
+                        ? selected === current.answer
+                          ? "Benar"
+                          : `Jawaban: ${current.answer}`
+                        : selected === current.answer
+                          ? `Benar · ${current.item.reading} (${current.item.romaji})`
+                          : `Jawaban: ${current.answer} · ${current.item.reading} (${current.item.romaji})`}
+                    </p>
+                    {current.kind === "work" && (
+                      <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                        {current.explanation}
+                      </p>
+                    )}
+                  </div>
                   <button
                     type="button"
                     onClick={nextQuestion}
-                    className="inline-flex items-center gap-2 rounded-xl bg-[rgb(var(--fp-gold))] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-bg))] transition-colors hover:bg-[rgb(var(--fp-gold-bright))]"
+                    className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[rgb(var(--fp-gold))] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-bg))] transition-colors hover:bg-[rgb(var(--fp-gold-bright))]"
                   >
                     {questionIndex + 1 >= quiz.length ? "Lihat hasil" : "Lanjut"}
                   </button>

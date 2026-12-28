@@ -32,10 +32,44 @@ export type SswDialogue = {
   lines: SswDialogueLine[];
 };
 
+export type SswWorkStep = {
+  title: string;
+  detail: string;
+};
+
+export type SswWorkQuizItem = {
+  q: string;
+  options: string[];
+  answer: number;
+  exp: string;
+};
+
+export type SswWorkKnowledge = {
+  title: string;
+  detail: string;
+};
+
+export type SswWorkCase = {
+  situation: string;
+  handling: string;
+};
+
+export type SswWork = {
+  goal: string;
+  steps: SswWorkStep[];
+  safety: string[];
+  tips: string[];
+  knowledge: SswWorkKnowledge[];
+  cases: SswWorkCase[];
+  etiquette: string[];
+  quiz: SswWorkQuizItem[];
+};
+
 export type SswChapter = {
   id: string;
   number: number;
   title: string;
+  work: SswWork;
   vocab: SswWord[];
   phrases: SswWord[];
   patterns: SswPattern[];

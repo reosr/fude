@@ -15,15 +15,9 @@ import sswVocabData from "@/data/ssw-vocab.json";
 import {
   findSswMaterial,
   isSswChapterComplete,
-  type SswChapter,
-  type SswMaterial,
   type SswWord,
 } from "@/lib/ssw-materials";
-import {
-  buildSswQuiz,
-  patternAsWord,
-  type SswQuizQuestion,
-} from "@/lib/ssw-quiz";
+import { buildChapterQuiz, type SswQuizQuestion } from "@/lib/ssw-quiz";
 import { completeSswChapter, useStudyProgress } from "@/lib/study-progress";
 
 type SswField = {
@@ -40,29 +34,6 @@ type SswField = {
 type Question = SswQuizQuestion;
 
 const FIELDS = sswVocabData as SswField[];
-const QUIZ_SIZE = 10;
-
-function buildQuiz(
-  field: SswField,
-  material: SswMaterial,
-  chapter: SswChapter,
-  round: number
-): Question[] {
-  const chapterItems: SswWord[] = [
-    ...chapter.vocab,
-    ...chapter.patterns.map(patternAsWord),
-  ];
-  const fieldPool: SswWord[] = [
-    ...field.vocab,
-    ...material.chapters.flatMap((item) => item.patterns.map(patternAsWord)),
-  ];
-  return buildSswQuiz({
-    seed: `${field.id}:${chapter.id}:${round}`,
-    pool: chapterItems,
-    distractors: fieldPool,
-    size: QUIZ_SIZE,
-  });
-}
 
 function SswChapterStudy({
   fieldId,
@@ -78,7 +49,13 @@ function SswChapterStudy({
   const [round, setRound] = useState(0);
   const [quiz, setQuiz] = useState<Question[]>(() =>
     field && material && chapter
-      ? buildQuiz(field, material, chapter, 0)
+      ? buildChapterQuiz({
+          fieldId: field.id,
+          fieldVocab: field.vocab,
+          material,
+          chapter,
+          round: 0,
+        })
       : []
   );
   const [questionIndex, setQuestionIndex] = useState(0);
@@ -136,7 +113,15 @@ function SswChapterStudy({
   const restart = () => {
     const nextRound = round + 1;
     setRound(nextRound);
-    setQuiz(buildQuiz(field, material, chapter, nextRound));
+    setQuiz(
+      buildChapterQuiz({
+        fieldId: field.id,
+        fieldVocab: field.vocab,
+        material,
+        chapter,
+        round: nextRound,
+      })
+    );
     setQuestionIndex(0);
     setSelected(null);
     setScore(0);
@@ -162,6 +147,9 @@ function SswChapterStudy({
             {chapter.title}
           </h1>
           <div className="mt-4 flex flex-wrap gap-2 text-[10px] font-bold">
+            <span className="rounded-full border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.10)] px-3 py-1 text-[rgb(var(--fp-gold-bright))]">
+              {chapter.work.steps.length} langkah
+            </span>
             <span className="rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] px-3 py-1 text-[rgb(var(--fp-muted))]">
               {chapter.vocab.length} kata
             </span>
@@ -186,6 +174,121 @@ function SswChapterStudy({
           </div>
         </div>
       </header>
+
+      <section className="rounded-2xl border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+        <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Prosedur kerja</h2>
+        <p className="mt-2 text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
+          {chapter.work.goal}
+        </p>
+        <ol className="mt-4 grid gap-2">
+          {chapter.work.steps.map((step, index) => (
+            <li
+              key={`${index}-${step.title}`}
+              className="flex gap-3 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
+            >
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.10)] text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
+                {index + 1}
+              </span>
+              <div className="min-w-0">
+                <p className="text-sm font-bold text-[rgb(var(--fp-text))]">{step.title}</p>
+                <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                  {step.detail}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <div className="mt-4 rounded-xl border border-[rgb(var(--fp-gold)/0.18)] bg-[rgb(var(--fp-gold)/0.06)] p-4">
+          <h3 className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-gold))]">
+            Keselamatan & aturan
+          </h3>
+          <ul className="mt-2 grid gap-1.5">
+            {chapter.work.safety.map((item, index) => (
+              <li
+                key={`${index}-${item}`}
+                className="flex gap-2 text-xs leading-relaxed text-[rgb(var(--fp-text))]"
+              >
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[rgb(var(--fp-gold-bright))]" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="mt-3 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-4">
+          <h3 className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-muted))]">
+            Hal yang perlu diperhatikan
+          </h3>
+          <ul className="mt-2 grid gap-1.5">
+            {chapter.work.tips.map((item, index) => (
+              <li
+                key={`${index}-${item}`}
+                className="flex gap-2 text-xs leading-relaxed text-[rgb(var(--fp-muted))]"
+              >
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[rgb(var(--fp-muted))]" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+        <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Pengetahuan bidang</h2>
+        <div className="mt-4 grid gap-2">
+          {chapter.work.knowledge.map((item, index) => (
+            <div
+              key={`${index}-${item.title}`}
+              className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
+            >
+              <p className="text-sm font-bold text-[rgb(var(--fp-text))]">{item.title}</p>
+              <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                {item.detail}
+              </p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-4">
+          <h3 className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-gold))]">
+            Etika kerja
+          </h3>
+          <ul className="mt-2 grid gap-1.5">
+            {chapter.work.etiquette.map((item, index) => (
+              <li
+                key={`${index}-${item}`}
+                className="flex gap-2 text-xs leading-relaxed text-[rgb(var(--fp-text))]"
+              >
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[rgb(var(--fp-gold-bright))]" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+        <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Studi kasus</h2>
+        <div className="mt-4 grid gap-3">
+          {chapter.work.cases.map((item, index) => (
+            <div
+              key={`${index}-${item.situation}`}
+              className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
+            >
+              <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[rgb(var(--fp-gold))]">
+                Situasi
+              </p>
+              <p className="mt-1 text-sm font-semibold leading-relaxed text-[rgb(var(--fp-text))]">
+                {item.situation}
+              </p>
+              <p className="mt-2 text-[10px] font-bold uppercase tracking-[0.12em] text-[rgb(var(--fp-muted))]">
+                Penanganan
+              </p>
+              <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                {item.handling}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
 
       <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Pola kalimat</h2>
@@ -383,12 +486,18 @@ function SswChapterStudy({
             <div className="mt-4">
               <div className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-5 text-center">
                 <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-muted))]">
-                  Arti dari
+                  {current.kind === "work" ? "Prosedur kerja" : "Arti dari"}
                 </p>
-                <p
-                  className="mt-2 font-mincho text-3xl text-[rgb(var(--fp-text))] sm:text-4xl"
-                  dangerouslySetInnerHTML={{ __html: current.item.word }}
-                />
+                {current.kind === "work" ? (
+                  <p className="mt-2 text-base font-semibold leading-relaxed text-[rgb(var(--fp-text))] sm:text-lg">
+                    {current.prompt}
+                  </p>
+                ) : (
+                  <p
+                    className="mt-2 font-mincho text-3xl text-[rgb(var(--fp-text))] sm:text-4xl"
+                    dangerouslySetInnerHTML={{ __html: current.item.word }}
+                  />
+                )}
               </div>
 
               <div className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -421,15 +530,26 @@ function SswChapterStudy({
 
               {selected !== null && (
                 <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-                  <p className={`text-xs font-semibold ${selected === current.answer ? "text-[rgb(var(--fp-success))]" : "text-[rgb(var(--fp-accent))]"}`}>
-                    {selected === current.answer
-                      ? `Benar · ${current.item.reading} (${current.item.romaji})`
-                      : `Jawaban: ${current.answer} · ${current.item.reading} (${current.item.romaji})`}
-                  </p>
+                  <div className="min-w-0 grow basis-full sm:basis-0">
+                    <p className={`text-xs font-semibold ${selected === current.answer ? "text-[rgb(var(--fp-success))]" : "text-[rgb(var(--fp-accent))]"}`}>
+                      {current.kind === "work"
+                        ? selected === current.answer
+                          ? "Benar"
+                          : `Jawaban: ${current.answer}`
+                        : selected === current.answer
+                          ? `Benar · ${current.item.reading} (${current.item.romaji})`
+                          : `Jawaban: ${current.answer} · ${current.item.reading} (${current.item.romaji})`}
+                    </p>
+                    {current.kind === "work" && (
+                      <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                        {current.explanation}
+                      </p>
+                    )}
+                  </div>
                   <button
                     type="button"
                     onClick={nextQuestion}
-                    className="inline-flex items-center gap-2 rounded-xl bg-[rgb(var(--fp-gold))] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-bg))] transition-colors hover:bg-[rgb(var(--fp-gold-bright))]"
+                    className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[rgb(var(--fp-gold))] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-bg))] transition-colors hover:bg-[rgb(var(--fp-gold-bright))]"
                   >
                     {questionIndex + 1 >= quiz.length ? "Lihat hasil" : "Lanjut"}
                   </button>

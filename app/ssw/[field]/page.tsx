@@ -152,8 +152,9 @@ function SswFieldChapters({ fieldId }: { fieldId: string }) {
                   {chapter.title}
                 </span>
                 <span className="mt-1 block text-[11px] text-[rgb(var(--fp-muted))]">
-                  {chapter.vocab.length} kata · {chapter.phrases.length} frasa ·{" "}
-                  {chapter.patterns.length} pola · {chapter.dialogues.length} percakapan
+                  {chapter.work.steps.length} langkah · {chapter.vocab.length} kata ·{" "}
+                  {chapter.phrases.length} frasa · {chapter.patterns.length} pola ·{" "}
+                  {chapter.dialogues.length} percakapan
                 </span>
               </span>
               <span className="shrink-0 text-[rgb(var(--fp-gold-bright))]">
