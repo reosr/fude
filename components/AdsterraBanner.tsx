@@ -1,6 +1,7 @@
 "use client";
 
 const ADSTERRA_KEY = (process.env.NEXT_PUBLIC_ADSTERRA_KEY ?? "").trim();
+const ADSTERRA_SCRIPT_SRC = (process.env.NEXT_PUBLIC_ADSTERRA_SCRIPT_SRC ?? "").trim();
 const DEFAULT_WIDTH = Number.parseInt(
   process.env.NEXT_PUBLIC_ADSTERRA_WIDTH ?? "300",
   10
@@ -12,6 +13,18 @@ const DEFAULT_HEIGHT = Number.parseInt(
 
 function safeSize(value: number, fallback: number): number {
   return Number.isFinite(value) && value > 0 && value <= 2000 ? Math.round(value) : fallback;
+}
+
+function safeScriptSrc(key: string): string | null {
+  const candidate =
+    ADSTERRA_SCRIPT_SRC || `https://www.highperformanceformat.com/${key}/invoke.js`;
+  try {
+    const url = new URL(candidate);
+    if (url.protocol !== "https:") return null;
+    return url.href;
+  } catch {
+    return null;
+  }
 }
 
 /**
@@ -28,6 +41,8 @@ export default function AdsterraBanner({
   height?: number;
 }) {
   if (!ADSTERRA_KEY || !/^[a-zA-Z0-9]+$/.test(ADSTERRA_KEY)) return null;
+  const scriptSrc = safeScriptSrc(ADSTERRA_KEY);
+  if (!scriptSrc) return null;
 
   const w = safeSize(width, 300);
   const h = safeSize(height, 250);
@@ -48,7 +63,7 @@ export default function AdsterraBanner({
     'params': {}
   };
 </script>
-<script type="text/javascript" src="https://www.highperformanceformat.com/${ADSTERRA_KEY}/invoke.js"></script>
+<script type="text/javascript" data-cfasync="false" src="${scriptSrc}"></script>
 </body>
 </html>`;
 

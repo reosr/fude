@@ -9,7 +9,7 @@ const SUPABASE_HOST = "https://pehkzhezdstqjtnhxjzn.supabase.co";
 // Host iklan Adsterra (banner iframe + rotasi domain mitra). Keep in sync with
 // components/AdsterraBanner.tsx.
 const ADSTERRA_SRC =
-  "https://*.highperformanceformat.com https://*.effectivegatecpm.com https://*.effectiveratecpm.com https://*.profitableratecpm.com https://*.highperformancecpmgate.com https://*.highperformancecpm.com https://*.highcpmrevenuegate.com https://*.highrevenuenetwork.com https://*.revenuecpmgate.com https://*.cpmrevenuegate.com https://*.topdisplaynetwork.com https://*.variouscreativeformats.com https://*.effectivecreativeformats.com https://*.profitablecpmratenetwork.com https://*.creative-sb1.com";
+  "https://bauval.org https://*.bauval.org https://*.highperformanceformat.com https://*.effectivegatecpm.com https://*.effectiveratecpm.com https://*.profitableratecpm.com https://*.highperformancecpmgate.com https://*.highperformancecpm.com https://*.highcpmrevenuegate.com https://*.highrevenuenetwork.com https://*.revenuecpmgate.com https://*.cpmrevenuegate.com https://*.topdisplaynetwork.com https://*.variouscreativeformats.com https://*.effectivecreativeformats.com https://*.profitablecpmratenetwork.com https://*.creative-sb1.com";
 
 // CSP enforced in all environments. Inline scripts are still allowed because
 // Google AdSense hosts. Keep in sync with components/AdSlot.tsx.
