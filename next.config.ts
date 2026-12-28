@@ -7,6 +7,16 @@ const isDev = process.env.NODE_ENV !== "production";
 const SUPABASE_HOST = "https://pehkzhezdstqjtnhxjzn.supabase.co";
 
 // CSP enforced in all environments. Inline scripts are still allowed because
+// Google AdSense hosts. Keep in sync with components/AdSlot.tsx.
+const ADSENSE_SCRIPT_SRC =
+  "https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://www.googletagservices.com https://adservice.google.com https://*.googlesyndication.com https://*.doubleclick.net https://fundingchoicesmessages.google.com";
+const ADSENSE_FRAME_SRC =
+  "https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com";
+const ADSENSE_IMG_SRC =
+  "https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google";
+const ADSENSE_CONNECT_SRC =
+  "https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com";
+
 // Next.js hydration uses inline script tags; other directives stay strict.
 const contentSecurityPolicy = [
   "default-src 'self'",
@@ -14,13 +24,13 @@ const contentSecurityPolicy = [
   "object-src 'none'",
   "frame-ancestors 'none'",
   "form-action 'self' https://pehkzhezdstqjtnhxjzn.supabase.co https://accounts.google.com",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline' ${ADSENSE_SCRIPT_SRC}${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
-  `img-src 'self' data: blob: ${SUPABASE_HOST} https://lh3.googleusercontent.com https://images.unsplash.com`,
+  `img-src 'self' data: blob: ${SUPABASE_HOST} https://lh3.googleusercontent.com https://images.unsplash.com ${ADSENSE_IMG_SRC}`,
   `media-src 'self' data: blob: ${SUPABASE_HOST}`,
-  `connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co https://unpkg.com${isDev ? " ws://localhost:* ws://127.0.0.1:*" : ""}`,
-  "frame-src 'self' https://accounts.google.com",
+  `connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co https://unpkg.com ${ADSENSE_CONNECT_SRC}${isDev ? " ws://localhost:* ws://127.0.0.1:*" : ""}`,
+  `frame-src 'self' https://accounts.google.com ${ADSENSE_FRAME_SRC}`,
   "worker-src 'self' blob:",
   "manifest-src 'self'",
 ].join("; ");
