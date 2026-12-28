@@ -70,19 +70,19 @@ export default function PrivasiPage() {
       <Section title="Layanan pihak ketiga">
         <p>
           Fude memakai layanan berikut untuk menjalankan aplikasi: Supabase
-          (database, login, dan penyimpanan foto), Vercel (hosting), Google (login
-          dan iklan AdSense), serta penyedia AI seperti Groq dan Gemini untuk fitur
-          terjemahan dan latihan. Teks yang kamu kirim ke fitur AI diproses oleh
-          penyedia tersebut.
+          (database, login, dan penyimpanan foto), Netlify (hosting), Google (login
+          dan iklan AdSense), Adsterra (iklan), serta penyedia AI seperti Groq dan
+          Gemini untuk fitur terjemahan dan latihan. Teks yang kamu kirim ke fitur
+          AI diproses oleh penyedia tersebut.
         </p>
       </Section>
 
       <Section title="Iklan dan cookie">
         <p>
-          Fude dapat menampilkan iklan dari Google AdSense agar layanan tetap
-          gratis. Google dan mitranya dapat memakai cookie atau pengenal perangkat
-          untuk menampilkan, mengukur, dan menyesuaikan iklan berdasarkan kunjungan
-          kamu ke Fude atau situs lain.
+          Fude dapat menampilkan iklan dari Google AdSense dan Adsterra agar
+          layanan tetap gratis. Google, Adsterra, dan mitranya dapat memakai cookie
+          atau pengenal perangkat untuk menampilkan, mengukur, dan menyesuaikan
+          iklan berdasarkan kunjungan kamu ke Fude atau situs lain.
         </p>
         <p>
           Kamu bisa mengatur atau menonaktifkan iklan yang dipersonalisasi lewat{" "}
@@ -102,6 +102,15 @@ export default function PrivasiPage() {
             className="font-semibold text-[#D9B66D] underline underline-offset-2"
           >
             kebijakan iklan Google
+          </a>
+          . Informasi iklan Adsterra ada di{" "}
+          <a
+            href="https://adsterra.com/privacy-policy/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#D9B66D] underline underline-offset-2"
+          >
+            kebijakan privasi Adsterra
           </a>
           . Menghapus data situs di browser juga menghapus data tamu yang tersimpan
           secara lokal.

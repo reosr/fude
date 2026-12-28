@@ -35,6 +35,7 @@ const FUDE_DEVICE_BOOTSTRAP_SCRIPT =
   "(function(){try{var u=navigator.userAgent||'';if(!/Mobi|Android|iPhone|iPad|iPod|Windows Phone/i.test(u))return;var m=navigator.deviceMemory||0,c=navigator.hardwareConcurrency||0;if((m>0&&m<=4)||(c>0&&c<=2)){var d=document.documentElement;d.setAttribute('data-fude-tier','low');d.setAttribute('data-fude-mobile','true')}}catch(e){}})()";
 
 const ADSENSE_CLIENT = (process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "").trim();
+const ADSTERRA_VERIFICATION = (process.env.NEXT_PUBLIC_ADSTERRA_VERIFICATION ?? "").trim();
 
 // Font untuk teks biasa
 const inter = Inter({
@@ -53,6 +54,9 @@ export const metadata: Metadata = {
     title: "Fude",
     statusBarStyle: "black-translucent",
   },
+  ...(ADSTERRA_VERIFICATION
+    ? { other: { "adsterra-site-verification": ADSTERRA_VERIFICATION } }
+    : {}),
 };
 
 export const viewport: Viewport = {

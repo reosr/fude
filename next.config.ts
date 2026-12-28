@@ -6,6 +6,11 @@ const isDev = process.env.NODE_ENV !== "production";
 // (bucket fude-assets berisi audio & gambar).
 const SUPABASE_HOST = "https://pehkzhezdstqjtnhxjzn.supabase.co";
 
+// Host iklan Adsterra (banner iframe + rotasi domain mitra). Keep in sync with
+// components/AdsterraBanner.tsx.
+const ADSTERRA_SRC =
+  "https://*.highperformanceformat.com https://*.effectivegatecpm.com https://*.effectiveratecpm.com https://*.profitableratecpm.com https://*.highperformancecpmgate.com https://*.highperformancecpm.com https://*.highcpmrevenuegate.com https://*.highrevenuenetwork.com https://*.revenuecpmgate.com https://*.cpmrevenuegate.com https://*.topdisplaynetwork.com https://*.variouscreativeformats.com https://*.effectivecreativeformats.com https://*.profitablecpmratenetwork.com https://*.creative-sb1.com";
+
 // CSP enforced in all environments. Inline scripts are still allowed because
 // Google AdSense hosts. Keep in sync with components/AdSlot.tsx.
 const ADSENSE_SCRIPT_SRC =
@@ -24,13 +29,13 @@ const contentSecurityPolicy = [
   "object-src 'none'",
   "frame-ancestors 'none'",
   "form-action 'self' https://pehkzhezdstqjtnhxjzn.supabase.co https://accounts.google.com",
-  `script-src 'self' 'unsafe-inline' ${ADSENSE_SCRIPT_SRC}${isDev ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline' ${ADSENSE_SCRIPT_SRC} ${ADSTERRA_SRC}${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
-  `img-src 'self' data: blob: ${SUPABASE_HOST} https://lh3.googleusercontent.com https://images.unsplash.com ${ADSENSE_IMG_SRC}`,
+  `img-src 'self' data: blob: ${SUPABASE_HOST} https://lh3.googleusercontent.com https://images.unsplash.com ${ADSENSE_IMG_SRC} ${ADSTERRA_SRC}`,
   `media-src 'self' data: blob: ${SUPABASE_HOST}`,
-  `connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co https://unpkg.com ${ADSENSE_CONNECT_SRC}${isDev ? " ws://localhost:* ws://127.0.0.1:*" : ""}`,
-  `frame-src 'self' https://accounts.google.com ${ADSENSE_FRAME_SRC}`,
+  `connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co https://unpkg.com ${ADSENSE_CONNECT_SRC} ${ADSTERRA_SRC}${isDev ? " ws://localhost:* ws://127.0.0.1:*" : ""}`,
+  `frame-src 'self' https://accounts.google.com ${ADSENSE_FRAME_SRC} ${ADSTERRA_SRC}`,
   "worker-src 'self' blob:",
   "manifest-src 'self'",
 ].join("; ");
