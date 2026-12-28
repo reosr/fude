@@ -6,6 +6,7 @@ import {
   BookOpen,
   BookText,
   BriefcaseBusiness,
+  GraduationCap,
   Layers,
   MessageCircle,
   Trophy,
@@ -18,7 +19,11 @@ import sswVocabData from "@/data/ssw-vocab.json";
 import { getProgress } from "@/lib/progress";
 import { getUnlockedVocab } from "@/lib/vocab";
 import { getActiveVocabularyTrack } from "@/lib/vocab-preferences";
-import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
+import {
+  PROFILE_UPDATED_EVENT,
+  XP_REWARDS_KEY,
+  XP_UPDATED_EVENT,
+} from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { getMemorizedVocabKeys } from "@/lib/memorized";
 import { getMemorizedVocabKey } from "@/lib/vocab-identity";
@@ -29,6 +34,30 @@ type FlashcardProgress = {
   memorized: number;
   available: number;
 };
+
+type VocabPracticeProgress = {
+  mastered: number;
+  available: number;
+};
+
+function getVocabPracticeKeys(): Set<string> {
+  const keys = new Set<string>();
+  if (typeof window === "undefined") return keys;
+  try {
+    const raw = window.localStorage.getItem(XP_REWARDS_KEY);
+    const rewards: string[] = raw ? JSON.parse(raw) : [];
+    for (const id of rewards) {
+      if (typeof id !== "string" || !id.startsWith("vocab-practice:")) continue;
+      const rest = id.slice("vocab-practice:".length);
+      const sep = rest.indexOf(":");
+      if (sep < 0) continue;
+      keys.add(`${rest.slice(0, sep)}|${rest.slice(sep + 1)}`);
+    }
+  } catch {
+    // Abaikan data reward yang tidak valid.
+  }
+  return keys;
+}
 
 const IRODORI_PREFIXES = [
   "starter-",
@@ -52,6 +81,10 @@ export default function LearningJourneyOverview() {
   const [flashReady, setFlashReady] = useState(false);
   const [flashcardProgress, setFlashcardProgress] = useState<FlashcardProgress>({
     memorized: 0,
+    available: 0,
+  });
+  const [vocabPractice, setVocabPractice] = useState<VocabPracticeProgress>({
+    mastered: 0,
     available: 0,
   });
 
@@ -89,6 +122,17 @@ export default function LearningJourneyOverview() {
           memorized: memorizedKeys.size,
           available: availableKeys.size,
         });
+
+        const availableRawKeys = new Set(
+          vocab.map((item) => `${item.kanji}|${item.kana}`)
+        );
+        const masteredPractice = [...getVocabPracticeKeys()].filter((key) =>
+          availableRawKeys.has(key)
+        ).length;
+        setVocabPractice({
+          mastered: masteredPractice,
+          available: availableKeys.size,
+        });
         setFlashReady(true);
       } catch (error) {
         console.error("Gagal memuat ringkasan Flashcard:", error);
@@ -106,6 +150,7 @@ export default function LearningJourneyOverview() {
     window.addEventListener("fude:local-data-changed", handleRefresh);
     window.addEventListener("fude:irodori-progress-updated", handleRefresh);
     window.addEventListener(PROFILE_UPDATED_EVENT, handleRefresh);
+    window.addEventListener(XP_UPDATED_EVENT, handleRefresh);
 
     return () => {
       active = false;
@@ -114,6 +159,7 @@ export default function LearningJourneyOverview() {
       window.removeEventListener("fude:local-data-changed", handleRefresh);
       window.removeEventListener("fude:irodori-progress-updated", handleRefresh);
       window.removeEventListener(PROFILE_UPDATED_EVENT, handleRefresh);
+      window.removeEventListener(XP_UPDATED_EVENT, handleRefresh);
     };
   }, [refreshLocalProgress, isAdmin, adminLoading]);
 
@@ -223,6 +269,18 @@ export default function LearningJourneyOverview() {
       icon: Layers,
       tone: "text-[#8ED8B4]",
       bar: "bg-[#269B70]",
+    },
+    {
+      title: "Latihan Kosakata",
+      subtitle: "Uji hafalan arti kosakata",
+      detail: `${vocabPractice.mastered}/${vocabPractice.available} kata dikuasai`,
+      current: vocabPractice.mastered,
+      total: vocabPractice.available,
+      pending: !flashReady,
+      href: "/latihan-kosakata",
+      icon: GraduationCap,
+      tone: "text-[#C3A6E8]",
+      bar: "bg-[#7D5BB8]",
     },
   ];
 
