@@ -818,12 +818,14 @@ export function mergeFudeData(
   }
 
   const localSswFields = local.studyProgress.completedSswFields ?? [];
+  const localSswChapters = local.studyProgress.completedSswChapters ?? [];
   const studyProgress: StudyProgress = preferCloud
     ? {
         completedPracticalCategories: [
           ...(cloud.studyProgress?.completed_practical_categories ?? []),
         ],
         completedSswFields: [...localSswFields],
+        completedSswChapters: [...localSswChapters],
         completedStories: [...(cloud.studyProgress?.completed_stories ?? [])],
       }
     : {
@@ -832,6 +834,7 @@ export function mergeFudeData(
           cloud.studyProgress?.completed_practical_categories ?? []
         ),
         completedSswFields: [...localSswFields],
+        completedSswChapters: [...localSswChapters],
         completedStories: mergeUnique(
           local.studyProgress.completedStories,
           cloud.studyProgress?.completed_stories ?? []

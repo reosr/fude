@@ -12,6 +12,7 @@ import {
 export interface StudyProgress {
   completedPracticalCategories: string[];
   completedSswFields: string[];
+  completedSswChapters: string[];
   completedStories: string[];
 }
 
@@ -21,6 +22,7 @@ export const STUDY_PROGRESS_UPDATED_EVENT = "fude:learning-progress-updated";
 const EMPTY_PROGRESS: StudyProgress = {
   completedPracticalCategories: [],
   completedSswFields: [],
+  completedSswChapters: [],
   completedStories: [],
 };
 
@@ -45,6 +47,7 @@ function normalizeProgress(value: unknown): StudyProgress {
   return {
     completedPracticalCategories: uniqueStrings(raw.completedPracticalCategories),
     completedSswFields: uniqueStrings(raw.completedSswFields),
+    completedSswChapters: uniqueStrings(raw.completedSswChapters),
     completedStories: uniqueStrings(raw.completedStories),
   };
 }
@@ -104,9 +107,11 @@ function updateProgress(
   if (
     next.completedPracticalCategories.length === current.completedPracticalCategories.length &&
     next.completedSswFields.length === current.completedSswFields.length &&
+    next.completedSswChapters.length === current.completedSswChapters.length &&
     next.completedStories.length === current.completedStories.length &&
     next.completedPracticalCategories.every((id) => current.completedPracticalCategories.includes(id)) &&
     next.completedSswFields.every((id) => current.completedSswFields.includes(id)) &&
+    next.completedSswChapters.every((id) => current.completedSswChapters.includes(id)) &&
     next.completedStories.every((id) => current.completedStories.includes(id))
   ) {
     return;
@@ -166,6 +171,24 @@ export function completeSswField(fieldId: string): void {
   }
 }
 
+export function completeSswChapter(
+  fieldId: string,
+  chapterId: string,
+  isLastChapter: boolean
+): void {
+  if (typeof fieldId !== "string" || !/^[a-z0-9-]{1,80}$/.test(fieldId)) return;
+  if (typeof chapterId !== "string" || !/^[1-9][0-9]?$/.test(chapterId)) return;
+
+  const key = `${fieldId}:${chapterId}`;
+  if (!getSnapshot().completedSswChapters.includes(key)) {
+    updateProgress((current) => ({
+      ...current,
+      completedSswChapters: [...current.completedSswChapters, key],
+    }));
+  }
+  if (isLastChapter) completeSswField(fieldId);
+}
+
 export function completeReadingStory(storyId: string): void {
   if (typeof storyId !== "string" || !/^[a-z0-9-]{1,100}$/.test(storyId)) return;
 
@@ -193,6 +216,7 @@ export function getStudyProgress(): StudyProgress {
   return {
     completedPracticalCategories: [...current.completedPracticalCategories],
     completedSswFields: [...current.completedSswFields],
+    completedSswChapters: [...current.completedSswChapters],
     completedStories: [...current.completedStories],
   };
 }

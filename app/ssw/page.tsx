@@ -24,6 +24,7 @@ import {
 import type { LucideIcon } from "lucide-react";
 import BackButton from "@/components/BackButton";
 import sswVocabData from "@/data/ssw-vocab.json";
+import { findSswMaterial } from "@/lib/ssw-materials";
 import { useStudyProgress } from "@/lib/study-progress";
 
 type SswField = {
@@ -108,6 +109,7 @@ export default function SswPage() {
         {FIELDS.map((field) => {
           const Icon = FIELD_ICONS[field.id] ?? HeartPulse;
           const done = progress.completedSswFields.includes(field.id);
+          const chapterCount = findSswMaterial(field.id)?.chapters.length ?? 0;
           return (
             <Link
               key={field.id}
@@ -128,7 +130,7 @@ export default function SswPage() {
                   {field.title}
                 </span>
                 <span className="mt-0.5 block text-[11px] text-[rgb(var(--fp-muted))]">
-                  {field.vocab.length} kata · {done ? "Selesai" : "Belum selesai"}
+                  {chapterCount} bab · {field.vocab.length} kata · {done ? "Selesai" : "Belum selesai"}
                 </span>
               </span>
               <span className="shrink-0 text-[rgb(var(--fp-gold-bright))]">
