@@ -20,6 +20,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import "../../../profil/fude-profile-themes.css";
+import InFeedAd from "@/components/InFeedAd";
 
 const speakers = IRODORI_SPEAKERS;
 const friendYui = { ...speakers.yui, name: "Yui", role: "Teman" };
@@ -281,6 +282,8 @@ export default function IrodoriElementaryTwoLessonEighteenPage() {
           {vocabRows.map(([jp, reading, meaning]) => <article key={jp} className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3"><JapaneseVocabularyReading reading={reading} meaning={meaning} contentClassName="font-mincho text-base leading-relaxed text-[rgb(var(--fp-gold-pale))]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[rgb(var(--fp-accent))]" romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-muted))]" translationClassName="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">{jp}</JapaneseVocabularyReading></article>)}
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-accent))]">KANJI UTAMA</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Sepuluh kata kanji pada materi resmi</h2></div>
@@ -303,7 +306,8 @@ export default function IrodoriElementaryTwoLessonEighteenPage() {
         <div className="flex items-center justify-between gap-3"><p className="text-[10px] text-[rgb(var(--fp-muted))]">Draf hanya digunakan untuk latihan di halaman ini.</p><span className="text-[10px] tabular-nums text-[rgb(var(--fp-accent))]">{futureSpeechDraft.length} karakter</span></div>
       </section>
 
-      <section className="space-y-4">
+      <InFeedAd slot={2} />
+<section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-accent))]">SIMULASI SITUASI</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Gunakan bahasa Jepang dalam konteks</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Selesaikan kelima situasi dengan memilih jawaban yang paling sesuai. Semua simulasi harus benar untuk membuka evaluasi.</p></div>
         {simulations.map((task, index) => {
           const selected = simulationChoices[index];

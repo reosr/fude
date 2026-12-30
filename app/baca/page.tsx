@@ -15,6 +15,7 @@ import { getFudeProfile, saveFudeProfile } from "@/lib/gamification";
 import { assetUrl } from "@/lib/asset-url";
 import JapaneseReading from "@/components/JapaneseReading";
 import SlidingTabs from "@/components/SlidingTabs";
+import InFeedGrid from "@/components/InFeedGrid";
 import "../profil/fude-profile-themes.css";
 import "./baca-reader.css";
 
@@ -46,6 +47,25 @@ const DISPLAY_OPTIONS: { key: keyof DisplayPrefs; label: string }[] = [
 // Token warna aksen per penutur, urut sesuai kemunculan pertama dalam cerita.
 const SPEAKER_TONES = ["--fp-gold", "--fp-accent", "--fp-info", "--fp-success"];
 
+function formatBabs(babs?: number[]) {
+  if (!babs || babs.length === 0) return "";
+  const sorted = [...babs].sort((a, b) => a - b);
+  const parts: string[] = [];
+  let start = sorted[0];
+  let prev = sorted[0];
+  for (let i = 1; i <= sorted.length; i++) {
+    const current = sorted[i];
+    if (current === prev + 1) {
+      prev = current;
+      continue;
+    }
+    parts.push(start === prev ? String(start) : `${start}–${prev}`);
+    start = current;
+    prev = current;
+  }
+  return parts.join(", ");
+}
+
 export default function Baca() {
   const studyProgress = useStudyProgress();
   const { speed } = useAudioSpeed();
@@ -57,6 +77,7 @@ export default function Baca() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const [display, setDisplay] = useState<DisplayPrefs>(DEFAULT_DISPLAY);
   const [levelFilter, setLevelFilter] = useState<string>("all");
+  const [babFilter, setBabFilter] = useState<string>("all");
   const [unreadOnly, setUnreadOnly] = useState(false);
   const [readingIndex, setReadingIndex] = useState(0);
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -71,6 +92,34 @@ export default function Baca() {
     () => Array.from(new Set(storyIndex.map((story) => String(story.level)))).sort(),
     []
   );
+
+  const babGroups = useMemo(() => {
+    return levels
+      .map((level) => {
+        const babs = Array.from(
+          new Set(
+            storyIndex
+              .filter((story) => String(story.level) === level)
+              .flatMap((story) => (Array.isArray(story.babs) ? story.babs : []))
+          )
+        ).sort((a, b) => a - b);
+        return { level, babs };
+      })
+      .filter((group) => group.babs.length > 0);
+  }, [levels]);
+
+  const handleLevelChange = (next: string) => {
+    setLevelFilter(next);
+    setBabFilter("all");
+  };
+
+  const handleBabChange = (value: string) => {
+    setBabFilter(value);
+    if (value !== "all") {
+      const [level] = value.split(":");
+      if (levelFilter !== level) setLevelFilter(level);
+    }
+  };
 
   const speakerColors = useMemo(() => {
     const map = new Map<string, string>();
@@ -320,6 +369,11 @@ export default function Baca() {
   if (!selectedStory) {
     const visibleStories = storyIndex.filter((story) => {
       if (levelFilter !== "all" && String(story.level) !== levelFilter) return false;
+      if (babFilter !== "all") {
+        const [babLevel, babValue] = babFilter.split(":");
+        if (String(story.level) !== babLevel) return false;
+        if (!Array.isArray(story.babs) || !story.babs.includes(Number(babValue))) return false;
+      }
       if (unreadOnly && studyProgress.completedStories.includes(story.id)) return false;
       return true;
     });
@@ -370,8 +424,25 @@ export default function Baca() {
               variant="tonal"
               options={levelOptions}
               value={levelFilter}
-              onChange={setLevelFilter}
+              onChange={handleLevelChange}
             />
+            <select
+              value={babFilter}
+              onChange={(event) => handleBabChange(event.target.value)}
+              aria-label="Filter bab"
+              className="rounded-full border border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] px-3 py-1.5 text-[11px] font-bold text-[rgb(var(--fp-muted))] outline-none transition-colors duration-300 hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-text))] focus-visible:border-[rgb(var(--fp-gold)/0.55)] sm:text-xs"
+            >
+              <option value="all">Semua bab</option>
+              {babGroups.map((group) => (
+                <optgroup key={group.level} label={group.level}>
+                  {group.babs.map((bab) => (
+                    <option key={bab} value={`${group.level}:${bab}`}>
+                      Bab {bab}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
             <span className="mx-1 hidden h-4 w-px bg-[rgb(var(--fp-line)/0.12)] sm:block" aria-hidden="true" />
             <button
               type="button"
@@ -396,8 +467,11 @@ export default function Baca() {
             Tidak ada cerita yang cocok dengan filter ini. Ubah level atau matikan &quot;Belum dibaca&quot;.
           </p>
         ) : (
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {visibleStories.map((story) => {
+          <InFeedGrid
+            items={visibleStories}
+            getKey={(story) => story.id}
+            className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3"
+            renderItem={(story) => {
               const done = studyProgress.completedStories.includes(story.id);
               return (
                 <button
@@ -417,9 +491,16 @@ export default function Baca() {
                   </span>
 
                   <div className="relative flex w-full flex-wrap items-center justify-between gap-2">
-                    <span className="rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-3 py-1 text-[10px] font-black tracking-[0.18em] text-[rgb(var(--fp-gold-bright))]">
-                      TINGKAT {story.level}
-                    </span>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <span className="rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-3 py-1 text-[10px] font-black tracking-[0.18em] text-[rgb(var(--fp-gold-bright))]">
+                        TINGKAT {story.level}
+                      </span>
+                      {story.babs && story.babs.length > 0 && (
+                        <span className="rounded-full border border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] px-2.5 py-1 text-[10px] font-bold text-[rgb(var(--fp-muted))]">
+                          Bab {formatBabs(story.babs)}
+                        </span>
+                      )}
+                    </div>
                     <div className="flex flex-wrap items-center gap-1.5">
                       {done && (
                         <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[rgb(var(--fp-success))]">
@@ -451,8 +532,8 @@ export default function Baca() {
                   </div>
                 </button>
               );
-            })}
-          </div>
+            }}
+          />
         )}
       </div>
     );
@@ -534,9 +615,14 @@ export default function Baca() {
         <h2 className="relative text-3xl font-bold leading-tight text-[rgb(var(--fp-text))] md:text-4xl">
           {selectedStory.title}
         </h2>
-        <p className="relative mt-2 text-sm text-[rgb(var(--fp-muted))]">
-          {totalSentences} kalimat, perkiraan {estimatedMinutes} menit baca
-        </p>
+        <div className="relative mt-2 flex flex-wrap items-center gap-2 text-sm text-[rgb(var(--fp-muted))]">
+          {selectedStory.babs && selectedStory.babs.length > 0 && (
+            <span className="rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-2.5 py-0.5 text-[10px] font-bold text-[rgb(var(--fp-gold-bright))]">
+              Bab {formatBabs(selectedStory.babs)}
+            </span>
+          )}
+          <span>{totalSentences} kalimat, perkiraan {estimatedMinutes} menit baca</span>
+        </div>
       </section>
 
       {/* BAR KONTROL: tetap terlihat saat scroll */}
@@ -735,6 +821,19 @@ export default function Baca() {
           <span className="baca-end__line" />
         </div>
       </section>
+
+      {selectedStory.patterns && selectedStory.patterns.length > 0 && (
+        <details className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-4 md:p-5">
+          <summary className="cursor-pointer text-sm font-bold text-[rgb(var(--fp-gold-bright))]">
+            Pola kalimat ({selectedStory.patterns.length})
+          </summary>
+          <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-[rgb(var(--fp-text))]">
+            {selectedStory.patterns.map((pattern, index) => (
+              <li key={index}>{pattern}</li>
+            ))}
+          </ol>
+        </details>
+      )}
 
       {/* AKHIR CERITA: tandai selesai dan lanjut ke cerita berikutnya */}
       <section className={`baca-finish ${isStoryCompleted ? "baca-finish--done" : ""}`}>

@@ -6,6 +6,8 @@ import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progr
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
 import IrodoriLoginBanner from "@/components/IrodoriLoginBanner";
+import InFeedAd from "@/components/InFeedAd";
+import { Fragment } from "react";
 import "../../profil/fude-profile-themes.css";
 
 const lessons = Array.from({ length: 18 }, (_, index) => index + 1);
@@ -198,9 +200,10 @@ export default function IrodoriElementaryOnePage() {
               </>
             );
 
-            return isAvailable ? (
+            return (
+              <Fragment key={lesson}>
+              {isAvailable ? (
               <Link
-                key={lesson}
                 href={
                   lesson === 1
                     ? "/irodori/elementary-1/lesson-1"
@@ -243,12 +246,14 @@ export default function IrodoriElementaryOnePage() {
                 {content}
               </Link>
             ) : (
-              <article
-                key={lesson}
-                className="rounded-2xl border border-white/[0.06] bg-[rgb(var(--fp-bg)/0.8)] p-5 opacity-65"
-              >
+              <article className="rounded-2xl border border-white/[0.06] bg-[rgb(var(--fp-bg)/0.8)] p-5 opacity-65">
                 {content}
               </article>
+            )}
+              {(lesson === 6 || lesson === 12) && (
+                <InFeedAd slot={lesson === 6 ? 1 : 2} />
+              )}
+              </Fragment>
             );
           })}
         </div>

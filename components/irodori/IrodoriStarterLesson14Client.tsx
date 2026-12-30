@@ -24,6 +24,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import type { IrodoriStarterLesson14Data } from "@/components/irodori/data/IrodoriStarterLesson14Data";
+import InFeedAd from "@/components/InFeedAd";
 
 type Task = {
   prompt: ReactNode;
@@ -136,6 +137,8 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
           ))}
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">DIALOG 01–05</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Dengarkan dan pahami percakapan</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Dialog orisinal Fude dengan furigana pada kanji. Baca, dengarkan, lalu perhatikan cara bertanya dan menjelaskan lokasi.</p></div>
@@ -230,7 +233,8 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
         </div>
       </section>
 
-      <section className="space-y-4 rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 md:p-5">
+      <InFeedAd slot={2} />
+<section className="space-y-4 rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 md:p-5">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">SIMULASI 01 · BERTANYA LOKASI</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Cari toilet di dalam gedung</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Kamu sedang berada di lobi. Peta sederhana menunjukkan toilet berada di lorong bagian depan.</p></div>
         <div className="rounded-xl border border-white/[0.07] bg-black/15 p-4">
           <p className="text-[9px] font-bold tracking-[0.15em] text-[rgb(var(--fp-gold-bright))]">PETUNJUK LOKASI</p>

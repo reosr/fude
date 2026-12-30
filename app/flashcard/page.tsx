@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 
 import Link from "next/link";
 import { useState, useEffect, useRef, useLayoutEffect, useCallback, type ReactNode } from "react";
@@ -17,6 +18,7 @@ import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } f
 import { typeBadgeClass } from "../../components/verbType";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import InFeedGrid from "@/components/InFeedGrid";
 import BackButton from "@/components/BackButton";
 import { assetUrl } from "@/lib/asset-url";
 
@@ -226,6 +228,7 @@ export default function Flashcard() {
   });
   const [wordTypeFilter, setWordTypeFilter] = useState<"all" | "verbs" | "general">("all");
   const [isModalOpen, setIsModalOpen] = useState(false);
+  useBodyScrollLock(isModalOpen);
   const [isDeckListOpen, setIsDeckListOpen] = useState(false);
   // Admin bisa mematikan bypass materi supaya melihat deck yang sama dengan pelajar biasa.
   const [previewAsStudent, setPreviewAsStudent] = useState(false);
@@ -401,38 +404,6 @@ useEffect(() => {
     }
   }, [speed]);
 
-  // Kunci scroll halaman saat Daftar Hafalan terbuka (termasuk iOS Safari).
-  useEffect(() => {
-    if (!isModalOpen) return;
-    const html = document.documentElement;
-    const body = document.body;
-    const scrollY = window.scrollY;
-    const scrollbar = window.innerWidth - html.clientWidth;
-    const prev = {
-      htmlOverflow: html.style.overflow,
-      overflow: body.style.overflow,
-      position: body.style.position,
-      top: body.style.top,
-      width: body.style.width,
-      paddingRight: body.style.paddingRight,
-    };
-    html.style.overflow = "hidden";
-    body.style.overflow = "hidden";
-    body.style.position = "fixed";
-    body.style.top = `-${scrollY}px`;
-    body.style.width = "100%";
-    if (scrollbar > 0) body.style.paddingRight = `${scrollbar}px`;
-    return () => {
-      html.style.overflow = prev.htmlOverflow;
-      body.style.overflow = prev.overflow;
-      body.style.position = prev.position;
-      body.style.top = prev.top;
-      body.style.width = prev.width;
-      body.style.paddingRight = prev.paddingRight;
-      window.scrollTo(0, scrollY);
-    };
-  }, [isModalOpen]);
-
   useEffect(() => {
     if (!undoKey) return;
     const t = window.setTimeout(() => setUndoKey(null), 4500);
@@ -476,6 +447,10 @@ useEffect(() => {
       ? generalDeck
       : sourceDeck;
   const filteredDeck = typeFilteredDeck.filter((card) => !memorized.includes(getMemorizedVocabKey(card)));
+  const memorizedDeck = deck.filter((v, i, self) => {
+    const key = getMemorizedVocabKey(v);
+    return memorized.includes(key) && self.findIndex((item) => getMemorizedVocabKey(item) === key) === i;
+  });
   const safeCurrentIndex = filteredDeck.length > 0
     ? currentIndex % filteredDeck.length
     : 0;
@@ -1067,10 +1042,13 @@ useEffect(() => {
                 <X size={20} />
               </button>
             </div>
-            <div className="p-4 overflow-y-auto overscroll-contain space-y-2">
-              {filteredDeck.map((v, i) => (
+            <div className="p-4 overflow-y-auto overscroll-contain">
+              <InFeedGrid
+                items={filteredDeck}
+                getKey={(v) => v.uid}
+                className="space-y-2"
+                renderItem={(v, i) => (
                 <div
-                  key={v.uid}
                   className="flex items-start gap-3 rounded-xl border border-[#33312E] bg-[#1E1D1B] px-3 py-2.5"
                 >
                   <span className="w-6 shrink-0 pt-1 text-right text-[11px] tabular-nums text-[#A3A099]">
@@ -1092,7 +1070,8 @@ useEffect(() => {
                     </p>
                   </div>
                 </div>
-              ))}
+                )}
+              />
             </div>
           </div>
         </div>
@@ -1120,16 +1099,15 @@ useEffect(() => {
               </button>
             </div>
 
-            <div className="p-5 overflow-y-auto overscroll-contain grid grid-cols-2 md:grid-cols-3 gap-3">
-              {deck
-                .filter((v, i, self) => {
-                  const key = getMemorizedVocabKey(v);
-                  return memorized.includes(key) && self.findIndex((item) => getMemorizedVocabKey(item) === key) === i;
-                })
-                .map((v, i) => {
+            <div className="p-5 overflow-y-auto overscroll-contain">
+              <InFeedGrid
+                items={memorizedDeck}
+                getKey={(v, i) => `${v.kanji}-${v.kana}-${i}`}
+                className="grid grid-cols-2 md:grid-cols-3 gap-3"
+                renderItem={(v, i) => {
                   const modalImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
                   return (
-                    <div key={i} className="relative bg-[#1E1D1B] border border-[#33312E] rounded-xl overflow-hidden p-4 flex flex-col items-center justify-center text-center shadow-lg group min-h-[120px]">
+                    <div className="relative bg-[#1E1D1B] border border-[#33312E] rounded-xl overflow-hidden p-4 flex flex-col items-center justify-center text-center shadow-lg group min-h-[120px]">
                       <Image src={modalImage} alt="" fill sizes="(max-width: 768px) 50vw, 33vw" unoptimized aria-hidden="true" className="absolute inset-0 w-full h-full object-cover opacity-20" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
                       <button 
@@ -1152,7 +1130,8 @@ useEffect(() => {
                       </div>
                     </div>
                   );
-                })}
+                }}
+              />
             </div>
           </div>
         </div>

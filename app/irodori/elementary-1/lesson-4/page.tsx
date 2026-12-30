@@ -24,6 +24,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import "../../../profil/fude-profile-themes.css";
+import InFeedAd from "@/components/InFeedAd";
 
 const speakers = IRODORI_SPEAKERS;
 const lessonId = "elementary1-04";
@@ -432,6 +433,8 @@ export default function IrodoriElementaryOneLessonFourPage() {
           ))}
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div>
@@ -532,7 +535,8 @@ export default function IrodoriElementaryOneLessonFourPage() {
         </div>
       </section>
 
-      <section className="space-y-4">
+      <InFeedAd slot={2} />
+<section className="space-y-4">
         <div>
           <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">SIMULASI INTERAKTIF</p>
           <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Gunakan ungkapan dalam situasi</h2>

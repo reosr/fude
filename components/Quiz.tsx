@@ -4,6 +4,7 @@
 import { useEffect, useState } from "react";
 import { RotateCcw, X } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
+import AdsterraBanner from "@/components/AdsterraBanner";
 import { addRubyFromParentheticalReadings, formatGrammarNotation } from "@/lib/japanese-text";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 import "./lesson/lesson-quiz.css";
@@ -366,6 +367,7 @@ export default function Quiz({
             <p className="lq-result__note lq-result__note--ok">
               Kamu lulus dan bisa lanjut ke materi berikutnya.
             </p>
+            <AdsterraBanner unit="square" className="my-2" />
             <div className="lq-actions">
               <button
                 type="button"

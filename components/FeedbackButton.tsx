@@ -11,6 +11,7 @@ import {
 import { usePathname } from "next/navigation";
 import { MessageSquarePlus, Send, X } from "lucide-react";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 
 const MAX_MESSAGE_LENGTH = 2000;
 const JLPT_EXAM_PATTERN = /^\/jlpt\/[^/]+\/[^/]+$/;
@@ -37,6 +38,7 @@ export default function FeedbackButton() {
     () => false
   );
   const [open, setOpen] = useState(false);
+  useBodyScrollLock(open);
   const [message, setMessage] = useState("");
   const [conversation, setConversation] = useState<ChatMessage[]>([]);
   const [sending, setSending] = useState(false);
@@ -179,7 +181,7 @@ export default function FeedbackButton() {
         type="button"
         onClick={openModal}
         aria-label="Kirim masukan"
-        className="fixed bottom-[calc(env(safe-area-inset-bottom,0px)+6.75rem)] right-3 z-[70] inline-flex min-h-11 items-center gap-2 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-3.5 text-xs font-bold text-[var(--fude-text)] shadow-lg shadow-black/25 backdrop-blur-xl transition-colors hover:bg-[var(--fude-surface-raised)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] md:bottom-6 md:right-6"
+        className="fixed bottom-[calc(env(safe-area-inset-bottom,0px)+6.75rem)] right-3 z-[70] inline-flex min-h-11 items-center gap-2 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 px-3.5 text-xs font-bold text-[var(--fude-text)] shadow-lg shadow-black/25 backdrop-blur-xl transition-colors hover:bg-[var(--fude-surface-raised)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] md:bottom-20 md:right-6"
       >
         <MessageSquarePlus size={17} className="text-[var(--fude-primary-text)]" />
         <span>Masukan</span>

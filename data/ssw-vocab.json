@@ -56,9 +56,9 @@
         "meaning": "Kursi roda"
       },
       {
-        "word": "<ruby>体位変換<rt>たいへんかん</rt></ruby>",
-        "reading": "たいへんかん",
-        "romaji": "taihenkan",
+        "word": "<ruby>体位変換<rt>たいいへんかん</rt></ruby>",
+        "reading": "たいいへんかん",
+        "romaji": "taiihenkan",
         "meaning": "Mengubah posisi tubuh"
       },
       {
@@ -1462,8 +1462,8 @@
         "meaning": "Saya kehilangan kunci kamar."
       },
       {
-        "word": "タオルをもう<ruby>一<rt>ひと</rt></ruby><ruby>枚<rt>まい</rt></ruby>ください。",
-        "reading": "タオルをもうひとまいください。",
+        "word": "タオルをもう<ruby>一<rt>いち</rt></ruby><ruby>枚<rt>まい</rt></ruby>ください。",
+        "reading": "タオルをもういちまいください。",
         "romaji": "taoru o mou ichimai kudasai",
         "meaning": "Tolong beri satu handuk lagi."
       },
@@ -1888,7 +1888,7 @@
       {
         "word": "トラクター",
         "reading": "トラクター",
-        "romaji": "torakuttaa",
+        "romaji": "torakutaa",
         "meaning": "Traktor"
       },
       {
@@ -2860,7 +2860,7 @@
       {
         "word": "<ruby>接着剤<rt>せっちゃくざい</rt></ruby>",
         "reading": "せっちゃくざい",
-        "romaji": "secchakuzai",
+        "romaji": "setchakuzai",
         "meaning": "Perekat / lem"
       },
       {

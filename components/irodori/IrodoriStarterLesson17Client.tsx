@@ -25,6 +25,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import type { IrodoriStarterLesson17Data } from "@/components/irodori/data/IrodoriStarterLesson17Data";
+import InFeedAd from "@/components/InFeedAd";
 
 type Task = {
   prompt: ReactNode;
@@ -139,6 +140,8 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
           ))}
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">DIALOG 01–05</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Dengarkan percakapan dan pesan</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Dialog orisinal Fude. Perhatikan bentuk lampau pada kata kerja dan cara menyampaikan kesan.</p></div>
@@ -323,7 +326,8 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
         </div>
       </section>
 
-      <section className="space-y-4">
+      <InFeedAd slot={2} />
+<section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">SIMULASI 01 · KEGIATAN AKHIR PEKAN</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Jawab pertanyaan tentang hari libur</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Yui bertanya apa yang dilakukan Kenji pada hari Sabtu. Petunjuknya: Kenji pergi menonton film bersama teman.</p></div>
         <div className="rounded-xl border border-[rgb(var(--fp-gold-soft)/0.2)] bg-[rgb(var(--fp-card-deep))] p-4">
           <p className="text-[9px] font-bold tracking-[0.15em] text-[rgb(var(--fp-gold-bright))]">PERTANYAAN</p>

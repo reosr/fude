@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Search } from "lucide-react";
+import InFeedGrid from "@/components/InFeedGrid";
 
 type ConjugationEntry = {
   kanji: string;
@@ -81,28 +82,30 @@ export default function BentukKata() {
         />
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {filtered.map((v, i) => (
-          <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
-            <div className="flex justify-between items-start mb-4">
-              <div>
-                <h3 className="font-bold text-2xl text-[#EAE6DD] font-mincho">{v.kanji}</h3>
-                <p className="text-sm text-[#A3A099]">{v.kana}</p>
+      {filtered.length === 0 ? (
+        <div className="text-center py-10 text-[#A3A099]">
+          Tidak ada kata kerja yang cocok.
+        </div>
+      ) : (
+        <InFeedGrid
+          items={filtered}
+          getKey={(v, i) => `${v.kanji}-${v.kana}-${i}`}
+          className="grid grid-cols-1 md:grid-cols-2 gap-4"
+          renderItem={(v) => (
+            <div className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
+              <div className="flex justify-between items-start mb-4">
+                <div>
+                  <h3 className="font-bold text-2xl text-[#EAE6DD] font-mincho">{v.kanji}</h3>
+                  <p className="text-sm text-[#A3A099]">{v.kana}</p>
+                </div>
+                <span className="text-sm font-medium text-[#C93438] bg-[#C93438]/10 px-2 py-1 rounded-md">
+                  {v.meaning}
+                </span>
               </div>
-              <span className="text-sm font-medium text-[#C93438] bg-[#C93438]/10 px-2 py-1 rounded-md">
-                {v.meaning}
-              </span>
             </div>
-            
-          
-          </div>
-        ))}
-        {filtered.length === 0 && (
-          <div className="col-span-full text-center py-10 text-[#A3A099]">
-            Tidak ada kata kerja yang cocok.
-          </div>
-        )}
-      </div>
+          )}
+        />
+      )}
     </div>
   );
 }

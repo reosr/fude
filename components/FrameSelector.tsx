@@ -4,7 +4,7 @@ import { memo, useCallback, useEffect, useMemo, useState, useSyncExternalStore, 
 import { createPortal } from "react-dom";
 import { Lock, X } from "lucide-react";
 import ProfilePicture from "@/components/ProfilePicture";
-import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
+import { getProfilePhotoSnapshot, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
@@ -398,14 +398,20 @@ export default function FrameSelector({ level }: { level: number }) {
   useEffect(() => {
     let active = true;
     let photoUrl: string | null = null;
+    let photoKey: string | null | undefined = undefined;
 
     const refreshPhoto = async () => {
       try {
-        const blob = await getProfilePhoto();
+        const snapshot = await getProfilePhotoSnapshot();
         if (!active) return;
-        if (photoUrl) URL.revokeObjectURL(photoUrl);
-        photoUrl = blob ? URL.createObjectURL(blob) : null;
+        if (snapshot.key === photoKey) return;
+        photoKey = snapshot.key;
+        const previous = photoUrl;
+        photoUrl = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
         setPhotoSrc(photoUrl);
+        if (previous) {
+          window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
+        }
       } catch (error) {
         console.error("Gagal memuat foto profil:", error);
       }

@@ -26,6 +26,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import type { IrodoriStarterLesson5Data } from "@/components/irodori/data/IrodoriStarterLesson5Data";
+import InFeedAd from "@/components/InFeedAd";
 
 
 
@@ -276,6 +277,8 @@ export default function IrodoriPemulaLessonFiveClient({ data }: { data: IrodoriS
           </p>
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
@@ -754,7 +757,8 @@ export default function IrodoriPemulaLessonFiveClient({ data }: { data: IrodoriS
         </div>
       </section>
 
-      <section className="space-y-4">
+      <InFeedAd slot={2} />
+<section className="space-y-4">
         <div>
           <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             LATIHAN SITUASI

@@ -5,6 +5,7 @@ import type { CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import { createClient } from "@/lib/supabase/client";
 import GoogleAuthButton from "@/components/GoogleAuthButton";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 
 const SEEN_KEY = "fude_login_prompt_seen";
 
@@ -50,6 +51,7 @@ type Props = {
 export default function LoginPrompt({ show, onClose, mandatory = false }: Props) {
   const supabase = useMemo(() => createClient(), []);
   const [visible, setVisible] = useState(false);
+  useBodyScrollLock(visible);
 
   useEffect(() => {
     if (!show) {

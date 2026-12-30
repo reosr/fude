@@ -133,7 +133,7 @@ const content: IrodoriLessonContent = {
     ["頑固", "がんこ · ganko", "Keras kepala"],
     ["飽きっぽい", "あきっぽい · akippoi", "Mudah bosan"],
     ["自分勝手", "じぶんかって · jibunkatte", "Egois; hanya memikirkan diri sendiri"],
-    ["優柔不断", "ゆうじゅうふだん · yuujufudan", "Ragu-ragu; sulit mengambil keputusan"],
+    ["優柔不断", "ゆうじゅうふだん · yuujuufudan", "Ragu-ragu; sulit mengambil keputusan"],
     ["せっかち", "せっかち · sekkachi", "Tidak sabaran; terburu-buru"],
     ["人見知り", "ひとみしり · hitomishiri", "Canggung dengan orang yang baru dikenal"],
     ["頼りになる", "たよりになる · tayori ni naru", "Bisa diandalkan"],

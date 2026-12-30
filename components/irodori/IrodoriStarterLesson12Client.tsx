@@ -23,6 +23,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import type { IrodoriStarterLesson12Data } from "@/components/irodori/data/IrodoriStarterLesson12Data";
+import InFeedAd from "@/components/InFeedAd";
 
 type Task = {
   prompt: ReactNode;
@@ -222,6 +223,8 @@ export default function IrodoriPemulaLessonTwelveClient({ data }: { data: Irodor
           ].map(([jp, reading, meaning]) => <article key={jp} className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3"><p className="font-mincho text-base text-[rgb(var(--fp-gold-pale))]">{jp}</p><p className="mt-1 text-[10px] text-[rgb(var(--fp-gold-bright))]">{reading}</p><p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">{meaning}</p><IrodoriVocabularyAudioButton word={jp} reading={reading} /></article>)}
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Memberi informasi dan mengajak teman</h2></div>
@@ -271,7 +274,8 @@ export default function IrodoriPemulaLessonTwelveClient({ data }: { data: Irodor
         ))}
       </section>
 
-      <section className="space-y-4">
+      <InFeedAd slot={2} />
+<section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">LATIHAN PRAKTIK</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Pahami pengumuman dan percakapan</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Jawab enam pertanyaan berdasarkan pengumuman, tanggal, dan dialog.</p></div>
         <div className="space-y-3">
           {practiceTasks.map((task, index) => {

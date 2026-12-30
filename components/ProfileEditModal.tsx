@@ -7,6 +7,7 @@ import type {
 } from "react";
 import { createPortal } from "react-dom";
 import { AlertCircle, Loader2, X } from "lucide-react";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import ProfilePhotoEditor, {
   DEFAULT_PHOTO_SETTINGS,
   type ProfilePhotoSettings,
@@ -189,6 +190,7 @@ function ModalBody({
   onChoosePhoto,
   onPickFile,
 }: Props) {
+  useBodyScrollLock(true);
   const [name, setName] = useState(() => normalizePlayerName(profileName));
   const [settings, setSettings] = useState<ProfilePhotoSettings>(profileSettings);
   const [confirmDiscard, setConfirmDiscard] = useState(false);

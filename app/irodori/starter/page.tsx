@@ -6,6 +6,8 @@ import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progr
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
 import IrodoriLoginBanner from "@/components/IrodoriLoginBanner";
+import InFeedAd from "@/components/InFeedAd";
+import { Fragment } from "react";
 import "../../profil/fude-profile-themes.css";
 
 const lessons = Array.from({ length: 18 }, (_, index) => index + 1);
@@ -199,21 +201,24 @@ export default function IrodoriStarterPage() {
               </>
             );
 
-            return isAvailable ? (
-              <Link
-                key={lesson}
-                href={`/irodori/starter/lesson-${lesson}`}
-                className="group rounded-2xl border border-[rgb(var(--fp-gold)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-card-deep))] p-5 shadow-lg shadow-black/10 transition-all hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold-soft)/0.6)]"
-              >
-                {content}
-              </Link>
-            ) : (
-              <article
-                key={lesson}
-                className="rounded-2xl border border-white/[0.06] bg-[rgb(var(--fp-bg)/0.8)] p-5 opacity-65"
-              >
-                {content}
-              </article>
+            return (
+              <Fragment key={lesson}>
+                {isAvailable ? (
+                  <Link
+                    href={`/irodori/starter/lesson-${lesson}`}
+                    className="group rounded-2xl border border-[rgb(var(--fp-gold)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-card-deep))] p-5 shadow-lg shadow-black/10 transition-all hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold-soft)/0.6)]"
+                  >
+                    {content}
+                  </Link>
+                ) : (
+                  <article className="rounded-2xl border border-white/[0.06] bg-[rgb(var(--fp-bg)/0.8)] p-5 opacity-65">
+                    {content}
+                  </article>
+                )}
+                {(lesson === 6 || lesson === 12) && (
+                  <InFeedAd slot={lesson === 6 ? 1 : 2} />
+                )}
+              </Fragment>
             );
           })}
         </div>

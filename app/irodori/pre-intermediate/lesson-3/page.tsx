@@ -99,7 +99,7 @@ const content: IrodoriLessonContent = {
     ["家賃", "やちん · yachin", "Uang sewa rumah atau apartemen"],
     ["間取り", "まどり · madori", "Denah dan susunan ruang"],
     ["広さ", "ひろさ · hirosa", "Luas ruangan"],
-    ["立地", "りっち · ricchi", "Lokasi; letak suatu tempat"],
+    ["立地", "りっち · ritchi", "Lokasi; letak suatu tempat"],
     ["築～年", "ちく～ねん · chiku ~ nen", "Usia bangunan selama ... tahun"],
     ["住宅地", "じゅうたくち · juutakuchi", "Kawasan perumahan"],
     ["不動産屋", "ふどうさんや · fudousan-ya", "Agen properti"],

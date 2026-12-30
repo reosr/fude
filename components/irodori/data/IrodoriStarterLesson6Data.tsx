@@ -231,7 +231,7 @@ const sideMenu = [
 
 const drinkMenu = [
   { jp: "オレンジジュース", reading: "orenji juusu", meaning: "Jus jeruk", price: "S ¥180 · M ¥230 · L ¥260", icon: "🧃" },
-  { jp: "ウーロン茶", reading: "uuroncha", meaning: "Teh oolong", price: "S ¥180 · M ¥230 · L ¥260", icon: "🍵" },
+  { jp: "ウーロン茶", reading: "ウーロンちゃ · uuroncha", meaning: "Teh oolong", price: "S ¥180 · M ¥230 · L ¥260", icon: "🍵" },
   { jp: "ホットコーヒー", reading: "hotto koohii", meaning: "Kopi panas", price: "S ¥180 · M ¥230 · L ¥260", icon: "☕" },
   { jp: "アイスコーヒー", reading: "aisu koohii", meaning: "Kopi dingin", price: "S ¥180 · M ¥230 · L ¥260", icon: "🧋" },
   { jp: "水", reading: "みず · mizu", meaning: "Air putih", price: "無料 · gratis", icon: "💧" },

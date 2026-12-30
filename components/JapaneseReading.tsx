@@ -748,6 +748,20 @@ export default function JapaneseReading({
   rubyDisplay = "auto",
 }: Props) {
   const shouldAllowAutomaticRomaji = allowAutomaticRomajiProp ?? true;
+  // Sebagian data kosakata menyimpan "kana · romaji" pada satu string bacaan.
+  // Pisahkan agar kana tidak ikut tampil di baris romaji.
+  const mixedRomaji = (() => {
+    const raw = explicitRomaji?.trim();
+    if (!raw || explicitKana?.trim() || !/[·•]/.test(raw)) return null;
+    const [first, ...rest] = raw.split(/\s*[·•]\s*/);
+    const kanaPart = (first ?? "").trim();
+    const romajiPart = rest.join(" · ").trim();
+    if (!kanaPart || !romajiPart) return null;
+    if (!/^[ぁ-ゖァ-ヺー〜～・（）()、。\s]+$/u.test(kanaPart)) return null;
+    return { kana: kanaPart, romaji: romajiPart };
+  })();
+  const effectiveKana = explicitKana ?? mixedRomaji?.kana;
+  const effectiveRomaji = mixedRomaji?.romaji ?? explicitRomaji;
   const useInlineFurigana =
     rubyDisplay === "inline" ||
     (rubyDisplay === "auto" && isCompactJapaneseText(contentClassName));
@@ -761,10 +775,10 @@ export default function JapaneseReading({
   const explicitWordHtml =
     html === undefined &&
     typeof children === "string" &&
-    Boolean(explicitKana?.trim()) &&
+    Boolean(effectiveKana?.trim()) &&
     /[\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶ]/.test(children) &&
     !/[ぁ-ゖァ-ヺー]/.test(children)
-      ? `<ruby>${escapeHtmlText(children)}<rt>${escapeHtmlText(explicitKana!.trim())}</rt></ruby>`
+      ? `<ruby>${escapeHtmlText(children)}<rt>${escapeHtmlText(effectiveKana!.trim())}</rt></ruby>`
       : undefined;
 
   // Markup furigana merupakan format data bersama, jadi normalisasi berlaku
@@ -806,14 +820,14 @@ export default function JapaneseReading({
       : getNodeText(children);
   const hasMixedLanguageProse = containsIndonesianProse(sourceTextForReadingCheck);
 
-  const rawKana = explicitKana?.trim() || extractedReading?.kana || "";
+  const rawKana = effectiveKana?.trim() || extractedReading?.kana || "";
   const normalizedKana = rawKana ? toHiragana(rawKana) : "";
 
   // WanaKana membaca kana secara harfiah. Untuk romaji kalimat, sesuaikan
   // partikel は・へ・を yang dapat dikenali dari batas ruby dan pola umum.
   // Teks Jepang yang ditampilkan tidak diubah; penyesuaian hanya untuk romaji.
   const kanaForRomaji = (() => {
-    if (explicitKana?.trim()) return normalizedKana;
+    if (effectiveKana?.trim()) return normalizedKana;
 
     if (displayHtml !== undefined) {
       const particleAwareHtml = displayHtml
@@ -853,7 +867,7 @@ export default function JapaneseReading({
   // Romaji manual yang sudah dikurasi menjadi sumber utama;
   // hasil otomatis dari furigana menjadi fallback bila data manual kosong.
   const romanization = resolveRomaji(
-    explicitRomaji,
+    effectiveRomaji,
     automaticRomaji,
     shouldAllowAutomaticRomaji,
   );
@@ -865,7 +879,7 @@ export default function JapaneseReading({
     showKana &&
     !hasMixedLanguageProse &&
     normalizedKana &&
-    (explicitKana?.trim() || extractedReading?.hasKanji || showKanaForKanaOnly)
+    (effectiveKana?.trim() || extractedReading?.hasKanji || showKanaForKanaOnly)
   );
   const hasTranslation = translation !== undefined && translation !== null && translation !== "";
   const normalizedTranslation = normalizeJapaneseRubyReactNode(

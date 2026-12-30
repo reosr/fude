@@ -134,7 +134,7 @@ const content: IrodoriLessonContent = {
     ["勤務時間", "きんむじかん · kinmu jikan", "Jam kerja"],
     ["勤務条件", "きんむじょうけん · kinmu jouken", "Ketentuan kerja"],
     ["給与", "きゅうよ · kyuuyo", "Gaji; upah"],
-    ["時給", "じきゅう · jikyu", "Upah per jam"],
+    ["時給", "じきゅう · jikyuu", "Upah per jam"],
     ["月給", "げっきゅう · gekkyuu", "Gaji bulanan"],
     ["賞与", "しょうよ · shouyo", "Bonus; tunjangan tahunan"],
     ["休日", "きゅうじつ · kyuujitsu", "Hari libur"],

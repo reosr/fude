@@ -6,6 +6,8 @@ import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progr
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
 import IrodoriLoginBanner from "@/components/IrodoriLoginBanner";
+import InFeedAd from "@/components/InFeedAd";
+import { Fragment } from "react";
 import "../../profil/fude-profile-themes.css";
 
 const implementedLessons = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
@@ -65,8 +67,9 @@ export default function IrodoriPreIntermediatePage() {
         <div><p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-gold-pale))]">MATERI PRA-MENENGAH A2/B1</p><h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">Daftar pelajaran</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Sembilan topik dengan 18 pelajaran. Pelajaran dibuka bertahap sesuai progresmu; selesaikan satu pelajaran untuk membuka pelajaran berikutnya.</p></div>
         <IrodoriLoginBanner show={loginRequiredForNext} />
         <div className="space-y-5">
-          {topics.map((topic) => (
-            <section key={topic} className="space-y-3">
+          {topics.map((topic, topicIndex) => (
+            <Fragment key={topic}>
+            <section className="space-y-3">
               <div className="flex items-center gap-3"><span className="h-px flex-1 bg-[rgb(var(--fp-gold-soft)/0.35)]" /><h3 className="text-center text-[10px] font-black tracking-[0.14em] text-[rgb(var(--fp-gold-pale))]">{topic}</h3><span className="h-px flex-1 bg-[rgb(var(--fp-gold-soft)/0.35)]" /></div>
               <div className="grid gap-3 sm:grid-cols-2">
                 {lessons.filter((lesson) => lesson.topic === topic).map((lesson) => {
@@ -86,6 +89,10 @@ export default function IrodoriPreIntermediatePage() {
                 })}
               </div>
             </section>
+            {(topicIndex === 2 || topicIndex === 5) && (
+              <InFeedAd slot={topicIndex === 2 ? 1 : 2} />
+            )}
+            </Fragment>
           ))}
         </div>
       </section>

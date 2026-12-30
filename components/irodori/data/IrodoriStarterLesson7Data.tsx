@@ -58,7 +58,7 @@ const houseTourConversation: IrodoriUtterance[] = [
   {
     speakerId: "yui",
     japanese: <><ruby>二階<rt>にかい</rt></ruby>には<ruby>何<rt>なに</rt></ruby>がありますか？</>,
-    romaji: "Nikai ni nani ga arimasu ka?",
+    romaji: "Nikai ni wa nani ga arimasu ka?",
     translation: "Apa yang ada di lantai dua?",
     audioFileName: "irodori-starter-07-a01-l08.mp3",
   },

@@ -1,8 +1,9 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import dynamic from "next/dynamic";
+import Image from "next/image";
 import Link from "next/link";
 import {
   awardXpOnce,
@@ -14,10 +15,26 @@ import {
   VOCAB_PRACTICE_XP,
   type LevelInfo,
 } from "@/lib/gamification";
-import { claimServerOniLevelClear, isServerEconomyActive } from "@/lib/server-economy";
+import {
+  claimServerOniLevelClear,
+  fetchServerOniLeaderboard,
+  fetchServerOniStats,
+  isServerEconomyActive,
+  recordServerOniSession,
+} from "@/lib/server-economy";
 import { ONI_DIFFICULTY_REWARD_SCALE } from "@/lib/economy-rules";
+import {
+  formatOniAccuracy,
+  oniRatingTier,
+  type OniLeaderboard,
+  type OniLeaderboardEntry,
+  type OniStats,
+} from "@/lib/oni-rating";
 import { FUDE_SYNC_ACCOUNT_BOUND_EVENT } from "@/lib/supabase/account-guard";
+import { FUDE_CLOUD_SYNCED_EVENT } from "@/lib/supabase/events";
 import GoogleAuthButton from "@/components/GoogleAuthButton";
+import InFeedAd from "@/components/InFeedAd";
+import RankFrame from "@/components/RankFrame";
 import XpScrollArt from "@/components/XpScrollArt";
 import OniSprite, { type OniClip } from "./OniSprite";
 import TeraBackdrop from "./TeraBackdrop";
@@ -273,6 +290,61 @@ const writeOniLevel = (level: number) => {
   }
 };
 
+function OniRankRow({
+  entry,
+  isMe = false,
+}: {
+  entry: OniLeaderboardEntry;
+  isMe?: boolean;
+}) {
+  return (
+    <div
+      className={`ps-rank-row${isMe ? " is-me" : ""}${entry.rank <= 3 ? " is-top" : ""}`}
+    >
+      <span className="ps-rank-no">{entry.rank}</span>
+      <span className="ps-rank-avatar">
+        <RankFrame
+          level={entry.learningLevel}
+          tier={entry.frameTier}
+          side={entry.frameSide}
+          variant={entry.frameVariant}
+          compact
+          still
+          className="h-full w-full"
+          innerBackground="rgb(var(--fp-card-deep))"
+        >
+          <span className="ps-rank-avatar__inner">
+            {entry.photoUrl ? (
+              <Image
+                src={entry.photoUrl}
+                alt=""
+                width={46}
+                height={46}
+                unoptimized
+                className="ps-rank-photo"
+              />
+            ) : (
+              <span aria-hidden="true">{entry.avatar}</span>
+            )}
+          </span>
+        </RankFrame>
+      </span>
+      <span className="ps-rank-name">
+        <b>{entry.name}</b>
+        <i>{oniRatingTier(entry.rating).label}</i>
+        <span className="ps-rank-levels">
+          Belajar Lv.{entry.learningLevel} · Oni Lv.{entry.oniLevel}
+        </span>
+      </span>
+      <span className="ps-rank-acc">
+        <b>{formatOniAccuracy(entry.correct, entry.answered)}</b>
+        <i>Akurasi</i>
+      </span>
+      <b className="ps-rank-rating">{entry.rating}</b>
+    </div>
+  );
+}
+
 export default function ProfileScreen({
   avatar, name, level, totalXp, skills, completed, onEdit, onFrames,
 }: {
@@ -366,11 +438,23 @@ export default function ProfileScreen({
   const [drop, setDrop] = useState<OniDrop | null>(null);
   // Status akun untuk penguncian drop: null = belum dicek (SSR), false = tamu.
   const [signedIn, setSignedIn] = useState<boolean | null>(null);
+  const [oniStats, setOniStats] = useState<OniStats | null>(null);
+  const [ratingResult, setRatingResult] = useState<{ rating: number; delta: number } | null>(null);
+  const [oniLeaderboard, setOniLeaderboard] = useState<OniLeaderboard | null>(null);
+  const [leaderboardError, setLeaderboardError] = useState(false);
+  const [leaderboardKey, setLeaderboardKey] = useState(0);
+  const rankListRef = useRef<HTMLOListElement | null>(null);
+  const rankPrevTopsRef = useRef<Map<string, number> | null>(null);
   const arenaRef = useRef<HTMLDivElement>(null);
   const lastShakeHit = useRef(0);
   // Nomor sesi duel: jawaban hadiah server yang datang terlambat tidak boleh
   // menempel ke duel yang sudah dimulai ulang.
   const runSeq = useRef(0);
+  // Ringkasan sesi duel berjalan untuk dicatat ke server saat duel selesai.
+  const sessionCorrect = useRef(0);
+  const sessionWrong = useRef(0);
+  const sessionDifficulty = useRef<OniDifficulty>(difficulty);
+  const sessionRecorded = useRef(false);
 
   // Duel Oni hanya untuk akun yang sudah login. Pantau perubahan akun
   // (login/logout di tab ini maupun tab lain) supaya gate lepas otomatis.
@@ -421,6 +505,148 @@ export default function ProfileScreen({
   const canFight = !poolEmpty;
   const allBabsUnlocked = unlockedBab >= maxBabAvailable;
   const nextBab = Math.min(maxBabAvailable, unlockedBab + 1);
+
+  // Muat rating & akurasi Oni saat login; bersihkan saat logout.
+  useEffect(() => {
+    if (signedIn !== true) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setOniStats(null);
+      setRatingResult(null);
+      setOniLeaderboard(null);
+      setLeaderboardError(false);
+      rankPrevTopsRef.current = null;
+      return;
+    }
+    let active = true;
+    void fetchServerOniStats().then((stats) => {
+      if (active && stats) setOniStats(stats);
+    });
+    return () => {
+      active = false;
+    };
+  }, [signedIn]);
+
+  // Muat papan peringkat Oni saat login; segarkan setelah sesi tercatat.
+  useEffect(() => {
+    if (signedIn !== true) return;
+    let active = true;
+    void fetchServerOniLeaderboard().then((leaderboard) => {
+      if (!active) return;
+      if (leaderboard) {
+        // Simpan posisi baris lama untuk animasi geser (FLIP) saat urutan berubah.
+        const list = rankListRef.current;
+        if (list) {
+          const tops = new Map<string, number>();
+          list.querySelectorAll<HTMLElement>("[data-player-key]").forEach((el) => {
+            const key = el.dataset.playerKey;
+            if (key) tops.set(key, el.getBoundingClientRect().top);
+          });
+          rankPrevTopsRef.current = tops.size > 0 ? tops : null;
+        }
+        setOniLeaderboard(leaderboard);
+        setLeaderboardError(false);
+      } else {
+        rankPrevTopsRef.current = null;
+        setLeaderboardError(true);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [signedIn, leaderboardKey]);
+
+  // Segarkan papan peringkat setelah perubahan profil (mis. bingkai rank)
+  // selesai disinkronkan ke cloud supaya bingkai terbaru langsung tampil.
+  useEffect(() => {
+    if (signedIn !== true) return;
+    const refresh = () => setLeaderboardKey((key) => key + 1);
+    window.addEventListener(FUDE_CLOUD_SYNCED_EVENT, refresh);
+    return () => {
+      window.removeEventListener(FUDE_CLOUD_SYNCED_EVENT, refresh);
+    };
+  }, [signedIn]);
+
+  // Animasi perubahan kedudukan: baris yang naik/turun bergeser dari posisi
+  // lama ke posisi baru. Dilewati di perangkat low-end, mode hemat, atau
+  // pengguna yang memilih kurangi gerakan.
+  useLayoutEffect(() => {
+    const prevTops = rankPrevTopsRef.current;
+    rankPrevTopsRef.current = null;
+    const list = rankListRef.current;
+    if (!prevTops || !list) return;
+    const root = document.documentElement;
+    const reducedMotion =
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (
+      root.dataset.fudeTier === "low" ||
+      root.dataset.fudeSlow === "true" ||
+      reducedMotion
+    ) {
+      return;
+    }
+
+    const moved: HTMLElement[] = [];
+    list.querySelectorAll<HTMLElement>("[data-player-key]").forEach((el) => {
+      const key = el.dataset.playerKey;
+      if (!key) return;
+      const oldTop = prevTops.get(key);
+      if (oldTop === undefined) return;
+      const delta = oldTop - el.getBoundingClientRect().top;
+      if (Math.abs(delta) < 2) return;
+      el.style.transition = "none";
+      el.style.transform = `translateY(${delta}px)`;
+      el.style.willChange = "transform";
+      el.classList.add("is-moved");
+      moved.push(el);
+    });
+    if (moved.length === 0) return;
+    // Paksa reflow agar posisi awal diterapkan sebelum transisi.
+    void list.offsetWidth;
+    for (const el of moved) {
+      el.style.transition = "transform 380ms cubic-bezier(.22, .8, .3, 1)";
+      el.style.transform = "translateY(0)";
+    }
+    const timer = window.setTimeout(() => {
+      for (const el of moved) {
+        el.style.transition = "";
+        el.style.transform = "";
+        el.style.willChange = "";
+        el.classList.remove("is-moved");
+      }
+    }, 520);
+    return () => {
+      window.clearTimeout(timer);
+      for (const el of moved) {
+        el.style.transition = "";
+        el.style.transform = "";
+        el.style.willChange = "";
+        el.classList.remove("is-moved");
+      }
+    };
+  }, [oniLeaderboard]);
+
+  // Catat sesi duel yang selesai (menang/kalah) sekali per duel.
+  useEffect(() => {
+    if (!over || !run || sessionRecorded.current) return;
+    sessionRecorded.current = true;
+    const correctCount = sessionCorrect.current;
+    const wrongCount = sessionWrong.current;
+    if (correctCount + wrongCount <= 0) return;
+    const seq = runSeq.current;
+    const sessionDiff = sessionDifficulty.current;
+    void recordServerOniSession(sessionDiff, correctCount, wrongCount)
+      .then((res) => {
+        if (seq !== runSeq.current) return;
+        setOniStats(res.stats);
+        setRatingResult({ rating: res.stats.rating, delta: res.delta });
+        setLeaderboardKey((key) => key + 1);
+      })
+      .catch((error) => {
+        if (seq !== runSeq.current) return;
+        console.error("Gagal mencatat sesi Oni:", error);
+      });
+  }, [over, run]);
 
   // Tooltip cara bermain: tutup saat klik di luar atau tekan Escape.
   useEffect(() => {
@@ -528,6 +754,7 @@ export default function ProfileScreen({
     if (!run || picked !== null || over || !quiz) return;
     setPicked(reading);
     if (reading !== quiz.answer.kana) {
+      sessionWrong.current += 1;
       const nextHearts = Math.max(0, hearts - 1);
       setHearts(nextHearts);
       setCombo(0);
@@ -543,6 +770,7 @@ export default function ProfileScreen({
     setBoss(nextBoss);
     setCombo((c) => c + 1);
     setCorrect((c) => c + 1);
+    sessionCorrect.current += 1;
     setKenki((k) => Math.min(100, k + (crit ? 50 : 34)));
     setHitTier(tier);
     setHitKey((k) => k + 1);
@@ -574,6 +802,7 @@ export default function ProfileScreen({
       () => {
         if (picked === null) {
           setPicked("");
+          sessionWrong.current += 1;
           const nextHearts = Math.max(0, hearts - 1);
           setHearts(nextHearts);
           setCombo(0);
@@ -609,6 +838,11 @@ export default function ProfileScreen({
     }
     const hp = oniFightHp(lvl, freshCount, difficultyInfo.hpScale);
     runSeq.current += 1;
+    sessionCorrect.current = 0;
+    sessionWrong.current = 0;
+    sessionDifficulty.current = difficulty;
+    sessionRecorded.current = false;
+    setRatingResult(null);
     setFightLevel(lvl);
     setRun(true);
     setBoss(hp);
@@ -891,6 +1125,20 @@ export default function ProfileScreen({
         <p className="ps-diff__meta">
           HP Oni <b>{previewHp}</b> · <b>{difficultyInfo.timeMs / 1000} detik</b> per soal · Hadiah <b>×{formatRewardScale(difficultyInfo.rewardScale)}</b>
         </p>
+        {signedIn === true && oniStats && (
+          <div className="ps-onistats" aria-label="Rating Oni">
+            <span className="ps-onistats__rating">
+              <b>{oniStats.rating}</b>
+              <i>{oniRatingTier(oniStats.rating).label}</i>
+            </span>
+            <div className="ps-onistats__acc">
+              <span>
+                Akurasi {difficultyInfo.label}{" "}
+                <b>{formatOniAccuracy(oniStats.byDifficulty[difficulty].correct, oniStats.byDifficulty[difficulty].answered)}</b>
+              </span>
+            </div>
+          </div>
+        )}
         <div
           ref={arenaRef}
           className={`ps-duel pl-arena${signedIn !== true ? " is-locked" : ""}${run && !over ? " is-fight" : ""}${won ? " is-win" : ""}${lost ? " is-lose" : ""}${dmg?.crit ? " is-crit" : ""}${kenki >= 100 ? " is-ready" : ""}${slashOn ? " is-tebas" : ""}`}
@@ -1096,6 +1344,11 @@ export default function ProfileScreen({
               <span><b>+{earnedXp}</b> EXP</span>
               <span><b>{correct}</b> benar</span>
               <span><b>{hearts}</b> nyawa</span>
+              {ratingResult && (
+                <span className={ratingResult.delta >= 0 ? "is-up" : "is-down"}>
+                  Rating <b>{ratingResult.delta >= 0 ? "+" : ""}{ratingResult.delta}</b> → <b>{ratingResult.rating}</b>
+                </span>
+              )}
             </div>
             {drop && (drop.failed || drop.tokens > 0 || drop.scrollXp > 0) && (
               <div
@@ -1200,6 +1453,11 @@ export default function ProfileScreen({
             <div className="ps-recap">
               <span><b>+{earnedXp}</b> EXP tetap didapat</span>
               <span><b>{correct}</b> benar</span>
+              {ratingResult && (
+                <span className={ratingResult.delta >= 0 ? "is-up" : "is-down"}>
+                  Rating <b>{ratingResult.delta >= 0 ? "+" : ""}{ratingResult.delta}</b> → <b>{ratingResult.rating}</b>
+                </span>
+              )}
             </div>
             <p className="ps-verdict__next">Tenang, kamu tetap di Level {fightLevel}. Pulihkan nyawa dan hadapi Oni ini lagi.</p>
             <button type="button" className="ps-go" onClick={() => start(fightLevel)}>Coba lagi Level {fightLevel}</button>
@@ -1408,6 +1666,45 @@ export default function ProfileScreen({
           )}
         </div>
       </section>
+      )}
+
+      {signedIn === true && (
+        <>
+          <InFeedAd slot={1} className="ps-ad" />
+          <section className="ps-panel ps-rank-panel">
+          <p className="ps-kicker">鬼位 · PERINGKAT ONI</p>
+          <h3>Papan peringkat</h3>
+          {leaderboardError ? (
+            <p className="ps-rank-empty">Peringkat belum tersedia.</p>
+          ) : !oniLeaderboard ? (
+            <p className="ps-rank-empty">Memuat peringkat…</p>
+          ) : oniLeaderboard.entries.length === 0 ? (
+            <p className="ps-rank-empty">Belum ada peringkat.</p>
+          ) : (
+            <>
+              <ol className="ps-rank-list" ref={rankListRef}>
+                {oniLeaderboard.entries.map((entry) => (
+                  <li key={entry.id} data-player-key={entry.id}>
+                    <OniRankRow
+                      entry={entry}
+                      isMe={oniLeaderboard.me?.rank === entry.rank}
+                    />
+                  </li>
+                ))}
+              </ol>
+              {oniLeaderboard.me &&
+                !oniLeaderboard.entries.some(
+                  (entry) => entry.rank === oniLeaderboard.me!.rank
+                ) && (
+                  <div className="ps-rank-me">
+                    <span className="ps-rank-me__label">Posisi kamu</span>
+                    <OniRankRow entry={oniLeaderboard.me} isMe />
+                  </div>
+                )}
+            </>
+          )}
+          </section>
+        </>
       )}
 
     </div>

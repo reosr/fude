@@ -1,6 +1,9 @@
 export const FUDE_LOCAL_DATA_CHANGED_EVENT =
   "fude:local-data-changed";
 
+export const FUDE_CLOUD_SYNCED_EVENT =
+  "fude:cloud-synced";
+
 const PENDING_SYNC_KEY = "fude_sync_pending";
 
 export interface PendingSyncChange {

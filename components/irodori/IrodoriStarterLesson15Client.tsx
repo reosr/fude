@@ -24,6 +24,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import type { IrodoriStarterLesson15Data } from "@/components/irodori/data/IrodoriStarterLesson15Data";
+import InFeedAd from "@/components/InFeedAd";
 
 type Task = {
   prompt: ReactNode;
@@ -139,6 +140,8 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
           ))}
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">DIALOG 01–05</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Dengarkan dan pahami percakapan</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Dialog orisinal Fude dengan furigana pada kanji. Perhatikan cara menyampaikan kebutuhan, bertanya kepada staf, dan memberi komentar.</p></div>
@@ -279,7 +282,8 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
         </div>
       </section>
 
-      <section className="space-y-4 rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 md:p-5">
+      <InFeedAd slot={2} />
+<section className="space-y-4 rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 md:p-5">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">SIMULASI 01 · MENANYAKAN TEMPAT MEMBELI</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Cari baterai</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Kamu sedang berada di lingkungan pusat kota. Papan informasi dua toko menunjukkan ketersediaan baterai.</p></div>
         <div className="grid gap-2 sm:grid-cols-2">
           <div className="rounded-xl border border-[rgb(var(--fp-gold-soft)/0.25)] bg-[rgb(var(--fp-card-deep))] p-3"><p className="text-xs font-bold text-[rgb(var(--fp-gold-pale))]">さくらコンビニ</p><p className="mt-2 text-sm text-[rgb(var(--fp-gold-bright))]">電池 · tersedia</p><p className="text-[9px] text-[rgb(var(--fp-muted))]">Baterai tersedia di minimarket.</p></div>

@@ -14,6 +14,7 @@ import IrodoriConversation, {
 } from "@/components/IrodoriConversation";
 import JapaneseReading, { IrodoriRubyText } from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
+import InFeedAd from "@/components/InFeedAd";
 import GrammarPatternDisplay, { type GrammarPatternVisual } from "@/components/GrammarPatternDisplay";
 import {
   completeIrodoriLesson,
@@ -157,6 +158,8 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
         </div>
       </section>
 
+      <InFeedAd slot={1} />
+
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">KANJI UTAMA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Kosakata kanji utama</h2></div>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
@@ -186,6 +189,8 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
         <textarea id={lessonId + "-draft"} value={writingDraft} onChange={(event) => setWritingDraft(event.target.value)} rows={5} placeholder={content.writingPractice.placeholder} className="w-full resize-y rounded-xl border border-white/[0.1] bg-[#171411] px-3 py-3 font-mincho text-sm leading-7 text-[#F1EBDD] outline-none placeholder:text-[#746F65] focus:border-[#C8A9EA]/50" />
         <div className="flex items-center justify-between gap-3"><p className="text-[10px] text-[#817A73]">Draf hanya digunakan untuk latihan di halaman ini.</p><span className="text-[10px] tabular-nums text-[#C8A9EA]">{writingDraft.length} karakter</span></div>
       </section>
+
+      <InFeedAd slot={2} />
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">SIMULASI SITUASI</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Gunakan bahasa Jepang dalam konteks</h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">Jawab semua situasi berikut dengan memilih jawaban yang paling tepat. Semua jawaban harus benar untuk membuka evaluasi.</p></div>

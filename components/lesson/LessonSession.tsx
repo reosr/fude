@@ -416,8 +416,49 @@ const SMART_WORDS = [
   "なれば", "なり", "なる", "なりました", "なりません", "できた", "できて", "できる", "できない",
   "できません", "しました", "しません", "します", "して", "いた", "います", "いる", "いない",
   "いれば", "あって", "あった", "ある", "あります", "ありません", "くださる", "おく", "しまって",
+  "さん", "ちゃん", "くん", "様", "さま",
+  "ばんごはん", "あさごはん", "ひるごはん", "どこの", "みなさん",
+  "じゃありません", "じゃない", "じゃなかった", "じゃなくて", "ではありません", "ではない",
+  "していません", "しています", "していました", "していて", "している", "していない",
+  "したい", "したく", "したかった", "したくない", "したくて",
+  "のです", "んです", "だった", "とき", "ぶどう", "しか", "しよう", "しましょう",
+  "どう", "あれば", "であれば",
+  "ていました", "ていた", "ていて", "ていません", "ていない",
+  "でいました", "でいます", "でいた", "でいて", "でいる", "でいない",
+  "ようだ", "ようです", "ようでした", "ようで",
+  "てもらいました", "てもらいます", "てもらった", "てもらう", "てもらって",
+  "てくれました", "てくれます", "てくれた", "てくれる", "てくれ",
+  "みました", "みます", "みません", "みましょう",
+  "わからなく", "わからない", "わからなかった", "わからなくて", "わかります", "わかりません", "わかりました",
+  "ひかない", "ひきます", "ひきました", "ひいて",
+  "おもしろく", "おもしろい", "おもしろかった", "おもしろくない", "おもしろくて",
+  "すぎない", "すぎて", "すぎた", "すぎました", "すぎる",
+  "いけない", "いけません", "いけなかった", "いけなくて",
+  "よう", "ようと", "ようが",
+  "べき", "べきだ", "べきです", "べきでした",
+  "について", "については", "についての", "によって", "によると", "によれば", "といえば",
+  "さえ", "いかが", "いかがですか", "くらくら",
+  "ありがとう", "ありがとうございます", "ありがとうございました",
+  "ございます", "ございました", "ございません",
 ];
 const SMART_WORDS_SORTED = Array.from(new Set(SMART_WORDS)).sort((a, b) => b.length - a.length);
+const HONORIFIC_TOKENS = new Set(["さん", "ちゃん", "くん", "様", "さま"]);
+const SMART_GRAMMAR_HEADS = [
+  "じゃありません", "じゃなかった", "じゃなくて", "じゃない",
+  "ではありません", "ではなかった", "ではなくて", "ではない",
+  "でしょう", "でした", "だった", "だろう", "です", "ます", "ました", "ません", "ましょう", "まして",
+];
+const FUNCTIONAL_SUFFIXES = [
+  "じゃありませんでした", "ではありませんでした", "じゃありません", "ではありません",
+  "じゃなかった", "ではなかった", "じゃなくて", "ではなくて", "じゃない", "ではない",
+  "でしょう", "でした", "だった", "です", "だ",
+].sort((a, b) => b.length - a.length);
+function functionalSuffixOf(text: string): string | null {
+  for (const suffix of FUNCTIONAL_SUFFIXES) {
+    if (text.length > suffix.length && text.endsWith(suffix)) return suffix;
+  }
+  return null;
+}
 const SMART_FUNCTION = new Set([
   ...SMART_PARTICLES,
   ...SMART_WORDS.filter((word) => word.length <= 5),
@@ -476,7 +517,6 @@ function trimOkuriganaTails(kana: string): string {
   }
 }
 function knownOkuriganaLength(kanji: string, ahead: string): number {
-  if (kanji.length !== 1) return 0;
   const lexicon = getLessonIdKeywords();
   let run = "";
   for (const ch of ahead) {
@@ -485,14 +525,40 @@ function knownOkuriganaLength(kanji: string, ahead: string): number {
   }
   const core = trimOkuriganaTails(run);
   let best = 0;
-  for (let len = 2; len <= Math.min(core.length, 5); len++) {
-    const kana = core.slice(0, len);
-    if (jpDictionaryForms(kanji + kana).some((form) => lexicon.has(form))) best = len;
-  }
+  const check = (source: string) => {
+    for (let len = 1; len <= Math.min(source.length, 5); len++) {
+      const kana = source.slice(0, len);
+      const combined = kanji + kana;
+      // Kopula (学生です) tetap token sendiri; jangan tertelan sebagai okurigana.
+      if (functionalSuffixOf(combined)) continue;
+      // 話した + い: akhiran た/て/だ/で sebelum aux (たい, います) bukan okurigana.
+      if (/[ただてで]$/u.test(combined) && /[いく]/u.test(source[len] ?? "")) continue;
+      if (jpDictionaryForms(combined).some((form) => lexicon.has(form))) best = len;
+    }
+  };
+  check(run);
+  if (best === 0) check(core);
   return best;
 }
 
 const SMART_POLITE_TAILS = ["ました", "ません", "ましょう", "まして", "ます"];
+
+function hasLexiconPrefixAt(lexicon: Map<string, string[]>, text: string, pos: number, minLen = 2): boolean {
+  const maxLen = Math.min(jpMaxKeyLen(), text.length - pos);
+  for (let len = maxLen; len >= minLen; len--) {
+    if (lexicon.has(text.slice(pos, pos + len))) return true;
+  }
+  return false;
+}
+
+function hasDictionaryLexiconPrefixAt(lexicon: Map<string, string[]>, text: string, pos: number, minLen = 2): boolean {
+  const maxLen = Math.min(10, text.length - pos);
+  for (let len = maxLen; len >= minLen; len--) {
+    const part = text.slice(pos, pos + len);
+    if (jpDictionaryForms(part).some((form) => form !== part && lexicon.has(form))) return true;
+  }
+  return false;
+}
 
 function smartTokenizeRaw(raw: string): string[] {
   type SmartAtom = { type: "ruby" | "plain" | "space" | "punct" | "open"; text: string };
@@ -553,7 +619,9 @@ function smartTokenizeRaw(raw: string): string[] {
         if (consume === 0 && okurigana === 0) {
           // 働き + たい, 食べ + たい: okurigana sebelum たい ikut kata kerja
           // walau awal kana kebetulan sama dengan kata lain (きた).
-          const desire = ahead.match(new RegExp(`^([\\u3040-\\u309f]{1,2}?)${DESIRE_AUX}`, "u"));
+          // 先生みたいに: み + たい bukan okurigana + keinginan.
+          const mitaLike = /^みたい(?:に|な|だ|で|じゃ|です|でした)/u.test(ahead);
+          const desire = mitaLike ? null : ahead.match(new RegExp(`^([\\u3040-\\u309f]{1,2}?)${DESIRE_AUX}`, "u"));
           if (desire && desire[1]) consume = desire[1].length;
         }
         if (consume > 0) {
@@ -568,7 +636,15 @@ function smartTokenizeRaw(raw: string): string[] {
       }
       // Hiragana setelah kanji adalah okurigana, berhenti sebelum partikel/kata fungsi.
       while (i < atoms.length && okurigana < 2 && atoms[i].type === "plain" && isKana(atoms[i].text)) {
-        if (isKnownWordStart(ahead, 0) || DESIRE_AHEAD_RE.test(ahead) || isProgressiveAheadOnly(ahead)) break;
+        if (DESIRE_AHEAD_RE.test(ahead) || isProgressiveAheadOnly(ahead)) break;
+        if (isKnownWordStart(ahead, 0)) {
+          // Partikel diikuti kana lain (明かり, 出かける) masih okurigana; partikel tunggal tetap memotong.
+          const nextCh = ahead[1] ?? "";
+          const particleAsOkurigana =
+            okurigana === 0 && ahead[0] === "か" && ahead.length > 1 && isKana(nextCh) && !SMART_PARTICLES.has(nextCh) &&
+            !isKnownWordStart(ahead.slice(1), 0);
+          if (!particleAsOkurigana) break;
+        }
         token += atoms[i].text;
         i++;
         okurigana++;
@@ -624,7 +700,11 @@ function smartTokenizeRaw(raw: string): string[] {
         }
       }
       const startsWithSmart = SMART_WORDS_SORTED.some((word) => word.length >= 2 && core !== word && core.startsWith(word));
-      if (!startsWithSmart && !desireTokenAt(core, 0) && jpDictionaryForms(core).some((form) => lexicon.has(form))) {
+      const tail = functionalSuffixOf(core);
+      const tailStem = tail ? core.slice(0, -tail.length) : null;
+      // ミラーです / がくせいだ: bentuk kamus menipu (です dibuang) sehingga kopula ikut tertelan.
+      const copulaMerge = !!tailStem && !lexicon.has(core) && lexicon.has(tailStem);
+      if (!startsWithSmart && !desireTokenAt(core, 0) && !copulaMerge && jpDictionaryForms(core).some((form) => lexicon.has(form))) {
         add(core);
         if (trailingKa) add(trailingKa);
         continue;
@@ -644,6 +724,39 @@ function smartTokenizeRaw(raw: string): string[] {
           break;
         }
       }
+      // Kata kana utuh dari kamus (にぎやかな, あした, みかん, どこの) menang atas partikel,
+      // kecuali partikel diikuti bentuk tata bahasa (か + じゃありません ≠ 火事).
+      const grammarAhead =
+        SMART_PARTICLES.has(run[p]) &&
+        SMART_GRAMMAR_HEADS.some((head) => run.startsWith(head, p + 1));
+      // Kata kana yang dimulai dengan huruf partikel (かかります, がかかります)
+      // harus dikenali utuh dari kamus sebelum huruf pertamanya dianggap partikel.
+      const wordStartsHere =
+        SMART_PARTICLES.has(run[p]) &&
+        (hasLexiconPrefixAt(lexicon, run, p, 3) ||
+          hasDictionaryLexiconPrefixAt(lexicon, run, p, 3));
+      const particleBeforeWord =
+        SMART_PARTICLES.has(run[p]) &&
+        !wordStartsHere &&
+        (hasLexiconPrefixAt(lexicon, run, p + 1) ||
+          hasDictionaryLexiconPrefixAt(lexicon, run, p + 1) ||
+          SMART_WORDS_SORTED.some((word) => word.length >= 2 && run.startsWith(word, p + 1)));
+      if (!grammarAhead && !particleBeforeWord) {
+        const maxLex = Math.min(jpMaxKeyLen(), run.length - p);
+        for (let len = maxLex; len >= 2; len--) {
+          const sub = run.slice(p, p + len);
+          const known =
+            lexicon.has(sub) ||
+            (len >= 3 && jpDictionaryForms(sub).some((form) => lexicon.has(form)));
+          if (!known) continue;
+          // ないで + す (ないです) bukan kata utuh.
+          if (sub.endsWith("で") && run[p + len] === "す") continue;
+          // ない + よう/そう (grammar) jangan ditelan jadi 内容.
+          if (found && sub.startsWith(found) && /^(?:よう|そう|みたい|はず|わけ|つもり|こと|ため)/u.test(sub.slice(found.length))) continue;
+          if (!found || sub.length > found.length) found = sub;
+          break;
+        }
+      }
       if (found) {
         add(found);
         p += found.length;
@@ -657,7 +770,7 @@ function smartTokenizeRaw(raw: string): string[] {
       }
       let unknown = ch;
       p++;
-      while (p < run.length && !isKnownWordStart(run, p)) {
+      while (p < run.length && !isKnownWordStart(run, p) && (KANJI_RE.test(unknown) || !hasLexiconPrefixAt(lexicon, run, p, 3))) {
         unknown += run[p];
         p++;
       }
@@ -682,6 +795,171 @@ function smartTokenizeRaw(raw: string): string[] {
     if ((tokens[k] === "お" || tokens[k] === "ご") && KANJI_RE.test(tokens[k + 1])) {
       tokens[k] += tokens[k + 1];
       tokens.splice(k + 1, 1);
+    }
+  }
+  // Akhiran sapaan (さん, ちゃん, くん, 様, さま) menempel ke nama di depannya.
+  for (let k = 1; k < tokens.length; k++) {
+    if (!HONORIFIC_TOKENS.has(tokens[k])) continue;
+    if (splitPunct(tokens[k - 1]).punct) continue;
+    tokens[k - 1] += tokens[k];
+    tokens.splice(k, 1);
+    k--;
+  }
+  // たり / だり (menggabungkan り yang terlepas dari た/だ di belakangnya).
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (
+      base === "たり" || base === "だり" ||
+      (base === "り" && /[ただ]$/u.test(prevBase)) ||
+      (base === "ら" && /[ただ]$/u.test(prevBase))
+    ) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // ました / ましょう / でした / でしょう yang terbelah di ekor sopan.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (!prevBase) continue;
+    if (/[まで]し$/u.test(prevBase) && (base === "た" || base === "ょう" || base === "ょ" || base === "う")) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // ましょう yang terbelah setelah ま (ておきま + しょう, けま + しょう).
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (base === "しょう" && /ま$/u.test(prevBase)) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // ことにする: にし + た/て disatukan supaya tidak terbaca 西 (にし).
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (prevBase === "にし" && (base === "た" || base === "て" || base === "ました" || base === "ています")) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // ました / ません / ましょう menempel ke kata kerja ber-kanji di depannya: 来てくれました.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (!prevBase || splitPunct(tokens[k - 1]).punct) continue;
+    if (["ました", "ません", "ましょう", "まして", "ます"].includes(base) &&
+        KANJI_RE.test(prevBase) && /[\u3040-\u309f]$/u.test(prevBase)) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // て/で + いました (progresif) menempel ke kata kerja di depannya: 住んでいました.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (!prevBase || splitPunct(tokens[k - 1]).punct) continue;
+    if (/^[てで](?:いました|います|いた|いて|いる|いない|いません|いませんでした)$/u.test(base) &&
+        KANJI_RE.test(prevBase) && /[\u3040-\u309f]$/u.test(prevBase)) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // て/で (bentuk sambung kata kerja) menempel ke kata kerja di depannya: 終わらせて, 読んで.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevFull = tokens[k - 1];
+    const prevBase = splitPunct(prevFull).base;
+    if (!prevBase || splitPunct(prevFull).punct) continue;
+    if ((base === "て" || base === "で") &&
+        (KANJI_RE.test(prevBase) || /[\u3400-\u9fff]/u.test(prevBase)) &&
+        /[いきぎしじちぢにひびぴみりえけげせぜてでねへべぺめれんっ]$/u.test(prevBase)) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // すぎる menempel ke kata kerja di depannya: 食べすぎました.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (!prevBase || splitPunct(tokens[k - 1]).punct) continue;
+    if (/^すぎ(?:ました|ます|ません|た|て|る|ない)$/u.test(base) &&
+        (KANJI_RE.test(prevBase) || /^[\u3040-\u309f]+$/u.test(prevBase))) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // よう (bentuk volisional) menempel ke kata kerja: 出かけよう, 片づけようと.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (!prevBase || splitPunct(tokens[k - 1]).punct) continue;
+    if (/^よう(?:と|が)?$/u.test(base) && KANJI_RE.test(prevBase) && /[\u3040-\u309f]$/u.test(prevBase)) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // です yang terbelah (ご存じで + す).
+  for (let k = 1; k < tokens.length; k++) {
+    if (splitPunct(tokens[k]).base === "す" && /で$/u.test(splitPunct(tokens[k - 1]).base)) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // だ setelah そう/よう/みたい/らしい/はず/わけ/もの/こと/べき: そうです → そうだ.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (base === "だ" && /(?:そう|よう|みたい|らしい|はず|わけ|もの|こと|べき)$/u.test(prevBase)) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // だ lampau menempel setelah ん/っ: 惜しんだ.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (base === "だ" && KANJI_RE.test(prevBase) && /[んっ]$/u.test(prevBase) && !splitPunct(tokens[k - 1]).punct) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // ば setelah あれ/なれ/いれ: であれば.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (base === "ば" && /(?:あれ|なれ|いれ|すれ|くれ)$/u.test(prevBase) && !splitPunct(tokens[k - 1]).punct) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
+    }
+  }
+  // れ / られ (bentuk pasif/kausatif) menempel ke batang di depannya: 来てくれ, 愛され.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (!prevBase || !/^[぀-ゟ]+$/u.test(base)) continue;
+    const passiveTail = base === "れ" || base === "られ";
+    const passiveStem = (base === "さ" || base === "させ") && /[㐀-鿿]$/u.test(prevBase);
+    if (passiveTail || passiveStem) {
+      tokens[k - 1] += tokens[k];
+      tokens.splice(k, 1);
+      k--;
     }
   }
   // Kata majemuk yang terbelah okurigana + kanji (忘れ + 物 → 忘れ物) disatukan
@@ -762,17 +1040,35 @@ function segmentsToTokens(segments: GrammarColorSegment[]): Token[] {
   return out;
 }
 
+function isLongUnspacedJapanese(segText: string): boolean {
+  const raw = segText.trim();
+  const plain = stripTags(raw).trim();
+  return Boolean(raw && !/\s/u.test(plain) && plain.length > 8 && /[\u3040-\u30ff\u3400-\u9fff]/u.test(plain));
+}
+
 function buildTarget(sentence: PracticeSentence): Token[] {
   // Contoh N3 datang sebagai satu segmen panjang tanpa spasi: pecah dengan tokenizer frasa.
   if (sentence.segments.length === 1) {
     const [seg] = sentence.segments;
-    const raw = seg.text.trim();
-    const plain = stripTags(raw).trim();
-    if (raw && !/\s/u.test(plain) && plain.length > 8 && /[\u3040-\u30ff\u3400-\u9fff]/u.test(plain)) {
-      return smartSegmentsToTokens(raw, seg.role);
+    if (isLongUnspacedJapanese(seg.text)) {
+      return smartSegmentsToTokens(seg.text.trim(), seg.role);
     }
   }
   return segmentsToTokens(sentence.segments);
+}
+
+/* Tampilan materi memakai kata utuh (tanpa penggabungan frasa latihan) supaya
+   tiap kata punya satu warna & pasangan arti yang jelas. */
+function buildDisplayTokens(sentence: PracticeSentence): Token[] {
+  if (sentence.segments.length === 1) {
+    const [seg] = sentence.segments;
+    if (isLongUnspacedJapanese(seg.text)) {
+      const raw = seg.text.trim();
+      const { pairs } = parseRubyText(raw);
+      return smartTokenizeRaw(raw).map((piece) => makeToken(piece, pairs, seg.role));
+    }
+  }
+  return buildTarget(sentence);
 }
 
 /** Teks token untuk pesan umpan balik, mengikuti tahap kanji yang sedang dipakai. */
@@ -1160,6 +1456,8 @@ const NEUTRAL_TONE = "var(--ls-mut)";
 const RomajiContext = createContext(false);
 
 const ROMAJI_STORAGE_KEY = "fude:lesson-romaji";
+// Petunjuk "Coba!" pada tombol Romaji hanya tampil sampai pertama kali diklik.
+const ROMAJI_HINT_KEY = "fude:romaji-hint-seen";
 
 type RubyPart = { text: string; reading?: string };
 
@@ -1736,11 +2034,15 @@ function scanJpKeywords(text: string): JpKeywordHit[] {
         // Gabungkan padanan dari bentuk asli & bentuk kamus. Kalau teks aslinya sudah kata kamus (わたし),
         // jangan bawa turunan spekulatif (わたす → memberikan); kalau belum (降り, 調べます), pakai semua bentuk.
         const merged: string[] = [];
-        const forms = lexicon.get(prefix) ? jpMainDictionaryForms(prefix) : jpDictionaryForms(prefix);
-        for (const form of forms) {
-          const list = lexicon.get(form);
-          if (!list) continue;
-          for (const kw of list) if (!merged.includes(kw)) merged.push(kw);
+        const tail = functionalSuffixOf(prefix);
+        const copulaOnly = !!tail && !lexicon.has(prefix) && lexicon.has(prefix.slice(0, -tail.length));
+        if (!copulaOnly) {
+          const forms = lexicon.get(prefix) ? jpMainDictionaryForms(prefix) : jpDictionaryForms(prefix);
+          for (const form of forms) {
+            const list = lexicon.get(form);
+            if (!list) continue;
+            for (const kw of list) if (!merged.includes(kw)) merged.push(kw);
+          }
         }
         if (merged.length) kws = merged;
       }
@@ -1785,6 +2087,7 @@ const ID_GLUE_KEYWORDS: Record<string, string[]> = {
   ますか: ["apakah"],
   も: ["juga", "sampai"],
   に: ["di", "ke", "pada", "jam", "pukul"],
+  には: ["di", "ke", "pada", "untuk"],
   で: ["di", "dengan", "oleh", "memakai"],
   へ: ["ke"],
   から: ["dari", "karena", "sejak"],
@@ -1795,7 +2098,7 @@ const ID_GLUE_KEYWORDS: Record<string, string[]> = {
   だけ: ["hanya"],
   しか: ["hanya"],
   など: ["dan lain-lain", "dll"],
-  でしょう: ["mungkin", "ya", "kan"],
+  でしょう: ["mungkin", "ya", "kan", "akan"],
   だろう: ["mungkin", "ya"],
   だっけ: ["ya", "tadi"],
   っけ: ["ya", "tadi"],
@@ -1940,6 +2243,39 @@ const ID_GLUE_KEYWORDS: Record<string, string[]> = {
   やすい: ["mudah"],
   にくい: ["sulit"],
   たやすい: ["mudah"],
+  // Bentuk bantu & pola lanjutan N3.
+  について: ["tentang", "mengenai", "soal"],
+  によって: ["oleh", "dengan", "tergantung"],
+  による: ["oleh"],
+  によると: ["menurut"],
+  として: ["sebagai"],
+  に対して: ["terhadap"],
+  に関する: ["tentang", "mengenai"],
+  にとって: ["bagi"],
+  という: ["bernama", "yang"],
+  してください: ["tolong", "silakan", "harap", "mohon"],
+  しましょう: ["mari", "ayo"],
+  している: ["sedang"],
+  していた: ["sedang"],
+  してる: ["sedang"],
+  されます: ["akan"],
+  されました: ["akan"],
+  される: ["akan"],
+  なければならない: ["harus"],
+  なくてはいけない: ["harus"],
+  てはいけない: ["tidak boleh"],
+  にします: ["makan", "memilih", "memutuskan", "membuat"],
+  にした: ["memutuskan", "memilih"],
+  ことになった: ["akan", "diputuskan", "jadi"],
+  ことになりました: ["akan", "diputuskan", "jadi"],
+  てしまった: ["sudah", "selesai"],
+  ておく: ["dulu", "sebelumnya", "memastikan"],
+  ておいた: ["dulu", "sebelumnya"],
+  ておきます: ["dulu", "sebelumnya", "memastikan"],
+  てみる: ["mencoba"],
+  てみた: ["mencoba"],
+  てくる: ["datang", "menjadi"],
+  ていく: ["pergi", "terus"],
 };
 
 /* Kata sambung/fungsi yang lebih suka menempel ke kata di sebelahnya saat tidak punya pasangan. */
@@ -2031,6 +2367,11 @@ const ATTACHED_WORDS = new Set([
   "ため", "ために", "よう", "ように", "ような", "こと", "もの", "ところ", "わけ", "はず",
   "つもり", "ほう", "とき", "時", "前", "後", "間", "あいだ", "うち", "まま", "とおり", "たび",
   "から", "まで", "までに", "より", "だけ", "ほど", "くらい", "ぐらい", "など", "ばかり", "しか",
+  // Penutup bentuk bantu & pasif yang menempel pada kata di depannya.
+  "た", "て", "で",
+  "しまった", "しまいました", "しまう", "しまって",
+  "おいた", "おきます", "おく", "おいて",
+  "はいけ", "はいけない", "てはいけない", "なければ", "なければならない", "なくては",
 ]);
 
 function groupTokenIndices(tokens: Token[]): number[][] {
@@ -2160,7 +2501,13 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
         // Kecocokan kana yang melintasi batas token (ない + ように → ないよう = 内容) palsu.
         const startToken = tokenAt(hit.start);
         const endToken = tokenAt(hit.end - 1);
-        if (startToken !== endToken) continue;
+        if (startToken !== endToken) {
+          const startPos = g.tokenIndices.indexOf(startToken);
+          const endPos = g.tokenIndices.indexOf(endToken);
+          const startsAtBoundary = hit.start === tokenStart[startPos];
+          const endsAtBoundary = hit.end === tokenStart[endPos] + bases[endPos].length;
+          if (!(startsAtBoundary && endsAtBoundary)) continue;
+        }
       }
       const tokenIndex = tokenAt(hit.start);
       for (const keyword of hit.kws) pushMatch(keyword.split(" "), g.index, tokenIndex, false);
@@ -2217,8 +2564,12 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
     }
   }
   const glueAt = new Set<number>();
+  // Satu kata Jepang hanya berpasangan dengan satu kata/frasa Indonesia;
+  // padanan lain (sinonim) tidak boleh merebut kata milik kemunculan lain.
+  const usedContentTokens = new Set<number>();
   for (const list of [longPhrases, singleWords, glueMatches]) {
     for (const m of list) {
+      if (!m.glue && usedContentTokens.has(m.token)) continue;
       for (let i = 0; i + m.phrase.length <= norms.length; i++) {
         let free = true;
         for (let k = 0; k < m.phrase.length; k++) {
@@ -2259,6 +2610,7 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
           result[i + k] = { group: m.group, token: m.token };
           if (m.glue) glueAt.add(i + k);
         }
+        if (!m.glue) usedContentTokens.add(m.token);
         break;
       }
     }
@@ -2309,7 +2661,7 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
       } else if (before == null) {
         // Kata pembuka tanpa anchor di kiri: cari anchor isi terdekat di kanan
         // supaya "Saya" tidak menempel ke kata sambung (sedang/adalah) atau grup pertama.
-        if (after != null && !glueAt.has(after) && !ID_STOP.has(norms[after])) {
+        if (after != null && !glueAt.has(after)) {
           group = result[after].group;
           source = after;
         } else {
@@ -2684,9 +3036,34 @@ function HintPanel({ meta }: { meta: PatternMeta }) {
 
 /* Daftar kosakata yang dipakai di soal — tampil langsung (tanpa perlu buka petunjuk),
    disusun seperti glosarium buku pelajaran: kata berwarna peran + artinya. */
-function VocabPanel({ entries, stage }: { entries: GlossaryEntry[]; stage: KanjiStage }) {
+function VocabPanel({
+  entries,
+  stage,
+  vocab,
+  onPlay,
+}: {
+  entries: GlossaryEntry[];
+  stage: KanjiStage;
+  vocab?: LearningBabData["vocab"];
+  onPlay?: (entry: LearningVocabEntry) => void;
+}) {
   const showRomaji = useContext(RomajiContext);
   if (!entries.length) return null;
+  const play = (item: GlossaryEntry) => {
+    if (!onPlay) return;
+    const match =
+      vocab?.find((v) => v.kanji === item.word) ??
+      vocab?.find((v) => v.kana === item.word || (item.kana && v.kana === item.kana)) ??
+      null;
+    onPlay(
+      match ?? {
+        kanji: item.word,
+        kana: item.kana || item.word,
+        romaji: "",
+        meaning: item.meaning,
+      },
+    );
+  };
   return (
     <section className="ls-vocab" aria-label="Kosakata yang dipakai di soal ini">
       <div className="ls-vocab__head">
@@ -2714,6 +3091,16 @@ function VocabPanel({ entries, stage }: { entries: GlossaryEntry[]; stage: Kanji
                   </small>
                 ) : null}
               </span>
+              {onPlay ? (
+                <button
+                  type="button"
+                  className="ls-vocab__play"
+                  aria-label={`Putar suara ${item.kana || item.word}`}
+                  onClick={() => play(item)}
+                >
+                  <Volume2 size={12} aria-hidden="true" />
+                </button>
+              ) : null}
             </li>
           );
         })}
@@ -2869,7 +3256,7 @@ function IntroCard({
   const isExtraPatterns = !vocabLesson && (extraPatterns?.length ?? 0) > 0;
   const kicker = isVocabLesson ? "KOSAKATA" : isExtraPatterns ? "POLA TAMBAHAN" : "INTI POLA";
   const rawExampleList = useMemo(
-    () => [sentence, ...examples].map((item) => ({ id: item.translation, sentence: item, tokens: buildTarget(item) })),
+    () => [sentence, ...examples].map((item) => ({ id: item.translation, sentence: item, tokens: buildDisplayTokens(item) })),
     [sentence, examples],
   );
   const vocabPatterns = useMemo(() => {
@@ -2882,7 +3269,7 @@ function IntroCard({
           translation: pattern.translation ?? pattern.example,
         });
         return patternSentence
-          ? { pattern, tokens: buildTarget(patternSentence), translation: pattern.translation ?? pattern.example }
+          ? { pattern, tokens: buildDisplayTokens(patternSentence), translation: pattern.translation ?? pattern.example }
           : { pattern, tokens: undefined, translation: undefined };
       }
       const picked = pickVocabPatternExample(pattern, lessonExamples, used);
@@ -2890,7 +3277,7 @@ function IntroCard({
       used.add(picked.index);
       const patternSentence = sentenceFromExample(picked.example);
       return patternSentence
-        ? { pattern, tokens: buildTarget(patternSentence), translation: picked.example.translation }
+        ? { pattern, tokens: buildDisplayTokens(patternSentence), translation: picked.example.translation }
         : { pattern, tokens: undefined, translation: undefined };
     });
   }, [vocabLesson]);
@@ -2903,7 +3290,7 @@ function IntroCard({
           translation: pattern.translation ?? pattern.example,
         });
         return patternSentence
-          ? { pattern, tokens: buildTarget(patternSentence), translation: pattern.translation ?? pattern.example }
+          ? { pattern, tokens: buildDisplayTokens(patternSentence), translation: pattern.translation ?? pattern.example }
           : { pattern, tokens: undefined, translation: undefined };
       }),
     [extraPatterns],
@@ -3120,6 +3507,7 @@ function ArrangeExercise({
   onNext,
   onBack,
   onMaterial,
+  onPlayVocab,
 }: {
   item: Extract<SessionItem, { kind: "arrange" | "translate" }>;
   meta: PatternMeta;
@@ -3133,6 +3521,7 @@ function ArrangeExercise({
   onNext: () => void;
   onBack?: () => void;
   onMaterial?: () => void;
+  onPlayVocab?: (entry: LearningVocabEntry) => void;
 }) {
   const built = useMemo(() => buildTiles(item.sentence, nonce, vocab), [item.sentence, nonce, vocab]);
   const tileById = useMemo(() => new Map(built.all.map((tile) => [tile.id, tile])), [built]);
@@ -3450,7 +3839,7 @@ function ArrangeExercise({
         <p className="ls-prompt__sub">{item.caption}</p>
       </div>
 
-      <VocabPanel entries={glossary} stage={stage} />
+      <VocabPanel entries={glossary} stage={stage} vocab={vocab} onPlay={onPlayVocab} />
 
       <div className="ls-board-wrap">
         <div className="ls-board-head">
@@ -3626,6 +4015,7 @@ function ChoiceExercise({
   onNext,
   onBack,
   onMaterial,
+  onPlayVocab,
 }: {
   item: Extract<SessionItem, { kind: "choice" }>;
   meta: PatternMeta;
@@ -3638,6 +4028,7 @@ function ChoiceExercise({
   onNext: () => void;
   onBack?: () => void;
   onMaterial?: () => void;
+  onPlayVocab?: (entry: LearningVocabEntry) => void;
 }) {
   const target = useMemo(() => buildTarget(item.sentence), [item.sentence]);
   const glossary = useMemo(
@@ -3696,7 +4087,7 @@ function ChoiceExercise({
         <SentencePair tokens={target} stage={stage} jpClassName="ls-jp-card__jp jp" />
       </div>
 
-      <VocabPanel entries={glossary} stage={stage} />
+      <VocabPanel entries={glossary} stage={stage} vocab={vocab} onPlay={onPlayVocab} />
 
       <div className="ls-options">
         {item.options.map((option) => {
@@ -3958,6 +4349,7 @@ function PatternSession({
       return false;
     }
   });
+  const [romajiHint, setRomajiHint] = useState(false);
   const [progress, setProgress] = useState<LessonBabProgress>(() => getLessonBabProgress(bab));
   const [patternIndex, setPatternIndex] = useState(() => {
     const initial = getLessonBabProgress(bab).current;
@@ -4314,8 +4706,25 @@ function PatternSession({
   // Tooltip kanji hanya aktif di materi, bukan saat mengerjakan soal/kuis.
   const kanjiTipEnabled = !inExercise && !quizOpen;
 
+  // Petunjuk "Coba!" hanya tampil sampai tombol romaji pertama kali diklik.
+  useEffect(() => {
+    try {
+      if (window.localStorage.getItem(ROMAJI_HINT_KEY) === "1") return;
+      if (window.localStorage.getItem(ROMAJI_STORAGE_KEY) === "1") return;
+    } catch {
+      return;
+    }
+    setRomajiHint(true);
+  }, []);
+
   // Preferensi romaji disimpan di browser supaya tidak perlu dinyalakan ulang tiap sesi.
   const toggleRomaji = useCallback(() => {
+    setRomajiHint(false);
+    try {
+      window.localStorage.setItem(ROMAJI_HINT_KEY, "1");
+    } catch {
+      /* abaikan */
+    }
     setShowRomaji((value) => {
       const next = !value;
       try {
@@ -4411,13 +4820,16 @@ function PatternSession({
             </h1>
             <button
               type="button"
-              className="ls-romaji-toggle"
+              className={`ls-romaji-toggle${romajiHint ? " is-hint" : ""}`}
               aria-pressed={showRomaji}
               aria-label={showRomaji ? "Sembunyikan romaji" : "Tampilkan romaji"}
               title={showRomaji ? "Sembunyikan romaji" : "Tampilkan romaji"}
               onClick={toggleRomaji}
             >
               Romaji
+              {romajiHint && (
+                <span className="ls-romaji-hint" aria-hidden="true">Coba!</span>
+              )}
             </button>
           </div>
           <MateriIllustration
@@ -4466,9 +4878,28 @@ function PatternSession({
           <ul className="ls-kanji__list">
             {sideNotes.map((note) => (
               <li key={note.word} className="ls-kanji__item">
-                <span className="ls-kanji__word jp">{note.word}</span>
-                <span className="ls-kanji__kana jp">{note.kana}</span>
-                <span className="ls-kanji__meaning">{note.meaning}</span>
+                <span className="ls-kanji__text">
+                  <span className="ls-kanji__word jp">{note.word}</span>
+                  <span className="ls-kanji__kana jp">{note.kana}</span>
+                  <span className="ls-kanji__meaning">{note.meaning}</span>
+                </span>
+                {onPlayVocab && (
+                  <button
+                    type="button"
+                    className="ls-kanji__play"
+                    aria-label={`Putar suara ${note.kana || note.word}`}
+                    onClick={() =>
+                      onPlayVocab({
+                        kanji: note.word,
+                        kana: note.kana || note.word,
+                        romaji: "",
+                        meaning: note.meaning,
+                      })
+                    }
+                  >
+                    <Volume2 size={12} aria-hidden="true" />
+                  </button>
+                )}
               </li>
             ))}
           </ul>
@@ -4562,6 +4993,7 @@ function PatternSession({
                 onNext={handleNext}
                 onBack={canGoBack ? handleBack : undefined}
                 onMaterial={openMaterial}
+                onPlayVocab={onPlayVocab}
               />
             ) : (
               <ArrangeExercise
@@ -4578,6 +5010,7 @@ function PatternSession({
                 onNext={handleNext}
                 onBack={canGoBack ? handleBack : undefined}
                 onMaterial={openMaterial}
+                onPlayVocab={onPlayVocab}
               />
             )}
           </div>
@@ -4597,9 +5030,28 @@ function PatternSession({
           <ul className="ls-side__list">
             {sideNotes.map((note) => (
               <li key={note.word} className="ls-side__item">
-                <span className="ls-side__word jp">{note.word}</span>
-                <span className="ls-side__kana jp">{note.kana}</span>
-                <span className="ls-side__meaning">{note.meaning}</span>
+                <span className="ls-side__text">
+                  <span className="ls-side__word jp">{note.word}</span>
+                  <span className="ls-side__kana jp">{note.kana}</span>
+                  <span className="ls-side__meaning">{note.meaning}</span>
+                </span>
+                {onPlayVocab && (
+                  <button
+                    type="button"
+                    className="ls-side__play"
+                    aria-label={`Putar suara ${note.kana || note.word}`}
+                    onClick={() =>
+                      onPlayVocab({
+                        kanji: note.word,
+                        kana: note.kana || note.word,
+                        romaji: "",
+                        meaning: note.meaning,
+                      })
+                    }
+                  >
+                    <Volume2 size={12} aria-hidden="true" />
+                  </button>
+                )}
               </li>
             ))}
           </ul>

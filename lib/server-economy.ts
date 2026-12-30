@@ -1,4 +1,5 @@
 import type { JLPTTranscript } from "@/lib/jlpt-transcripts";
+import type { OniLeaderboard, OniStats } from "./oni-rating";
 import { getFudeSyncAccount } from "./supabase/account-guard";
 import { applyCloudData } from "./supabase/events";
 import {
@@ -312,4 +313,52 @@ export async function claimServerOniLevelClear(
     tokens: number;
     scrollXp: number;
   }>("/api/economy/oni", { level, difficulty });
+}
+
+/**
+ * Ambil rating & akurasi Oni milik akun login. Null bila gagal/offline.
+ */
+export async function fetchServerOniStats(): Promise<OniStats | null> {
+  if (!isServerEconomyActive()) return null;
+  try {
+    const response = await fetch("/api/oni/stats", { cache: "no-store" });
+    if (!response.ok) return null;
+    const data = (await response.json()) as { ok?: boolean; stats?: OniStats };
+    return data?.ok === true && data.stats ? data.stats : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Ambil papan peringkat Oni global untuk akun login. Null bila gagal/offline.
+ */
+export async function fetchServerOniLeaderboard(): Promise<OniLeaderboard | null> {
+  if (!isServerEconomyActive()) return null;
+  try {
+    const response = await fetch("/api/oni/leaderboard", { cache: "no-store" });
+    if (!response.ok) return null;
+    const data = (await response.json()) as {
+      ok?: boolean;
+      leaderboard?: OniLeaderboard;
+    };
+    return data?.ok === true && data.leaderboard ? data.leaderboard : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Catat satu sesi duel Oni yang selesai (menang/kalah) ke server.
+ * Server menghitung rating dan akurasi dari ringkasan sesi.
+ */
+export async function recordServerOniSession(
+  difficulty: "easy" | "medium" | "hard",
+  correct: number,
+  wrong: number
+) {
+  return postJson<{
+    stats: OniStats;
+    delta: number;
+  }>("/api/oni/stats", { difficulty, correct, wrong });
 }

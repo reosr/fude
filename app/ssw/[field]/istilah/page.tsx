@@ -2,8 +2,10 @@
 
 import Link from "next/link";
 import { useParams } from "next/navigation";
+import { Fragment } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import BackButton from "@/components/BackButton";
+import InFeedAd from "@/components/InFeedAd";
 import sswVocabData from "@/data/ssw-vocab.json";
 import { findSswMaterial } from "@/lib/ssw-materials";
 
@@ -69,9 +71,15 @@ function SswFieldTerms({ fieldId }: { fieldId: string }) {
         </div>
       </header>
 
-      {material.chapters.map((chapter) => (
+      {material.chapters.map((chapter, index) => {
+        const chapterNumber = index + 1;
+        const showAd =
+          chapterNumber % 3 === 0 &&
+          chapterNumber < material.chapters.length &&
+          chapterNumber <= 9;
+        return (
+        <Fragment key={chapter.id}>
         <section
-          key={chapter.id}
           className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5"
         >
           <div className="flex items-center justify-between gap-3">
@@ -112,7 +120,10 @@ function SswFieldTerms({ fieldId }: { fieldId: string }) {
             ))}
           </div>
         </section>
-      ))}
+        {showAd && <InFeedAd slot={chapterNumber / 3} />}
+        </Fragment>
+        );
+      })}
     </div>
   );
 }

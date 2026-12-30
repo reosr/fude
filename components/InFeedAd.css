@@ -1,0 +1,51 @@
+/* ---------- Iklan in-feed di antara baris kartu ---------- */
+
+.fude-infeed-ad {
+  grid-column: 1 / -1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  border: 1px solid rgb(var(--fp-gold-dark) / 0.4);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 88% 0%, rgb(var(--fp-gold-bright) / 0.1), transparent 42%),
+    linear-gradient(140deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 55%, rgb(var(--fp-card-deep)));
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.fude-infeed-ad__label {
+  align-self: flex-start;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgb(var(--fp-gold) / 0.3);
+  background: rgb(var(--fp-card-raised) / 0.85);
+  color: rgb(var(--fp-gold-pale));
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.fude-infeed-ad__frame {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: transparent;
+}
+
+.fude-infeed-ad__fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+}
+
+@media (min-width: 768px) {
+  .fude-infeed-ad__fallback {
+    min-height: 90px;
+  }
+}

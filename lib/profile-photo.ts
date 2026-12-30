@@ -202,6 +202,41 @@ export async function getProfilePhoto(): Promise<Blob | null> {
   });
 }
 
+export interface ProfilePhotoSnapshot {
+  blob: Blob | null;
+  key: string | null;
+}
+
+// Kunci isi foto: dipakai untuk memakai ulang object URL yang sama selama
+// isi foto tidak berubah, supaya foto tidak berkedip saat event berulang.
+export async function getProfilePhotoSnapshot(): Promise<ProfilePhotoSnapshot> {
+  const blob = await getProfilePhoto();
+  if (!blob) return { blob: null, key: null };
+
+  const base = `${blob.size}:${blob.type}`;
+  try {
+    if (typeof crypto !== "undefined" && crypto.subtle) {
+      const digest = await crypto.subtle.digest(
+        "SHA-256",
+        await blob.arrayBuffer()
+      );
+      const bytes = new Uint8Array(digest);
+      let hash = "";
+      for (let i = 0; i < 12; i += 1) {
+        hash += bytes[i].toString(16).padStart(2, "0");
+      }
+      return { blob, key: `${base}:${hash}` };
+    }
+  } catch {
+    // Lanjut ke cadangan di bawah.
+  }
+  const lastModified = (blob as File).lastModified;
+  return {
+    blob,
+    key: `${base}:${typeof lastModified === "number" ? lastModified : 0}`,
+  };
+}
+
 type AccountCachedProfilePhoto = {
   blob: Blob;
   cloudVersion: string;

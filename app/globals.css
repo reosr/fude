@@ -988,24 +988,24 @@ html[data-fude-theme="akari"] {
   --fude-pattern: rgba(184,92,112,.09);
 
   /* Warna peran versi tema terang: lebih pekat supaya tidak pudar di atas kertas. */
-  --g-topic: #D25BE0;
-  --g-predicate: #D9A21B;
-  --g-action: #3DBE63;
-  --g-object: #EA6E6E;
-  --g-subject: #F08399;
-  --g-reason: #C9772A;
-  --g-destination: #4BAED6;
-  --g-location: #E76BA4;
-  --g-method: #E89324;
-  --g-time: #5B9BF7;
-  --g-quantity: #7FBC2E;
-  --g-adverb: #22AFC9;
-  --g-relation: #D25BE0;
-  --g-question: #E3A23A;
-  --g-qmark: #E24B7B;
-  --g-polite: #A9B4C2;
-  --g-modifier: #D9652A;
-  --g-complement: #A47CF8;
+  --g-topic: #B921CA;
+  --g-predicate: #8D680E;
+  --g-action: #267E40;
+  --g-object: #DA1A1A;
+  --g-subject: #D9153D;
+  --g-reason: #A25E1E;
+  --g-destination: #1F7699;
+  --g-location: #D21D70;
+  --g-method: #9E5F0D;
+  --g-time: #0665EE;
+  --g-quantity: #50791B;
+  --g-adverb: #14788A;
+  --g-relation: #B921CA;
+  --g-question: #966312;
+  --g-qmark: #D51D58;
+  --g-polite: #5E6F86;
+  --g-modifier: #B6501C;
+  --g-complement: #7F45FA;
 }
 /* Akari wallpaper stays on a fixed pseudo-layer so it covers the full
    viewport without changing the document's layout or scroll canvas. */
@@ -2687,4 +2687,18 @@ html[data-fude-mobile="true"][data-fude-tier="low"] .fude-hero-title,
 html[data-fude-mobile="true"][data-fude-tier="low"] .lv2-fl,
 html[data-fude-mobile="true"][data-fude-tier="low"] .lv2-cf-line::before {
   animation: none !important;
+}
+
+/* Slot iklan Adsterra yang dimuat langsung (iframe dibuat oleh script iklan). */
+.fude-adsterra-slot {
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+  overflow: hidden;
+}
+.fude-adsterra-slot > iframe {
+  display: block;
+  max-width: 100%;
+  border: 0;
+  background: transparent;
 }

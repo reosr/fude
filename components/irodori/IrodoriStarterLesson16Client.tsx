@@ -25,6 +25,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import type { IrodoriStarterLesson16Data } from "@/components/irodori/data/IrodoriStarterLesson16Data";
+import InFeedAd from "@/components/InFeedAd";
 
 type Task = {
   prompt: ReactNode;
@@ -151,6 +152,8 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
           <p className="mt-2 text-[9px] leading-5 text-[rgb(var(--fp-muted))]">Perhatikan perubahan bunyi: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3.000 さんぜん, dan 8.000 はっせん.</p>
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">DIALOG 01–05</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Dengarkan percakapan saat berbelanja</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Dialog disusun orisinal oleh Fude dengan furigana pada kanji. Perhatikan kata tunjuk, harga, jumlah barang, dan pertanyaan kasir.</p></div>
@@ -282,7 +285,8 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
         </div>
       </section>
 
-      <section className="space-y-4 rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 md:p-5">
+      <InFeedAd slot={2} />
+<section className="space-y-4 rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 md:p-5">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">SIMULASI 01 · TANYA HARGA</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Tanyakan harga barang yang kamu pegang</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Kamu memegang sebuah buku catatan dan ingin tahu harganya.</p></div>
         <div className="rounded-xl border border-[rgb(var(--fp-gold-soft)/0.2)] bg-[rgb(var(--fp-card-deep))] p-4 text-center">
           <p className="text-[9px] font-bold tracking-[0.15em] text-[rgb(var(--fp-gold-bright))]">BARANG DI TANGANMU</p>

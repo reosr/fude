@@ -11,6 +11,7 @@ import {
   X,
 } from "lucide-react";
 import BackButton from "@/components/BackButton";
+import InFeedAd from "@/components/InFeedAd";
 import sswVocabData from "@/data/ssw-vocab.json";
 import {
   findSswMaterial,
@@ -290,6 +291,8 @@ function SswChapterStudy({
         </div>
       </section>
 
+      <InFeedAd slot={1} />
+
       <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Studi kasus</h2>
         <div className="mt-4 grid gap-3">
@@ -369,6 +372,8 @@ function SswChapterStudy({
         </div>
       </section>
 
+      <InFeedAd slot={2} />
+
       <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Percakapan</h2>
         <div className="mt-4 grid gap-5">
@@ -432,6 +437,8 @@ function SswChapterStudy({
           ))}
         </div>
       </section>
+
+      <InFeedAd slot={3} />
 
       <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Frasa</h2>

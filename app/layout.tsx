@@ -25,6 +25,7 @@ import ThemeBackdrop from "@/components/ThemeBackdrop";
 import DeviceTierMarker from "@/components/DeviceTierMarker";
 import SiteFooter from "@/components/SiteFooter";
 import AdsterraGlobalBanner from "@/components/AdsterraGlobalBanner";
+import AiNotice from "@/components/AiNotice";
 
 
 // Font untuk tulisan Jepang (kanji/kana)
@@ -33,7 +34,7 @@ import AdsterraGlobalBanner from "@/components/AdsterraGlobalBanner";
 // Pasang tier "low" lebih awal (sebelum paint) supaya efek berat tidak sempat jalan
 // selagi JS utama masih diunduh. Penilaian lengkap tetap dilakukan DeviceTierMarker.
 const FUDE_DEVICE_BOOTSTRAP_SCRIPT =
-  "(function(){try{var u=navigator.userAgent||'';if(!/Mobi|Android|iPhone|iPad|iPod|Windows Phone/i.test(u))return;var m=navigator.deviceMemory||0,c=navigator.hardwareConcurrency||0;if((m>0&&m<=4)||(c>0&&c<=2)){var d=document.documentElement;d.setAttribute('data-fude-tier','low');d.setAttribute('data-fude-mobile','true')}}catch(e){}})()";
+  "(function(){try{var h=document.head;if(h){for(var n=h.firstChild;n;){var x=n.nextSibling;if((n.nodeType===8&&n.data.indexOf('Netlify')>=0)||(n.nodeType===3&&!n.nodeValue.trim()))h.removeChild(n);n=x;}}}catch(e){}try{var u=navigator.userAgent||'';if(!/Mobi|Android|iPhone|iPad|iPod|Windows Phone/i.test(u))return;var m=navigator.deviceMemory||0,c=navigator.hardwareConcurrency||0;if((m>0&&m<=4)||(c>0&&c<=2)){var d=document.documentElement;d.setAttribute('data-fude-tier','low');d.setAttribute('data-fude-mobile','true')}}catch(e){}})()";
 
 const ADSENSE_CLIENT = (process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "").trim();
 const ADSTERRA_VERIFICATION = (process.env.NEXT_PUBLIC_ADSTERRA_VERIFICATION ?? "").trim();
@@ -113,6 +114,9 @@ export default function RootLayout({
             </Suspense>
             <Suspense fallback={null}>
               <AdminQuickLink />
+            </Suspense>
+            <Suspense fallback={null}>
+              <AiNotice />
             </Suspense>
             <DisableRightClick />
             <FudeThemeManager />

@@ -18,7 +18,7 @@ const AUX = new Set(["-", "polite", "complement"]);
 const visible = (h) => String(h ?? "").replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "").replace(/<rp\b[^>]*>[\s\S]*?<\/rp>/gi, "").replace(/<[^>]+>/g, "").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&").replace(/\s+/gu, "").normalize("NFC");
 const parseDsl = (d) => String(d ?? "").split("|").map((part) => {
   const i = part.indexOf(":");
-  return { role: i < 0 ? "-" : part.slice(0, i), text: (i < 0 ? part : part.slice(i + 1)).replace(/\s+/gu, "").normalize("NFC") };
+  return { role: i < 0 ? "-" : part.slice(0, i), text: visible(i < 0 ? part : part.slice(i + 1)) };
 });
 const roleCounts = (d, all = false) => {
   const m = new Map();

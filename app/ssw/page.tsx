@@ -23,6 +23,8 @@ import {
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import BackButton from "@/components/BackButton";
+import InFeedAd from "@/components/InFeedAd";
+import { Fragment } from "react";
 import sswVocabData from "@/data/ssw-vocab.json";
 import { countSswVocab, findSswMaterial } from "@/lib/ssw-materials";
 import { useStudyProgress } from "@/lib/study-progress";
@@ -106,15 +108,15 @@ export default function SswPage() {
       </header>
 
       <div className="grid gap-3 sm:grid-cols-2">
-        {FIELDS.map((field) => {
+        {FIELDS.map((field, index) => {
           const Icon = FIELD_ICONS[field.id] ?? HeartPulse;
           const done = progress.completedSswFields.includes(field.id);
           const material = findSswMaterial(field.id);
           const chapterCount = material?.chapters.length ?? 0;
           const vocabCount = material ? countSswVocab(material) : field.vocab.length;
           return (
+            <Fragment key={field.id}>
             <Link
-              key={field.id}
               href={field.href}
               className="group flex items-center gap-4 rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 transition-colors hover:border-[rgb(var(--fp-gold)/0.45)] hover:bg-[rgb(var(--fp-card-raised)/0.8)]"
             >
@@ -143,6 +145,10 @@ export default function SswPage() {
                 )}
               </span>
             </Link>
+            {(index === 5 || index === 11) && (
+              <InFeedAd slot={index === 5 ? 1 : 2} />
+            )}
+            </Fragment>
           );
         })}
       </div>

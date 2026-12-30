@@ -57,6 +57,13 @@ function visibleDsl(value) {
       return colon < 0 ? chunk : chunk.slice(colon + 1);
     })
     .join("")
+    .replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/giu, "")
+    .replace(/<rp\b[^>]*>[\s\S]*?<\/rp>/giu, "")
+    .replace(/<[^>]+>/gu, "")
+    .replace(/&nbsp;/giu, " ")
+    .replace(/&amp;/giu, "&")
+    .replace(/&lt;/giu, "<")
+    .replace(/&gt;/giu, ">")
     .replace(/\s+/gu, "")
     .normalize("NFC");
 }
@@ -118,6 +125,8 @@ function parseColorMappings(source) {
 function visibleTaggedText(value) {
   return String(value ?? "")
     .replace(/\[(\w):([^\]]+)\]|([^\[]+)/gu, (_match, _role, tagged, plain) => tagged ?? plain)
+    .replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/giu, "")
+    .replace(/<rp\b[^>]*>[\s\S]*?<\/rp>/giu, "")
     .replace(/<[^>]+>/gu, "")
     .replace(/\s+/gu, "")
     .normalize("NFC");

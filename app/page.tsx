@@ -80,10 +80,11 @@ export default function Dashboard() {
         </div>
       </Link>
 
+      <AdsterraBanner className="my-2" />
+
       <LearningJourneyOverview />
 
       <AdSlot className="my-2" />
-      <AdsterraBanner className="my-2" />
 
       {/* LATIHAN SOAL JLPT */}
       <div className="pt-4">

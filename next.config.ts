@@ -6,10 +6,47 @@ const isDev = process.env.NODE_ENV !== "production";
 // (bucket fude-assets berisi audio & gambar).
 const SUPABASE_HOST = "https://pehkzhezdstqjtnhxjzn.supabase.co";
 
-// Host iklan Adsterra (banner iframe + rotasi domain mitra). Keep in sync with
-// components/AdsterraBanner.tsx.
-const ADSTERRA_SRC =
-  "https://bauval.org https://*.bauval.org https://*.highperformanceformat.com https://*.effectivegatecpm.com https://*.effectiveratecpm.com https://*.profitableratecpm.com https://*.highperformancecpmgate.com https://*.highperformancecpm.com https://*.highcpmrevenuegate.com https://*.highrevenuenetwork.com https://*.revenuecpmgate.com https://*.cpmrevenuegate.com https://*.topdisplaynetwork.com https://*.variouscreativeformats.com https://*.effectivecreativeformats.com https://*.profitablecpmratenetwork.com https://*.creative-sb1.com";
+// Host skrip Native Adsterra diambil dari URL invoke.js yang dikonfigurasi
+// (domain tiap publisher berbeda, mis. pl12345.profitableratecpmnetwork.com).
+const ADSTERRA_NATIVE_HOST = (() => {
+  const raw = (process.env.NEXT_PUBLIC_ADSTERRA_NATIVE_SCRIPT_SRC ?? "")
+    .replace(/\\n/gi, "")
+    .trim();
+  if (!raw) return "";
+  try {
+    const url = new URL(raw);
+    return url.protocol === "https:" ? "https://" + url.hostname : "";
+  } catch {
+    return "";
+  }
+})();
+
+// Host iklan Adsterra (banner iframe + native + rotasi domain mitra). Keep in
+// sync with components/AdsterraBanner.tsx and components/InFeedAd.tsx.
+const ADSTERRA_SRC = [
+  "https://bauval.org",
+  "https://*.bauval.org",
+  "https://*.highperformanceformat.com",
+  "https://*.effectivegatecpm.com",
+  "https://*.effectiveratecpm.com",
+  "https://*.profitableratecpm.com",
+  "https://*.highperformancecpmgate.com",
+  "https://*.highperformancecpm.com",
+  "https://*.highcpmrevenuegate.com",
+  "https://*.highrevenuenetwork.com",
+  "https://*.revenuecpmgate.com",
+  "https://*.cpmrevenuegate.com",
+  "https://*.topdisplaynetwork.com",
+  "https://*.variouscreativeformats.com",
+  "https://*.effectivecreativeformats.com",
+  "https://*.profitablecpmratenetwork.com",
+  "https://*.profitableratecpmnetwork.com",
+  "https://*.highrevenueformat.com",
+  "https://*.creative-sb1.com",
+  ADSTERRA_NATIVE_HOST,
+]
+  .filter(Boolean)
+  .join(" ");
 
 // CSP enforced in all environments. Inline scripts are still allowed because
 // Google AdSense hosts. Keep in sync with components/AdSlot.tsx.
@@ -21,6 +58,10 @@ const ADSENSE_IMG_SRC =
   "https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google";
 const ADSENSE_CONNECT_SRC =
   "https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com";
+// CDN gambar kreatif iklan Adsterra (mis. cdn.storageimagedisplay.com) dan
+// piksel pelacak di dalam iframe srcdoc (static.nresystems.com).
+const ADSTERRA_IMG_SRC =
+  "https://*.storageimagedisplay.com https://static.nresystems.com";
 
 // Next.js hydration uses inline script tags; other directives stay strict.
 const contentSecurityPolicy = [
@@ -32,7 +73,7 @@ const contentSecurityPolicy = [
   `script-src 'self' 'unsafe-inline' ${ADSENSE_SCRIPT_SRC} ${ADSTERRA_SRC}${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
-  `img-src 'self' data: blob: ${SUPABASE_HOST} https://lh3.googleusercontent.com https://images.unsplash.com ${ADSENSE_IMG_SRC} ${ADSTERRA_SRC}`,
+  `img-src 'self' data: blob: ${SUPABASE_HOST} https://lh3.googleusercontent.com https://images.unsplash.com ${ADSENSE_IMG_SRC} ${ADSTERRA_SRC} ${ADSTERRA_IMG_SRC}`,
   `media-src 'self' data: blob: ${SUPABASE_HOST}`,
   `connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co https://unpkg.com ${ADSENSE_CONNECT_SRC} ${ADSTERRA_SRC}${isDev ? " ws://localhost:* ws://127.0.0.1:*" : ""}`,
   `frame-src 'self' https://accounts.google.com ${ADSENSE_FRAME_SRC} ${ADSTERRA_SRC}`,

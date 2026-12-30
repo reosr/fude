@@ -1,6 +1,7 @@
 "use client";
 
 import { notifyFudeLocalDataChanged } from "@/lib/supabase/events";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 import { isServerEconomyActive, submitJlptAttempt } from "@/lib/server-economy";
 import {
@@ -365,6 +366,7 @@ export default function JLPTQuiz({
   const [loadedStorageKey, setLoadedStorageKey] = useState<string | null>(null);
   const [showConfirm, setShowConfirm] = useState(false);
   const [showQuestionSheet, setShowQuestionSheet] = useState(false);
+  useBodyScrollLock(showQuestionSheet || showConfirm);
   const [storageError, setStorageError] = useState<string | null>(null);
   const [audioUnavailableUrl, setAudioUnavailableUrl] = useState<string | null>(null);
   const [completedAudioUrl, setCompletedAudioUrl] = useState<string | null>(null);
@@ -381,16 +383,12 @@ export default function JLPTQuiz({
   useEffect(() => {
     if (!showQuestionSheet) return;
 
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key === "Escape") setShowQuestionSheet(false);
     };
     window.addEventListener("keydown", closeOnEscape);
 
     return () => {
-      document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", closeOnEscape);
     };
   }, [showQuestionSheet]);

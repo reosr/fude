@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import type { PointerEvent as ReactPointerEvent } from "react";
 import { getUnlockedVocab, getVocabSourceLabel, resolveVocabTrack, type VocabItem } from "../../lib/vocab";
 import {
@@ -26,6 +27,7 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
+import InFeedAd from "@/components/InFeedAd";
 import { CountUp } from "@/components/CountUp";
 import { assetUrl } from "@/lib/asset-url";
 import "../profil/fude-profile-themes.css";
@@ -75,8 +77,44 @@ const bgImages = [
   "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=75&w=400&auto=format&fit=crop"
 ];
 
-const VOCAB_ROW_HEIGHT = 148;
+const VOCAB_CARD_HEIGHT = 132;
+const VOCAB_GAP = 16;
+const VOCAB_ROW_HEIGHT = VOCAB_CARD_HEIGHT + VOCAB_GAP;
 const VOCAB_OVERSCAN_ROWS = 3;
+// Selipkan satu baris iklan setiap beberapa baris kartu kosakata.
+const INFEED_AD_EVERY_ROWS = 8;
+const INFEED_AD_DEFAULT_HEIGHT = 140;
+
+type GridUnit =
+  | { kind: "vocab"; row: number; top: number; height: number }
+  | { kind: "ad"; slot: number; top: number; height: number };
+
+function buildGridUnits(
+  vocabCount: number,
+  columns: number,
+  adHeights: Record<number, number>
+): { units: GridUnit[]; totalHeight: number } {
+  const cols = Math.max(1, columns);
+  const rows = Math.ceil(vocabCount / cols);
+  const units: GridUnit[] = [];
+  let top = 0;
+  let slot = 0;
+  for (let row = 0; row < rows; row += 1) {
+    units.push({ kind: "vocab", row, top, height: VOCAB_CARD_HEIGHT });
+    top += VOCAB_CARD_HEIGHT + VOCAB_GAP;
+    if ((row + 1) % INFEED_AD_EVERY_ROWS === 0 && row + 1 < rows) {
+      const measured = adHeights[slot];
+      const height =
+        typeof measured === "number" ? measured : INFEED_AD_DEFAULT_HEIGHT;
+      const currentSlot = slot;
+      slot += 1;
+      if (height <= 0) continue;
+      units.push({ kind: "ad", slot: currentSlot, top, height });
+      top += height + VOCAB_GAP;
+    }
+  }
+  return { units, totalHeight: Math.max(0, top - VOCAB_GAP) };
+}
 
 const ORBIT_KANJI = ["語", "学", "詞", "文", "読", "書"];
 
@@ -285,9 +323,20 @@ export default function Kosakata() {
   const [vocabCounts, setVocabCounts] = useState({ minna: 0, n3: 0, irodori: 0 });
   const [irodoriCourseLabel, setIrodoriCourseLabel] = useState("Irodori");
   const [selectedWord, setSelectedWord] = useState<VocabItem | null>(null);
+  useBodyScrollLock(Boolean(selectedWord));
   const [memorized, setMemorized] = useState<string[]>([]);
   const [memFilter, setMemFilter] = useState<"all" | "belum" | "sudah">("all");
-  const [virtualRange, setVirtualRange] = useState({ startRow: 0, endRow: 12, columns: 1 });
+  const [virtualRange, setVirtualRange] = useState({ startUnit: 0, endUnit: 12, columns: 1 });
+  const [adHeights, setAdHeights] = useState<Record<number, number>>({});
+  const handleAdHeight = useCallback((slot: number, height: number) => {
+    setAdHeights((current) => {
+      const previous = current[slot];
+      if (previous !== undefined && Math.abs(previous - height) < 1) {
+        return current;
+      }
+      return { ...current, [slot]: height };
+    });
+  }, []);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
   const [showToTop, setShowToTop] = useState(false);
@@ -457,14 +506,6 @@ export default function Kosakata() {
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [selectedWord, stopVocab]);
-
-  // Kunci scroll halaman selama modal terbuka.
-  useEffect(() => {
-    if (!selectedWord) return;
-    const previous = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => { document.body.style.overflow = previous; };
-  }, [selectedWord]);
 
   // Item Irodori tanpa audioUrl dicari dari indeks rekaman kosakata Irodori
   // berdasarkan bacaan kanji+kana yang unik, bukan menebak file /audio/vocab.
@@ -651,38 +692,42 @@ export default function Kosakata() {
     };
 
     const computeRange = () => {
-      const totalRows = Math.ceil(filteredVocab.length / columns);
-      const totalGridHeight = Math.max(0, totalRows * VOCAB_ROW_HEIGHT - 16);
-
-      // Keep the last results in view if a filter makes the list much shorter.
-      const maxListScroll = gridTop + totalGridHeight - window.innerHeight + 48;
-      if (totalRows > 0 && window.scrollY > maxListScroll) {
-        window.scrollTo({ top: Math.max(0, maxListScroll), behavior: "auto" });
-      }
+      const { units } = buildGridUnits(
+        filteredVocab.length,
+        columns,
+        adHeights
+      );
 
       const viewportTop = Math.max(0, window.scrollY - gridTop);
       const viewportBottom = Math.max(
         0,
         window.scrollY + window.innerHeight - gridTop
       );
-      const firstVisibleRow = Math.floor(viewportTop / VOCAB_ROW_HEIGHT);
-      const lastVisibleRow = Math.ceil(viewportBottom / VOCAB_ROW_HEIGHT);
 
-      const startRow = Math.max(0, Math.min(
-        totalRows,
-        firstVisibleRow - VOCAB_OVERSCAN_ROWS
-      ));
-      const endRow = Math.max(startRow, Math.min(
-        totalRows,
-        lastVisibleRow + VOCAB_OVERSCAN_ROWS
-      ));
+      let firstVisible = units.length;
+      for (let index = 0; index < units.length; index += 1) {
+        const unit = units[index];
+        if (unit.top + unit.height >= viewportTop) {
+          firstVisible = index;
+          break;
+        }
+      }
+      let lastVisible = firstVisible;
+      for (let index = firstVisible; index < units.length; index += 1) {
+        const unit = units[index];
+        if (unit.top > viewportBottom) break;
+        lastVisible = index + 1;
+      }
+
+      const startUnit = Math.max(0, firstVisible - VOCAB_OVERSCAN_ROWS);
+      const endUnit = Math.min(units.length, lastVisible + VOCAB_OVERSCAN_ROWS);
 
       setVirtualRange((current) => (
-        current.startRow === startRow &&
-        current.endRow === endRow &&
+        current.startUnit === startUnit &&
+        current.endUnit === endUnit &&
         current.columns === columns
           ? current
-          : { startRow, endRow, columns }
+          : { startUnit, endUnit, columns }
       ));
     };
 
@@ -713,7 +758,7 @@ export default function Kosakata() {
       window.removeEventListener("resize", onResize);
       resizeObserver?.disconnect();
     };
-  }, [filteredVocab.length]);
+  }, [filteredVocab.length, adHeights]);
 
   // Animasi kartu masuk saat sumber / filter hafalan / isi daftar berganti.
   // Hanya berlaku ~0,5 detik, jadi kartu yang muncul karena scroll tidak ikut beranimasi.
@@ -733,18 +778,24 @@ export default function Kosakata() {
     return () => window.clearTimeout(timer);
   }, [enter]);
 
-  const totalRows = Math.ceil(filteredVocab.length / virtualRange.columns);
-  const startRow = Math.min(virtualRange.startRow, totalRows);
-  const endRow = Math.min(Math.max(startRow, virtualRange.endRow), totalRows);
-  const startIndex = startRow * virtualRange.columns;
-  const endIndex = Math.min(filteredVocab.length, endRow * virtualRange.columns);
-  const visibleVocab = filteredVocab.slice(startIndex, endIndex);
-  const topSpacerHeight = startRow > 0
-    ? startRow * VOCAB_ROW_HEIGHT - 16
+  const { units: gridUnits } = useMemo(
+    () => buildGridUnits(filteredVocab.length, virtualRange.columns, adHeights),
+    [filteredVocab.length, virtualRange.columns, adHeights]
+  );
+  const totalUnits = gridUnits.length;
+  const startUnit = Math.min(virtualRange.startUnit, totalUnits);
+  const endUnit = Math.min(
+    Math.max(startUnit, virtualRange.endUnit),
+    totalUnits
+  );
+  const visibleUnits = gridUnits.slice(startUnit, endUnit);
+  const topSpacerHeight = startUnit > 0 && startUnit < totalUnits
+    ? gridUnits[startUnit].top - VOCAB_GAP
     : 0;
-  const remainingRows = Math.max(0, totalRows - endRow);
-  const bottomSpacerHeight = remainingRows > 0
-    ? remainingRows * VOCAB_ROW_HEIGHT - 16
+  const bottomSpacerHeight = endUnit < totalUnits && endUnit > 0
+    ? gridUnits[totalUnits - 1].top +
+      gridUnits[totalUnits - 1].height -
+      gridUnits[endUnit].top
     : 0;
 
   if (!isLoaded) return <KosakataSkeleton />;
@@ -955,15 +1006,31 @@ export default function Kosakata() {
             style={{ height: `${topSpacerHeight}px`, gridColumn: "1 / -1" }}
           />
         )}
-        {visibleVocab.map((v, index) => (
-          <VocabCard
-            key={`${v.kanji}-${v.kana}`}
-            v={v}
-            index={index}
-            isMemorized={memorizedKeySet.has(getMemorizedVocabKey(v))}
-            onSelect={setSelectedWord}
-          />
-        ))}
+        {visibleUnits.map((unit) => {
+          if (unit.kind === "ad") {
+            return (
+              <InFeedAd
+                key={`infeed-ad-${unit.slot}`}
+                slot={unit.slot}
+                onHeight={handleAdHeight}
+              />
+            );
+          }
+          const rowStart = unit.row * virtualRange.columns;
+          const rowItems = filteredVocab.slice(
+            rowStart,
+            rowStart + virtualRange.columns
+          );
+          return rowItems.map((v, offset) => (
+            <VocabCard
+              key={`${v.kanji}-${v.kana}`}
+              v={v}
+              index={rowStart + offset}
+              isMemorized={memorizedKeySet.has(getMemorizedVocabKey(v))}
+              onSelect={setSelectedWord}
+            />
+          ));
+        })}
 
         {filteredVocab.length === 0 && (
           <div className="col-span-full flex flex-col items-center gap-3 rounded-3xl border border-dashed border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-card)/0.7)] px-6 py-14 text-center">

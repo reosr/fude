@@ -1404,7 +1404,12 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
   const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom, tier, fx });
-  goal.current = { colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom, tier, fx };
+  const redraw = useRef<(() => void) | null>(null);
+  useEffect(() => {
+    goal.current = { colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom, tier, fx };
+    // Pratinjau diam / gerak dikurangi tidak punya loop: segarkan sekali saat prop berubah.
+    redraw.current?.();
+  }, [colors, strength, speed, smoke, embers, grade, tall, signature, kindNow, bloom, tier, fx]);
 
   useEffect(() => {
     const canvas = ref.current;
@@ -1492,11 +1497,13 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
     io.observe(canvas);
     const ro = new ResizeObserver(scheduleDraw);
     ro.observe(canvas);
+    redraw.current = scheduleDraw;
     let unregister: (() => void) | null = null;
     if (!reduced) unregister = registerAuraRunner(run);
     else scheduleDraw();
     return () => {
       if (raf) window.cancelAnimationFrame(raf);
+      redraw.current = null;
       unregister?.();
       io.disconnect();
       ro.disconnect();

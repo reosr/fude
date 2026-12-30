@@ -1,0 +1,3274 @@
+[
+  {
+    "id": "n3-ingatan-kantor",
+    "level": "N3",
+    "title": "Lupa Hari",
+    "series": "Rina di Tokyo",
+    "babs": [
+      1
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは朝、会社へ行く電車の中でスマホを見ました。",
+        "id": "Pagi itu Rina melihat ponselnya di kereta menuju kantor."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あれ、今日は何日でしたっけ。",
+        "id": "Eh, hari ini tanggal berapa tadi ya?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今日は金曜日でしたっけ。",
+        "id": "Hari ini Jumat tadi ya?"
+      },
+      {
+        "speaker": "Narator",
+        "jp": "今日は大事な会議がある日でした。",
+        "id": "Hari itu ada rapat penting."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "まずい。会議は何時からでしたっけ。",
+        "id": "Aduh. Rapatan mulai jam berapa tadi ya?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あ、九時からです。急がなければ。",
+        "id": "Ah, mulai jam sembilan. Harus cepat."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "電車は雪のため、少し遅れていました。",
+        "id": "Karena salju, kereta agak terlambat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "雪のため、電車が遅れていますね。",
+        "id": "Karena salju, keretanya terlambat ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本語を話すことは話せますが、まだ知らない言葉が多いです。",
+        "id": "Bisa bicara bahasa Jepang memang bisa, tapi masih banyak kata yang belum tahu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "もっと早く起きればよかった。",
+        "id": "Seharusnya tadi bangun lebih pagi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "きのう、夜遅くまでゲームをしなければよかったです。",
+        "id": "Kemarin seharusnya tidak main game sampai malam."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは走ったので、少し疲れました。",
+        "id": "Karena berlari, Rina jadi agak lelah."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はあ、もっと体が強ければいいのに。",
+        "id": "Hah, seandainya badan saya lebih kuat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あ、でも、間に合うといいですね。",
+        "id": "Ah, tapi semoga saja tidak terlambat."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは会社に着きました。",
+        "id": "Rina tiba di kantor."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "おはようございます。…あれ、誰もいませんね。",
+        "id": "Selamat pagi. ...Eh, tidak ada siapa-siapa ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今日は休みでしたっけ。",
+        "id": "Hari ini libur tadi ya?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、おはよう。今日は会議は午後からですよ。",
+        "id": "Rina, selamat pagi. Hari ini rapatnya mulai siang lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっ、そうでしたっけ。",
+        "id": "Eh, begitu tadi ya?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "はは、忘れましたか。メールを見てください。",
+        "id": "Haha, lupa? Lihat emailnya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはメールを確認しました。",
+        "id": "Rina memeriksa emailnya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "本当ですね。わたし、夜に確認したような気がするんですけど。",
+        "id": "Benar ya. Rasanya tadi malam sudah saya cek."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "夜は疲れていたんでしょうね。",
+        "id": "Malamnya pasti capek ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。あ、資料を書きかけでした。",
+        "id": "Iya. Ah, materinya baru setengah saya tulis."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "コーヒーも飲みかけでした。",
+        "id": "Kopinya juga baru diminum separuh."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "じゃ、会議までに続きを書きましょう。",
+        "id": "Kalau begitu, ayo lanjutkan menulisnya sebelum rapat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。あのう、田中さん、来週の出張のことはもう聞きましたか。",
+        "id": "Baik. Um, Pak Tanaka, soal perjalanan dinas minggu depan sudah dengar?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "はい。来週は大阪へ行くということです。",
+        "id": "Sudah. Katanya minggu depan pergi ke Osaka."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですか。田中さんが来週休むということも聞きました。",
+        "id": "Begitu ya. Saya juga dengar katanya Pak Tanaka libur minggu depan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ、そうなんです。リンさんは日本語が上手ですね。",
+        "id": "Iya, benar. Rina pintar bahasa Jepang ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いえ、まだまだです。もっと話せればいいのにと思います。",
+        "id": "Tidak, masih jauh. Saya berharap seandainya bisa lebih lancar."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "大丈夫ですよ。もっと練習すれば、上手になるのに。",
+        "id": "Tidak apa-apa. Kalau lebih banyak latihan, kan jadi pintar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、時間がありません。",
+        "id": "Tapi tidak ada waktu."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "毎日、少しずつ練習するといいですよ。",
+        "id": "Sebaiknya latihan sedikit-sedikit tiap hari."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。あ、そうだ。田中さん、この書類の漢字、何と読みましたっけ。",
+        "id": "Betul. Oh iya. Pak Tanaka, kanji di dokumen ini dibaca apa tadi?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "「けんさく」ですよ。",
+        "id": "\"Kensaku\"."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。メモしておきます。",
+        "id": "Terima kasih. Saya catat."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "会議は無事に終わりました。",
+        "id": "Rapat selesai dengan lancar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "よかったです。朝の失敗がなければよかったですけど。",
+        "id": "Syukurlah. Tapi seandainya tidak ada kesalahan pagi tadi."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "大丈夫ですよ。リンさんはよく頑張っています。",
+        "id": "Tidak apa-apa. Rina sudah berusaha dengan baik."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。明日は休みなので、ゆっくり寝られたらいいなと思います。",
+        "id": "Terima kasih. Besok libur, jadi semoga bisa tidur santai."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "あ、そういえば、リンさん、傘を持って来ましたか。",
+        "id": "Oh, ngomong-ngomong, Rina bawa payung?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あっ、持って来ればよかった。",
+        "id": "Ah, seharusnya tadi bawa."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "午後から雨が降るということですよ。",
+        "id": "Katanya siang nanti akan hujan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "本当ですか。困りましたね。",
+        "id": "Benarkah? Repot ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "わたしの傘を貸しましょうか。",
+        "id": "Mau saya pinjamkan payung?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。",
+        "id": "Terima kasih."
+      }
+    ]
+  },
+  {
+    "id": "n3-kesempatan-dan-kebiasaan",
+    "level": "N3",
+    "title": "Kebiasaan Baru",
+    "series": "Rina di Tokyo",
+    "babs": [
+      2
+    ],
+    "patternSelection": {
+      "2": [
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male",
+      "Sari": "adult_female"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは日本に来てから、毎日日本語の勉強を続けています。",
+        "id": "Sejak datang ke Jepang, Rina terus belajar bahasa Jepang setiap hari."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "最近、漢字が読めるようになってきました。",
+        "id": "Akhir-akhir ini saya jadi bisa membaca kanji."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは日本語学校に通いながら、カフェでアルバイトをしています。",
+        "id": "Rina bersekolah bahasa Jepang sambil bekerja part-time di kafe."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "昨日、寝坊したせいで、学校に遅刻しました。",
+        "id": "Kemarin gara-gara kesiangan, saya terlambat ke sekolah."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、先生が待っていてくれたおかげで、授業を受けられました。",
+        "id": "Tapi berkat guru yang menunggu, saya bisa ikut pelajaran."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "駅の近くにパン屋があります。毎朝、リンさんは学校へ行くついでにパンを買います。",
+        "id": "Dekat stasiun ada toko roti. Tiap pagi Rina membeli roti sekalian berangkat sekolah."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "学校へ行くついでに、駅のパン屋で朝ご飯を買います。",
+        "id": "Sekalian berangkat sekolah, saya beli sarapan di toko roti stasiun."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、毎日パン屋に寄るんですか。",
+        "id": "Rina, tiap hari mampir ke toko roti?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。通学のついでに寄るんです。",
+        "id": "Iya. Saya mampir sekalian berangkat sekolah."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "朝、電車に乗っているうちに、リンさんはいつも眠くなります。",
+        "id": "Pagi, begitu naik kereta, Rina selalu jadi ngantuk."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "電車に乗っているうちに、眠くなってしまいます。",
+        "id": "Begitu naik kereta, saya jadi ngantuk."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、忘れないうちに、単語を覚えたいです。",
+        "id": "Tapi sebelum lupa, saya ingin menghafal kosakata."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この単語、忘れないうちに書いておきます。",
+        "id": "Kata ini saya tulis sekarang sebelum lupa."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは家の近くのカフェで働いています。",
+        "id": "Rina bekerja di kafe dekat rumahnya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "お客さんが多い時は、注文を間違えがちです。",
+        "id": "Saat pelanggan banyak, saya cenderung salah mencatat pesanan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、忙しいとミスをしがちですね。",
+        "id": "Rina, kalau sibuk cenderung melakukan kesalahan ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、気をつけます。",
+        "id": "Iya, saya hati-hati."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この店では、二時間おきにコーヒーを入れ替えます。",
+        "id": "Di toko ini, kopi diganti setiap dua jam."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは二時間おきにコーヒーを新しくしています。",
+        "id": "Rina mengganti kopi dengan yang baru setiap dua jam."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "お客さんが来るたびに、新しいコーヒーを入れます。",
+        "id": "Setiap kali pelanggan datang, saya menyeduh kopi baru."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本語を勉強するたびに、難しい言葉が出てきます。",
+        "id": "Setiap kali belajar bahasa Jepang, muncul kata-kata sulit."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、週末は何をしていますか。",
+        "id": "Rina, akhir pekan biasanya ngapain?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "友達と映画を見ることがあります。一人で勉強することもあります。",
+        "id": "Kadang nonton film dengan teman. Kadang belajar sendiri juga."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "映画を見るうちに、だんだん日本語がわかってきました。",
+        "id": "Sambil nonton film, perlahan bahasa Jepang saya mulai paham."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "へえ、いいですね。",
+        "id": "Wah, bagus ya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは日本語のニュースを毎朝聞いています。",
+        "id": "Rina mendengarkan berita bahasa Jepang setiap pagi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本語が上手になるにつれて、仕事も楽しくなりました。",
+        "id": "Seiring bahasa Jepang saya membaik, pekerjaan juga jadi menyenangkan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、覚えなければならない単語は増える一方です。",
+        "id": "Tapi kosakata yang harus dihafal terus bertambah."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、一緒に練習しませんか。",
+        "id": "Rina, mau latihan bareng?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいですね。友達と一緒に勉強するとともに、会話も上手になりますね。",
+        "id": "Boleh. Selain belajar bersama teman, percakapan juga jadi lancar."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ええ。それに、旅行の予定を立てるついでに、会話の練習もできますよ。",
+        "id": "Iya. Lagipula, sekalian merencanakan liburan, bisa juga latihan percakapan."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは来月、友達と京都へ行く予定です。",
+        "id": "Bulan depan Rina berencana pergi ke Kyoto bersama teman."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "京都へ行く前に、ガイドブックを読んでおこうと思います。",
+        "id": "Sebelum ke Kyoto, saya mau baca buku panduannya dulu."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、せっかく京都へ行くなら、写真をたくさん撮ってきてくださいね。",
+        "id": "Rina, karena sudah susah-payah ke Kyoto, banyak-banyak foto ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、頑張ります。でも、写真を撮ろうとしても、恥ずかしいです。",
+        "id": "Baik, saya usahakan. Tapi tiap mau memotret, saya malu."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "大丈夫ですよ。",
+        "id": "Tidak apa-apa."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あ、明日の約束の時間を確認しようとしたら、スマホの充電が切れていました。",
+        "id": "Ah, tadi mau cek jam janji besok, ternyata baterai ponsel habis."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あら、大変ですね。",
+        "id": "Aduh, repot ya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "翌日、リンさんは約束の時間に間に合いました。",
+        "id": "Keesokan harinya, Rina datang tepat waktu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "昨日は充電を忘れたせいか、連絡が遅れてしまいました。すみません。",
+        "id": "Kemarin mungkin gara-gara lupa mengisi baterai, kabar saya jadi terlambat. Maaf."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "大丈夫ですよ。来てくれたおかげで、楽しかったです。",
+        "id": "Tidak apa-apa. Berkat kamu datang, jadi seru."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。これからは、連絡を忘れないようにしようと思います。",
+        "id": "Terima kasih. Mulai sekarang saya mau usahakan tidak lupa menghubungi."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはこれからも、アルバイトと勉強を両立しようとしています。",
+        "id": "Rina berusaha terus menyeimbangkan kerja dan belajar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "もっと日本語が上手になるために、毎日努力するつもりです。",
+        "id": "Demi bahasa Jepang yang lebih baik, saya berniat berusaha tiap hari."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "応援していますよ。",
+        "id": "Saya dukung kamu."
+      }
+    ]
+  },
+  {
+    "id": "n3-fakta-dan-akibat",
+    "level": "N3",
+    "title": "Hasil Survei Pelanggan",
+    "series": "Rina di Tokyo",
+    "babs": [
+      2
+    ],
+    "patternSelection": {
+      "2": [
+        [
+          13,
+          24
+        ]
+      ]
+    },
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはカフェのアンケート結果を見せてもらいました。",
+        "id": "Rina diperlihatkan hasil survei pelanggan kafe."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、このアンケート結果を見てください。",
+        "id": "Rina, lihat hasil survei ini."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。…あ、新商品のケーキが一番人気ですね。",
+        "id": "Baik. ...Oh, kue produk baru paling favorit ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ。お客さんの声によると、甘すぎないのがいいそうです。",
+        "id": "Iya. Menurut suara pelanggan, yang bagus itu karena tidak terlalu manis."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "天気予報によれば、今週は雨が多いそうですね。",
+        "id": "Menurut ramalan cuaca, minggu ini banyak hujan ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "雨の日にお客さんが少ないのは、みんな外に出たくないからです。",
+        "id": "Pelanggan sedikit di hari hujan karena semua malas keluar."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。でも、雨の日にケーキが売れるのは、家でゆっくり食べたいからでしょうね。",
+        "id": "Betul. Tapi kue laku saat hujan mungkin karena mau menikmatinya santai di rumah."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはお客さんの声を聞いて、新しいメニューを考えています。",
+        "id": "Rina memikirkan menu baru berdasarkan suara pelanggan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この店で働き始めて、もう半年になりますね。",
+        "id": "Tidak terasa sudah setengah tahun saya bekerja di toko ini."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "早いものですね。リンさんは半年しか勉強していないわりに、日本語が上手ですよ。",
+        "id": "Cepat ya. Padahal Rina baru belajar setengah tahun, bahasa Jepangnya sudah bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。でも、まだ漢字は苦手です。",
+        "id": "Terima kasih. Tapi kanji masih lemah."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "田舎から来たお客さんが多いことから、この店は「ほっとする味」が人気なんですよ。",
+        "id": "Karena banyak pelanggan datang dari daerah, rasa yang menenangkan jadi favorit di toko ini."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうなんですか。",
+        "id": "Begitu ya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "先週、田中さんはテレビの取材を受けました。",
+        "id": "Minggu lalu Pak Tanaka diwawancarai televisi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "田中さん、テレビに出たそうですね。",
+        "id": "Pak Tanaka, katanya muncul di TV ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ。取材を通して、たくさんのお客さんが来るようになりました。",
+        "id": "Iya. Lewat liputan itu, jadi banyak pelanggan yang datang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "すごいですね。地域の人との交流を通じて、お店がもっと有名になるといいですね。",
+        "id": "Hebat ya. Semoga lewat interaksi dengan warga sekitar, toko jadi makin terkenal."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。ところで、リンさんは将来何をしたいですか。",
+        "id": "Betul. Ngomong-ngomong, Rina nanti mau jadi apa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは日本と国の交流を通して、仕事をしたいです。",
+        "id": "Saya ingin bekerja lewat pertukaran antara Jepang dan negara saya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "いい目標ですね。",
+        "id": "Tujuan yang bagus ya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは少し緊張しながら答えました。",
+        "id": "Rina menjawab dengan sedikit gugup."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "うまく説明しようとして、緊張のあまり、言葉が出ませんでした。",
+        "id": "Karena terlalu gugup saat mau menjelaskan, kata-kata saya tidak keluar."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ゆっくり話せば大丈夫ですよ。",
+        "id": "Bicara pelan-pelan saja tidak apa-apa."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。今回アンケートをしたのは、新商品を決めたかったからです。",
+        "id": "Terima kasih. Survei ini dilakukan karena ingin menentukan produk baru."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうなんです。",
+        "id": "Benar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "もし新しい店を出すとしたら、どこに出したいですか。",
+        "id": "Kalau seandainya buka toko baru, mau di mana?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。駅の近くがいいと思います。",
+        "id": "Hmm. Saya pikir dekat stasiun bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "駅前なら、お客さんが来やすいですね。",
+        "id": "Kalau dekat stasiun, pelanggan mudah datang ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ。でも、家賃が高いでしょうね。",
+        "id": "Iya. Tapi sewanya pasti mahal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ネットで調べた結果、駅前の家賃は十万円以上だそうです。",
+        "id": "Berdasarkan hasil cek di internet, sewa dekat stasiun katanya di atas seratus ribu yen."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "やはり高いですね。",
+        "id": "Memang mahal ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "京都といえば、和菓子が有名ですよね。",
+        "id": "Kalau bicara Kyoto, kue tradisionalnya terkenal ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ。うちのお店でも、和菓子を出したいと思っています。",
+        "id": "Iya. Toko kami juga ingin menjual kue tradisional."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいですね。どんなに忙しくても、新しいことは挑戦したいです。",
+        "id": "Bagus. Seberapa sibuk pun, saya ingin mencoba hal baru."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "頼もしいですね。",
+        "id": "Andal sekali ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あのう、アンケートを見る限りでは、若いお客さんも増えていますね。",
+        "id": "Um, sejauh melihat survei ini, pelanggan muda juga bertambah ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。SNSで店の写真を載せる人が多いんですよ。",
+        "id": "Betul. Banyak orang mengunggah foto toko di media sosial."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "じゃ、インスタグラムで写真を撮ってみます。",
+        "id": "Kalau begitu, saya coba foto untuk Instagram."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "いいですね。お願いします。",
+        "id": "Bagus. Tolong ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。でも、写真を撮るのは苦手なので、ハルトさんに聞いてみます。",
+        "id": "Baik. Tapi saya tidak pandai memotret, jadi saya tanya Haruto."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ハルトさんはカメラが上手ですからね。",
+        "id": "Haruto memang pandai soal kamera."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ええ。彼に教えてもらうつもりです。",
+        "id": "Iya. Saya berniat minta diajari dia."
+      }
+    ]
+  },
+  {
+    "id": "n3-nasihat-sudut-pandang",
+    "level": "N3",
+    "title": "Nasihat Haruto",
+    "series": "Rina di Tokyo",
+    "babs": [
+      3
+    ],
+    "patternSelection": {
+      "3": [
+        [
+          1,
+          18
+        ]
+      ]
+    },
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはハルトさんと、将来の仕事について話しました。",
+        "id": "Rina membicarakan pekerjaan masa depan dengan Haruto."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさん、日本語の勉強はどうすればいいと思いますか。",
+        "id": "Haruto, menurutmu belajar bahasa Jepang sebaiknya bagaimana?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "毎日続けることだよ。短い時間でも、毎日やることが大切だよ。",
+        "id": "Yang penting lanjut tiap hari. Walau sebentar, rutin tiap hari itu penting."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。でも、忙しい日は休みたくなります。",
+        "id": "Betul. Tapi kalau sibuk jadi pengin libur."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "休むより、少しだけでも勉強するべきだと思うよ。",
+        "id": "Daripada libur, menurutku sebaiknya tetap belajar walau sedikit."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさんは毎日やっていますか。",
+        "id": "Haruto melakukannya tiap hari?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさん、自分のことは言えないくせに、わたしに厳しいですね。",
+        "id": "Padahal Haruto sendiri tidak bisa bilang begitu, tapi ke saya ketat ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "はは、ごめん。でも、リンさんなら大丈夫にちがいないよ。",
+        "id": "Haha, maaf. Tapi kalau Rina pasti bisa."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。",
+        "id": "Terima kasih."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは留学生として、いろいろな経験をしています。",
+        "id": "Sebagai mahasiswa asing, Rina punya banyak pengalaman."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "留学生として、アルバイトと勉強を両立するのは大変です。",
+        "id": "Sebagai mahasiswa asing, menyeimbangkan kerja part-time dan belajar itu berat."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "でも、留学生にとって、日本で働く経験は大切だよ。",
+        "id": "Tapi bagi mahasiswa asing, pengalaman bekerja di Jepang itu penting."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。会社に対しても、もっと知りたいことがあります。",
+        "id": "Betul. Terhadap perusahaan juga, masih ada yang ingin saya ketahui."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "会社の情報は、ネットによって変わることもありますよ。",
+        "id": "Informasi perusahaan bisa berbeda tergantung internet lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ええ、調べてみます。",
+        "id": "Iya, saya coba cari."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "ハルトさんは先週、部屋の電気をつけっぱなしで寝ました。",
+        "id": "Minggu lalu Haruto tidur dengan lampu kamar tetap menyala."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "昨日、電気をつけっぱなしで寝てしまいました。",
+        "id": "Kemarin saya tidur dengan lampu dibiarkan menyala."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "もったいないですね。",
+        "id": "Sayang sekali ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "はい。リンさん、仕事に関しては、どのくらい調べましたか。",
+        "id": "Iya. Rina, soal pekerjaan sudah seberapa banyak cari tahu?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "まだ少しです。外国人から見ると、日本の会社はどう見えますか。",
+        "id": "Baru sedikit. Dari sudut pandang orang asing, perusahaan Jepang terlihat bagaimana?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "外国人からすると、日本の会社はルールが厳しいと思います。",
+        "id": "Dari sudut pandang orang asing, perusahaan Jepang menurutku aturannya ketat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、安定しているという点では、とてもいいと思います。",
+        "id": "Tapi dari segi kestabilan, menurut saya sangat bagus."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そうだね。給料という点で見ても、いい会社が多いよ。",
+        "id": "Betul. Dari segi gaji juga, banyak perusahaan bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "経験に加えて、資格も取ったほうがいいですか。",
+        "id": "Selain pengalaman, sebaiknya ambil sertifikat juga?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "資格を取るのは大変だけど、取ったほうがいいね。",
+        "id": "Ambil sertifikat memang berat, tapi sebaiknya diambil."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、勉強が大変な反面、すごく楽しいです。",
+        "id": "Tapi di sisi lain belajar itu berat, sekaligus sangat menyenangkan."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、日本語が上手だね。もっと話せるといいね。",
+        "id": "Rina, bahasa Jepangmu bagus. Semoga makin lancar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "といっても、まだ挨拶ぐらいですよ。",
+        "id": "Meski begitu, baru sebatas sapaan kok."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "でも、毎日勉強しているからといって、必ず上手になるとは限らないよ。",
+        "id": "Tapi walau belajar tiap hari, belum tentu pasti jadi mahir."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ええ、でも、続けるしかないですね。",
+        "id": "Iya, tapi mau tidak mau harus lanjut."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そうだね。でも、忙しすぎる日は、休むことも必要だよ。",
+        "id": "Betul. Tapi kalau terlalu sibuk, istirahat juga perlu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "休まざるを得ない日もあるということですね。",
+        "id": "Artinya ada hari-hari yang terpaksa harus istirahat ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "うん。無理せず続けよう。",
+        "id": "Iya. Lanjut saja tanpa memaksakan diri."
+      }
+    ]
+  },
+  {
+    "id": "n3-batas-dan-penilaian",
+    "level": "N3",
+    "title": "Pujian dari Pelanggan",
+    "series": "Rina di Tokyo",
+    "babs": [
+      3
+    ],
+    "patternSelection": {
+      "3": [
+        [
+          19,
+          35
+        ]
+      ]
+    },
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male",
+      "Haruto": "adult_male",
+      "Shachou": "elderly_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはお客さんに漢字の読み方を聞かれました。",
+        "id": "Seorang pelanggan bertanya cara membaca kanji kepada Rina."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "すみません、ちょっと待ってください。",
+        "id": "Maaf, tunggu sebentar."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは、簡単な漢字さえ、とっさに読めないことがあります。",
+        "id": "Rina kadang bahkan kanji sederhana pun tidak langsung bisa dibaca."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、さっきのお客さんは、少し怒っていたようでしたね。",
+        "id": "Rina, pelanggan tadi kelihatannya agak marah ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。子どもっぽい言い方だったかもしれません。",
+        "id": "Iya. Mungkin cara bicaranya kekanak-kanakan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "いえ、リンさんは焦りすぎましたね。",
+        "id": "Tidak, Rina terlalu panik."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、お客さんの名前は、本当に信じがたいことでした。",
+        "id": "Tapi nama pelanggan itu benar-benar sulit dipercaya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですか。慣れないうちは、恥ずかしいこともありますよ。",
+        "id": "Begitu ya. Selama belum terbiasa, ada saja hal memalukan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、自分が情けないです。",
+        "id": "Tapi saya merasa memalukan diri."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさんほど努力している人は、めったにいませんよ。",
+        "id": "Orang yang berusaha sekeras Rina itu jarang ada."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。でも、わたし、ちっともうまくなりません。",
+        "id": "Terima kasih. Tapi saya sama sekali belum jadi mahir."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そんなことはありませんよ。",
+        "id": "Tidak begitu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "どうしても、お客さんの前で緊張してしまいます。",
+        "id": "Bagaimanapun juga saya tetap gugup di depan pelanggan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "誰でも最初はそういうものです。",
+        "id": "Semua orang awalnya begitu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "漢字なんか、まだまだです。",
+        "id": "Kanji pun masih jauh."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "いやいや、十分上手ですよ。",
+        "id": "Tidak-tidak, sudah cukup bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "失敗もあれば、成功もありますよ。",
+        "id": "Ada gagal, ada juga berhasil."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。いい日もあれば、悪い日もあります。",
+        "id": "Betul. Ada hari baik, ada juga hari buruk."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "その日、リンさんはハルトさんに会いました。",
+        "id": "Hari itu Rina bertemu Haruto."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、元気がないですね。",
+        "id": "Rina, kelihatan tidak bersemangat ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "仕事で少し疲れて…。",
+        "id": "Agak lelah karena pekerjaan..."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんはまじめな一方で、少し心配しすぎるんですよ。",
+        "id": "Rina itu pekerja keras, tapi di sisi lain terlalu banyak khawatir."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうかもしれません。",
+        "id": "Mungkin begitu."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "わたしは決して無理をしろとは言いませんよ。",
+        "id": "Saya sama sekali tidak bilang untuk memaksakan diri."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わかっています。",
+        "id": "Saya tahu."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "別に、今日は休んでもいいんですよ。",
+        "id": "Toh hari ini boleh libur."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "別に、休みたくはありません。",
+        "id": "Tidak juga mau libur."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんは、まるでロボットのように働いていますね。",
+        "id": "Rina bekerja seperti robot ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そんなことないですよ。",
+        "id": "Tidak begitu."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "次の日、リンさんは社長に呼ばれました。",
+        "id": "Keesokan harinya, Rina dipanggil presiden."
+      },
+      {
+        "speaker": "Shachou",
+        "jp": "リンさん、昨日は大変でしたね。",
+        "id": "Rina, kemarin berat ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "すみません。",
+        "id": "Maaf."
+      },
+      {
+        "speaker": "Shachou",
+        "jp": "驚いたことに、お客さんからお礼のメールが来ましたよ。",
+        "id": "Yang mengejutkan, ada email terima kasih dari pelanggan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっ、本当ですか。",
+        "id": "Eh, benarkah?"
+      },
+      {
+        "speaker": "Shachou",
+        "jp": "ええ。「リンさんが丁寧に対応してくれた」と書いてありました。",
+        "id": "Iya. Tertulis \"Rina melayani dengan sopan\"."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "何度このお客さんに謝ったことか。でも、よかったです。",
+        "id": "Entah sudah berapa kali saya minta maaf ke pelanggan itu. Tapi syukurlah."
+      },
+      {
+        "speaker": "Shachou",
+        "jp": "人は必ずしも見た目だけではわからないものですね。",
+        "id": "Orang itu belum tentu bisa dinilai hanya dari penampilan ya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "田中さんはリンさんに、わからないことはすぐ聞くように言いました。",
+        "id": "Pak Tanaka menyuruh Rina langsung bertanya kalau ada yang tidak paham."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、そうします。頑張ります。",
+        "id": "Baik, saya lakukan itu. Saya akan berusaha."
+      }
+    ]
+  },
+  {
+    "id": "n3-kesimpulan-waktu",
+    "level": "N3",
+    "title": "Pelatihan Perusahaan",
+    "series": "Rina di Tokyo",
+    "babs": [
+      4
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは会社の研修に参加しました。",
+        "id": "Rina mengikuti pelatihan di perusahaan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今日は研修があるので、資料を準備してきました。",
+        "id": "Karena hari ini ada pelatihan, saya menyiapkan materinya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "研修の最中に、リンさんのスマホが鳴りました。",
+        "id": "Di tengah pelatihan, ponsel Rina berbunyi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あっ、研修の最中に電話がかかってきました。",
+        "id": "Ah, di tengah pelatihan ada telepon masuk."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "電話に出たかったのに、出られなかったですね。",
+        "id": "Mau angkat telepon, tapi tidak bisa ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。出ようとしたとたんに、切れてしまいました。",
+        "id": "Iya. Begitu mau diangkat, langsung terputus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "研修の際に、スマホはマナーモードにするように言われました。",
+        "id": "Saat pelatihan, saya diminta menyalakan mode senyap."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "研修の際に配られた資料はこちらです。",
+        "id": "Materi yang dibagikan saat pelatihan ini."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "研修の後、リンさんは友達のハルトさんに会いました。",
+        "id": "Setelah pelatihan, Rina bertemu temannya, Haruto."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、研修お疲れさま。どうだった。",
+        "id": "Rina, terima kasih atas kerja kerasnya. Gimana pelatihannya?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "難しかったですが、勉強になりました。",
+        "id": "Sulit, tapi banyak pelajaran."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんは毎日勉強しているから、わからないわけがないでしょう。",
+        "id": "Karena Rina belajar tiap hari, tidak mungkin tidak paham dong."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そんなことないですよ。まだまだ知らないことばかりです。",
+        "id": "Tidak juga. Masih banyak yang belum saya tahu."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "でも、リンさんが研修で発表したのを見て、驚きました。",
+        "id": "Tapi melihat Rina presentasi di pelatihan, saya kaget."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "実は、発表の直前まで、緊張で手が震えていました。",
+        "id": "Sebenarnya sampai sebelum presentasi, tangan saya gemetar karena gugup."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんにしては、しっかり発表できていましたよ。",
+        "id": "Untuk ukuran Rina, presentasinya sudah bagus lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。でも、もっと練習しないと。",
+        "id": "Terima kasih. Tapi harus lebih banyak latihan."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そんなに心配することはないですよ。",
+        "id": "Tidak perlu terlalu khawatir."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "来月も研修があるんです。休むわけにはいきません。",
+        "id": "Bulan depan juga ada pelatihan. Saya tidak bisa libur."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "当然だね。社員として、責任があるからね。",
+        "id": "Wajar. Sebagai karyawan, ada tanggung jawab."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。あ、そういえば、ハルトさん、先週の試験はどうでしたか。",
+        "id": "Iya. Oh iya, Haruto, ujian minggu lalu gimana?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "だめでした。勉強しなかったから、落ちたわけです。",
+        "id": "Gagal. Karena tidak belajar, ya wajar gagal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさんは、試験の前日、ゲームばかりしていましたね。",
+        "id": "Sehari sebelum ujian, Haruto main game terus ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "はい。でも、結果を見るまでは、落ちたとは限らないと思っていました。",
+        "id": "Iya. Tapi sebelum lihat hasil, saya pikir belum tentu gagal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、勉強しないと、受かるわけがありませんよ。",
+        "id": "Tapi kalau tidak belajar, tidak mungkin lulus."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そうですね。次は受かるといいな。",
+        "id": "Betul. Semoga berikutnya lulus."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "研修では、プレゼンの問題点も指摘されました。",
+        "id": "Di pelatihan, kelemahan presentasi juga disorot."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この問題は、一日では直りそうにありません。",
+        "id": "Masalah ini sepertinya tidak bisa diperbaiki dalam sehari."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "少しずつ直せばいいんじゃない。",
+        "id": "Diperbaiki pelan-pelan saja."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "帰り道、二人は駅の近くの店に入りました。",
+        "id": "Di jalan pulang, mereka berdua masuk ke toko dekat stasiun."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この店、前に来たことがありますよ。",
+        "id": "Toko ini pernah saya datangi."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "この店、前はもっと安かったですね。",
+        "id": "Dulu toko ini lebih murah ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "昔に比べて、メニューがずいぶん変わりましたね。",
+        "id": "Dibanding dulu, menunya banyak berubah ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "味がおいしいと評判になったからですね。",
+        "id": "Karena katanya jadi terkenal enak."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "店員が料理を持ってきました。",
+        "id": "Pelayan membawa makanan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わあ、おいしそうです。",
+        "id": "Wah, kelihatannya enak."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは料理を一口食べたとたん、目を丸くしました。",
+        "id": "Begitu Rina menyuap satu suap, matanya membelalak."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "おいしい！これは人気があるわけです。",
+        "id": "Enak! Pantas saja laris."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "本当だ。この店、また来たいですね。",
+        "id": "Benar. Pengin datang lagi ke toko ini."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、来週は研修があるので、来られないかもしれません。",
+        "id": "Tapi minggu depan ada pelatihan, jadi mungkin tidak bisa datang."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "研修が終わり次第、連絡してくださいね。",
+        "id": "Begitu pelatihan selesai, kabari saya ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。終わり次第、メールします。",
+        "id": "Baik. Begitu selesai, saya email."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、駅に着きましたよ。",
+        "id": "Rina, sudah sampai stasiun."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あ、傘を電車に忘れてきました。",
+        "id": "Ah, payung saya tertinggal di kereta."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "明日、駅に取りに行くしかないですね。",
+        "id": "Besok mau tidak mau ambil ke stasiun."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "連絡してからでないと、取りに行けませんよ。",
+        "id": "Tidak bisa diambil sebelum menghubungi mereka dulu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。まず電話します。",
+        "id": "Betul. Saya telepon dulu."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "時間がない限り、駅の窓口は開いていますよ。",
+        "id": "Selama belum lewat jam, loket stasiun masih buka."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "ハルトさんは先月リンさんに本を借りたきり、まだ返していません。",
+        "id": "Haruto bulan lalu meminjam buku Rina dan sejak itu belum mengembalikannya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "あ、そういえば、借りたきりでした。すみません。",
+        "id": "Ah, ngomong-ngomong, memang belum saya kembalikan. Maaf."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "家に着くころには、リンさんは眠くなっていました。",
+        "id": "Menjelang sampai rumah, Rina jadi mengantuk."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今日はよく勉強したから、眠いわけですね。",
+        "id": "Karena hari ini banyak belajar, jadi ngantuk ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "復習しないわけにはいきません。",
+        "id": "Saya tidak bisa tidak mengulang pelajaran."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは机に向かいました。",
+        "id": "Rina duduk di depan meja belajar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "眠いですが、終わるまで頑張ります。",
+        "id": "Ngantuk, tapi saya akan berusaha sampai selesai."
+      }
+    ]
+  },
+  {
+    "id": "n3-penegasan-pengecualian",
+    "level": "N3",
+    "title": "Rencana ke Kyoto",
+    "series": "Rina di Tokyo",
+    "babs": [
+      5
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Sari": "adult_female",
+      "Tanaka": "elderly_male",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは来月、京都へ行くことになりました。",
+        "id": "Bulan depan Rina akan pergi ke Kyoto."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、京都は初めてですか。",
+        "id": "Rina, ke Kyoto pertama kali?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、初めてです。楽しみです。",
+        "id": "Iya, pertama kali. Senang sekali."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "京都といえば、お寺とか、神社とか、見るところがたくさんありますよ。",
+        "id": "Kalau bicara Kyoto, ada banyak tempat lihat seperti kuil dan shrine."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ガイドブックを見ると、お寺だけでなく、おいしいお店もたくさんありますね。",
+        "id": "Lihat buku panduan, bukan cuma kuil, banyak juga toko makanan enak."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ええ。清水寺はもちろん、金閣寺も有名ですよ。",
+        "id": "Iya. Kiyomizu-dera tentu saja, Kinkaku-ji juga terkenal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "このガイドブックのほかに、何か持って行ったほうがいいですか。",
+        "id": "Selain buku panduan ini, sebaiknya bawa apa lagi?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "そうですね。雨具とか、カメラとか、持って行くと便利ですよ。",
+        "id": "Hmm. Seperti jas hujan, kamera, bawa saja biar praktis."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あ、カメラはハルトさんに借りようと思います。",
+        "id": "Ah, kameranya mau saya pinjam Haruto."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "地図か何かあったほうがいいですね。",
+        "id": "Sebaiknya ada peta atau semacamnya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "スマホがありますから大丈夫です。",
+        "id": "Ada ponsel, jadi tidak apa-apa."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "京都は人が多いから、ホテルは早く予約したほうがいいですよ。",
+        "id": "Kyoto ramai, jadi sebaiknya hotel cepat dipesan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "実は、ホテルはもう予約しました。",
+        "id": "Sebenarnya hotelnya sudah saya pesan."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "さすがリンさんですね。",
+        "id": "Rina memang Rina."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはホテルの予約をきっかけに、旅行の計画を立て始めました。",
+        "id": "Berawal dari memesan hotel, Rina mulai menyusun rencana perjalanan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この旅行をきっかけに、もっと日本の歴史を調べてみたいです。",
+        "id": "Ini jadi kesempatan buat lebih banyak mempelajari sejarah Jepang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いいですね。田中さんに聞くといいですよ。田中さんは京都に詳しいですから。",
+        "id": "Bagus. Tanya Pak Tanaka saja, dia paham soal Kyoto."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうします。",
+        "id": "Baik, saya tanya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "次の日、リンさんは田中さんに話しました。",
+        "id": "Besoknya Rina bicara dengan Pak Tanaka."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "京都ですか。いいですね。わたしも若いころ、よく行きましたよ。",
+        "id": "Kyoto? Bagus. Saya waktu muda juga sering ke sana."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "田中さん、京都でおすすめのお寺を教えてください。",
+        "id": "Pak Tanaka, tolong rekomendasikan kuil yang bagus di Kyoto."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。紅葉なら、嵐山がいいですよ。",
+        "id": "Hmm. Kalau musim daun merah, Arashiyama bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "嵐山のほかに、どこかいいところがありますか。",
+        "id": "Selain Arashiyama, ada tempat bagus lain?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "伏見稲荷もいいですよ。人が多いですけどね。",
+        "id": "Fushimi Inari juga bagus. Tapi ramai orang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "景色の写真を撮るなら、嵐山に限りますね。",
+        "id": "Kalau mau foto pemandangan, Arashiyama yang paling baik ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。でも、人が多いから、朝早く行くに限りますよ。",
+        "id": "Betul. Tapi karena ramai, paling baik pergi pagi-pagi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "なるほど。早起きは苦手ですけど、頑張ります。",
+        "id": "Begitu. Bangun pagi saya lemah, tapi akan berusaha."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "それから、京都はバスを中心に移動すると便利ですよ。",
+        "id": "Lalu di Kyoto, praktis kalau keliling berpusat naik bus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "バスですか。地下鉄はもちろん、バスもあるんですね。",
+        "id": "Bus ya. Selain subway, tentu ada bus juga ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ。一日乗車券を買うといいですよ。",
+        "id": "Iya. Beli tiket harian saja bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。",
+        "id": "Terima kasih."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "旅行の準備は、思ったより大変でした。",
+        "id": "Persiapan perjalanannya ternyata lebih berat dari dugaan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ガイドブックを読んでいるどころか、まだ地図も見ていません。",
+        "id": "Jangankan membaca buku panduan, lihat peta saja belum."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、旅行の準備はどうですか。",
+        "id": "Rina, persiapan liburannya bagaimana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "忙しくて、準備どころか、寝る時間もありません。",
+        "id": "Sibuk sekali, jangankan persiapan, waktu tidur saja tidak ada."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "それは大変ですね。",
+        "id": "Wah repot ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、旅行は楽しみです。",
+        "id": "Tapi liburannya menyenangkan."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "準備が大変なら、ツアーに参加するのもいいかもしれませんね。",
+        "id": "Kalau persiapannya berat, ikut paket tur mungkin bagus juga."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ツアーというより、自分で行きたいですね。",
+        "id": "Daripada ikut tur, lebih ingin pergi sendiri."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさんらしいですね。",
+        "id": "Khas Rina banget."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "一人で行くくらいなら、友達と一緒に行ったほうが楽しいです。",
+        "id": "Daripada pergi sendirian, lebih seru pergi bareng teman."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "じゃ、ハルトさんを誘ってみたら？",
+        "id": "Kalau begitu, ajak Haruto saja?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。ハルトさんに聞いてみます。",
+        "id": "Betul. Saya tanya Haruto."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさんこそ、旅行のリーダーにぴったりですね。",
+        "id": "Rina-lah yang cocok jadi pemimpin liburannya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっ、わたしですか。",
+        "id": "Eh, saya?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ええ、計画を立てるのが得意ですから。",
+        "id": "Iya, karena pandai membuat rencana."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはハルトさんを旅行に誘いました。",
+        "id": "Rina mengajak Haruto ikut liburan."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いいね。ぜひ行きたい。",
+        "id": "Boleh. Saya mau ikut."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、ホテルはシングルしか空いていませんでした。",
+        "id": "Tapi di hotel cuma tersisa kamar single."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そのホテルの代わりに、別のホテルを探そうか。",
+        "id": "Sebagai ganti hotel itu, cari hotel lain yuk."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。田中さんに聞いてみます。",
+        "id": "Betul. Saya tanya Pak Tanaka."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさんが計画するからこそ、楽しい旅行になるんですよ。",
+        "id": "Justru karena Rina yang merencanakan, liburannya jadi menyenangkan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いえいえ、友達の協力があってこそです。",
+        "id": "Tidak, semua ini justru karena bantuan teman-teman."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "お寺ばかりでなく、おいしいものも食べたいです。",
+        "id": "Bukan cuma kuil, makanan enak juga ingin dicoba."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "旅行の計画は、まだまだ続きそうです。",
+        "id": "Rencana liburannya sepertinya masih panjang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "楽しい旅行にするために、頑張ります。",
+        "id": "Demi liburan yang menyenangkan, saya akan berusaha."
+      }
+    ]
+  },
+  {
+    "id": "n3-sikap-dan-tekad",
+    "level": "N3",
+    "title": "Semangat Belajar Kanji",
+    "series": "Rina di Tokyo",
+    "babs": [
+      6,
+      7
+    ],
+    "patternSelection": {
+      "7": [
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Sari": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは日本語学校の卒業に向けて、毎日勉強しています。",
+        "id": "Menjelang kelulusan sekolah bahasa Jepang, Rina belajar tiap hari."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "最近、漢字を覚えようとしても、なかなか覚えられません。",
+        "id": "Akhir-akhir ini walau mencoba menghafal kanji, susah sekali masuk."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんは毎日がんばりながらも、少し疲れているようですね。",
+        "id": "Walau Rina berusaha tiap hari, kelihatannya agak lelah ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ええ。でも、うちの弟は毎日ゲームばかりしていて、勉強しようとしないんです。",
+        "id": "Iya. Tapi adik saya cuma main game tiap hari, tidak mau belajar."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "弟さんは何歳ですか。",
+        "id": "Adik Rina umur berapa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "高校生です。わたしは日本で働くつもりで、貯金しています。",
+        "id": "SMA. Saya berencana bekerja di Jepang, jadi saya menabung."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "わあ、すごいですね。リンさんは毎日貯金していますね。",
+        "id": "Wah, hebat. Rina menabung tiap hari ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "昨日、漢字ドリルを買ったつもりだったんですが、まだ使っていません。",
+        "id": "Kemarin saya kira sudah beli buku latihan kanji, ternyata belum saya pakai."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あ、それ、わたしも買いました。",
+        "id": "Oh, itu saya juga beli."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "このアプリ、使ってごらん。漢字を覚えるのにいいよ。",
+        "id": "Coba pakai aplikasi ini. Bagus buat menghafal kanji."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。使ってみます。",
+        "id": "Terima kasih. Saya coba pakai."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今度のテストで、いい点を取ってみせます。",
+        "id": "Di ujian nanti, saya akan buktikan bisa dapat nilai bagus."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "楽しみだね。",
+        "id": "Saya tunggu ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、何度も練習しないことには、覚えられません。",
+        "id": "Tapi kalau tidak latihan berkali-kali, tidak akan hafal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "忙しいにしても、三十分は勉強したいです。",
+        "id": "Sekalipun sibuk, saya ingin belajar tiga puluh menit."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんにしても、休むときは休んだほうがいいよ。",
+        "id": "Buat Rina juga, kalau waktunya istirahat ya istirahat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "たとえ疲れていても、勉強します。",
+        "id": "Walau lelah, saya tetap belajar."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、夜遅くまで勉強してばかりいると、体に悪いですよ。",
+        "id": "Rina, kalau terus-terusan belajar sampai malam, tidak baik untuk badan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、勉強しないと、テストに合格できません。",
+        "id": "Tapi kalau tidak belajar, tidak bisa lulus ujian."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "じゃ、朝早く起きて勉強してごらん。",
+        "id": "Kalau begitu, coba bangun pagi dan belajar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうしてみます。",
+        "id": "Saya coba begitu."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "次の日、リンさんは朝早く起きて、アプリを使ってみました。",
+        "id": "Keesokan harinya, Rina bangun pagi dan mencoba aplikasinya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "このアプリを使ってみると、漢字が覚えやすかったです。",
+        "id": "Begitu saya coba pakai aplikasi ini, kanjinya jadi mudah dihafal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "友達とアプリで問題を出し合うのもいいですね。",
+        "id": "Saling bertanya soal lewat aplikasi dengan teman juga bagus ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "じゃ、一緒に勉強しよう。",
+        "id": "Kalau begitu, belajar bareng yuk."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんとサリさんは、週末に会って勉強することにしました。",
+        "id": "Rina dan Sari memutuskan belajar bersama di akhir pekan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今日はこのドリルを一日でやり上げます。",
+        "id": "Hari ini buku latihan ini akan saya selesaikan dalam sehari."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "一日で全部？大変ですよ。",
+        "id": "Sehari semua? Berat lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "できますよ。最後までやり切ります。",
+        "id": "Bisa. Saya tuntaskan sampai habis."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "でも、一日で全部はやり切れないかもしれませんよ。",
+        "id": "Tapi mungkin tidak sanggup menuntaskan semuanya dalam sehari lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "大丈夫です。頑張ります。",
+        "id": "Tidak apa-apa. Saya akan berusaha."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "二人は夕方まで集中して勉強しました。",
+        "id": "Mereka berdua belajar dengan fokus sampai sore."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あ、この単語、意味がわかりますか。",
+        "id": "Ah, kata ini, kamu tahu artinya?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ええ。難しく考え込まないで、前後の言葉から推測するといいですよ。",
+        "id": "Iya. Jangan dipikir terlalu dalam, tebak dari kata sebelum dan sesudahnya saja."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "なるほど。じゃ、もう一度書き直しますね。",
+        "id": "Begitu. Kalau begitu, saya tulis ulang sekali lagi ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "うん。あと少しだよ。",
+        "id": "Iya. Sedikit lagi."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "夜になっても、リンさんは勉強を続けました。",
+        "id": "Meski sudah malam, Rina tetap belajar."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、疲れたでしょう。少し休んだら？",
+        "id": "Rina, capek kan? Istirahat sebentar yuk?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あと少しです。最後までやり抜きます。",
+        "id": "Sedikit lagi. Saya bertahan sampai selesai."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "すごいですね。",
+        "id": "Hebat ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "やっと終わりました！",
+        "id": "Akhirnya selesai!"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "お疲れさま。全部やり切れましたね。",
+        "id": "Terima kasih atas kerja kerasnya. Semuanya tuntas ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。サリさんが手伝ってくれたおかげです。",
+        "id": "Terima kasih. Semua ini berkat Sari yang membantu."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "翌日のテストで、リンさんはいい点を取ることができました。",
+        "id": "Di ujian keesokan harinya, Rina bisa mendapat nilai bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "点数を見てみると、九十点でした！",
+        "id": "Waktu saya lihat nilainya, sembilan puluh poin!"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "すごい！頑張りましたね。",
+        "id": "Hebat! Kamu berusaha keras ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "次も頑張ります。",
+        "id": "Berikutnya juga akan saya usahakan."
+      }
+    ]
+  },
+  {
+    "id": "n3-verba-gabungan",
+    "level": "N3",
+    "title": "Kue Apel Baru",
+    "series": "Rina di Tokyo",
+    "babs": [
+      7
+    ],
+    "patternSelection": {
+      "7": [
+        [
+          9,
+          23
+        ]
+      ]
+    },
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male",
+      "Haruto": "adult_male",
+      "Teman": "adult_female"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはカフェで新しいケーキの開発を任されました。",
+        "id": "Rina dipercaya mengembangkan kue baru di kafe."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、今月の新商品を最後まで作り通してください。",
+        "id": "Rina, tolong selesaikan sampai tuntas produk baru bulan ini."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わかりました。最後までやり通します。",
+        "id": "Baik. Saya akan mengerjakannya sampai selesai."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、この材料では、おいしく作りようがありません。",
+        "id": "Tapi dengan bahan ini, tidak ada cara membuatnya enak."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですか。リンさん、レシピを変えてみては？",
+        "id": "Begitu ya. Rina, coba ubah resepnya?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。でも、何度失敗しても、悔しくてたまりません。",
+        "id": "Baik. Tapi berapa kali pun gagal, saya kesal setengah mati."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは家に帰っても、ケーキのことを考えていました。",
+        "id": "Setelah pulang pun, Rina tetap memikirkan kuenya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "家でもケーキのことを考えずにはいられません。",
+        "id": "Di rumah pun saya tidak bisa menahan diri memikirkan kue."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、そんなに悩んでいる場合じゃないですよ。",
+        "id": "Rina, ini bukan waktunya tenggelam dalam kegalauan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、納得できるケーキができないんです。",
+        "id": "Tapi kue yang memuaskan belum jadi."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "一度田中さんに相談してみたらどうですか。",
+        "id": "Coba konsultasi ke Pak Tanaka sekali?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。",
+        "id": "Betul juga."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "次の日、リンさんは田中さんに相談しました。",
+        "id": "Besoknya Rina berkonsultasi dengan Pak Tanaka."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうでしたか。じゃあ、りんごを使ってみたらどうですか。",
+        "id": "Begitu ya. Kalau begitu, coba pakai apel?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "りんごですか。作ってみます！",
+        "id": "Apel? Saya coba buat!"
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはりんごのケーキを作りました。",
+        "id": "Rina membuat kue apel."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "できました！でも、味見をしたら、ちょっと甘すぎます。",
+        "id": "Jadi! Tapi waktu saya cicipi, agak terlalu manis."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "少し砂糖を減らしてもう一度作ってみてください。",
+        "id": "Coba buat lagi dengan gula dikurangi sedikit."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。あ、でも、時間がありません。",
+        "id": "Baik. Ah, tapi waktunya tidak ada."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "明日でも大丈夫ですよ。",
+        "id": "Besok juga tidak apa-apa."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "その夜、リンさんは家でレシピをノートに書きました。",
+        "id": "Malam itu Rina menulis resepnya di buku catatan."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "翌日、リンさんは改良したケーキを作りました。",
+        "id": "Esok harinya Rina membuat kue versi perbaikan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "焼き上がりました！見た目もいい感じです。",
+        "id": "Sudah matang! Tampilannya juga oke."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "食べてみると、ちょうどいい甘さですね。",
+        "id": "Begitu dicoba, manisnya pas ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "本当ですか。何度も失敗して、初めておいしいケーキができました。",
+        "id": "Benarkah? Setelah gagal berkali-kali, baru kali ini kuenya enak."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "失敗してはじめて、コツがわかることもありますよ。",
+        "id": "Justru setelah gagal, baru paham triknya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "新しいケーキはお客さんにも好評でした。",
+        "id": "Kue baru itu juga disukai pelanggan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "田中さん、お客さんに「おいしい」と言ってもらえて、うれしくてしょうがありません。",
+        "id": "Pak Tanaka, pelanggan bilang \"enak\", saya senangnya bukan main."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、よかったですね。",
+        "id": "Rina, syukurlah."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "その週末、リンさんは二年ぶりに国の友達に連絡しました。",
+        "id": "Akhir pekan itu, setelah dua tahun, Rina menghubungi teman negaranya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "もしもし、久しぶり。元気？",
+        "id": "Halo, lama tidak kabar. Apa kabar?"
+      },
+      {
+        "speaker": "Teman",
+        "jp": "リン？久しぶり！元気だよ。",
+        "id": "Rina? Lama sekali! Kabar baik."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "うん、元気だよ。日本でケーキを作っているよ。",
+        "id": "Iya, baik. Aku sekarang bikin kue di Jepang lho."
+      },
+      {
+        "speaker": "Teman",
+        "jp": "えっ、本当？すごいね。",
+        "id": "Eh, serius? Hebat banget."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "うん。ケーキ作りは楽しくてたまらないよ。",
+        "id": "Iya. Bikin kue itu menyenangkan sekali."
+      },
+      {
+        "speaker": "Teman",
+        "jp": "リンは昔から料理が好きだったもんね。",
+        "id": "Dari dulu kamu memang suka masak ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "覚えていてくれたんだ。うれしい。",
+        "id": "Masih ingat ya. Senangnya."
+      },
+      {
+        "speaker": "Teman",
+        "jp": "そりゃ覚えているよ。昔はよく一緒に作ったもんだね。",
+        "id": "Tentu ingat. Dulu sering bikin bareng ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうだったね。今度、国に帰ったら、また一緒に作ろうね。",
+        "id": "Iya kan. Nanti kalau aku pulang, bikin bareng lagi yuk."
+      },
+      {
+        "speaker": "Teman",
+        "jp": "いいね。待っているよ。",
+        "id": "Boleh. Aku tunggu."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "その日、リンさんは国の友達の顔を見て、少しホームシックになりました。",
+        "id": "Hari itu, melihat wajah teman negaranya, Rina jadi sedikit kangen rumah."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "国の友達に会えて、うれしくてしょうがありませんでした。",
+        "id": "Bisa bertemu teman negara, saya senang luar biasa."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "でも、リンさんは泣いてばかりはいられません。",
+        "id": "Tapi Rina tidak bisa terus-menerus menangis."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "明日も仕事があります。泣いている場合じゃありません。",
+        "id": "Besok juga ada kerjaan. Bukan waktunya menangis."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは友達に「また連絡するね」と言って、電話を切りました。",
+        "id": "Rina bilang \"nanti kabari lagi ya\" lalu menutup telepon."
+      }
+    ]
+  },
+  {
+    "id": "n3-syarat-sistem",
+    "level": "N3",
+    "title": "Event Natal di Kafe",
+    "series": "Rina di Tokyo",
+    "babs": [
+      8
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんのお店では、来月クリスマスのイベントをすることになっています。",
+        "id": "Toko Rina akan mengadakan acara Natal bulan depan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、クリスマスイベントの準備を手伝ってくれますか。",
+        "id": "Rina, mau bantu persiapan acara Natal?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。何をすればいいですか。",
+        "id": "Baik. Saya harus apa?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "まず、チラシを作ってください。",
+        "id": "Pertama, buat brosurnya dulu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わかりました。ところが、デザインのソフトがありません。",
+        "id": "Baik. Tapi ternyata tidak ada software desain."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ハルトさんに頼んでみてください。",
+        "id": "Coba minta tolong Haruto."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。ハルトさんはデザインが上手ですから。",
+        "id": "Baik. Haruto pandai mendesain."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはハルトさんにチラシを頼みました。",
+        "id": "Rina meminta Haruto membuat brosur."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "クリスマスのチラシなら、まかせてください。",
+        "id": "Kalau brosur Natal, serahkan ke saya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。ところが、予算があまりありません。",
+        "id": "Terima kasih. Tapi anggarannya tidak banyak."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "大丈夫です。私物のプリンターを使うこともできますよ。",
+        "id": "Tidak apa-apa. Pakai printer pribadi saya juga bisa."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "イベントの準備は、十一月から十二月にかけて行われます。",
+        "id": "Persiapan acara berlangsung dari November sampai Desember."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "十一月から十二月にかけて、イベントの準備をします。",
+        "id": "Dari November sampai Desember saya siapkan acaranya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、チラシはどのくらい作りますか。",
+        "id": "Rina, brosurnya mau dibuat berapa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "お客さんに配るもので、二百枚くらいです。",
+        "id": "Untuk dibagikan ke pelanggan, sekitar dua ratus lembar."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "二百枚なら、印刷に時間がかかりますね。",
+        "id": "Kalau dua ratus lembar, mencetaknya lama ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさんに手伝ってもらうので、大丈夫です。",
+        "id": "Karena dibantu Haruto, jadi tidak apa-apa."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、なぜなら、フライヤーはお客さんにとって大事なものだからです。",
+        "id": "Rina, alasannya karena brosur itu penting bagi pelanggan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。お店に来る人だけでなく、SNSで見る人向けにも作ります。",
+        "id": "Betul. Bukan cuma untuk yang datang ke toko, tapi juga untuk yang melihat SNS."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "チラシはお店のスタッフ全員で配ることになっています。",
+        "id": "Brosur akan dibagikan oleh semua staf toko."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "店のスタッフ全員で配ることにしています。",
+        "id": "Saya usahakan semua staf ikut membagikan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ。リンさんは毎日一枚ずつ配ることにしていますね。",
+        "id": "Iya. Rina biasanya membagikan satu lembar tiap hari ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。金曜日ごとに、お客さんの反応を見ています。",
+        "id": "Iya. Tiap Jumat saya lihat reaksi pelanggan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "SNSで宣伝しさえすれば、若い人も来ると思います。",
+        "id": "Asal promosi di SNS, anak muda juga akan datang."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ところが、イベントの日に雪が降るかもしれませんよ。",
+        "id": "Tapi ternyata bisa saja turun salju di hari acara."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "天気予報では、雪が降るということです。",
+        "id": "Di ramalan cuaca, katanya akan turun salju."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "天気予報というのは、当たることもあれば、外れることもありますね。",
+        "id": "Ramalan cuaca itu kadang tepat, kadang juga meleset."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。天気によっては、イベントを中止することもありますよ。",
+        "id": "Betul. Tergantung cuaca, acaranya bisa juga dibatalkan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ええ、でも、雪の日はケーキがよく売れますよ。",
+        "id": "Iya, tapi saat bersalju kue laris lho."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "チラシのデザインができました。",
+        "id": "Desain brosurnya selesai."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わあ、かわいいですね。ケーキの写真だらけです。",
+        "id": "Wah, lucu ya. Penuh foto kue."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんが撮った写真を使ったんですよ。",
+        "id": "Saya pakai foto-foto yang Rina ambil lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。これなら、女の子向きですね。",
+        "id": "Terima kasih. Kalau begini, cocok untuk anak perempuan ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そうですね。女性向けのデザインにしました。",
+        "id": "Betul. Saya buat desain yang ditujukan untuk perempuan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "かわいい絵をはじめ、いろいろな飾りもつけましたね。",
+        "id": "Mulai dari gambar lucu, banyak hiasan juga ditambahkan ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "クリスマスツリーをはじめ、雪だるまも入れました。",
+        "id": "Mulai dari pohon Natal, snowman juga dimasukkan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "クリスマスのイベントというのは、一年に一度だけですからね。",
+        "id": "Soalnya acara Natal itu cuma sekali setahun."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "イベントの前日、リンさんは風邪気味でした。",
+        "id": "Sehari sebelum acara, Rina agak masuk angin."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "少し風邪気味です。",
+        "id": "Saya agak masuk angin."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "大丈夫ですか。無理しないでくださいね。",
+        "id": "Tidak apa-apa? Jangan memaksakan diri."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。でも、休むわけにはいきません。",
+        "id": "Iya. Tapi tidak bisa libur."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "それなら、わたしがリンさんの代わりに配りますよ。",
+        "id": "Kalau begitu, saya yang bagikan menggantikan Rina."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。",
+        "id": "Terima kasih."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ところで、京都の旅行はキャンセルしないんですか。",
+        "id": "Ngomong-ngomong, liburan ke Kyoto tidak dibatalkan?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。旅行に行かないことはないですが、少し短くします。",
+        "id": "Tidak. Bukan berarti tidak pergi, tapi saya persingkat sedikit."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "準備の途中で、プリンターが壊れました。",
+        "id": "Di tengah persiapan, printernya rusak."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あっ、印刷の途中でプリンターが止まりました。",
+        "id": "Ah, di tengah mencetak printernya berhenti."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "大丈夫ですか。修理を呼びましょうか。",
+        "id": "Tidak apa-apa? Panggil tukang servis?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "お願いします。",
+        "id": "Tolong."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "イベントの当日、お店はお客さんでいっぱいになりました。",
+        "id": "Di hari acara, toko penuh pelanggan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わあ、お客さんがたくさん来ましたね。",
+        "id": "Wah, banyak pelanggan datang ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ええ。ところが、ケーキが足りません！",
+        "id": "Iya. Tapi ternyata kuenya kurang!"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっ、どうしましょう。",
+        "id": "Eh, bagaimana ini?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "近くのパン屋さんに頼んでみましょう。",
+        "id": "Ayo coba minta tolong toko roti dekat sini."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わかりました。電話してみます。",
+        "id": "Baik. Saya coba telepon."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "パン屋さんはケーキを届けてくれました。",
+        "id": "Toko roti mengantarkan kue."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "よかったです。これで足りないことはないですね。",
+        "id": "Syukurlah. Dengan ini tidak akan kurang lagi ya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、対応が早かったですね。",
+        "id": "Rina, tanggapannya cepat ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。でも、ちょっと疲れ気味です。",
+        "id": "Iya. Tapi agak lelah."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "イベントが終わったら、ゆっくり休んでください。",
+        "id": "Setelah acara selesai, istirahatlah."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。明日は休むことにしていますから、大丈夫です。",
+        "id": "Baik. Besok saya usahakan libur, jadi aman."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ところで、来月のイベントはどうしますか。",
+        "id": "Ngomong-ngomong, acara bulan depan bagaimana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "また来月、次のイベントをすることになっています。",
+        "id": "Bulan depan akan ada acara berikutnya."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "じゃ、また手伝ってくださいね。",
+        "id": "Kalau begitu, tolong bantu lagi ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。この店は、お客さんが多い日でも対応できるようになっています。",
+        "id": "Baik. Toko ini sudah dirancang bisa melayani walau ramai."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですか。それはよかった。",
+        "id": "Begitu ya. Syukurlah."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは、クリスマスイベントを無事に終えることができました。",
+        "id": "Rina berhasil menyelesaikan acara Natal dengan lancar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "疲れましたが、楽しかったです。",
+        "id": "Lelah, tapi menyenangkan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "毎日一枚ずつチラシを配ったことこそ、成功の理由ですね。",
+        "id": "Justru karena membagikan satu brosur tiap hari, itu alasan suksesnya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。毎日続けたことこそ、一番大切でした。",
+        "id": "Betul. Justru karena rutin tiap hari, itu yang paling penting."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "それでは、また来年もやりましょう。",
+        "id": "Kalau begitu, tahun depan kita lakukan lagi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。いくら忙しくても、イベントは大事にしたいです。",
+        "id": "Baik. Seberapa sibuk pun, acara tetap penting bagi saya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "たとえお客さんが少なくても、楽しいイベントにします。",
+        "id": "Walau pelanggan sedikit, saya akan buat acara yang menyenangkan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "いい心がけですね。",
+        "id": "Semangat yang bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あ、そうだ。パン屋さんに礼状を書かないと。",
+        "id": "Ah iya. Saya harus menulis surat terima kasih ke toko roti."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはパン屋さんに手紙を書きました。",
+        "id": "Rina menulis surat untuk toko roti."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "困ったときに助けてくれたことこそ、本当の友達ですね。",
+        "id": "Orang yang menolong saat kesulitan itulah teman sejati."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "本当にそうですね。",
+        "id": "Benar sekali."
+      }
+    ]
+  },
+  {
+    "id": "n3-adverbia-partikel",
+    "level": "N3",
+    "title": "Belanja Bareng Sari",
+    "series": "Rina di Tokyo",
+    "babs": [
+      38,
+      39
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Sari": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんとサリさんは、週末に一緒に出かけました。",
+        "id": "Rina dan Sari pergi bersama di akhir pekan."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ところで、リンさん、京都の旅行はどうでしたか。",
+        "id": "Ngomong-ngomong, Rina, liburan ke Kyoto gimana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "とても楽しかったです。写真とかたくさん撮りました。",
+        "id": "Sangat menyenangkan. Banyak foto yang saya ambil."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "へえ、見せてください。",
+        "id": "Wah, tunjukkan dong."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。…あ、でも、カメラの写真なんか、まだスマホに送っていません。",
+        "id": "Oke. ...Ah, tapi foto-foto dari kamera belum saya kirim ke ponsel."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いいですよ、ゆっくりで。",
+        "id": "Tidak apa-apa, santai saja."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "京都は、お寺や神社など、見るところが多かったです。",
+        "id": "Di Kyoto, banyak tempat lihat seperti kuil dan shrine."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "清水寺は行きましたか。",
+        "id": "Sudah ke Kiyomizu-dera?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。人が多くて、まさかこんなに混んでいるとは思いませんでした。",
+        "id": "Sudah. Ramai sekali, tidak menyangka bakal serame ini."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "観光地だから仕方ないですね。",
+        "id": "Namanya juga tempat wisata, mau bagaimana."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、景色はまるで絵のようでした。",
+        "id": "Tapi pemandangannya persis seperti lukisan."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いいなあ。",
+        "id": "Enak ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ところで、サリさんは週末、何をしますか。",
+        "id": "Ngomong-ngomong, akhir pekan ini Sari ngapain?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "そうですね。買い物に行こうか、それとも家で休もうか迷っています。",
+        "id": "Hmm. Mau belanja atau istirahat di rumah, masih bingung."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしも買い物に行きたいです。",
+        "id": "Saya juga mau belanja."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "じゃ、一緒に行きましょう。",
+        "id": "Kalau begitu, ayo pergi bareng."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "二人は駅の近くの店に入りました。",
+        "id": "Mereka berdua masuk ke toko dekat stasiun."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わあ、かわいい服がたくさんありますね。",
+        "id": "Wah, banyak baju lucu ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "この赤い服、リンさんに似合うと思いますよ。",
+        "id": "Baju merah ini kayaknya cocok buat Rina."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですか。でも、ちょっと派手かな。",
+        "id": "Begitu ya. Tapi agak norak tidak ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いや、ちょうどいいと思いますよ。",
+        "id": "Tidak, pas kok menurut saya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "これにします。あ、でも、値段が少し高いですね。",
+        "id": "Saya ambil ini. Ah, tapi harganya agak mahal."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "もっとも、いい服は高いものですよ。",
+        "id": "Walaupun begitu, baju bagus memang mahal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "それもそうですね。",
+        "id": "Itu juga benar."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは服を買いました。",
+        "id": "Rina membeli bajunya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "つい、他の服も見てしまいました。",
+        "id": "Tanpa sadar saya jadi melihat baju lain juga."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "つい買いたくなりますよね。",
+        "id": "Jadi pengin beli tanpa sadar ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、今日はこれだけにします。",
+        "id": "Tapi hari ini cukup ini saja."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "えらいですね。",
+        "id": "Hebat."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "二人はカフェで休みました。",
+        "id": "Mereka beristirahat di kafe."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この店、静かでいいですね。",
+        "id": "Kafe ini tenang dan enak ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "さすがリンさん、いい店を知っていますね。",
+        "id": "Rina memang tahu tempat bagus ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "前にハルトさんに教えてもらいました。",
+        "id": "Dulu Haruto yang kasih tahu."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "やはりハルトさんは詳しいですね。",
+        "id": "Haruto memang tahu banyak ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ええ。でも、やっぱり京都の方が静かでした。",
+        "id": "Iya. Tapi tetap saja Kyoto lebih tenang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "そうですか。それはそうと、リンさんの日本語、また上手になりましたね。",
+        "id": "Begitu ya. Ngomong-ngomong, bahasa Jepang Rina makin lancar ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。もっと勉強したいです。",
+        "id": "Terima kasih. Saya ingin lebih banyak belajar."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "せめて、一日三十分は勉強したほうがいいですね。",
+        "id": "Setidaknya, sebaiknya belajar tiga puluh menit sehari."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですね。でも、忙しい日はなかなか…。",
+        "id": "Betul. Tapi kalau sibuk susah juga..."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "せっかく日本に来ているんですから、頑張りましょう。",
+        "id": "Karena sudah susah-payah datang ke Jepang, ayo semangat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。せっかく日本に来たんですから、後悔しないようにしたいです。",
+        "id": "Baik. Karena sudah datang ke Jepang, saya ingin tidak menyesal."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "そのとき、店の外で人が転びました。",
+        "id": "Saat itu, seseorang terjatuh di luar toko."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あっ、大丈夫ですか。",
+        "id": "Ah, tidak apa-apa?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わざと転んだんじゃないみたいですよ。",
+        "id": "Sepertinya bukan sengaja jatuh."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "助けに行きましょう。",
+        "id": "Ayo kita tolong."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "二人は転んだ人を助けました。",
+        "id": "Mereka berdua menolong orang yang jatuh."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、親切ですね。",
+        "id": "Rina baik ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "当然ですよ。",
+        "id": "Sudah seharusnya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "その後、リンさんは友達のハルトさんから連絡をもらいました。",
+        "id": "Setelah itu, Rina mendapat kabar dari Haruto."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、今どこですか。",
+        "id": "Rina, sekarang di mana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "駅の近くのカフェです。",
+        "id": "Di kafe dekat stasiun."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "じゃ、そこまで行きますよ。",
+        "id": "Kalau begitu, saya ke sana."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わざわざ来なくても大丈夫ですよ。",
+        "id": "Tidak perlu repot-repot datang."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いえ、ちょうど近くにいますから。",
+        "id": "Tidak, kebetulan saya sedang dekat."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "ハルトさんは店に来ました。",
+        "id": "Haruto datang ke kafe."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、これ、京都のお土産です。",
+        "id": "Rina, ini oleh-oleh dari Kyoto."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっ、わたしのためにわざわざ？",
+        "id": "Eh, sengaja repot-repot buat saya?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "はい。せっかく京都に行ったので。",
+        "id": "Iya. Karena sudah pergi ke Kyoto."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。さらに、おいしそうなお菓子まで。",
+        "id": "Terima kasih. Ditambah lagi, kue yang kelihatan enak."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "この店のケーキもおいしいです。なお、京都のお菓子は別にもう一つ買いました。",
+        "id": "Kue di toko ini juga enak. Selain itu, kue Kyoto-nya saya beli satu lagi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。",
+        "id": "Terima kasih."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いいですね。さすがハルトさん、優しいですね。",
+        "id": "Bagus ya. Haruto memang baik."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いえいえ。",
+        "id": "Tidak-tidak."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "三人はお茶を飲みながら話しました。",
+        "id": "Mereka bertiga mengobrol sambil minum teh."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "つまり、今日はいい一日でしたね。",
+        "id": "Intinya, hari ini hari yang menyenangkan ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "そうですね。つまり、いい友達がいるってことですね。",
+        "id": "Betul. Artinya, punya teman yang baik."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "それとも、また明日も会いますか。",
+        "id": "Atau, besok ketemu lagi?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "明日は仕事があります。",
+        "id": "Besok saya ada kerja."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "じゃ、また今度にしましょう。",
+        "id": "Kalau begitu, lain kali saja."
+      }
+    ]
+  },
+  {
+    "id": "n3-ungkapan-waktu",
+    "level": "N3",
+    "title": "Presentasi Pertama",
+    "series": "Rina di Tokyo",
+    "babs": [
+      40,
+      41
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Tanaka": "elderly_male",
+      "Shachou": "elderly_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは会社で、初めてのプレゼンをすることになりました。",
+        "id": "Rina akan melakukan presentasi pertamanya di kantor."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そもそも、なぜわたしがプレゼンをするんですか。",
+        "id": "Sebenarnya, kenapa saya yang presentasi?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさんが一番、新商品をよく知っているからですよ。",
+        "id": "Karena Rina paling paham produk barunya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、人前で話すのは苦手です。",
+        "id": "Tapi saya tidak pandai bicara di depan orang."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "大丈夫ですよ。あらかじめ、資料を準備すれば問題ありません。",
+        "id": "Tidak apa-apa. Kalau menyiapkan materi dari awal, tidak ada masalah."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わかりました。あらかじめ、質問も考えておきます。",
+        "id": "Baik. Saya pikirkan juga kemungkinan pertanyaannya dari awal."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはプレゼンの準備を始めました。",
+        "id": "Rina mulai menyiapkan presentasinya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いったい、どこから話せばいいんでしょうか。",
+        "id": "Sebenarnya harus mulai bicara dari mana ya?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "まず、新商品の特徴から話してください。",
+        "id": "Pertama, bicarakan ciri khas produk barunya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。ひとまず、最初のページを作ってみます。",
+        "id": "Baik. Untuk sementara, saya buat halaman pertama dulu."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは夜遅くまで資料を作りました。",
+        "id": "Rina membuat materi sampai malam."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "もう、ほとんどできました。",
+        "id": "Sudah hampir selesai."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "早いですね。",
+        "id": "Cepat ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、イラストはまったく入れていません。",
+        "id": "Tapi ilustrasinya sama sekali belum dimasukkan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "イラストはなくても大丈夫ですよ。",
+        "id": "Tanpa ilustrasi juga tidak apa-apa."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あらためて、最初から読み直してみます。",
+        "id": "Saya coba baca ulang dari awal lagi."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "次の日、リンさんは会社でプレゼンをしました。",
+        "id": "Keesokan harinya, Rina presentasi di kantor."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "皆さん、こんにちは。今日は新商品についてお話しします。",
+        "id": "Halo semuanya. Hari ini saya akan bicara tentang produk baru."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "このケーキは、甘さを控えてあるのが特徴です。",
+        "id": "Kue ini punya ciri khas rasa manis yang dikurangi."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは、あっという間に時間が過ぎたように感じました。",
+        "id": "Rina merasa waktu berlalu dalam sekejap."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あっという間に、発表の時間が終わりました。",
+        "id": "Dalam sekejap, waktu presentasi selesai."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、よかったですよ。",
+        "id": "Rina, bagus lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。でも、途中であちこち見てしまって、目が合いませんでした。",
+        "id": "Terima kasih. Tapi tadi saya melihat ke sana-sini, jadi tidak bertatap mata."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "緊張していたんですね。あら、でも、笑顔で話せていましたよ。",
+        "id": "Gugup ya. Aduh, tapi bicaranya tetap dengan senyum lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "そうですか。",
+        "id": "Begitu ya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "そのあと、社長がリンさんに質問しました。",
+        "id": "Setelah itu, presiden bertanya kepada Rina."
+      },
+      {
+        "speaker": "Shachou",
+        "jp": "リンさん、このケーキの値段はどうやって決めましたか。",
+        "id": "Rina, harga kue ini ditentukan bagaimana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっと…。まず、材料の値段を調べました。",
+        "id": "Ehm... Pertama, saya cek harga bahan-bahannya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あくまで、原価をもとに計算したものです。",
+        "id": "Ini murni dihitung berdasarkan harga pokok."
+      },
+      {
+        "speaker": "Shachou",
+        "jp": "なるほど。",
+        "id": "Begitu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あくまでも、わたしの個人的な意見ですが、もっと安くてもいいと思います。",
+        "id": "Ini sekadar pendapat pribadi saya, tapi saya pikir bisa lebih murah."
+      },
+      {
+        "speaker": "Shachou",
+        "jp": "いい意見ですね。検討しましょう。",
+        "id": "Pendapat bagus. Kita pertimbangkan."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "リンさん、あえて厳しい質問にも答えましたね。",
+        "id": "Rina, berani juga menjawab pertanyaan yang sulit ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。あえて挑戦してみました。",
+        "id": "Iya. Saya sengaja coba tantang."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "プレゼンは無事に終わりました。",
+        "id": "Presentasinya selesai dengan lancar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ふう、終わりました。",
+        "id": "Fuh, selesai."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "お疲れさまでした。",
+        "id": "Terima kasih atas kerja kerasnya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "田中さん、ありがとうございました。あらためて、お礼を言います。",
+        "id": "Pak Tanaka, terima kasih. Sekali lagi saya ucapkan terima kasih."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "いえいえ。",
+        "id": "Sama-sama."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ひとまず、今日はゆっくり休みます。",
+        "id": "Untuk saat ini, hari ini saya istirahat santai."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "そうですね。来週は、また別のプレゼンがありますよ。",
+        "id": "Betul. Minggu depan ada presentasi lain lagi lho."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっ、本当ですか。",
+        "id": "Eh, benar?"
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "でも、今日は何も考えないでください。",
+        "id": "Tapi hari ini jangan pikirkan apa-apa."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。あ、でも、あとで資料を見直します。",
+        "id": "Baik. Ah, tapi nanti saya periksa lagi materinya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "一日が終わり、リンさんは家に帰りました。",
+        "id": "Hari berakhir, Rina pun pulang."
+      }
+    ]
+  }
+]

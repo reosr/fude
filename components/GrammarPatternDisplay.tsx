@@ -170,7 +170,7 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   relation: "var(--g-relation, #F0ABFC)",
   question: "var(--g-question, #FBBF5C)",
   // Penanda pertanyaan: か／ですか memakai pink raspberry yang konsisten.
-  qmark: "var(--g-qmark, #E11D63)",
+  qmark: "var(--g-qmark, #E24B7B)",
   // Penutup sopan です／でした memakai abu-abu terang agar jelas berbeda dari warna topik.
   polite: "var(--g-polite, #E2E8F0)",
   modifier: "var(--g-modifier, #EA580C)", // jingga bata pekat: beda dari merah (objek), kuning (keterangan), dan oranye (sarana)

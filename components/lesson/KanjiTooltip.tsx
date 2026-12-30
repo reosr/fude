@@ -494,15 +494,6 @@ export default function KanjiTooltipLayer() {
             medians={strokeMedians}
             replayKey={replay}
           />
-          <div className="ls-kanji-tip__actions">
-            <button
-              type="button"
-              className="ls-kanji-tip__replay"
-              onClick={() => setReplay((value) => value + 1)}
-            >
-              Ulangi urutan
-            </button>
-          </div>
         </>
       ) : (
         <p className="ls-kanji-tip__note">

@@ -1,9 +1,10 @@
 "use client";
 
 import GoogleAuthButton from "@/components/GoogleAuthButton";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, PointerEvent as ReactPointerEvent } from "react";
 import { createPortal } from "react-dom";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import { Pencil, Award, Camera, X } from "lucide-react";
 import ProfileEditModal from "@/components/ProfileEditModal";
 import type { ProfilePhotoSettings } from "@/components/ProfilePhotoEditor";
@@ -31,7 +32,7 @@ import {
 } from "../../lib/gamification";
 import {
   saveProfilePhoto,
-  getProfilePhoto,
+  getProfilePhotoSnapshot,
   deleteProfilePhoto,
   PROFILE_PHOTO_UPDATED_EVENT,
 } from "../../lib/profile-photo";
@@ -411,6 +412,7 @@ export default function Profil() {
   const [isLoaded, setIsLoaded] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
   const [showFrames, setShowFrames] = useState(false);
+  useBodyScrollLock(isEditing || showFrames);
   const [selectedStat, setSelectedStat] = useState(0);
   const [gaugeTrack, setGaugeTrack] = useState<"bab" | "jlpt" | "kata">("bab");
   const [wheelRot, setWheelRot] = useState(0);
@@ -447,80 +449,56 @@ export default function Profil() {
     setProfile(getFudeProfile());
   };
 
-  const refreshPhoto = async () => {
+  const photoUrlRef = useRef<string | null>(null);
+  const photoKeyRef = useRef<string | null | undefined>(undefined);
+
+  const loadProfilePhoto = useCallback(async () => {
     try {
-      const blob = await getProfilePhoto();
-      setPhotoSrc((previous) => {
-        if (previous) URL.revokeObjectURL(previous);
-        return blob ? URL.createObjectURL(blob) : null;
-      });
+      const snapshot = await getProfilePhotoSnapshot();
+      if (snapshot.key === photoKeyRef.current) return;
+      photoKeyRef.current = snapshot.key;
+      const previous = photoUrlRef.current;
+      const next = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
+      photoUrlRef.current = next;
+      setPhotoSrc(next);
+      if (previous) {
+        // Biarkan URL lama tetap hidup sebentar sampai gambar baru tampil.
+        window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
+      }
     } catch (error) {
       console.error("Gagal membaca foto profil:", error);
+    } finally {
+      setPhotoReady(true);
     }
-  };
+  }, []);
 
   useEffect(() => {
-    let active = true;
-    let currentPhotoUrl: string | null = null;
-
-    const loadPhoto = async () => {
-      try {
-        const blob = await getProfilePhoto();
-        if (!active) return;
-
-        if (currentPhotoUrl) URL.revokeObjectURL(currentPhotoUrl);
-        currentPhotoUrl = blob ? URL.createObjectURL(blob) : null;
-        setPhotoSrc(currentPhotoUrl);
-      } catch (error) {
-        console.error("Gagal memuat foto profil:", error);
-      } finally {
-        if (active) setPhotoReady(true);
-      }
-    };
-
     const refresh = () => {
       refreshData();
-      void loadPhoto();
+      void loadProfilePhoto();
     };
 
     refreshData();
     setIsLoaded(true);
-    void loadPhoto();
+    void loadProfilePhoto();
 
-    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadPhoto);
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadProfilePhoto);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshData);
     window.addEventListener(XP_UPDATED_EVENT, refreshData);
     window.addEventListener("storage", refresh);
 
     return () => {
-      active = false;
-
-      if (currentPhotoUrl) URL.revokeObjectURL(currentPhotoUrl);
-      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadPhoto);
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadProfilePhoto);
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshData);
       window.removeEventListener(XP_UPDATED_EVENT, refreshData);
       window.removeEventListener("storage", refresh);
+      if (photoUrlRef.current) {
+        URL.revokeObjectURL(photoUrlRef.current);
+        photoUrlRef.current = null;
+      }
+      photoKeyRef.current = undefined;
     };
-  }, []);
-
-  useEffect(() => {
-    return () => {
-      if (photoSrc) URL.revokeObjectURL(photoSrc);
-    };
-  }, [photoSrc]);
-
-  useEffect(() => {
-    if (!isEditing) return;
-    const previousHtmlOverflow = document.documentElement.style.overflow;
-    const previousBodyOverflow = document.body.style.overflow;
-    document.documentElement.style.overflow = "hidden";
-    document.body.style.overflow = "hidden";
-
-    return () => {
-      document.documentElement.style.overflow = previousHtmlOverflow;
-      document.body.style.overflow = previousBodyOverflow;
-    };
-  }, [isEditing]);
+  }, [loadProfilePhoto]);
 
   const irodoriPrefixes = ["starter-", "elementary1-", "elementary2-", "preintermediate-"];
   const completedIrodori = new Set(
@@ -581,7 +559,7 @@ export default function Profil() {
       // Simpan foto asli jika pengguna menggantinya.
       if (photoEditorFile) {
         await saveProfilePhoto(photoEditorFile);
-        await refreshPhoto();
+        await loadProfilePhoto();
       }
 
       // Simpan nama dan pengaturan tampilan foto.
@@ -634,7 +612,7 @@ export default function Profil() {
   const handleDeletePhoto = async () => {
     try {
       await deleteProfilePhoto();
-      await refreshPhoto();
+      await loadProfilePhoto();
       setPhotoError("");
     } catch {
       setPhotoError("Foto belum bisa dihapus. Coba lagi.");

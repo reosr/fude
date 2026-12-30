@@ -365,9 +365,9 @@
         "title": "Membantu aktivitas harian & memberi saran",
         "vocab": [
           {
-            "word": "<ruby>体位変換<rt>たいへんかん</rt></ruby>",
-            "reading": "たいへんかん",
-            "romaji": "taihenkan",
+            "word": "<ruby>体位変換<rt>たいいへんかん</rt></ruby>",
+            "reading": "たいいへんかん",
+            "romaji": "taiihenkan",
             "meaning": "Mengubah posisi tubuh"
           },
           {
@@ -704,7 +704,7 @@
             {
               "word": "<ruby>体位変換<rt>たいいへんかん</rt></ruby>",
               "reading": "たいいへんかん",
-              "romaji": "taihenkan",
+              "romaji": "taiihenkan",
               "meaning": "Mengubah posisi tubuh di tempat tidur"
             },
             {
@@ -1456,8 +1456,8 @@
             "meaning": "Kebakaran"
           },
           {
-            "word": "<ruby>緊急<rt>きゅうきゅう</rt></ruby>",
-            "reading": "きゅうきゅう",
+            "word": "<ruby>緊急<rt>きんきゅう</rt></ruby>",
+            "reading": "きんきゅう",
             "romaji": "kinkyuu",
             "meaning": "Darurat"
           },
@@ -3498,7 +3498,7 @@
             {
               "word": "トイレットペーパー",
               "reading": "トイレットペーパー",
-              "romaji": "toireetto peepaa",
+              "romaji": "toiretto peepaa",
               "meaning": "Kertas toilet"
             },
             {
@@ -4216,7 +4216,7 @@
           {
             "word": "<ruby>水垢<rt>みずあか</rt></ruby>",
             "reading": "みずあか",
-            "romaji": "mizuak",
+            "romaji": "mizuaka",
             "meaning": "Kerak air"
           },
           {
@@ -4282,7 +4282,7 @@
               {
                 "word": "<ruby>水垢<rt>みずあか</rt></ruby>は<ruby>落<rt>お</rt></ruby>ちにくいです。",
                 "reading": "みずあかはおちにくいです。",
-                "romaji": "mizuak wa ochinikui desu",
+                "romaji": "mizuaka wa ochinikui desu",
                 "meaning": "Kerak air sulit dihilangkan."
               },
               {
@@ -4351,7 +4351,7 @@
                 "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
                 "jp": "ブラシを<ruby>使<rt>つか</rt></ruby>って、<ruby>奥<rt>おく</rt></ruby>から<ruby>手前<rt>てまえ</rt></ruby>へこすります。<ruby>水垢<rt>みずあか</rt></ruby>がひどいところは、もう<ruby>一度<rt>いちど</rt></ruby>こすってください。",
                 "reading": "ブラシをつかって、おくからてまえへこすります。みずあかがひどいところは、もういちどこすってください。",
-                "romaji": "burashi o tsukatte, oku kara temae e kosurimasu. mizuak ga hidoi tokoro wa, mou ichido kosutte kudasai",
+                "romaji": "burashi o tsukatte, oku kara temae e kosurimasu. mizuaka ga hidoi tokoro wa, mou ichido kosutte kudasai",
                 "meaning": "Gunakan sikat, gosok dari dalam ke depan. Bagian yang kerak airnya parah, gosok sekali lagi."
               },
               {
@@ -4553,7 +4553,7 @@
           {
             "word": "スクイージー",
             "reading": "スクイージー",
-            "romaji": "sukiijii",
+            "romaji": "sukuiijii",
             "meaning": "Squeegee / alat pengering kaca"
           },
           {
@@ -4609,7 +4609,7 @@
           {
             "word": "スクイージーで<ruby>水滴<rt>すいてき</rt></ruby>を<ruby>上<rt>うえ</rt></ruby>から<ruby>下<rt>した</rt></ruby>へ<ruby>落<rt>お</rt></ruby>とします。",
             "reading": "スクイージーですいてきをうえからしたへおとします。",
-            "romaji": "sukiijii de suiteki o ue kara shita e otoshimasu",
+            "romaji": "sukuiijii de suiteki o ue kara shita e otoshimasu",
             "meaning": "Menghilangkan tetesan air dari atas ke bawah dengan squeegee."
           }
         ],
@@ -4625,7 +4625,7 @@
               {
                 "word": "<ruby>水滴<rt>すいてき</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>らないように、スクイージーで<ruby>上<rt>うえ</rt></ruby>から<ruby>下<rt>した</rt></ruby>へ<ruby>拭<rt>ふ</rt></ruby>きます。",
                 "reading": "すいてきがのこらないように、スクイージーでうえからしたへふきます。",
-                "romaji": "suiteki ga nokoranai you ni, sukiijii de ue kara shita e fukimasu",
+                "romaji": "suiteki ga nokoranai you ni, sukuiijii de ue kara shita e fukimasu",
                 "meaning": "Agar tidak ada tetesan air tersisa, saya mengelap dari atas ke bawah dengan squeegee."
               },
               {
@@ -4659,7 +4659,7 @@
               {
                 "word": "スクイージーで<ruby>大<rt>おお</rt></ruby>きなガラスを<ruby>拭<rt>ふ</rt></ruby>いたことがあります。",
                 "reading": "スクイージーでおおきなガラスをふいたことがあります。",
-                "romaji": "sukiijii de ookina garasu o fuita koto ga arimasu",
+                "romaji": "sukuiijii de ookina garasu o fuita koto ga arimasu",
                 "meaning": "Saya pernah mengelap kaca besar dengan squeegee."
               },
               {
@@ -4708,7 +4708,7 @@
                 "speaker": "スタッフA",
                 "jp": "スクイージーで<ruby>上<rt>うえ</rt></ruby>から<ruby>下<rt>した</rt></ruby>へ<ruby>水滴<rt>すいてき</rt></ruby>を<ruby>落<rt>お</rt></ruby>としてから、<ruby>乾<rt>かわ</rt></ruby>いたぞうきんで<ruby>窓枠<rt>まどわく</rt></ruby>を<ruby>拭<rt>ふ</rt></ruby>きます。",
                 "reading": "スクイージーでうえからしたへすいてきをおとしてから、かわいたぞうきんでまどわくをふきます。",
-                "romaji": "sukiijii de ue kara shita e suiteki o otoshite kara, kawaita zoukin de madowaku o fukimasu",
+                "romaji": "sukuiijii de ue kara shita e suiteki o otoshite kara, kawaita zoukin de madowaku o fukimasu",
                 "meaning": "Dengan squeegee, hilangkan tetesan air dari atas ke bawah, lalu lap rangka jendela dengan kain kering."
               }
             ]
@@ -4882,7 +4882,7 @@
             {
               "word": "<ruby>高所<rt>こうしょ</rt></ruby><ruby>作業<rt>さぎょう</rt></ruby>",
               "reading": "こうしょさぎょう",
-              "romaji": "koshosagyou",
+              "romaji": "kousho sagyou",
               "meaning": "Pekerjaan di ketinggian"
             }
           ]
@@ -5267,8 +5267,8 @@
             "meaning": "Urutan / giliran"
           },
           {
-            "word": "お<ruby>礼<rt>おれい</rt></ruby>",
-            "reading": "おおれい",
+            "word": "お<ruby>礼<rt>れい</rt></ruby>",
+            "reading": "おれい",
             "romaji": "orei",
             "meaning": "Ucapan terima kasih"
           },
@@ -7005,7 +7005,7 @@
           {
             "word": "スイッチ",
             "reading": "スイッチ",
-            "romaji": "suicchi",
+            "romaji": "suitchi",
             "meaning": "Sakelar"
           }
         ],
@@ -7019,7 +7019,7 @@
           {
             "word": "<ruby>異音<rt>いおん</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえたら、すぐに<ruby>機械<rt>きかい</rt></ruby>を<ruby>止<rt>と</rt></ruby>めます。",
             "reading": "いおんがきこえたら、すぐにきかいをとめます。",
-            "romaji": "ion ga kikoetara, sugu ni kikai o tometemasu",
+            "romaji": "ion ga kikoetara, sugu ni kikai o tomemasu",
             "meaning": "Jika terdengar suara tidak normal, segera hentikan mesin."
           }
         ],
@@ -7035,7 +7035,7 @@
               {
                 "word": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>機械<rt>きかい</rt></ruby>のスイッチを<ruby>入<rt>い</rt></ruby>れる<ruby>前<rt>まえ</rt></ruby>に<ruby>点検<rt>てんけん</rt></ruby>するようにしています。",
                 "reading": "まいあさ、きかいのスイッチをいれるまえにてんけんするようにしています。",
-                "romaji": "maiasa, kikai no suicchi o ireru mae ni tenken suru you ni shite imasu",
+                "romaji": "maiasa, kikai no suitchi o ireru mae ni tenken suru you ni shite imasu",
                 "meaning": "Setiap pagi, sebelum menyalakan mesin, saya membiasakan melakukan pemeriksaan."
               },
               {
@@ -7104,7 +7104,7 @@
                 "speaker": "リーダー",
                 "jp": "それは<ruby>異常<rt>いじょう</rt></ruby>かもしれませんね。スイッチを<ruby>切<rt>き</rt></ruby>って、<ruby>中<rt>なか</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
                 "reading": "それはいじょうかもしれませんね。スイッチをきって、なかをかくにんしてください。",
-                "romaji": "sore wa ijou kamo shiremasen ne. suicchi o kitte, naka o kakunin shite kudasai",
+                "romaji": "sore wa ijou kamo shiremasen ne. suitchi o kitte, naka o kakunin shite kudasai",
                 "meaning": "Itu mungkin kelainan. Tolong matikan sakelar dan periksa bagian dalamnya."
               },
               {
@@ -9539,8 +9539,8 @@
             "lines": [
               {
                 "speaker": "リーダー",
-                "jp": "これから<ruby>二階<rt>かい</rt></ruby>の<ruby>足場<rt>あしば</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>します。<ruby>安全<rt>あんぜん</rt></ruby>ベルトを<ruby>着<rt>つ</rt></ruby>けてください。",
-                "reading": "これからかいのあしばでさぎょうします。あんぜんベルトをつけてください。",
+                "jp": "これから<ruby>二階<rt>にかい</rt></ruby>の<ruby>足場<rt>あしば</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>します。<ruby>安全<rt>あんぜん</rt></ruby>ベルトを<ruby>着<rt>つ</rt></ruby>けてください。",
+                "reading": "これからにかいのあしばでさぎょうします。あんぜんベルトをつけてください。",
                 "romaji": "kore kara nikai no ashiba de sagyou shimasu. anzen beruto o tsukete kudasai",
                 "meaning": "Mulai sekarang kita bekerja di perancah lantai dua. Tolong pakai sabuk keselamatan."
               },
@@ -10784,7 +10784,7 @@
             {
               "word": "<ruby>作業中止<rt>さぎょうちゅうし</rt></ruby>",
               "reading": "さぎょうちゅうし",
-              "romaji": "sagyoushuushi",
+              "romaji": "sagyou chuushi",
               "meaning": "Penghentian pekerjaan"
             }
           ]
@@ -11940,7 +11940,7 @@
               {
                 "word": "<ruby>塗装<rt>とそう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったあとで、<ruby>足場<rt>あしば</rt></ruby>を<ruby>片付<rt>かたづ</rt></ruby>けます。",
                 "reading": "とそうがおわったあとで、あしばをかたづけます。",
-                "romaji": "tosou ga owatta ato de, ashiba o katadzukemasu",
+                "romaji": "tosou ga owatta ato de, ashiba o katazukemasu",
                 "meaning": "Setelah pengecatan selesai, membereskan perancah."
               }
             ]
@@ -15536,7 +15536,7 @@
             {
               "word": "<ruby>受付票<rt>うけつけひょう</rt></ruby>",
               "reading": "うけつけひょう",
-              "romaji": "uketsukehou",
+              "romaji": "uketsukehyou",
               "meaning": "Formulir penerimaan servis pelanggan"
             },
             {
@@ -16218,7 +16218,7 @@
               "meaning": "Pemesanan suku cadang ke pemasok"
             },
             {
-              "word": "<ruby>棚卸<rt>たなおろし</rt></ruby>",
+              "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>",
               "reading": "たなおろし",
               "romaji": "tanaoroshi",
               "meaning": "Penghitungan ulang stok barang"
@@ -17331,7 +17331,7 @@
           {
             "word": "その<ruby>液体<rt>えきたい</rt></ruby>は<ruby>機内<rt>きない</rt></ruby>に<ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>めません。",
             "reading": "そのえきたいはきないにもちこめません。",
-            "romaji": "sono ekitai wa kinai ni mochikomenai",
+            "romaji": "sono ekitai wa kinai ni mochikomemasen",
             "meaning": "Cairan itu tidak boleh dibawa ke kabin."
           }
         ],
@@ -17747,7 +17747,7 @@
                 "speaker": "<ruby>係員<rt>かかりいん</rt></ruby>",
                 "jp": "お<ruby>祖母<rt>ばあ</rt></ruby><ruby>様<rt>さま</rt></ruby>、<ruby>車椅子<rt>くるまいす</rt></ruby>をお<ruby>押<rt>お</rt></ruby>ししましょうか。",
                 "reading": "おばあさま、くるまいすをおおししましょうか。",
-                "romaji": "obaasama, kurumaisu o oshishimashou ka",
+                "romaji": "obaasama, kurumaisu o ooshishimashou ka",
                 "meaning": "Nenek, boleh saya bantu mendorong kursi rodanya?"
               },
               {
@@ -19028,8 +19028,8 @@
             "meaning": "Prosedur / urusan administrasi"
           },
           {
-            "word": "<ruby>呼<rt>よ</rt></ruby>び<ruby>出<rt>し</rt></ruby>",
-            "reading": "よびし",
+            "word": "<ruby>呼<rt>よ</rt></ruby>び<ruby>出<rt>だ</rt></ruby>し",
+            "reading": "よびだし",
             "romaji": "yobidashi",
             "meaning": "Pemanggilan"
           },
@@ -20136,8 +20136,8 @@
         ],
         "phrases": [
           {
-            "word": "タオルをもう<ruby>一<rt>ひと</rt></ruby><ruby>枚<rt>まい</rt></ruby>ください。",
-            "reading": "タオルをもうひとまいください。",
+            "word": "タオルをもう<ruby>一<rt>いち</rt></ruby><ruby>枚<rt>まい</rt></ruby>ください。",
+            "reading": "タオルをもういちまいください。",
             "romaji": "taoru o mou ichimai kudasai",
             "meaning": "Tolong beri satu handuk lagi."
           },
@@ -20180,7 +20180,7 @@
           {
             "pattern": "〜かもしれません。",
             "reading": "〜かもしれません。",
-            "romaji": "... kamo shirenai",
+            "romaji": "... kamo shiremasen",
             "meaning": "Mungkin ...",
             "formula": "[Kalimat biasa] + かもしれません。",
             "explanation": "Pola ini dipakai untuk menyatakan kemungkinan atau dugaan yang tidak pasti. Sebelum かもしれません dipakai bentuk biasa, bukan bentuk sopan. Staf hotel sering memakai pola ini saat memberi informasi yang belum pasti kepada tamu.",
@@ -20188,19 +20188,19 @@
               {
                 "word": "この<ruby>時間<rt>じかん</rt></ruby>はレストランが<ruby>混<rt>こ</rt></ruby>んでいるかもしれません。",
                 "reading": "このじかんはレストランがこんでいるかもしれません。",
-                "romaji": "kono jikan wa resutoran ga konde iru kamo shirenai",
+                "romaji": "kono jikan wa resutoran ga konde iru kamo shiremasen",
                 "meaning": "Pada jam ini restoran mungkin penuh."
               },
               {
                 "word": "お<ruby>忘<rt>わす</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>はお<ruby>部屋<rt>へや</rt></ruby>にあるかもしれません。",
                 "reading": "おわすれものはおへやにあるかもしれません。",
-                "romaji": "owasuremono wa oheya ni aru kamo shirenai",
+                "romaji": "owasuremono wa oheya ni aru kamo shiremasen",
                 "meaning": "Barang tertinggal mungkin ada di kamar Anda."
               },
               {
                 "word": "<ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るかもしれません。",
                 "reading": "あしたはあめがふるかもしれません。",
-                "romaji": "ashita wa ame ga furu kamo shirenai",
+                "romaji": "ashita wa ame ga furu kamo shiremasen",
                 "meaning": "Besok mungkin hujan turun."
               }
             ]
@@ -20243,7 +20243,7 @@
                 "speaker": "スタッフ",
                 "jp": "<ruby>枕<rt>まくら</rt></ruby>はまだ<ruby>在庫<rt>ざいこ</rt></ruby>があるかもしれません。<ruby>確認<rt>かくにん</rt></ruby>してから、<ruby>折<rt>お</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>しお<ruby>電話<rt>でんわ</rt></ruby>いたします。",
                 "reading": "まくらはまだざいこがあるかもしれません。かくにんしてから、おりかえしおでんわいたします。",
-                "romaji": "makura wa mada zaiko ga aru kamo shirenai. kakunin shite kara, orikaeshi odenwa itashimasu",
+                "romaji": "makura wa mada zaiko ga aru kamo shiremasen. kakunin shite kara, orikaeshi odenwa itashimasu",
                 "meaning": "Bantal mungkin masih ada stoknya. Setelah saya pastikan, saya akan menelepon balik."
               }
             ]
@@ -20586,7 +20586,7 @@
                 "speaker": "<ruby>客<rt>きゃく</rt></ruby>",
                 "jp": "あ、スマホの<ruby>充電器<rt>じゅうでんき</rt></ruby>を<ruby>置<rt>お</rt></ruby>いてきたかもしれません。",
                 "reading": "あ、スマホのじゅうでんきをおいてきたかもしれません。",
-                "romaji": "a, sumaho no juudenki o oite kita kamo shirenai",
+                "romaji": "a, sumaho no juudenki o oite kita kamo shiremasen",
                 "meaning": "Ah, saya mungkin meninggalkan charger ponsel."
               },
               {
@@ -20945,7 +20945,7 @@
                 "speaker": "<ruby>先輩<rt>せんぱい</rt></ruby>",
                 "jp": "お<ruby>願<rt>ねが</rt></ruby>いします。<ruby>終<rt>お</rt></ruby>わったら、アメニティがそろっているか<ruby>点検<rt>てんけん</rt></ruby>して、<ruby>私<rt>わたし</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>してください。",
                 "reading": "おねがいします。おわったら、アメニティがそろっているかてんけんして、わたしにほうこくしてください。",
-                "romaji": "onegaishimasu. ottara, ameniti ga sorotte iru ka tenken shite, watashi ni houkoku shite kudasai",
+                "romaji": "onegaishimasu. owattara, ameniti ga sorotte iru ka tenken shite, watashi ni houkoku shite kudasai",
                 "meaning": "Tolong. Setelah selesai, periksa apakah amenitas sudah lengkap, lalu laporkan kepada saya."
               }
             ]
@@ -22974,8 +22974,8 @@
                 "meaning": "Setelah tiba di tujuan, saya menelepon."
               },
               {
-                "word": "<ruby>荷下<rt>に</rt></ruby>ろしが<ruby>終<rt>お</rt></ruby>わったら、<ruby>伝票<rt>でんぴょう</rt></ruby>にサインをもらいます。",
-                "reading": "にろしがおわったら、でんぴょうにサインをもらいます。",
+                "word": "<ruby>荷<rt>に</rt></ruby><ruby>下<rt>お</rt></ruby>ろしが<ruby>終<rt>お</rt></ruby>わったら、<ruby>伝票<rt>でんぴょう</rt></ruby>にサインをもらいます。",
+                "reading": "におろしがおわったら、でんぴょうにサインをもらいます。",
                 "romaji": "nioroshi ga owattara, denpyou ni sain o moraimasu",
                 "meaning": "Setelah bongkar muat selesai, saya meminta tanda tangan di surat jalan."
               }
@@ -22998,7 +22998,7 @@
                 "speaker": "<ruby>倉庫係<rt>そうこがかり</rt></ruby>",
                 "jp": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。でも、<ruby>非常口<rt>ひじょうぐち</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>には<ruby>止<rt>と</rt></ruby>めないでください。",
                 "reading": "はい、だいじょうぶです。でも、ひじょうぐちのまえにはとめないでください。",
-                "romaji": "hai, daijoubu desu. demo, hijouguichi no mae ni wa tomenaide kudasai",
+                "romaji": "hai, daijoubu desu. demo, hijouguchi no mae ni wa tomenaide kudasai",
                 "meaning": "Ya, tidak apa-apa. Tapi, jangan parkir di depan pintu darurat."
               },
               {
@@ -23628,7 +23628,7 @@
               {
                 "word": "パレットに<ruby>段<rt>だん</rt></ruby>ボールを<ruby>積<rt>つ</rt></ruby>んでから、フォークリフトで<ruby>運<rt>はこ</rt></ruby>びます。",
                 "reading": "パレットにだんボールをつんでから、フォークリフトではこびます。",
-                "romaji": "paretto ni danbooru o tsumete kara, fookurifuto de hakobimasu",
+                "romaji": "paretto ni danbooru o tsunde kara, fookurifuto de hakobimasu",
                 "meaning": "Setelah menumpuk kardus di palet, saya memindahkannya dengan forklift."
               }
             ]
@@ -23685,7 +23685,7 @@
                 "speaker": "<ruby>倉庫係<rt>そうこがかり</rt></ruby>",
                 "jp": "<ruby>検品<rt>けんぴん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら、パレットに<ruby>積<rt>つ</rt></ruby>んでください。",
                 "reading": "けんぴんがおわったら、パレットにつんでください。",
-                "romaji": "kenpin ga owattara, paretto ni tsumande kudasai",
+                "romaji": "kenpin ga owattara, paretto ni tsunde kudasai",
                 "meaning": "Setelah pemeriksaan selesai, tolong tumpuk di palet."
               },
               {
@@ -27076,7 +27076,7 @@
               {
                 "word": "<ruby>大雨<rt>おおあめ</rt></ruby>のため、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れています。",
                 "reading": "おおあめのため、でんしゃがおくれています。",
-                "romaji": "tsuyoi ame no tame, densha ga okurete imasu",
+                "romaji": "ooame no tame, densha ga okurete imasu",
                 "meaning": "Karena hujan deras, kereta terlambat."
               },
               {
@@ -28087,7 +28087,7 @@
           {
             "word": "トラクター",
             "reading": "トラクター",
-            "romaji": "torakuttaa",
+            "romaji": "torakutaa",
             "meaning": "Traktor"
           },
           {
@@ -28493,7 +28493,7 @@
           {
             "word": "トラクターを<ruby>使<rt>つか</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に<ruby>燃料<rt>ねんりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
             "reading": "トラクターをつかうまえにねんりょうをかくにんします。",
-            "romaji": "torakuttaa o tsukau mae ni nenryou o kakunin shimasu",
+            "romaji": "torakutaa o tsukau mae ni nenryou o kakunin shimasu",
             "meaning": "Sebelum memakai traktor, memeriksa bahan bakar."
           }
         ],
@@ -28537,7 +28537,7 @@
               {
                 "word": "トラクターの<ruby>近<rt>ちか</rt></ruby>くに<ruby>立<rt>た</rt></ruby>たないでください。",
                 "reading": "トラクターのちかくにたたないでください。",
-                "romaji": "torakuttaa no chikaku ni tatanai de kudasai",
+                "romaji": "torakutaa no chikaku ni tatanai de kudasai",
                 "meaning": "Jangan berdiri di dekat traktor."
               },
               {
@@ -28564,7 +28564,7 @@
                 "speaker": "リーダー",
                 "jp": "<ruby>今日<rt>きょう</rt></ruby>はこの<ruby>畑<rt>はたけ</rt></ruby>をトラクターで<ruby>耕<rt>たがや</rt></ruby>します。",
                 "reading": "きょうはこのはたけをトラクターでたがやします。",
-                "romaji": "kyou wa kono hatake o torakuttaa de tagayashimasu",
+                "romaji": "kyou wa kono hatake o torakutaa de tagayashimasu",
                 "meaning": "Hari ini kita mencangkul ladang ini dengan traktor."
               },
               {
@@ -28592,7 +28592,7 @@
                 "speaker": "リーダー",
                 "jp": "いいえ、<ruby>危<rt>あぶ</rt></ruby>ないです。トラクターの<ruby>後<rt>うし</rt></ruby>ろに<ruby>立<rt>た</rt></ruby>たないでください。",
                 "reading": "いいえ、あぶないです。トラクターのうしろにたたないでください。",
-                "romaji": "iie, abunai desu. torakuttaa no ushiro ni tatanai de kudasai",
+                "romaji": "iie, abunai desu. torakutaa no ushiro ni tatanai de kudasai",
                 "meaning": "Tidak, berbahaya. Jangan berdiri di belakang traktor."
               }
             ]
@@ -29585,7 +29585,7 @@
           {
             "pattern": "〜てしまいます。",
             "reading": "〜てしまいます。",
-            "romaji": "... te shimasu",
+            "romaji": "... te shimaimasu",
             "meaning": "Sudah ... / (tidak sengaja) ...",
             "formula": "[Kata kerja bentuk て] + しまいます。",
             "explanation": "Pola ini menyatakan bahwa suatu tindakan sudah selesai seluruhnya, atau suatu hal terjadi tanpa disengaja dan sering kali merugikan. Dalam pekerjaan pengemasan, pola ini dipakai untuk melaporkan barang yang sudah selesai dikemas atau kesalahan yang tidak disengaja.",
@@ -29843,7 +29843,7 @@
           {
             "word": "<ruby>熱中症<rt>ねっちゅうしょう</rt></ruby>",
             "reading": "ねっちゅうしょう",
-            "romaji": "necchuushou",
+            "romaji": "netchuushou",
             "meaning": "Serangan panas (heatstroke)"
           },
           {
@@ -29921,7 +29921,7 @@
               {
                 "word": "<ruby>熱中症<rt>ねっちゅうしょう</rt></ruby>になったときは、<ruby>涼<rt>すず</rt></ruby>しい<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>休<rt>やす</rt></ruby>みます。",
                 "reading": "ねっちゅうしょうになったときは、すずしいばしょでやすみます。",
-                "romaji": "necchuushou ni natta toki wa, suzushii basho de yasumimasu",
+                "romaji": "netchuushou ni natta toki wa, suzushii basho de yasumimasu",
                 "meaning": "Saat terkena serangan panas, beristirahat di tempat yang sejuk."
               },
               {
@@ -29943,7 +29943,7 @@
               {
                 "word": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>熱中症<rt>ねっちゅうしょう</rt></ruby>かもしれません。",
                 "reading": "このひとはねっちゅうしょうかもしれません。",
-                "romaji": "kono hito wa necchuushou kamo shiremasen",
+                "romaji": "kono hito wa netchuushou kamo shiremasen",
                 "meaning": "Orang ini mungkin terkena serangan panas."
               },
               {
@@ -29970,7 +29970,7 @@
                 "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
                 "jp": "リーダー、<ruby>田中<rt>たなか</rt></ruby>さんがふらふらしています。<ruby>熱中症<rt>ねっちゅうしょう</rt></ruby>かもしれません。",
                 "reading": "リーダー、たなかさんがふらふらしています。ねっちゅうしょうかもしれません。",
-                "romaji": "riidaa, tanaka-san ga furafura shite imasu. necchuushou kamo shiremasen",
+                "romaji": "riidaa, tanaka-san ga furafura shite imasu. netchuushou kamo shiremasen",
                 "meaning": "Pemimpin, Tn. Tanaka tampak sempoyongan. Mungkin dia kena serangan panas."
               },
               {
@@ -30851,8 +30851,8 @@
           ],
           "terms": [
             {
-              "word": "<ruby>航海日誌<rt>こうかいにつし</rt></ruby>",
-              "reading": "こうかいにつし",
+              "word": "<ruby>航海日誌<rt>こうかいにっし</rt></ruby>",
+              "reading": "こうかいにっし",
               "romaji": "koukainisshi",
               "meaning": "Buku catatan harian pelayaran"
             },
@@ -35837,8 +35837,8 @@
             "meaning": "Penyerahan barang kepada pembeli"
           },
           {
-            "word": "<ruby>棚卸<rt>たなおろし</rt></ruby>し",
-            "reading": "たなおろしし",
+            "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>し",
+            "reading": "たなおろし",
             "romaji": "tanaoroshi",
             "meaning": "Stok opname / penghitungan persediaan"
           },
@@ -35857,8 +35857,8 @@
             "meaning": "Sebelum pengiriman, jumlah di surat jalan dan jumlah kotak dicocokkan."
           },
           {
-            "word": "<ruby>棚卸<rt>たなおろし</rt></ruby>しの<ruby>結果<rt>けっか</rt></ruby>は、<ruby>必<rt>かなら</rt></ruby>ず<ruby>記録<rt>きろく</rt></ruby>してリーダーに<ruby>報告<rt>ほうこく</rt></ruby>します。",
-            "reading": "たなおろししのけっかは、かならずきろくしてリーダーにほうこくします。",
+            "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>しの<ruby>結果<rt>けっか</rt></ruby>は、<ruby>必<rt>かなら</rt></ruby>ず<ruby>記録<rt>きろく</rt></ruby>してリーダーに<ruby>報告<rt>ほうこく</rt></ruby>します。",
+            "reading": "たなおろしのけっかは、かならずきろくしてリーダーにほうこくします。",
             "romaji": "tanaoroshi no kekka wa, kanarazu kiroku shite riidaa ni houkoku shimasu",
             "meaning": "Hasil stok opname wajib dicatat dan dilaporkan kepada pemimpin tim."
           }
@@ -35885,8 +35885,8 @@
                 "meaning": "Paling lambat sehari sebelum pengiriman, surat jalan sudah disiapkan."
               },
               {
-                "word": "<ruby>棚卸<rt>たなおろし</rt></ruby>しは、<ruby>金曜日<rt>きんようび</rt></ruby>までに<ruby>終<rt>お</rt></ruby>えます。",
-                "reading": "たなおろししは、きんようびまでにおえます。",
+                "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>しは、<ruby>金曜日<rt>きんようび</rt></ruby>までに<ruby>終<rt>お</rt></ruby>えます。",
+                "reading": "たなおろしは、きんようびまでにおえます。",
                 "romaji": "tanaoroshi wa, kinyoubi made ni oemasu",
                 "meaning": "Stok opname selesai paling lambat hari Jumat."
               }
@@ -35942,8 +35942,8 @@
               },
               {
                 "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
-                "jp": "はい、<ruby>合<rt>あ</rt></ruby>っています。<ruby>在庫<rt>ざいこ</rt></ruby>の<ruby>棚卸<rt>たなおろし</rt></ruby>しも<ruby>記録<rt>きろく</rt></ruby>しておきました。",
-                "reading": "はい、あっています。ざいこのたなおろししもきろくしておきました。",
+                "jp": "はい、<ruby>合<rt>あ</rt></ruby>っています。<ruby>在庫<rt>ざいこ</rt></ruby>の<ruby>棚卸<rt>たなおろ</rt></ruby>しも<ruby>記録<rt>きろく</rt></ruby>しておきました。",
+                "reading": "はい、あっています。ざいこのたなおろしもきろくしておきました。",
                 "romaji": "hai, atte imasu. zaiko no tanaoroshi mo kiroku shite okimashita",
                 "meaning": "Ya, cocok. Stok opname persediaan juga sudah saya catat."
               },
@@ -36108,7 +36108,7 @@
               "meaning": "Barang yang masuk lebih awal dikeluarkan lebih dulu"
             },
             {
-              "word": "<ruby>棚卸<rt>たなおろし</rt></ruby>",
+              "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>",
               "reading": "たなおろし",
               "romaji": "tanaoroshi",
               "meaning": "Pemeriksaan atau penghitungan stok gudang"
@@ -36128,7 +36128,7 @@
             {
               "word": "ピッキング",
               "reading": "ピッキング",
-              "romaji": "pikking",
+              "romaji": "pikkingu",
               "meaning": "Pengambilan barang sesuai pesanan"
             },
             {
@@ -37597,8 +37597,8 @@
             "meaning": "Pisau dapur"
           },
           {
-            "word": "まな<ruby>板<rt>まないた</rt></ruby>",
-            "reading": "まなまないた",
+            "word": "<ruby>まな板<rt>まないた</rt></ruby>",
+            "reading": "まないた",
             "romaji": "manaita",
             "meaning": "Talenan"
           },
@@ -37635,15 +37635,15 @@
         ],
         "phrases": [
           {
-            "word": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>切<rt>き</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、まな<ruby>板<rt>まないた</rt></ruby>と<ruby>包丁<rt>ほうちょう</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
-            "reading": "やさいをきるまえに、まなまないたとほうちょうをあらいます。",
+            "word": "<ruby>野菜<rt>やさい</rt></ruby>を<ruby>切<rt>き</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>まな板<rt>まないた</rt></ruby>と<ruby>包丁<rt>ほうちょう</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。",
+            "reading": "やさいをきるまえに、まないたとほうちょうをあらいます。",
             "romaji": "yasai o kiru mae ni, manaita to houchou o araimasu",
             "meaning": "Sebelum memotong sayur, talenan dan pisau dicuci dulu."
           },
           {
             "word": "スープの<ruby>味<rt>あじ</rt></ruby>は、<ruby>味見<rt>あじみ</rt></ruby>をしてから<ruby>塩<rt>しお</rt></ruby>で<ruby>調節<rt>ちょうせつ</rt></ruby>します。",
             "reading": "スープのあじは、あじみをしてからしおでちょうせつします。",
-            "romaji": "suupu no aji wa, ajimi o shite kara shio de chousei shimasu",
+            "romaji": "suupu no aji wa, ajimi o shite kara shio de chousetsu shimasu",
             "meaning": "Rasa sup diatur dengan garam setelah dicicipi."
           }
         ],
@@ -37669,8 +37669,8 @@
                 "meaning": "Tolong panaskan supnya lebih dulu."
               },
               {
-                "word": "まな<ruby>板<rt>まないた</rt></ruby>と<ruby>包丁<rt>ほうちょう</rt></ruby>は、<ruby>使<rt>つか</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に<ruby>消毒<rt>しょうどく</rt></ruby>しておいてください。",
-                "reading": "まなまないたとほうちょうは、つかうまえにしょうどくしておいてください。",
+                "word": "<ruby>まな板<rt>まないた</rt></ruby>と<ruby>包丁<rt>ほうちょう</rt></ruby>は、<ruby>使<rt>つか</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に<ruby>消毒<rt>しょうどく</rt></ruby>しておいてください。",
+                "reading": "まないたとほうちょうは、つかうまえにしょうどくしておいてください。",
                 "romaji": "manaita to houchou wa, tsukau mae ni shoudoku shite oite kudasai",
                 "meaning": "Tolong desinfeksi talenan dan pisau sebelum dipakai."
               }
@@ -37719,8 +37719,8 @@
               },
               {
                 "speaker": "<ruby>後輩<rt>こうはい</rt></ruby>",
-                "jp": "わかりました。<ruby>包丁<rt>ほうちょう</rt></ruby>とまな<ruby>板<rt>まないた</rt></ruby>は<ruby>使<rt>つか</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に<ruby>消毒<rt>しょうどく</rt></ruby>しました。",
-                "reading": "わかりました。ほうちょうとまなまないたはつかうまえにしょうどくしました。",
+                "jp": "わかりました。<ruby>包丁<rt>ほうちょう</rt></ruby>と<ruby>まな板<rt>まないた</rt></ruby>は<ruby>使<rt>つか</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に<ruby>消毒<rt>しょうどく</rt></ruby>しました。",
+                "reading": "わかりました。ほうちょうとまないたはつかうまえにしょうどくしました。",
                 "romaji": "wakarimashita. houchou to manaita wa tsukau mae ni shoudoku shimashita",
                 "meaning": "Baik. Pisau dan talenan sudah saya desinfeksi sebelum dipakai."
               },
@@ -40484,7 +40484,7 @@
                 "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
                 "jp": "はい。この<ruby>木<rt>き</rt></ruby>は<ruby>枝<rt>えだ</rt></ruby>が<ruby>茂<rt>しげ</rt></ruby>っていますね。",
                 "reading": "はい。このきはえだがしげっていますね。",
-                "romaji": "hai. kono ki wa eda ga shigete imasu ne",
+                "romaji": "hai. kono ki wa eda ga shigette imasu ne",
                 "meaning": "Baik. Pohon ini dahannya lebat, ya."
               },
               {
@@ -40792,7 +40792,7 @@
               {
                 "word": "<ruby>点検<rt>てんけん</rt></ruby>をしないまま、チェーンソーを<ruby>使<rt>つか</rt></ruby>ってはいけません。",
                 "reading": "てんけんをしないまま、チェーンソーをつかってはいけません。",
-                "romaji": "tenken o shinai mama, cheensoos o tsukatte wa ikemasen",
+                "romaji": "tenken o shinai mama, cheensoo o tsukatte wa ikemasen",
                 "meaning": "Tanpa memeriksa, kita tidak boleh menggunakan gergaji mesin."
               }
             ]
@@ -40807,7 +40807,7 @@
                 "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
                 "jp": "<ruby>先輩<rt>せんぱい</rt></ruby>、チェーンソーの<ruby>点検<rt>てんけん</rt></ruby>はどこから<ruby>始<rt>はじ</rt></ruby>めますか。",
                 "reading": "せんぱい、チェーンソーのてんけんはどこからはじめますか。",
-                "romaji": "senpai, cheensoos no tenken wa doko kara hajimemasu ka",
+                "romaji": "senpai, cheensoo no tenken wa doko kara hajimemasu ka",
                 "meaning": "Kak, pemeriksaan gergaji mesin dimulai dari mana?"
               },
               {
@@ -41446,7 +41446,7 @@
               {
                 "word": "<ruby>雷<rt>かみなり</rt></ruby>の<ruby>音<rt>おと</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえたら、すぐにチェーンソーの<ruby>電源<rt>でんげん</rt></ruby>を<ruby>切<rt>き</rt></ruby>ります。",
                 "reading": "かみなりのおとがきこえたら、すぐにチェーンソーのでんげんをきります。",
-                "romaji": "kaminari no oto ga kikoetara, sugu ni cheensoos no dengen o kirimasu",
+                "romaji": "kaminari no oto ga kikoetara, sugu ni cheensoo no dengen o kirimasu",
                 "meaning": "Kalau terdengar suara petir, saya langsung mematikan gergaji mesin."
               },
               {
@@ -42405,7 +42405,7 @@
           {
             "word": "<ruby>接着剤<rt>せっちゃくざい</rt></ruby>",
             "reading": "せっちゃくざい",
-            "romaji": "secchakuzai",
+            "romaji": "setchakuzai",
             "meaning": "Perekat / lem"
           },
           {
@@ -42461,7 +42461,7 @@
           {
             "word": "<ruby>板<rt>いた</rt></ruby>を<ruby>接着剤<rt>せっちゃくざい</rt></ruby>で<ruby>接着<rt>せっちゃく</rt></ruby>してから、<ruby>棚<rt>たな</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てます。",
             "reading": "いたをせっちゃくざいでせっちゃくしてから、たなをくみたてます。",
-            "romaji": "ita o secchakuzai de secchaku shite kara, tana o kumitatemasu",
+            "romaji": "ita o setchakuzai de setchaku shite kara, tana o kumitatemasu",
             "meaning": "Setelah merekatkan papan dengan lem, merakit rak."
           }
         ],
@@ -42469,7 +42469,7 @@
           {
             "pattern": "〜を<ruby>接着<rt>せっちゃく</rt></ruby>します。",
             "reading": "〜をせっちゃくします。",
-            "romaji": "... o secchaku shimasu",
+            "romaji": "... o setchaku shimasu",
             "meaning": "Merekatkan ... / mengelem ...",
             "formula": "[Kata benda] + を + <ruby>接着剤<rt>せっちゃくざい</rt></ruby>で + <ruby>接着<rt>せっちゃく</rt></ruby>します。",
             "explanation": "Pola ini menyatakan pekerjaan merekatkan potongan kayu dengan perekat. Partikel を menandai benda yang direkatkan, sedangkan で menandai bahan yang dipakai, yaitu 接着剤[せっちゃくざい]. Setelah direkatkan, kayu biasanya dijepit sampai lemnya kering.",
@@ -42477,19 +42477,19 @@
               {
                 "word": "<ruby>板<rt>いた</rt></ruby>を<ruby>接着剤<rt>せっちゃくざい</rt></ruby>で<ruby>接着<rt>せっちゃく</rt></ruby>します。",
                 "reading": "いたをせっちゃくざいでせっちゃくします。",
-                "romaji": "ita o secchakuzai de secchaku shimasu",
+                "romaji": "ita o setchakuzai de setchaku shimasu",
                 "meaning": "Merekatkan papan dengan lem."
               },
               {
                 "word": "<ruby>二枚<rt>にまい</rt></ruby>の<ruby>板<rt>いた</rt></ruby>をしっかり<ruby>接着<rt>せっちゃく</rt></ruby>します。",
                 "reading": "にまいのいたをしっかりせっちゃくします。",
-                "romaji": "nimai no ita o shikkari secchaku shimasu",
+                "romaji": "nimai no ita o shikkari setchaku shimasu",
                 "meaning": "Merekatkan dua lembar papan dengan kuat."
               },
               {
                 "word": "かくざいの<ruby>端<rt>はし</rt></ruby>を<ruby>接着剤<rt>せっちゃくざい</rt></ruby>で<ruby>接着<rt>せっちゃく</rt></ruby>します。",
                 "reading": "かくざいのはしをせっちゃくざいでせっちゃくします。",
-                "romaji": "kakuzai no hashi o secchakuzai de secchaku shimasu",
+                "romaji": "kakuzai no hashi o setchakuzai de setchaku shimasu",
                 "meaning": "Merekatkan ujung balok kayu dengan lem."
               }
             ]
@@ -42539,14 +42539,14 @@
                 "speaker": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
                 "jp": "はい、<ruby>今<rt>いま</rt></ruby>、<ruby>板<rt>いた</rt></ruby>を<ruby>接着剤<rt>せっちゃくざい</rt></ruby>で<ruby>接着<rt>せっちゃく</rt></ruby>しています。",
                 "reading": "はい、いま、いたをせっちゃくざいでせっちゃくしています。",
-                "romaji": "hai, ima, ita o secchakuzai de secchaku shite imasu",
+                "romaji": "hai, ima, ita o setchakuzai de setchaku shite imasu",
                 "meaning": "Ya, sekarang saya merekatkan papan dengan lem."
               },
               {
                 "speaker": "リーダー",
                 "jp": "<ruby>接着剤<rt>せっちゃくざい</rt></ruby>を<ruby>塗<rt>ぬ</rt></ruby>りすぎないように<ruby>気<rt>き</rt></ruby>をつけてください。",
                 "reading": "せっちゃくざいをぬりすぎないようにきをつけてください。",
-                "romaji": "secchakuzai o nurisuginai you ni ki o tsukete kudasai",
+                "romaji": "setchakuzai o nurisuginai you ni ki o tsukete kudasai",
                 "meaning": "Hati-hati agar tidak mengoleskan lem terlalu banyak."
               },
               {
@@ -42861,7 +42861,7 @@
               {
                 "word": "<ruby>接着剤<rt>せっちゃくざい</rt></ruby>が<ruby>乾<rt>かわ</rt></ruby>いてから、<ruby>次<rt>つぎ</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>をします。",
                 "reading": "せっちゃくざいがかわいてから、つぎのさぎょうをします。",
-                "romaji": "secchakuzai ga kawaite kara, tsugi no sagyou o shimasu",
+                "romaji": "setchakuzai ga kawaite kara, tsugi no sagyou o shimasu",
                 "meaning": "Setelah lem kering, baru melakukan pekerjaan berikutnya."
               }
             ]

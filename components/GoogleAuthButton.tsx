@@ -5,6 +5,7 @@ import type { CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import RankFrame from "@/components/RankFrame";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import ProfilePicture from "@/components/ProfilePicture";
 import {
   AlertCircle,
@@ -29,6 +30,7 @@ import {
   getFudeProfile,
   getFudeXp,
   getLevelInfo,
+  PROFILE_UPDATED_EVENT,
   saveFudeProfile,
 } from "@/lib/gamification";
 import { normalizePlayerName } from "@/lib/player-name";
@@ -355,6 +357,7 @@ export default function GoogleAuthButton({
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
+  useBodyScrollLock(modalOpen);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [flipped, setFlipped] = useState(false);
@@ -711,13 +714,27 @@ export default function GoogleAuthButton({
     }
   };
 
+  const [profileName, setProfileName] = useState("");
+
+  useEffect(() => {
+    const refreshProfileName = () => {
+      setProfileName(getFudeProfile().name.trim());
+    };
+    refreshProfileName();
+    window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfileName);
+    return () =>
+      window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfileName);
+  }, []);
+
   const userName = user
-    ? String(
+    ? profileName ||
+      String(
         user.user_metadata?.full_name ??
           user.user_metadata?.name ??
           user.email?.split("@", 1)[0] ??
           "Pelajar"
-      ).trim() || "Pelajar"
+      ).trim() ||
+      "Pelajar"
     : "";
   const userInitial = (userName.trim().charAt(0) || "F").toUpperCase();
 

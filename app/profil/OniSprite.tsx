@@ -41,12 +41,12 @@ const CLIPS: Record<OniClip, ClipDef> = {
   defeated: { from: 0, to: 80, speed: 1, once: false },
 };
 
-// ?v=7: keyer v4 + defringe idle (awan debu + bayangan + speed line klip hit dipertahankan; kain bendera defeated tidak ikut terhapus; kantong putih dibersihkan; tepi pucat idle dibersihkan sampai radius 3) — ganti angka kalau sprite di-build ulang.
+// ?v=9: tambal lubang alpha (putih kepotong keyer) di idle (f1 mulut, f73/f74 kain), missed (f22, f39, f48, f50, f52, f56, f66, f71), defeated (mata kiri f37/38/64/67/68, mata kanan f48/60/72, air mata f60, f15, f18, f19, f21, f27, f29, f30, f70) + keyer v4 + defringe idle (awan debu + bayangan + speed line klip hit dipertahankan; kain bendera defeated tidak ikut terhapus; kantong putih dibersihkan; tepi pucat idle dibersihkan sampai radius 3) — ganti angka kalau sprite di-build ulang.
 const SOURCES: Record<OniClip, string> = {
-  idle: "/oni/idle.webp?v=7",
+  idle: "/oni/idle.webp?v=9",
   hit: "/oni/hit.webp?v=7",
-  missed: "/oni/missed.webp?v=7",
-  defeated: "/oni/defeated.webp?v=7",
+  missed: "/oni/missed.webp?v=9",
+  defeated: "/oni/defeated.webp?v=9",
 };
 
 // Cache lintas-mount: gambar cukup di-decode sekali per klip.

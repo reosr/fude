@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import {
   Activity,
   ArrowRight,
@@ -448,6 +449,7 @@ export default function AnalyticsDashboard() {
   const [lastUpdated, setLastUpdated] = useState<Date | null>(null);
   const [realtimeConnected, setRealtimeConnected] = useState(false);
   const [showResetConfirm, setShowResetConfirm] = useState(false);
+  useBodyScrollLock(showResetConfirm);
   const [activeTab, setActiveTab] = useState<"ringkasan" | "retensi" | "akuisisi" | "materi" | "masukan">("ringkasan");
   const [feedbackUnread, setFeedbackUnread] = useState(0);
   const [resetting, setResetting] = useState(false);

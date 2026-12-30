@@ -1,0 +1,1601 @@
+[
+  {
+    "id": "n5-hari-pertama",
+    "level": "N5",
+    "title": "Hari Pertama di Tokyo",
+    "series": "Rina di Tokyo",
+    "babs": [
+      1,
+      2
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Sari": "adult_female"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "今日はリンさんの日本での初めての日です。",
+        "id": "Hari ini adalah hari pertama Rina di Jepang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "はじめまして。サリです。",
+        "id": "Senang berkenalan. Saya Sari."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさんですか。",
+        "id": "Apakah Anda Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、リンです。はじめまして。",
+        "id": "Iya, saya Rina. Senang berkenalan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしはインドネシアの学生です。",
+        "id": "Saya mahasiswa dari Indonesia."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わたしも学生です。日本語学校の二年生です。",
+        "id": "Saya juga mahasiswa. Mahasiswa tingkat dua sekolah bahasa Jepang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "サリさんは何歳ですか。",
+        "id": "Berapa umur Sari?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わたしは二十歳です。リンさんは？",
+        "id": "Saya dua puluh tahun. Kalau Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしも二十歳です。",
+        "id": "Saya juga dua puluh tahun."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "これは何ですか。",
+        "id": "Apa ini?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "これは日本語の辞書です。",
+        "id": "Ini kamus bahasa Jepang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "それはリンさんのですか。",
+        "id": "Itu milik Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、わたしのです。",
+        "id": "Iya, milik saya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あれは何ですか。",
+        "id": "Apa yang di sana itu?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あれはインドネシアのお菓子です。",
+        "id": "Itu kue dari Indonesia."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "それはお菓子ですか、本ですか。",
+        "id": "Itu kue atau buku?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "お菓子です。インドネシアのお土産のお菓子です。",
+        "id": "Kue. Kue oleh-oleh dari Indonesia."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "このかばんはリンさんのですか。",
+        "id": "Tas ini milik Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、これはわたしのじゃありません。",
+        "id": "Bukan, ini bukan milik saya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あのかばんはリンさんのですか。",
+        "id": "Tas yang itu milik Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、あれはわたしのです。",
+        "id": "Iya, yang itu milik saya."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "二人は一緒に寮へ行きました。",
+        "id": "Mereka berdua pergi ke asrama bersama-sama."
+      }
+    ]
+  },
+  {
+    "id": "n5-alamat-dan-rutinitas",
+    "level": "N5",
+    "title": "Alamat Baru dan Rutinitas",
+    "series": "Rina di Tokyo",
+    "babs": [
+      3,
+      4
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Sari": "adult_female"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんとサリさんは大学の近くに来ました。",
+        "id": "Rina dan Sari datang ke dekat kampus."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、ここは日本語学校です。",
+        "id": "Rina, ini sekolah bahasa Jepang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あちらは大学の図書館です。",
+        "id": "Di sebelah sana itu perpustakaan kampus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "図書館はあそこですか。",
+        "id": "Perpustakaannya di sana?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "はい、そうです。",
+        "id": "Iya, benar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "大学はどこですか。",
+        "id": "Di mana kampusnya?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "大学は日本語学校のとなりです。",
+        "id": "Kampus ada di sebelah sekolah bahasa Jepang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ここは寮の受付です。",
+        "id": "Ini resepsionis asrama."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "そちらは食堂です。あちらは寮です。",
+        "id": "Ke arah situ ruang makan. Ke arah sana asrama."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この寮はどこの寮ですか。",
+        "id": "Asrama ini milik perusahaan apa?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "さくら不動産の寮です。",
+        "id": "Asrama milik Sakura Properti."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この机はどこのですか。",
+        "id": "Meja ini buatan mana?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "日本の机です。",
+        "id": "Meja Jepang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この部屋はいくらですか。",
+        "id": "Berapa harga kamar ini?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "一か月四万円です。",
+        "id": "Empat puluh ribu yen per bulan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この辞書はいくらですか。",
+        "id": "Berapa harga kamus ini?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "それは三千円です。",
+        "id": "Itu tiga ribu yen."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今、何時ですか。",
+        "id": "Sekarang jam berapa?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "今、四時十分です。",
+        "id": "Sekarang jam empat lewat sepuluh menit."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "寮の食堂は六時から八時までです。",
+        "id": "Ruang makan asrama buka dari jam enam sampai jam delapan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あしたは何曜日ですか。",
+        "id": "Besok hari apa?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あしたは水曜日です。",
+        "id": "Besok hari Rabu."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "日本語学校は月曜日から金曜日までです。",
+        "id": "Sekolah bahasa Jepang dari hari Senin sampai Jumat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは毎朝七時に起きます。",
+        "id": "Saya bangun jam tujuh setiap pagi."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わたしも七時に起きます。",
+        "id": "Saya juga bangun jam tujuh."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "授業は九時から三時までです。",
+        "id": "Kelas dari jam sembilan sampai jam tiga."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは九時から三時まで勉強します。",
+        "id": "Saya belajar dari jam sembilan sampai jam tiga."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "きのうは勉強しましたか。",
+        "id": "Kemarin belajar?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、勉強しました。でも、今日は勉強しませんでした。",
+        "id": "Iya, belajar. Tapi hari ini tidak belajar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今は勉強しません。あした勉強します。",
+        "id": "Sekarang tidak belajar. Besok belajar."
+      }
+    ]
+  },
+  {
+    "id": "n5-jalan-jalan-shinjuku",
+    "level": "N5",
+    "title": "Jalan-Jalan ke Shinjuku",
+    "series": "Rina di Tokyo",
+    "babs": [
+      5,
+      6
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "土曜日にリンさんは友達のハルトさんと新宿へ行きました。",
+        "id": "Pada hari Sabtu Rina pergi ke Shinjuku bersama temannya, Haruto."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、日曜日にどこへ行きますか。",
+        "id": "Rina, hari Minggu mau pergi ke mana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日曜日は家へ帰ります。",
+        "id": "Hari Minggu saya pulang ke rumah."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "何で帰りますか。",
+        "id": "Pulang dengan apa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "電車で帰ります。",
+        "id": "Pulang dengan kereta."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "新宿まで何で行きますか。",
+        "id": "Ke Shinjuku naik apa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "バスで行きます。",
+        "id": "Pergi dengan bus."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "だれと行きますか。",
+        "id": "Pergi dengan siapa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "サリさんと行きます。",
+        "id": "Pergi dengan Sari."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんの誕生日はいつですか。",
+        "id": "Kapan ulang tahun Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしの誕生日は五月十日です。",
+        "id": "Ulang tahun saya tanggal 10 Mei."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いつ日本へ来ましたか。",
+        "id": "Kapan datang ke Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "三月に日本へ来ました。",
+        "id": "Saya datang ke Jepang bulan Maret."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "新宿で何をしますか。",
+        "id": "Mau melakukan apa di Shinjuku?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "買い物をします。それから、映画を見ます。",
+        "id": "Belanja. Setelah itu nonton film."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本の映画を見ます。",
+        "id": "Nonton film Jepang."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いいですね。わたしも一緒に行きませんか。",
+        "id": "Bagus ya. Mau pergi bersama saya juga?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ええ、行きましょう。",
+        "id": "Iya, ayo pergi."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "二人は新宿で買い物をしました。それから、映画を見ました。",
+        "id": "Mereka berdua berbelanja di Shinjuku. Setelah itu menonton film."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "何も買いませんでしたか。",
+        "id": "Tidak membeli apa pun?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、何も買いませんでした。",
+        "id": "Tidak, tidak membeli apa pun."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "日曜日はどこも行きませんか。",
+        "id": "Hari Minggu tidak pergi ke mana-mana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、どこも行きません。家で休みます。",
+        "id": "Tidak, tidak pergi ke mana-mana. Istirahat di rumah."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "だれも来ませんでしたか。",
+        "id": "Tidak ada siapa-siapa yang datang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、だれも来ませんでした。",
+        "id": "Iya, tidak ada siapa-siapa yang datang."
+      }
+    ]
+  },
+  {
+    "id": "n5-belanja-perlengkapan",
+    "level": "N5",
+    "title": "Beli Perlengkapan Kuliah",
+    "series": "Rina di Tokyo",
+    "babs": [
+      7,
+      8
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male",
+      "Sari": "adult_female"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはハルトさんと文房具店へ行きました。",
+        "id": "Rina pergi ke toko alat tulis bersama Haruto."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、このノートはどうですか。",
+        "id": "Rina, bagaimana dengan buku catatan ini?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "とてもいいです。このノートは安いです。",
+        "id": "Sangat bagus. Buku ini murah."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "でも、このノートはあまり丈夫じゃありません。",
+        "id": "Tapi buku ini tidak terlalu awet."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "じゃ、どのノートがいいですか。",
+        "id": "Kalau begitu, buku catatan yang mana yang bagus?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "この青いノートがいいです。",
+        "id": "Buku catatan biru ini bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あの白いノートはどうですか。",
+        "id": "Bagaimana dengan buku catatan putih di sana?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "あれは少し高いです。",
+        "id": "Yang itu agak mahal."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "どれが安いですか。",
+        "id": "Yang mana yang murah?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "これです。これは千円です。",
+        "id": "Ini. Ini seribu yen."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "このノートはいいです。これを買います。",
+        "id": "Buku ini bagus. Saya beli ini."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさん、これは日本語で何ですか。",
+        "id": "Haruto, ini apa dalam bahasa Jepang?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "それは「ノート」です。",
+        "id": "Itu \"buku catatan\"."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この言葉は日本語で何ですか。",
+        "id": "Kata ini apa dalam bahasa Jepang?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "それは「えんぴつ」です。",
+        "id": "Itu \"pensil\"."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "このペンで書きますか。",
+        "id": "Menulis dengan pulpen ini?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いいえ、わたしはえんぴつで書きます。",
+        "id": "Tidak, saya menulis dengan pensil."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、それはインドネシアのお菓子ですか。",
+        "id": "Rina, itu kue dari Indonesia?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい。サリさんにこのお菓子をあげます。",
+        "id": "Iya. Saya beri kue ini untuk Sari."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ありがとうございます。じゃ、わたしはリンさんにこのペンをあげます。",
+        "id": "Terima kasih. Kalau begitu, saya beri pulpen ini untuk Rina."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。",
+        "id": "Terima kasih."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ハルトさんからもノートをもらいましたか。",
+        "id": "Dari Haruto juga sudah dapat buku catatan?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、ハルトさんからノートをもらいました。",
+        "id": "Iya, saya dapat buku catatan dari Haruto."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "もう日本語の辞書をもらいましたか。",
+        "id": "Sudah dapat kamus bahasa Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、まだです。",
+        "id": "Belum."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "この赤いペンはどうですか。",
+        "id": "Bagaimana dengan pulpen merah ini?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "とてもいいです。そして、安いです。",
+        "id": "Sangat bagus. Dan murah."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは赤いペンと青いノートを買いました。",
+        "id": "Rina membeli pulpen merah dan buku catatan biru."
+      }
+    ]
+  },
+  {
+    "id": "n5-hobi-dan-kamar",
+    "level": "N5",
+    "title": "Hobi Baru dan Isi Kamar",
+    "series": "Rina di Tokyo",
+    "babs": [
+      9,
+      10,
+      11
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんの部屋は大学の寮の三階です。",
+        "id": "Kamar Rina ada di lantai tiga asrama kampus."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、部屋に何がありますか。",
+        "id": "Rina, ada apa saja di kamar?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "机やベッドなどがあります。",
+        "id": "Ada meja, tempat tidur, dan sebagainya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "机の上に本が三冊あります。",
+        "id": "Di atas meja ada tiga buku."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ベッドの横に小さい窓があります。",
+        "id": "Di samping tempat tidur ada jendela kecil."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "部屋にだれがいますか。",
+        "id": "Ada siapa di kamar?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "部屋に猫が一匹います。名前はモカです。",
+        "id": "Di kamar ada seekor kucing. Namanya Moka."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "猫はどこにいますか。",
+        "id": "Kucingnya di mana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "猫は窓の近くにいます。",
+        "id": "Kucingnya ada di dekat jendela."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "本はどこにありますか。",
+        "id": "Bukunya di mana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "本は机の上にあります。",
+        "id": "Bukunya ada di atas meja."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんの趣味は何ですか。",
+        "id": "Apa hobi Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "写真を撮ることです。わたしはカメラが好きです。",
+        "id": "Memotret. Saya suka kamera."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "へえ、写真が上手ですか。",
+        "id": "Wah, jago memotret?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、まだ下手です。",
+        "id": "Tidak, masih kurang mahir."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "日本の写真も好きですか。",
+        "id": "Suka juga foto Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、日本の写真が好きです。",
+        "id": "Iya, saya suka foto Jepang."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "日本語の歌はわかりますか。",
+        "id": "Paham lagu bahasa Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "少しわかります。",
+        "id": "Sedikit paham."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは時間がありますから、毎日写真を撮ります。",
+        "id": "Karena saya punya waktu, setiap hari saya memotret."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "どうして写真が好きですか。",
+        "id": "Kenapa suka memotret?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本の町がきれいですから。",
+        "id": "Karena kota-kota Jepang indah."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "この部屋に写真が何枚ありますか。",
+        "id": "Di kamar ini ada berapa lembar foto?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "十枚あります。",
+        "id": "Ada sepuluh lembar."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "一週間に何回写真を撮りますか。",
+        "id": "Dalam seminggu berapa kali memotret?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "一週間に三回撮ります。",
+        "id": "Tiga kali seminggu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは毎日二時間日本語を勉強します。",
+        "id": "Saya belajar bahasa Jepang dua jam setiap hari."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "学校まで何分かかりますか。",
+        "id": "Sampai sekolah butuh berapa menit?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "家から学校まで十分ぐらいかかります。",
+        "id": "Dari rumah sampai sekolah butuh sekitar sepuluh menit."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "毎日勉強しますか。",
+        "id": "Belajar setiap hari?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、週末は少しだけ勉強します。",
+        "id": "Tidak, akhir pekan hanya belajar sedikit."
+      }
+    ]
+  },
+  {
+    "id": "n5-cuaca-dan-kamera",
+    "level": "N5",
+    "title": "Cuaca, Keinginan, dan Minta Tolong",
+    "series": "Rina di Tokyo",
+    "babs": [
+      12,
+      13,
+      14
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "きのうの天気はよかったです。でも、おとといは寒かったです。",
+        "id": "Cuaca kemarin bagus. Tapi kemarin lusa dingin."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "きのうは暑くなかったです。",
+        "id": "Kemarin tidak panas."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今日は東京より大阪のほうが暑いです。",
+        "id": "Hari ini Osaka lebih panas daripada Tokyo."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "東京は大阪ほど暑くないです。",
+        "id": "Tokyo tidak sepanas Osaka."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "春と夏と、どちらが好きですか。",
+        "id": "Musim semi atau musim panas, mana yang lebih disukai?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "夏のほうが好きです。",
+        "id": "Saya lebih suka musim panas."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本の季節で、いつがいちばん好きですか。",
+        "id": "Di antara musim-musim Jepang, kapan yang paling disukai?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "秋がいちばん好きです。",
+        "id": "Paling suka musim gugur."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしはまだ夏の花火を見ていません。",
+        "id": "Saya belum melihat kembang api musim panas."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはカメラがほしいです。",
+        "id": "Rina ingin punya kamera."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさん、わたしは新しいカメラがほしいです。",
+        "id": "Haruto, saya ingin kamera baru."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "どんなカメラがほしいですか。",
+        "id": "Kamera seperti apa yang diinginkan?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "小さいカメラがほしいです。",
+        "id": "Ingin kamera kecil."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "わたしもカメラを買いたいです。",
+        "id": "Saya juga ingin membeli kamera."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "あした、お店へカメラを見に行きます。",
+        "id": "Besok pergi ke toko untuk melihat kamera."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "わたしも一緒に行きたいです。",
+        "id": "Saya juga ingin pergi bersama."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "何か食べたいですか。",
+        "id": "Ingin makan sesuatu?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "はい、どこかでお昼を食べましょう。",
+        "id": "Iya, ayo makan siang di suatu tempat."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはカメラ屋で店員を呼びました。",
+        "id": "Rina memanggil pegawai toko kamera."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "すみません、このカメラを見せてください。",
+        "id": "Permisi, tolong tunjukkan kamera ini."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "このカメラはどうやって使いますか。",
+        "id": "Bagaimana cara memakai kamera ini?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "店員さん、このカメラの使い方を教えてください。",
+        "id": "Pak pegawai, tolong ajari cara pakai kamera ini."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "ちょっと待ってください。今、店員さんが説明しています。",
+        "id": "Tunggu sebentar. Sekarang pegawainya sedang menjelaskan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしが写真を撮りましょうか。",
+        "id": "Boleh saya yang memotret?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "はい、お願いします。",
+        "id": "Iya, tolong."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさん、そこに立ってください。",
+        "id": "Haruto, tolong berdiri di situ."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "わかりました。",
+        "id": "Baik."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ちょっと待ってくださいませんか。レンズを拭きますから。",
+        "id": "Bisakah tunggu sebentar? Karena saya mau lap lensanya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いいですよ。ゆっくりどうぞ。",
+        "id": "Boleh. Santai saja."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんはハルトさんの写真を撮りました。",
+        "id": "Rina memotret Haruto."
+      }
+    ]
+  },
+  {
+    "id": "n5-aturan-kampus",
+    "level": "N5",
+    "title": "Aturan Kampus dan Kehidupan Baru",
+    "series": "Rina di Tokyo",
+    "babs": [
+      15,
+      16,
+      17
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Sari": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは日本語学校の教室にいます。",
+        "id": "Rina berada di ruang kelas sekolah bahasa Jepang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "サリさん、ここで写真を撮ってもいいですか。",
+        "id": "Sari, bolehkah saya memotret di sini?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "はい、撮ってもいいです。でも、食べてはいけません。",
+        "id": "Iya, boleh memotret. Tapi tidak boleh makan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "トイレでたばこを吸ってもいいですか。",
+        "id": "Bolehkah merokok di toilet?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いいえ、吸ってはいけません。",
+        "id": "Tidak, tidak boleh merokok."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "サリさんは日本語学校のルールを知っていますか。",
+        "id": "Sari tahu aturan sekolah bahasa Jepang?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "はい、知っています。リンさんは知っていますか。",
+        "id": "Iya, tahu. Rina tahu?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、知りません。",
+        "id": "Tidak, tidak tahu."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わたしは毎日学校で勉強しています。",
+        "id": "Saya belajar di sekolah setiap hari."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "サリさんは何をしていますか。",
+        "id": "Sari sedang melakukan apa?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わたしは図書館で本を借りています。",
+        "id": "Saya sedang meminjam buku di perpustakaan."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは窓を開けて、掃除をして、本を読みました。",
+        "id": "Rina membuka jendela, bersih-bersih, lalu membaca buku."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "毎朝、起きてから、顔を洗います。",
+        "id": "Setiap pagi, setelah bangun, saya cuci muka."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "それから、ご飯を食べて、学校へ行きます。",
+        "id": "Setelah itu makan, lalu pergi ke sekolah."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんの部屋は狭くて、少し暗いです。",
+        "id": "Kamar Rina sempit dan agak gelap."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、静かで、きれいです。",
+        "id": "Tapi tenang dan bersih."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんは日本語が上手ですね。",
+        "id": "Rina pintar bahasa Jepang ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、まだ下手です。",
+        "id": "Tidak, masih kurang."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "日本語の勉強はどうですか。",
+        "id": "Bagaimana belajar bahasa Jepangnya?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "難しいですが、おもしろいです。",
+        "id": "Sulit, tapi menarik."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "この宿題を見て、びっくりしました。",
+        "id": "Melihat PR ini, saya kaget."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "図書館で大声で話さないでください。",
+        "id": "Tolong jangan bicara keras di perpustakaan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、気をつけます。",
+        "id": "Baik, saya hati-hati."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "授業の前に、宿題を出さなければなりません。",
+        "id": "Sebelum kelas, harus mengumpulkan PR."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "金曜日までに出さなければなりませんか。",
+        "id": "Harus dikumpulkan paling lambat hari Jumat?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いいえ、金曜日までに出さなくてもいいです。",
+        "id": "Tidak, tidak perlu dikumpulkan sampai hari Jumat."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "レポートは明日までに出さなくてもいいですか。",
+        "id": "Laporan tidak perlu dikumpulkan sampai besok?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "はい、来週までに出してください。",
+        "id": "Iya, tolong kumpulkan sampai minggu depan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは朝ご飯を食べないで学校へ行きました。",
+        "id": "Saya pergi ke sekolah tanpa sarapan."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "えっ、朝ご飯は？",
+        "id": "Eh, sarapannya?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "今はおなかがすいています。",
+        "id": "Sekarang saya lapar."
+      }
+    ]
+  },
+  {
+    "id": "n5-kegiatan-baru",
+    "level": "N5",
+    "title": "Kegiatan Baru dan Obrolan Santai",
+    "series": "Rina di Tokyo",
+    "babs": [
+      18,
+      19,
+      20
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male"
+    },
+    "sentences": [
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、日本語ができますか。",
+        "id": "Rina, bisa bahasa Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、少しできます。",
+        "id": "Iya, sedikit bisa."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは日本語で手紙を書くことができます。",
+        "id": "Saya bisa menulis surat dalam bahasa Jepang."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "この図書館で日本語の本を読むことができますか。",
+        "id": "Bisakah membaca buku Jepang di perpustakaan ini?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、読むことができます。",
+        "id": "Iya, bisa."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんの趣味は何ですか。",
+        "id": "Apa hobi Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしの趣味は写真を撮ることです。",
+        "id": "Hobi saya memotret."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "日本へ来る前に、日本語を勉強しましたか。",
+        "id": "Sebelum datang ke Jepang, belajar bahasa Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、来る前に勉強しました。",
+        "id": "Iya, sebelum datang saya belajar."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "三年前から勉強しています。",
+        "id": "Saya sudah belajar sejak tiga tahun lalu."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "日本で富士山に登ったことがありますか。",
+        "id": "Pernah mendaki Gunung Fuji di Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、まだ登ったことがありません。",
+        "id": "Belum, belum pernah mendaki."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさんは日本で何をしたりしましたか。",
+        "id": "Di Jepang melakukan hal-hal seperti apa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "京都へ行ったり、温泉に入ったりしました。",
+        "id": "Saya pergi ke Kyoto, masuk onsen, dan sebagainya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いいですね。",
+        "id": "Bagus ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいですよ。日本へ来てから、日本語が上手になりました。",
+        "id": "Bagus. Sejak datang ke Jepang, bahasa Jepang saya jadi mahir."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "でも、漢字は難しくなります。",
+        "id": "Tapi kanji jadi sulit."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "日本語の勉強は大変？",
+        "id": "Belajar bahasa Jepang berat?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "うん、大変だけど、おもしろいよ。",
+        "id": "Iya, berat tapi menarik."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、明日も学校？",
+        "id": "Rina, besok juga ke sekolah?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ううん、明日は行かない。図書館で勉強する。",
+        "id": "Tidak, besok tidak pergi. Belajar di perpustakaan."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そっか。図書館は静かでいいね。",
+        "id": "Oh gitu. Perpustakaan tenang dan enak ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "うん、とてもいい。ハルトさんも明日来る？",
+        "id": "Iya, enak banget. Haruto besok juga datang?"
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "うん、行くよ。",
+        "id": "Iya, datang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "じゃ、図書館で会おう。",
+        "id": "Kalau begitu, ketemu di perpustakaan ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "わかった。また明日。",
+        "id": "Oke. Sampai besok."
+      }
+    ]
+  },
+  {
+    "id": "n5-opini-teman",
+    "level": "N5",
+    "title": "Obrolan Tentang Masa Depan",
+    "series": "Rina di Tokyo",
+    "babs": [
+      21,
+      22,
+      23
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male",
+      "Sari": "adult_female"
+    },
+    "sentences": [
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、卒業後はどうしますか。",
+        "id": "Rina, setelah lulus mau bagaimana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本で働きたいと思います。",
+        "id": "Saya berpikir ingin bekerja di Jepang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "そうですか。いいと思います。",
+        "id": "Begitu ya. Saya pikir bagus."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "サリさんはどう思いますか。",
+        "id": "Bagaimana menurut Sari?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わたしは国へ帰ろうと思います。",
+        "id": "Saya berpikir ingin pulang ke negara saya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本はどうですか。",
+        "id": "Bagaimana Jepang?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本で働くのは大変でしょう？",
+        "id": "Bekerja di Jepang berat, kan?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "そうですね。でも、面白いでしょう。",
+        "id": "Betul. Tapi menarik, kan?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本語の勉強について、何か思うことがありますか。",
+        "id": "Tentang belajar bahasa Jepang, ada apa yang kamu pikirkan?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "毎日話すことが大切だと思います。",
+        "id": "Saya pikir berbicara setiap hari itu penting."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさんは何と言いましたか。",
+        "id": "Apa yang Haruto katakan?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "「JLPTを受けます」と言いました。",
+        "id": "Dia bilang \"akan ikut JLPT\"."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本で働く人について、どう思いますか。",
+        "id": "Bagaimana pendapatmu tentang orang yang bekerja di Jepang?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "とてもまじめだと思います。",
+        "id": "Saya pikir mereka sangat serius."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしは日本で働く人と話したいです。",
+        "id": "Saya ingin berbicara dengan orang yang bekerja di Jepang."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あの店で働く人は親切です。",
+        "id": "Orang yang bekerja di toko itu ramah."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "昨日、ハルトさんがくれた本はおもしろかったです。",
+        "id": "Buku yang diberikan Haruto kemarin menarik."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わたしが借りた本は難しかったです。",
+        "id": "Buku yang saya pinjam sulit."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本語を勉強するとき、辞書を使います。",
+        "id": "Ketika belajar bahasa Jepang, saya memakai kamus."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "分からないとき、先生に聞いてください。",
+        "id": "Ketika tidak paham, tanyakan ke guru."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "日本にいるとき、いろいろな人に会いました。",
+        "id": "Ketika berada di Jepang, saya bertemu berbagai orang."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "春になると、桜がきれいです。",
+        "id": "Kalau sudah musim semi, sakura indah."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "このボタンを押すと、ドアが開きます。",
+        "id": "Kalau tombol ini ditekan, pintu terbuka."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "便利ですね。",
+        "id": "Praktis ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "リンさん、時間があるとき、また話しましょう。",
+        "id": "Rina, kalau ada waktu, ngobrol lagi ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいですね。明日の午後はどうですか。",
+        "id": "Bagus. Bagaimana besok sore?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "明日の午後は友達が来るから、ちょっと難しいです。",
+        "id": "Besok sore teman saya datang, jadi agak sulit."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "じゃ、来週にしましょう。",
+        "id": "Kalau begitu, minggu depan ya."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "はい、また連絡します。",
+        "id": "Iya, nanti saya kabari lagi."
+      }
+    ]
+  },
+  {
+    "id": "n5-dibantu-teman",
+    "level": "N5",
+    "title": "Dibantu Teman",
+    "series": "Rina di Tokyo",
+    "babs": [
+      24,
+      25
+    ],
+    "isNatural": false,
+    "speakers": {
+      "Narator": "default",
+      "Rina": "adult_female",
+      "Haruto": "adult_male",
+      "Sari": "adult_female"
+    },
+    "sentences": [
+      {
+        "speaker": "Narator",
+        "jp": "リンさんは新しい部屋に引っ越しました。",
+        "id": "Rina pindah ke kamar baru."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "サリさん、重い荷物を運ぶのを手伝ってください。",
+        "id": "Sari, tolong bantu bawa barang berat ini."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いいですよ。何を持てばいいですか。",
+        "id": "Boleh. Barang apa yang harus dibawa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "この箱を持ってください。",
+        "id": "Tolong bawa kotak ini."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わかりました。",
+        "id": "Baik."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "サリさんはリンさんに箱を運んであげました。",
+        "id": "Sari mengangkatkan kotak untuk Rina."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、何か手伝いましょうか。",
+        "id": "Rina, perlu bantuan apa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ありがとうございます。じゃ、本棚を運んでください。",
+        "id": "Terima kasih. Kalau begitu, tolong bawa rak buku."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いいですよ。",
+        "id": "Boleh."
+      },
+      {
+        "speaker": "Narator",
+        "jp": "ハルトさんはリンさんの本棚を運んでくれました。",
+        "id": "Haruto mengangkatkan rak buku Rina."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "ハルトさんは親切にしてくれます。",
+        "id": "Haruto baik hati kepada saya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、大きい机はどこに置きますか。",
+        "id": "Rina, meja besar mau ditaruh di mana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "窓の近くに置いてください。",
+        "id": "Tolong taruh di dekat jendela."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしはハルトさんに写真を撮ってもらいました。",
+        "id": "Saya minta Haruto memotretkan saya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "いつも手伝ってくれてありがとう。",
+        "id": "Terima kasih selalu membantu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わたしはお礼にコーヒーをあげます。",
+        "id": "Sebagai ucapan terima kasih, saya kasih kopi."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "ありがとう。",
+        "id": "Terima kasih."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "先生に手伝っていただきました。",
+        "id": "Saya dibantu oleh guru."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "先生はリンさんを手伝ってくださいましたか。",
+        "id": "Guru berkenan membantu Rina?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "はい、手伝ってくださいました。",
+        "id": "Iya, beliau membantu."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "よかったですね。",
+        "id": "Syukurlah."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "リンさん、もし時間があったら、一緒に昼ご飯を食べませんか。",
+        "id": "Rina, kalau ada waktu, mau makan siang bareng?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいですね。そうしたら、後で連絡します。",
+        "id": "Bagus. Kalau begitu, nanti saya kabari."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "雨が降っても、出かけますか。",
+        "id": "Walaupun hujan, tetap pergi?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "雨が降っても、行きます。",
+        "id": "Walaupun hujan, saya pergi."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "雨だったら、家で食べましょう。",
+        "id": "Kalau hujan, makan di rumah ya."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "そうしましょう。",
+        "id": "Ayo begitu."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "高くても、この店の料理は食べたいです。",
+        "id": "Walaupun mahal, saya ingin makan masakan toko ini."
+      },
+      {
+        "speaker": "Haruto",
+        "jp": "じゃ、明日の十二時に店の前で会いましょう。",
+        "id": "Kalau begitu, besok jam dua belas ketemu di depan toko ya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "わかりました。また明日。",
+        "id": "Baik. Sampai besok."
+      }
+    ]
+  }
+]

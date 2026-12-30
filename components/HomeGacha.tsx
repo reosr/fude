@@ -12,6 +12,7 @@ import { createPortal } from "react-dom";
 import { Coins, FastForward, Lock } from "lucide-react";
 import { useAdminAccess } from "./AdminAccessProvider";
 import GoogleAuthButton from "./GoogleAuthButton";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import { FUDE_SYNC_ACCOUNT_BOUND_EVENT } from "@/lib/supabase/account-guard";
 import { assetUrl } from "../lib/asset-url";
 import RankFrame from "./RankFrame";
@@ -38,7 +39,7 @@ import {
   type FudeProfile,
 } from "../lib/gamification";
 
-import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { getProfilePhotoSnapshot, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
 import { usePerfTier } from "../lib/use-perf-tier";
 import {
   deferServerGachaXpUntilGachaCloses,
@@ -374,15 +375,11 @@ html[data-fude-tier="low"] .gx-instant :is(.gx-appear, .gx-star, .gx-wipe, .gx-r
  * (BottomNav, header, dsb.) inert, jadi tidak bisa diklik, di-tab, atau dibaca screen reader.
  */
 function useModalLock(active: boolean) {
+  useBodyScrollLock(active);
   useEffect(() => {
     if (!active) return;
 
     const body = document.body;
-    const html = document.documentElement;
-    const prevBodyOverflow = body.style.overflow;
-    const prevHtmlOverflow = html.style.overflow;
-    body.style.overflow = "hidden";
-    html.style.overflow = "hidden";
 
     const locked: Element[] = [];
     Array.from(body.children).forEach((el) => {
@@ -394,8 +391,6 @@ function useModalLock(active: boolean) {
     });
 
     return () => {
-      body.style.overflow = prevBodyOverflow;
-      html.style.overflow = prevHtmlOverflow;
       locked.forEach((el) => el.removeAttribute("inert"));
     };
   }, [active]);
@@ -484,6 +479,8 @@ export default function HomeGacha() {
   const rollIdRef = useRef("");
   const rollInFlightRef = useRef(false);
   const burstedRef = useRef(false);
+  // Pemain mengetuk layar saat menunggu hasil server: hasil langsung reveal tanpa charge.
+  const pendingSkipRef = useRef(false);
   // XP dari XP Scroll ditunda: baru diberikan saat daftar hadiah ditutup dan kembali ke beranda,
   // supaya animasi naik level muncul di depan pengguna.
   const pendingXpRef = useRef<{ id: string; xp: number }[]>([]);
@@ -514,13 +511,19 @@ export default function HomeGacha() {
   useEffect(() => {
     let active = true;
     let photoUrl: string | null = null;
+    let photoKey: string | null | undefined = undefined;
     const refreshPhoto = async () => {
       try {
-        const blob = await getProfilePhoto();
+        const snapshot = await getProfilePhotoSnapshot();
         if (!active) return;
-        if (photoUrl) URL.revokeObjectURL(photoUrl);
-        photoUrl = blob ? URL.createObjectURL(blob) : null;
+        if (snapshot.key === photoKey) return;
+        photoKey = snapshot.key;
+        const previous = photoUrl;
+        photoUrl = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
         setPhotoSrc(photoUrl);
+        if (previous) {
+          window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
+        }
       } catch {
         // IndexedDB tidak tersedia: bingkai memakai foto cadangan atau avatar huruf.
       }
@@ -601,6 +604,22 @@ export default function HomeGacha() {
     }
     rollInFlightRef.current = true;
     setRolling(true);
+    pendingSkipRef.current = false;
+
+    if (!skipAll) {
+      // Langsung tampilkan overlay "Memanggil…" saat tombol dipencet, tanpa menunggu server.
+      rollIdRef.current = "";
+      rewardsRef.current = [];
+      burstedRef.current = false;
+      setRewards([]);
+      setQueue([]);
+      setRevealIndex(0);
+      setReady(false);
+      setFastReveal(false);
+      // Baca ulang profil tepat sebelum animasi, supaya foto terbaru yang dipakai.
+      setProfile(getFudeProfile());
+      setPhase("charging");
+    }
 
     void (async () => {
       const rollId =
@@ -635,8 +654,10 @@ export default function HomeGacha() {
           releaseServerGachaXpRef.current = null;
           releaseServerGachaXp?.();
           serverEconomyRollRef.current = false;
+          pendingSkipRef.current = false;
           rollInFlightRef.current = false;
           setRolling(false);
+          setPhase("idle");
           return;
         }
       } else {
@@ -649,8 +670,10 @@ export default function HomeGacha() {
               id: Date.now(),
               text: `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). Selesaikan materi untuk mendapatkan token.`,
             });
+            pendingSkipRef.current = false;
             rollInFlightRef.current = false;
             setRolling(false);
+            setPhase("idle");
             return;
           }
 
@@ -658,8 +681,10 @@ export default function HomeGacha() {
           const spent = spendFudeTokensOnce(`gacha-home:${rollId}`, count, `Gacha Beranda ${count}x`);
           if (!spent) {
             setTokens(getFudeTokens());
+            pendingSkipRef.current = false;
             rollInFlightRef.current = false;
             setRolling(false);
+            setPhase("idle");
             return;
           }
           setTokens(getFudeTokens());
@@ -686,13 +711,19 @@ export default function HomeGacha() {
       setProfile(getFudeProfile());
       setFastReveal(false);
 
+      const wasPendingSkip = pendingSkipRef.current;
+      pendingSkipRef.current = false;
+
       if (skipAll) {
         // Lewati semua animasi: hadiah langsung diberikan dan hasilnya langsung ditampilkan.
         grantRewards();
         setPhase("summary");
-      } else {
-        setPhase("charging");
+      } else if (wasPendingSkip) {
+        // Pemain mengetuk layar saat menunggu hasil: langsung reveal tanpa charge.
+        grantRewards();
+        setPhase("reveal");
       }
+      // Fase lain tetap "charging": overlay menunggu beralih ke overlay utama.
     })();
   };
 
@@ -776,6 +807,11 @@ export default function HomeGacha() {
   // Ringkasan sengaja tidak menutup lewat klik layar supaya hasil tidak hilang tanpa sengaja.
   const handleSkip = useCallback(() => {
     if (phase === "charging") {
+      if (!reward) {
+        // Hasil server belum masuk: tandai supaya langsung reveal begitu hasil tiba.
+        pendingSkipRef.current = true;
+        return;
+      }
       handleBurst();
     } else if (phase === "reveal") {
       if (!ready) {
@@ -785,7 +821,7 @@ export default function HomeGacha() {
         finishReveal();
       }
     }
-  }, [phase, ready, handleBurst, finishReveal]);
+  }, [phase, reward, ready, handleBurst, finishReveal]);
 
   // Timer cadangan: kalau WebGL gagal dan onBurst tidak pernah datang, jangan nyangkut di charging.
   useEffect(() => {
@@ -1038,6 +1074,40 @@ export default function HomeGacha() {
             </p>
           </>
         )}
+      </div>
+    ) : phase === "charging" && !reward ? (
+      <div
+        data-gacha-portal
+        className="gx-fade fixed inset-0 z-[9999] overflow-hidden cursor-default"
+        style={{ background: `radial-gradient(ellipse 90% 70% at 50% 40%, ${INDIGO} 0%, ${VOID} 72%)` }}
+        onClick={handleSkip}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Hasil gacha"
+      >
+        {/* Overlay sementara selama menunggu hasil server; tidak memakai rarity hasil. */}
+        <div
+          key="gx-pending"
+          className="gx-shake absolute -inset-6"
+          style={{ "--gx-dur": "2.4s", "--gx-shake": 4 } as CSSProperties}
+        >
+          <div className="gx-top absolute left-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
+            <div className="gx-stage relative flex items-center justify-center">
+              {lite && <div className="gx-lite-ring" aria-hidden="true" />}
+              <span
+                aria-hidden="true"
+                className="h-16 w-16 animate-spin rounded-full border-2 border-transparent border-t-[#F5D88E] border-r-[#F5D88E]/50 motion-reduce:animate-none"
+                style={lite ? undefined : { filter: "drop-shadow(0 0 12px rgba(245,216,142,0.55))" }}
+              />
+            </div>
+            <div className="absolute left-1/2 top-full mt-[clamp(4.75rem,21svh,12rem)] flex w-[min(92vw,560px)] -translate-x-1/2 flex-col items-center text-center">
+              <p className="gx-pulse font-mincho text-base font-bold text-[#CFC8FF]">Memanggil…</p>
+            </div>
+          </div>
+        </div>
+        <p className="pointer-events-none absolute inset-x-0 bottom-5 z-20 text-center text-xs font-semibold text-white/70 [text-shadow:0_1px_6px_rgba(0,0,0,0.95)]">
+          Ketuk layar untuk melewati animasi
+        </p>
       </div>
     ) : null;
 

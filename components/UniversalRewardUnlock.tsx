@@ -5,6 +5,7 @@ import { Sparkles, Star } from "lucide-react";
 import RankFrame, { getRankTier } from "@/components/RankFrame";
 import ProfilePicture from "@/components/ProfilePicture";
 import UnlockFxCanvas from "@/components/UnlockFxCanvas";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import {
   consumePendingRewardUnlocks,
   getFudeProfile,
@@ -14,7 +15,7 @@ import {
   RANK_UNLOCK_EVENT,
   type RewardUnlockNotice,
 } from "@/lib/gamification";
-import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
+import { getProfilePhotoSnapshot, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 import { usePerfTier } from "@/lib/use-perf-tier";
 
 export const UNLOCK_CSS = `
@@ -169,6 +170,7 @@ export default function UniversalRewardUnlock() {
   const [profile, setProfile] = useState(getFudeProfile);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const active = queue[0] ?? null;
+  useBodyScrollLock(Boolean(active));
   const activeId = active?.id ?? null;
   // Level adalah sumber kebenaran; abaikan metadata name/tier lama di antrean.
   const activeRank = active?.type === "aura-frame" ? getRankForLevel(active.level) : null;
@@ -207,16 +209,22 @@ export default function UniversalRewardUnlock() {
   useEffect(() => {
     let mounted = true;
     let currentUrl: string | null = null;
+    let currentKey: string | null | undefined = undefined;
 
     const loadPhoto = async () => {
       try {
-        const blob = await getProfilePhoto();
+        const snapshot = await getProfilePhotoSnapshot();
         if (!mounted) return;
+        if (snapshot.key === currentKey) return;
+        currentKey = snapshot.key;
 
-        const nextUrl = blob ? URL.createObjectURL(blob) : null;
-        if (currentUrl) URL.revokeObjectURL(currentUrl);
+        const previous = currentUrl;
+        const nextUrl = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
         currentUrl = nextUrl;
         setPhotoSrc(nextUrl);
+        if (previous) {
+          window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
+        }
       } catch (error) {
         console.error("Gagal memuat foto untuk preview rank:", error);
       }

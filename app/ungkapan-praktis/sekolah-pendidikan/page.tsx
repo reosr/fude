@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
+import InFeedAd from "@/components/InFeedAd";
 import { Dialogue, PhraseCard } from "@/components/PracticalLessonParts";
 import practicalVocabData from "@/data/practical-vocab.json";
 import "../../profil/fude-profile-themes.css";
@@ -315,6 +316,8 @@ export default function SekolahPendidikanPage() {
         </div>
       </section>
 
+      <InFeedAd slot={1} />
+
       <section className="space-y-4">
         <div>
           <h2 className="text-xl font-bold text-[rgb(var(--fp-text))]">Latihan memilih ungkapan</h2>
@@ -373,6 +376,8 @@ export default function SekolahPendidikanPage() {
           <RotateCcw size={14} /> Ulangi latihan
         </button>
       </section>
+
+      <InFeedAd slot={2} />
 
       <section className="rounded-2xl border border-[rgb(var(--fp-gold)/0.32)] bg-gradient-to-br from-[rgb(var(--fp-card-raised))] to-[rgb(var(--fp-card-deep))] p-4 sm:p-5">
         <div className="flex items-center gap-2">

@@ -595,6 +595,73 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   border-color: color-mix(in srgb, var(--ls-gold) 65%, transparent);
   background: color-mix(in srgb, var(--ls-gold) 12%, transparent);
 }
+/* Petunjuk pertama kali: tombol berdenyut + label "Coba!" sampai diklik sekali. */
+.ls-romaji-toggle.is-hint {
+  position: relative;
+  color: #1b1406;
+  border-color: var(--ls-gold);
+  background: var(--ls-gold);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--ls-gold) 60%, transparent);
+  animation: ls-romaji-nudge 1.8s ease-in-out infinite, ls-romaji-glow 1.3s ease-out infinite;
+}
+.ls-romaji-toggle.is-hint::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  border: 2px solid var(--ls-gold);
+  pointer-events: none;
+  animation: ls-romaji-ping 1.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+.ls-romaji-hint {
+  position: absolute;
+  left: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--ls-gold);
+  color: #1b1406;
+  font: 800 11px/1 "Literata", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 0 8px color-mix(in srgb, var(--ls-gold) 45%, transparent);
+  animation: ls-romaji-bob 1.1s ease-in-out infinite;
+}
+.ls-romaji-hint::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 5px solid transparent;
+  border-right-color: var(--ls-gold);
+}
+@keyframes ls-romaji-nudge {
+  0%, 80%, 100% { transform: translateY(0) scale(1); }
+  85% { transform: translateY(-2px) scale(1.06); }
+  90% { transform: translateY(1px) scale(1); }
+  95% { transform: translateY(-1px) scale(1.04); }
+}
+@keyframes ls-romaji-glow {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ls-gold) 65%, transparent); }
+  75%, 100% { box-shadow: 0 0 0 9px transparent; }
+}
+@keyframes ls-romaji-ping {
+  0% { opacity: 0.9; transform: scale(1); }
+  75%, 100% { opacity: 0; transform: scale(1.6); }
+}
+@keyframes ls-romaji-bob {
+  0%, 100% { transform: translateY(-50%) translateX(0); }
+  50% { transform: translateY(-50%) translateX(3px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ls-romaji-toggle.is-hint,
+  .ls-romaji-hint { animation: none; }
+  .ls-romaji-hint { transform: translateY(-50%); }
+  .ls-romaji-toggle.is-hint::before { display: none; }
+}
 
 /* Pasangan kata: garis bawah satu warna per pasangan (わたしは / せんせいじゃありません),
    sedangkan tiap kata di dalamnya bisa diketuk dan punya warna huruf sendiri.
@@ -734,7 +801,7 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 .ls-formula-row { display: flex; align-items: center; gap: 8px 10px; flex-wrap: wrap; }
 .ls-formula__label {
   flex: none;
-  font-size: 9.5px;
+  font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -755,7 +822,7 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 }
 .ls-example__label {
   margin: 0 0 4px;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.16em;
   color: var(--ls-mut);
@@ -858,18 +925,18 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 .ls-sent__caption > .ls-sent__cap3 { animation-name: ls-sent-cap3; }
 @keyframes ls-sent-cap1 {
   0%, 29% { opacity: 1; }
-  34%, 96% { opacity: 0; }
+  33%, 96% { opacity: 0; }
   100% { opacity: 1; }
 }
 @keyframes ls-sent-cap2 {
-  0%, 32% { opacity: 0; }
-  36%, 52% { opacity: 1; }
-  57%, 100% { opacity: 0; }
+  0%, 34% { opacity: 0; }
+  37%, 51% { opacity: 1; }
+  54%, 100% { opacity: 0; }
 }
 @keyframes ls-sent-cap3 {
-  0%, 55% { opacity: 0; }
-  60%, 95% { opacity: 1; }
-  99%, 100% { opacity: 0; }
+  0%, 57% { opacity: 0; }
+  60%, 93% { opacity: 1; }
+  96%, 100% { opacity: 0; }
 }
 .ls-sent__line {
   margin: 0;
@@ -941,13 +1008,13 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   98%, 100% { opacity: 0; }
 }
 @keyframes ls-sent-old {
-  0%, 54% { opacity: 1; }
-  58%, 95% { opacity: 0; }
-  99%, 100% { opacity: 1; }
+  0%, 53% { opacity: 1; }
+  56%, 96% { opacity: 0; }
+  100% { opacity: 1; }
 }
 @keyframes ls-sent-new {
-  0%, 55% { opacity: 0; transform: translateY(0.4em) scale(0.96); }
-  60%, 95% { opacity: 1; transform: none; }
+  0%, 56% { opacity: 0; transform: translateY(0.4em) scale(0.96); }
+  59%, 95% { opacity: 1; transform: none; }
   98%, 100% { opacity: 0; transform: translateY(-0.25em) scale(0.98); }
 }
 .ls-sent__rules {
@@ -1160,6 +1227,47 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   color: var(--ls-mut);
   text-align: right;
   max-width: 68%;
+}
+.ls-vocab__play,
+.ls-kanji__play,
+.ls-side__play {
+  flex: none;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-left: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ls-mut);
+  cursor: pointer;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+.ls-vocab__play:hover,
+.ls-kanji__play:hover,
+.ls-side__play:hover {
+  color: var(--ls-ink);
+  background: color-mix(in srgb, var(--ls-ink) 10%, transparent);
+}
+.ls-vocab__play:active,
+.ls-kanji__play:active,
+.ls-side__play:active {
+  transform: scale(0.92);
+}
+.ls-vocab__play:focus-visible,
+.ls-kanji__play:focus-visible,
+.ls-side__play:focus-visible {
+  outline: 2px solid var(--ls-gold);
+  outline-offset: 1px;
+}
+.ls-kanji__play,
+.ls-side__play {
+  align-self: flex-start;
+  margin-top: 1px;
 }
 
 /* ---------- board & chips (tanpa kotak — kata berwarna seperti teks kalimat) ---------- */
@@ -1582,11 +1690,18 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 }
 .ls-kanji__item {
   display: flex;
-  flex-direction: column;
-  gap: 1px;
+  align-items: flex-start;
+  gap: 4px;
   min-width: 0;
   padding: 0.5rem 0;
   border-top: 1px solid color-mix(in srgb, var(--ls-line) 55%, transparent);
+}
+.ls-kanji__text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
 }
 .ls-kanji__word { font-size: 1.05rem; line-height: 1.25; color: var(--ls-ink); overflow-wrap: anywhere; }
 .ls-kanji__kana { font-size: 0.72rem; line-height: 1.25; color: var(--ls-gold); overflow-wrap: anywhere; }
@@ -1628,11 +1743,18 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   .ls-side__list { list-style: none; margin: 0; padding: 0; }
   .ls-side__item {
     display: flex;
-    flex-direction: column;
-    gap: 1px;
+    align-items: flex-start;
+    gap: 4px;
     min-width: 0;
     padding: 0.55rem 0;
     border-bottom: 1px solid color-mix(in srgb, var(--ls-line) 55%, transparent);
+  }
+  .ls-side__text {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
   }
   .ls-side__item:last-child { border-bottom: 0; }
   .ls-side__word { font-size: 1.05rem; line-height: 1.25; color: var(--ls-ink); overflow-wrap: anywhere; }
@@ -1753,12 +1875,12 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
   opacity: 0.85;
 }
 
-.ls-lesson { display: flex; flex-direction: column; gap: 10px; }
+.ls-lesson { display: flex; flex-direction: column; gap: 12px; font-size: 1.06rem; }
 .ls-vocab-note {
   display: block;
   margin: 0;
   color: var(--ls-ink);
-  font-size: 0.93rem;
+  font-size: 1rem;
   line-height: 1.8;
 }
 .ls-vocab-note b { color: var(--ls-ink); }
@@ -1778,7 +1900,7 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
 }
 .ls-subhead {
   margin: 0.35rem 0 0;
-  font: 700 9.5px/1.2 "Literata", system-ui, sans-serif;
+  font: 700 10.5px/1.2 "Literata", system-ui, sans-serif;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ls-mut);
@@ -1801,9 +1923,9 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
   border-radius: 3px;
   background: transparent;
 }
-.ls-focus__jp { font-size: 0.92rem; line-height: 1.5; color: var(--ls-ink); }
-.ls-focus__kana { font-size: 0.68rem; color: var(--ls-gold); }
-.ls-focus__meaning { font-size: 0.73rem; color: var(--ls-mut); }
+.ls-focus__jp { font-size: 1rem; line-height: 1.5; color: var(--ls-ink); }
+.ls-focus__kana { font-size: 0.74rem; color: var(--ls-gold); }
+.ls-focus__meaning { font-size: 0.8rem; color: var(--ls-mut); }
 .ls-patterns { display: flex; flex-direction: column; gap: 0; }
 .ls-pattern {
   display: flex;
@@ -1815,7 +1937,7 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
 .ls-subhead + .ls-pattern { border-top: 0; padding-top: 0.15rem; }
 .ls-pattern__title {
   margin: 0;
-  font: 700 0.86rem/1.45 "Literata", Georgia, serif;
+  font: 700 0.95rem/1.45 "Literata", Georgia, serif;
   letter-spacing: 0.01em;
   color: var(--ls-gold);
 }
@@ -1827,7 +1949,7 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
 }
 .ls-pattern__tag {
   flex: none;
-  font: 700 9px/1.2 "Literata", system-ui, sans-serif;
+  font: 700 10px/1.2 "Literata", system-ui, sans-serif;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ls-mut);
@@ -1847,7 +1969,7 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
 }
 .ls-pattern__jp {
   margin: 0;
-  font-size: 1rem;
+  font-size: 1.1rem;
   line-height: 1.75;
   font-weight: 600;
 }
@@ -1855,7 +1977,7 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
   display: block;
   margin: 2px 0 0;
   color: var(--ls-mut);
-  font-size: 0.84rem;
+  font-size: 0.92rem;
   line-height: 1.5;
 }
 .ls-insight-list { display: flex; flex-direction: column; gap: 0; }
@@ -1869,7 +1991,7 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
 .ls-subhead + .ls-insight { border-top: 0; padding-top: 0.15rem; }
 .ls-insight__title {
   margin: 0;
-  font: 700 0.82rem/1.45 "Literata", Georgia, serif;
+  font: 700 0.92rem/1.45 "Literata", Georgia, serif;
   letter-spacing: 0.01em;
   color: var(--ls-gold);
 }
@@ -1877,13 +1999,13 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
 .ls-insight__formula {
   display: block;
   font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   line-height: 1.75;
   color: var(--ls-ink);
 }
 .ls-insight__text {
   display: block;
-  font-size: 0.86rem;
+  font-size: 0.95rem;
   line-height: 1.75;
   color: var(--ls-mut);
 }
@@ -1918,8 +2040,8 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
   flex-wrap: wrap;
   line-height: 1.65;
 }
-.ls-colloc__jp { font-size: 0.95rem; color: var(--ls-ink); }
-.ls-colloc__meaning { font-size: 0.82rem; color: var(--ls-mut); }
+.ls-colloc__jp { font-size: 1.04rem; color: var(--ls-ink); }
+.ls-colloc__meaning { font-size: 0.9rem; color: var(--ls-mut); }
 .ls-colloc__jp + .ls-colloc__meaning { margin-left: auto; text-align: right; }
 
 @media (max-width: 639px) {
@@ -2063,28 +2185,6 @@ html[data-fude-tier="low"] .ls-nav.is-stuck {
 }
 .ls-kanji-tip__stroke-canvas svg {
   display: block;
-}
-.ls-kanji-tip__actions {
-  margin-top: 8px;
-  display: flex;
-  justify-content: center;
-}
-.ls-kanji-tip__replay {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 28px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 1px solid rgba(214, 173, 79, 0.35);
-  background: transparent;
-  color: var(--fude-text, #eae6dd);
-  font-size: 0.72rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-.ls-kanji-tip__replay:hover {
-  border-color: rgba(214, 173, 79, 0.75);
 }
 html[data-fude-theme="akari"] .ls-kanji-tip__stroke-stage {
   background: #F0E4D9;

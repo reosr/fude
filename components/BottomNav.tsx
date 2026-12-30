@@ -33,7 +33,7 @@ import {
 } from "lucide-react";
 import FudeTranslator from "@/components/FudeTranslator";
 import ProfilePicture from "@/components/ProfilePicture";
-import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
+import { getProfilePhotoSnapshot, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
@@ -428,20 +428,22 @@ export default function BottomNav() {
   useEffect(() => {
     let active = true;
     let photoUrl: string | null = null;
-    let photoSig: string | null = null;
+    let photoSig: string | null | undefined = undefined;
 
-    // Foto hanya dibuat ulang bila isinya benar-benar berbeda (atau `force`). Sebelumnya setiap
+    // Foto hanya dibuat ulang bila isinya benar-benar berbeda. Sebelumnya setiap
     // event profil/XP/storage membuat blob URL baru, sehingga <img> dimuat ulang dan berkedip.
-    const refreshPhoto = async (force = false) => {
+    const refreshPhoto = async () => {
       try {
-        const blob = await getProfilePhoto();
+        const snapshot = await getProfilePhotoSnapshot();
         if (!active) return;
-        const sig = blob ? `${blob.size}:${blob.type}:${(blob as File).lastModified ?? 0}` : null;
-        if (!force && sig === photoSig) return;
-        photoSig = sig;
-        if (photoUrl) URL.revokeObjectURL(photoUrl);
-        photoUrl = blob ? URL.createObjectURL(blob) : null;
+        if (snapshot.key === photoSig) return;
+        photoSig = snapshot.key;
+        const previous = photoUrl;
+        photoUrl = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
         setPhotoSrc(photoUrl);
+        if (previous) {
+          window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
+        }
       } catch (error) {
         console.error("Gagal memuat foto profil:", error);
       }
@@ -461,7 +463,7 @@ export default function BottomNav() {
       refreshXp();
     };
 
-    const onPhotoUpdated = () => void refreshPhoto(true);
+    const onPhotoUpdated = () => void refreshPhoto();
     window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, onPhotoUpdated);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
     window.addEventListener(XP_UPDATED_EVENT, refreshXp);
@@ -471,7 +473,7 @@ export default function BottomNav() {
     // Tampilkan bulatan setelah data pertama siap (atau maksimal 600 ms), supaya tidak ada
     // loncatan LV 1 -> LV 2 atau inisial -> foto saat refresh.
     const readyTimer = window.setTimeout(() => active && setReady(true), 600);
-    void refreshPhoto(true).finally(() => active && setReady(true));
+    void refreshPhoto().finally(() => active && setReady(true));
 
     return () => {
       active = false;

@@ -22,6 +22,7 @@ import {
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import type { IrodoriStarterLesson11Data } from "@/components/irodori/data/IrodoriStarterLesson11Data";
+import InFeedAd from "@/components/InFeedAd";
 
 
 
@@ -169,6 +170,8 @@ export default function IrodoriPemulaLessonElevenClient({ data }: { data: Irodor
           ))}
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div>
@@ -340,7 +343,8 @@ export default function IrodoriPemulaLessonElevenClient({ data }: { data: Irodor
         </div>
       </section>
 
-      <section className="space-y-4">
+      <InFeedAd slot={2} />
+<section className="space-y-4">
         <div>
           <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">LATIHAN PRAKTIK</p>
           <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Pahami dialog dan profil</h2>

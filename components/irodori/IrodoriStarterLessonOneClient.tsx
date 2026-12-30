@@ -18,6 +18,7 @@ import {
   useIrodoriProgress,
 } from "@/lib/irodori-progress";
 import type { IrodoriStarterLessonOneData } from "@/components/irodori/data/IrodoriStarterLessonOneData";
+import InFeedAd from "@/components/InFeedAd";
 
 function renderJapaneseOption(option: string) {
   switch (option) {
@@ -274,6 +275,8 @@ export default function IrodoriPemulaLessonOneClient({ data }: { data: IrodoriSt
           </p>
         </div>
       </section>
+<InFeedAd slot={1} />
+
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
@@ -428,7 +431,8 @@ export default function IrodoriPemulaLessonOneClient({ data }: { data: IrodoriSt
         </div>
       </section>
 
-      <section className="space-y-4">
+      <InFeedAd slot={2} />
+<section className="space-y-4">
         <div>
           <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             PRAKTIK SITUASI

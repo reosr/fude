@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import {
   CheckCircle2,
   Clock3,
@@ -104,6 +105,7 @@ export default function KanaPractice({
   onRoundComplete?: () => void;
 }) {
   const [isOpen, setIsOpen] = useState(false);
+  useBodyScrollLock(isOpen);
   const [isRunning, setIsRunning] = useState(false);
   const [wasStopped, setWasStopped] = useState(false);
   const [question, setQuestion] = useState<KanaPracticeQuestion | null>(null);
@@ -204,9 +206,6 @@ export default function KanaPractice({
   useEffect(() => {
     if (!isOpen) return;
 
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") closePractice();
     };
@@ -214,7 +213,6 @@ export default function KanaPractice({
     document.addEventListener("keydown", handleKeyDown);
 
     return () => {
-      document.body.style.overflow = previousOverflow;
       document.removeEventListener("keydown", handleKeyDown);
     };
   }, [isOpen, closePractice]);

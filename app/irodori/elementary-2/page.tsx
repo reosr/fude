@@ -6,6 +6,8 @@ import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progr
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
 import IrodoriLoginBanner from "@/components/IrodoriLoginBanner";
+import InFeedAd from "@/components/InFeedAd";
+import { Fragment } from "react";
 import "../../profil/fude-profile-themes.css";
 
 const lessons = Array.from({ length: 18 }, (_, index) => index + 1);
@@ -204,12 +206,19 @@ export default function IrodoriElementaryTwoPage() {
               </div>
             );
 
-            return isAvailable ? (
-              <Link key={lesson} href={lesson === 1 ? "/irodori/elementary-2/lesson-1" : lesson === 2 ? "/irodori/elementary-2/lesson-2" : lesson === 3 ? "/irodori/elementary-2/lesson-3" : lesson === 4 ? "/irodori/elementary-2/lesson-4" : lesson === 5 ? "/irodori/elementary-2/lesson-5" : lesson === 6 ? "/irodori/elementary-2/lesson-6" : lesson === 7 ? "/irodori/elementary-2/lesson-7" : lesson === 8 ? "/irodori/elementary-2/lesson-8" : lesson === 9 ? "/irodori/elementary-2/lesson-9" : lesson === 10 ? "/irodori/elementary-2/lesson-10" : lesson === 11 ? "/irodori/elementary-2/lesson-11" : lesson === 12 ? "/irodori/elementary-2/lesson-12" : lesson === 13 ? "/irodori/elementary-2/lesson-13" : lesson === 14 ? "/irodori/elementary-2/lesson-14" : lesson === 15 ? "/irodori/elementary-2/lesson-15" : lesson === 16 ? "/irodori/elementary-2/lesson-16" : lesson === 17 ? "/irodori/elementary-2/lesson-17" : "/irodori/elementary-2/lesson-18"} className="block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-info))]">
+            return (
+              <Fragment key={lesson}>
+              {isAvailable ? (
+              <Link href={lesson === 1 ? "/irodori/elementary-2/lesson-1" : lesson === 2 ? "/irodori/elementary-2/lesson-2" : lesson === 3 ? "/irodori/elementary-2/lesson-3" : lesson === 4 ? "/irodori/elementary-2/lesson-4" : lesson === 5 ? "/irodori/elementary-2/lesson-5" : lesson === 6 ? "/irodori/elementary-2/lesson-6" : lesson === 7 ? "/irodori/elementary-2/lesson-7" : lesson === 8 ? "/irodori/elementary-2/lesson-8" : lesson === 9 ? "/irodori/elementary-2/lesson-9" : lesson === 10 ? "/irodori/elementary-2/lesson-10" : lesson === 11 ? "/irodori/elementary-2/lesson-11" : lesson === 12 ? "/irodori/elementary-2/lesson-12" : lesson === 13 ? "/irodori/elementary-2/lesson-13" : lesson === 14 ? "/irodori/elementary-2/lesson-14" : lesson === 15 ? "/irodori/elementary-2/lesson-15" : lesson === 16 ? "/irodori/elementary-2/lesson-16" : lesson === 17 ? "/irodori/elementary-2/lesson-17" : "/irodori/elementary-2/lesson-18"} className="block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-info))]">
                 {card}
               </Link>
             ) : (
-              <div key={lesson}>{card}</div>
+              <div>{card}</div>
+            )}
+              {(lesson === 6 || lesson === 12) && (
+                <InFeedAd slot={lesson === 6 ? 1 : 2} />
+              )}
+              </Fragment>
             );
           })}
         </div>

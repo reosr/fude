@@ -5,7 +5,10 @@ import { createClient } from "@/lib/supabase/client";
 import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
 import { resetFudeLocalAccountData } from "@/lib/supabase/reset-local";
 import { PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
-import { FUDE_LOCAL_DATA_CHANGED_EVENT } from "@/lib/supabase/events";
+import {
+  FUDE_CLOUD_SYNCED_EVENT,
+  FUDE_LOCAL_DATA_CHANGED_EVENT,
+} from "@/lib/supabase/events";
 import {
   FUDE_SYNC_ACCOUNT_BOUND_EVENT,
   getFudeSyncAccount,
@@ -154,6 +157,7 @@ export default function FudeSyncManager() {
 
             if (mounted && getFudeSyncAccount() === user.id) {
               startRealtimeChannel(user.id);
+              window.dispatchEvent(new Event(FUDE_CLOUD_SYNCED_EVENT));
             }
           } catch (error) {
             // Gagal jaringan (mis. ekstensi browser memblokir fetch) cukup dicatat, bukan error fatal.

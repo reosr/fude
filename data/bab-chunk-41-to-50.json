@@ -1758,7 +1758,7 @@
             "id": "Jika demamnya tinggi, pergilah ke rumah sakit."
           },
           {
-            "kanji": "<ruby>病気<rt>びょうき</rt></ruby>な <ruby>場合<rt>ばあい</rt></ruby>は、<ruby>無理<rt>むり</rt></ruby>を しないで ください。",
+            "kanji": "<ruby>病気<rt>びょうき</rt></ruby>の <ruby>場合<rt>ばあい</rt></ruby>は、<ruby>無理<rt>むり</rt></ruby>を しないで ください。",
             "id": "Jika sedang sakit, jangan memaksakan diri."
           },
           {
@@ -2144,7 +2144,7 @@
             "id": "Maaf, sekarang saya sedang berbicara di telepon."
           },
           {
-            "kanji": "たった<ruby>今<rt>いま</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>おわ</rt></ruby>ったところです。",
+            "kanji": "たった<ruby>今<rt>いま</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>おわ</rt></ruby>わったところです。",
             "id": "Pekerjaan baru saja selesai."
           },
           {
@@ -2360,7 +2360,7 @@
             "id": "Tidak mungkin dia melupakan janji."
           },
           {
-            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんが <ruby>病気<rt>びょうき</rt></ruby>な はずが ありません。",
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんが <ruby>病気<rt>びょうき</rt></ruby>の はずが ありません。",
             "id": "Tidak mungkin Tanaka sedang sakit."
           },
           {

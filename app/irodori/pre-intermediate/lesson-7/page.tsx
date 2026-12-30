@@ -94,7 +94,7 @@ const content: IrodoriLessonContent = {
     ["サークル", "サークル · saakuru", "Klub atau komunitas kegiatan"],
     ["写真", "しゃしん · shashin", "Foto"],
     ["写真クラブ", "しゃしんクラブ · shashin kurabu", "Klub fotografi"],
-    ["募集する", "ぼしゅうする · boshou suru", "Merekrut; membuka pendaftaran"],
+    ["募集する", "ぼしゅうする · boshuu suru", "Merekrut; membuka pendaftaran"],
     ["メンバー", "メンバー · menbaa", "Anggota"],
     ["初心者", "しょしんしゃ · shoshinsha", "Pemula"],
     ["経験", "けいけん · keiken", "Pengalaman"],

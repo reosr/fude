@@ -2,16 +2,18 @@
 
 import Image from "next/image";
 
-import { memo, useState, useEffect, useRef, useMemo, useDeferredValue } from "react";
+import { memo, useCallback, useState, useEffect, useRef, useMemo, useDeferredValue } from "react";
 import Link from "next/link";
 import { Lock, Search, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import SlidingTabs from "../../components/SlidingTabs";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { useBodyScrollLock } from "@/lib/use-body-scroll-lock";
 import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
 import { typeBadgeClass, typeAccentClass } from "../../components/verbType";
 import JapaneseReading from "@/components/JapaneseReading";
+import InFeedAd from "@/components/InFeedAd";
 import { formatGrammarNotation } from "@/lib/japanese-text";
 
 let wanakanaModule: typeof import("wanakana") | null = null;
@@ -600,6 +602,48 @@ function transitivityClass(verb: VerbData): string {
 const CARD_HEIGHT = 280;
 const CARD_HEIGHT_SEARCH = 336; // ada tambahan teks "Bentuk cocok"
 const OVERSCAN_ROWS = 3;
+// Selipkan satu baris iklan setiap beberapa baris kartu, dibatasi agar
+// daftar panjang tidak memuat puluhan iframe iklan sekaligus.
+const INFEED_AD_EVERY_ROWS = 8;
+const INFEED_AD_MAX = 6;
+const INFEED_AD_DEFAULT_HEIGHT = 140;
+
+type KonjugasiGridUnit =
+  | { kind: "row"; row: number; top: number; height: number }
+  | { kind: "ad"; slot: number; top: number; height: number };
+
+function buildKonjugasiUnits(
+  itemCount: number,
+  columns: number,
+  cardHeight: number,
+  gap: number,
+  adHeights: Record<number, number>
+): KonjugasiGridUnit[] {
+  const cols = Math.max(1, columns);
+  const rows = Math.ceil(itemCount / cols);
+  const units: KonjugasiGridUnit[] = [];
+  let top = 0;
+  let slot = 0;
+  for (let row = 0; row < rows; row += 1) {
+    units.push({ kind: "row", row, top, height: cardHeight });
+    top += cardHeight + gap;
+    if (
+      (row + 1) % INFEED_AD_EVERY_ROWS === 0 &&
+      row + 1 < rows &&
+      slot < INFEED_AD_MAX
+    ) {
+      const measured = adHeights[slot];
+      const height =
+        typeof measured === "number" ? measured : INFEED_AD_DEFAULT_HEIGHT;
+      const currentSlot = slot;
+      slot += 1;
+      if (height <= 0) continue;
+      units.push({ kind: "ad", slot: currentSlot, top, height });
+      top += height + gap;
+    }
+  }
+  return units;
+}
 
 // memo: saat scroll hanya kartu baru yang dirender.
 const VerbCard = memo(function VerbCard({
@@ -677,6 +721,7 @@ const VerbCard = memo(function VerbCard({
 export default function Konjugasi() {
   const [search, setSearch] = useState("");
   const [selectedVerb, setSelectedVerb] = useState<ConjugatedVerb | null>(null);
+  useBodyScrollLock(Boolean(selectedVerb));
   const [typeFilter, setTypeFilter] = useState<string>("all");
   const [levelFilter, setLevelFilter] = useState<string>("all");
   const [transitivityFilter, setTransitivityFilter] = useState<string>("all");
@@ -685,7 +730,17 @@ export default function Konjugasi() {
   const panelRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const gridRef = useRef<HTMLDivElement | null>(null);
-  const [virtualRange, setVirtualRange] = useState({ startRow: 0, endRow: 6, columns: 2, gap: 12 });
+  const [virtualRange, setVirtualRange] = useState({ startUnit: 0, endUnit: 8, columns: 2, gap: 12 });
+  const [adHeights, setAdHeights] = useState<Record<number, number>>({});
+  const handleAdHeight = useCallback((slot: number, height: number) => {
+    setAdHeights((current) => {
+      const previous = current[slot];
+      if (previous !== undefined && Math.abs(previous - height) < 1) {
+        return current;
+      }
+      return { ...current, [slot]: height };
+    });
+  }, []);
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
 
   const [verbsData, setVerbsData] = useState<VerbData[]>([]);
@@ -757,12 +812,6 @@ useEffect(() => {
     const mapTimeout = window.setTimeout(() => setImageMap(newMap), 0);
     return () => window.clearTimeout(mapTimeout);
   }, [conjugationsData]);
-
-  useEffect(() => {
-    if (selectedVerb) document.body.style.overflow = "hidden";
-    else document.body.style.overflow = "unset";
-    return () => { document.body.style.overflow = "unset"; };
-  }, [selectedVerb]);
 
   useEffect(() => {
     const el = panelRef.current;
@@ -906,21 +955,42 @@ useEffect(() => {
     };
 
     const computeRange = () => {
-      const rowStep = cardHeight + gap;
-      const totalRows = Math.ceil(filteredVerbs.length / columns);
+      const units = buildKonjugasiUnits(
+        filteredVerbs.length,
+        columns,
+        cardHeight,
+        gap,
+        adHeights
+      );
 
       const viewportTop = Math.max(0, window.scrollY - gridTop);
       const viewportBottom = Math.max(0, window.scrollY + window.innerHeight - gridTop);
-      const startRow = Math.max(0, Math.min(totalRows, Math.floor(viewportTop / rowStep) - OVERSCAN_ROWS));
-      const endRow = Math.max(startRow, Math.min(totalRows, Math.ceil(viewportBottom / rowStep) + OVERSCAN_ROWS));
+
+      let firstVisible = units.length;
+      for (let index = 0; index < units.length; index += 1) {
+        const unit = units[index];
+        if (unit.top + unit.height >= viewportTop) {
+          firstVisible = index;
+          break;
+        }
+      }
+      let lastVisible = firstVisible;
+      for (let index = firstVisible; index < units.length; index += 1) {
+        const unit = units[index];
+        if (unit.top > viewportBottom) break;
+        lastVisible = index + 1;
+      }
+
+      const startUnit = Math.max(0, firstVisible - OVERSCAN_ROWS);
+      const endUnit = Math.min(units.length, lastVisible + OVERSCAN_ROWS);
 
       setVirtualRange((current) =>
-        current.startRow === startRow &&
-        current.endRow === endRow &&
+        current.startUnit === startUnit &&
+        current.endUnit === endUnit &&
         current.columns === columns &&
         current.gap === gap
           ? current
-          : { startRow, endRow, columns, gap }
+          : { startUnit, endUnit, columns, gap }
       );
     };
 
@@ -948,7 +1018,7 @@ useEffect(() => {
       window.removeEventListener("resize", onResize);
       resizeObserver?.disconnect();
     };
-  }, [filteredVerbs.length, cardHeight, isLoadingKamus]);
+  }, [filteredVerbs.length, cardHeight, isLoadingKamus, adHeights]);
 
   // Animasi kartu masuk saat filter berganti, sama seperti halaman Kosakata.
   const enterSignature = `${deferredLevel}|${deferredType}|${deferredTransitivity}|${availableVerbs.length}`;
@@ -964,14 +1034,29 @@ useEffect(() => {
     return () => window.clearTimeout(timer);
   }, [enter]);
 
-  const totalRows = Math.ceil(filteredVerbs.length / virtualRange.columns);
-  const startRow = Math.min(virtualRange.startRow, totalRows);
-  const endRow = Math.min(Math.max(startRow, virtualRange.endRow), totalRows);
-  const visibleVerbs = filteredVerbs.slice(startRow * virtualRange.columns, endRow * virtualRange.columns);
-  const rowStep = cardHeight + virtualRange.gap;
-  const topSpacerHeight = startRow > 0 ? startRow * rowStep - virtualRange.gap : 0;
-  const remainingRows = Math.max(0, totalRows - endRow);
-  const bottomSpacerHeight = remainingRows > 0 ? remainingRows * rowStep - virtualRange.gap : 0;
+  const gridUnits = useMemo(
+    () =>
+      buildKonjugasiUnits(
+        filteredVerbs.length,
+        virtualRange.columns,
+        cardHeight,
+        virtualRange.gap,
+        adHeights
+      ),
+    [filteredVerbs.length, virtualRange.columns, cardHeight, virtualRange.gap, adHeights]
+  );
+  const totalUnits = gridUnits.length;
+  const startUnit = Math.min(virtualRange.startUnit, totalUnits);
+  const endUnit = Math.min(Math.max(startUnit, virtualRange.endUnit), totalUnits);
+  const visibleUnits = gridUnits.slice(startUnit, endUnit);
+  const topSpacerHeight = startUnit > 0 && startUnit < totalUnits
+    ? gridUnits[startUnit].top - virtualRange.gap
+    : 0;
+  const bottomSpacerHeight = endUnit < totalUnits && endUnit > 0
+    ? gridUnits[totalUnits - 1].top +
+      gridUnits[totalUnits - 1].height -
+      gridUnits[endUnit].top
+    : 0;
 
   const selectedPair: ConjugatedVerb | undefined = selectedVerb?.transitivityPairId
     ? conjugationsData.find((v: ConjugatedVerb) =>
@@ -1107,18 +1192,34 @@ return (
         {topSpacerHeight > 0 && (
           <div aria-hidden="true" className="pointer-events-none" style={{ height: topSpacerHeight, gridColumn: "1 / -1" }} />
         )}
-        {visibleVerbs.map((v, index) => (
-          <VerbCard
-            key={`${v.kanji}-${v.kana}`}
-            verb={v}
-            height={cardHeight}
-            cardImage={imageMap[v.kanji] || bgImages[0]}
-            query={query}
-            onSelect={setSelectedVerb}
-            eager={startRow === 0 && index < virtualRange.columns}
-            highPriority={startRow === 0 && index === 0}
-          />
-        ))}
+        {visibleUnits.map((unit) => {
+          if (unit.kind === "ad") {
+            return (
+              <InFeedAd
+                key={`infeed-ad-${unit.slot}`}
+                slot={unit.slot}
+                onHeight={handleAdHeight}
+              />
+            );
+          }
+          const rowStart = unit.row * virtualRange.columns;
+          const rowVerbs = filteredVerbs.slice(
+            rowStart,
+            rowStart + virtualRange.columns
+          );
+          return rowVerbs.map((v, offset) => (
+            <VerbCard
+              key={`${v.kanji}-${v.kana}`}
+              verb={v}
+              height={cardHeight}
+              cardImage={imageMap[v.kanji] || bgImages[0]}
+              query={query}
+              onSelect={setSelectedVerb}
+              eager={unit.row === 0 && offset < virtualRange.columns}
+              highPriority={unit.row === 0 && offset === 0}
+            />
+          ));
+        })}
         {filteredVerbs.length === 0 && (
           <div className="col-span-full text-center py-10 text-[#A3A099]">Tidak ada kata kerja yang cocok dengan filter atau pencarian saat ini.</div>
         )}

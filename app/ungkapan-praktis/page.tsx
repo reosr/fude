@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import InFeedAd from "@/components/InFeedAd";
+import { Fragment } from "react";
 import { useStudyProgress } from "@/lib/study-progress";
 import {
   ArrowLeft,
@@ -244,24 +246,27 @@ export default function UngkapanPraktisPage() {
               </>
             );
 
-            return category.available ? (
-              <Link
-                key={category.number}
-                href={category.href}
-                className="group pra-cat"
-                style={{ "--i": index } as React.CSSProperties}
-              >
-                {content}
-              </Link>
-            ) : (
-              <div
-                key={category.number}
-                aria-disabled="true"
-                className="pra-cat pra-cat--soon"
-                style={{ "--i": index } as React.CSSProperties}
-              >
-                {content}
-              </div>
+            return (
+              <Fragment key={category.number}>
+                {category.available ? (
+                  <Link
+                    href={category.href}
+                    className="group pra-cat"
+                    style={{ "--i": index } as React.CSSProperties}
+                  >
+                    {content}
+                  </Link>
+                ) : (
+                  <div
+                    aria-disabled="true"
+                    className="pra-cat pra-cat--soon"
+                    style={{ "--i": index } as React.CSSProperties}
+                  >
+                    {content}
+                  </div>
+                )}
+                {index === 4 && <InFeedAd slot={1} />}
+              </Fragment>
             );
           })}
         </div>

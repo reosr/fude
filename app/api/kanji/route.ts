@@ -349,7 +349,7 @@ function jpFormsEntry(text: string): JpFormsEntry {
       if (stem.endsWith("し")) add(stem + "する");
     }
     // bentuk negatif: 行かない → 行く, 食べない → 食べる, しない → する, 来ない → 来る.
-    for (const suffix of ["なかった", "ない"]) {
+    for (const suffix of ["なかった", "なくて", "ない"]) {
       if (t.length > suffix.length && t.endsWith(suffix)) {
         const stem = t.slice(0, -suffix.length);
         if (stem.endsWith("し")) add(stem.slice(0, -1) + "する");
@@ -360,6 +360,27 @@ function jpFormsEntry(text: string): JpFormsEntry {
         }
         if (stem === "し") add("する");
         if (stem === "こ" || stem === "来" || stem === "き") add("来る");
+      }
+    }
+    // bentuk negatif klasik: 休まず → 休む, 行かずに → 行く, 食べぬ → 食べる, せず → する.
+    for (const suffix of ["ずに", "ざる", "ず", "ぬ"]) {
+      if (t.length > suffix.length && t.endsWith(suffix)) {
+        const stem = t.slice(0, -suffix.length);
+        if (stem === "せ") add("する");
+        else if (stem === "し") add("する");
+        else if (stem === "こ" || stem === "来") add("来る");
+        else {
+          if (stem.endsWith("し")) add(stem.slice(0, -1) + "する");
+          else add(stem + "る");
+          const row = GODAN_NEGATIVE_ROW[stem.slice(-1)];
+          if (row) add(stem.slice(0, -1) + row);
+        }
+      }
+    }
+    // bentuk -tari/-dari: 行ったり → 行く, 休んだり → 休む, 食べたり → 食べる.
+    for (const suffix of ["たり", "だり"]) {
+      if (t.length > suffix.length && t.endsWith(suffix)) {
+        process(t.slice(0, -suffix.length) + (suffix === "たり" ? "た" : "だ"));
       }
     }
     // kewajiban: 行かなければ, 行かなくては, 行かなきゃ.

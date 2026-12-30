@@ -17,6 +17,7 @@ import IrodoriConversation, {
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
+import InFeedAd from "@/components/InFeedAd";
 import { IRODORI_PREINTERMEDIATE_1_VISUALS } from "@/lib/grammar-visuals";
 import {
   completeIrodoriLesson,
@@ -175,6 +176,8 @@ export default function IrodoriPreIntermediateLessonOneClient({
         </div>
       </section>
 
+      <InFeedAd slot={1} />
+
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-pale))]">KANJI UTAMA</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Sepuluh kosakata kanji utama</h2></div>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
@@ -204,6 +207,8 @@ export default function IrodoriPreIntermediateLessonOneClient({
         <textarea id="cancel-plans-draft" value={cancelDraft} onChange={(event) => setCancelDraft(event.target.value)} rows={5} placeholder="ごめんなさい。明日のイベントですが、..." className="w-full resize-y rounded-xl border border-white/[0.1] bg-[rgb(var(--fp-bg))] px-3 py-3 font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))] outline-none placeholder:text-[rgb(var(--fp-dim))] focus:border-[rgb(var(--fp-gold-pale)/0.5)]" />
         <div className="flex items-center justify-between gap-3"><p className="text-[10px] text-[rgb(var(--fp-muted))]">Draf hanya digunakan untuk latihan di halaman ini.</p><span className="text-[10px] tabular-nums text-[rgb(var(--fp-gold-pale))]">{cancelDraft.length} karakter</span></div>
       </section>
+
+      <InFeedAd slot={2} />
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-pale))]">SIMULASI SITUASI</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Gunakan bahasa Jepang dalam konteks</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Jawab kelima situasi berikut dengan memilih jawaban yang paling tepat. Semua jawaban harus benar untuk membuka evaluasi.</p></div>
