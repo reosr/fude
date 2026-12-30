@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
 import { getAuraRenderScale } from "@/lib/device-tier";
 import { registerAuraRunner } from "@/lib/aura-scheduler";
+import { useAuraPreviewScale } from "@/components/aura-preview-scale";
 import { ORB_SPAN, renderOrbsGL } from "./spirit-orbs-gl";
 
 /**
@@ -753,6 +754,7 @@ type SpiritOrbsProps = {
 };
 
 export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot, compact, prism = false, ribbons = 0 }: SpiritOrbsProps) {
+  const previewScale = useAuraPreviewScale();
   const wrapRef = useRef<HTMLSpanElement>(null);
   const backRef = useRef<HTMLCanvasElement>(null);
   const frontRef = useRef<HTMLCanvasElement>(null);
@@ -814,7 +816,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
     const resize = () => {
       w = wrap.clientWidth;
       h = wrap.clientHeight;
-      dpr = Math.min(2, window.devicePixelRatio || 1) * getAuraRenderScale();
+      dpr = Math.min(2, window.devicePixelRatio || 1) * getAuraRenderScale() * previewScale;
       const pw = Math.max(1, Math.round(w * SPAN * dpr));
       const ph = Math.max(1, Math.round(h * SPAN * dpr));
       if (back.width !== pw || back.height !== ph) {

@@ -26,6 +26,7 @@ import {
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import "../../../profil/fude-profile-themes.css";
 import InFeedAd from "@/components/InFeedAd";
+import IrodoriConjNote from "@/components/irodori/IrodoriConjNote";
 
 const speakers = IRODORI_SPEAKERS;
 const friendYui = { ...speakers.yui, name: "Yui", role: "Teman" };
@@ -155,7 +156,7 @@ const signExamples = [
 ];
 
 const grammarNotes = [
-  { title: "01 · Bentuk pasif", pattern: "V-(ら)れます", example: <>このホールは、去年建てられました。<br />この部屋は、地域の会議に使われています。</>, romaji: "Kono hooru wa, kyonen tateraremashita. / Kono heya wa, chiiki no kaigi ni tsukawarete imasu.", note: "Bentuk pasif digunakan ketika fokus kalimat ada pada benda atau orang yang menerima tindakan. Untuk kata kerja kelompok 2, hilangkan ます lalu tambahkan られます: 建てます → 建てられます. Untuk kelompok 1, ubah bunyi akhir bentuk kamus ke baris あ lalu tambahkan れます: 使う → 使われます. Kata kerja tidak beraturan: します → されます, 来ます → 来られます." },
+  { title: "01 · Bentuk pasif", conj: ["passive"] as const, pattern: "V-(ら)れます", example: <>このホールは、去年建てられました。<br />この部屋は、地域の会議に使われています。</>, romaji: "Kono hooru wa, kyonen tateraremashita. / Kono heya wa, chiiki no kaigi ni tsukawarete imasu.", note: "Bentuk pasif digunakan ketika fokus kalimat ada pada benda atau orang yang menerima tindakan. Untuk kata kerja kelompok 2, hilangkan ます lalu tambahkan られます: 建てます → 建てられます. Untuk kelompok 1, ubah bunyi akhir bentuk kamus ke baris あ lalu tambahkan れます: 使う → 使われます. Kata kerja tidak beraturan: します → されます, 来ます → 来られます." },
   { title: "02 · Menyatakan sesuatu sudah disiapkan atau dipasang", pattern: "V-てあります", example: <>ロビーに案内のパンフレットが置いてあります。<br />昔の道具が展示してあります。</>, romaji: "Robii ni annai no panfuretto ga oite arimasu. / Mukashi no dougu ga tenji shite arimasu.", note: "Gunakan bentuk て + あります untuk menyatakan keadaan hasil dari tindakan yang sengaja dilakukan seseorang. Fokusnya pada hasil yang masih ada sekarang: 置く → 置いてあります、展示する → 展示してあります. Berbeda dari ています yang lebih sering menyatakan keadaan atau kegiatan berlangsung." },
   { title: "03 · Tidak hanya A, tetapi juga B", pattern: "N1 だけじゃなくて、N2 も～", example: <>この施設には、図書館だけじゃなくて、プールもあります。</>, romaji: "Kono shisetsu ni wa, toshokan dake janakute, puuru mo arimasu.", note: "Pola ini menambahkan informasi lain: bukan hanya N1, N2 juga. Ungkapan だけじゃなくて lebih percakapan; bentuk だけでなくて lebih formal. Partikel も dipakai pada bagian kedua." },
   { title: "04 · Menentukan batas atau kondisi", pattern: "N なら、～", example: <>市内の図書館なら、どこでも返せます。</>, romaji: "Shinai no toshokan nara, doko demo kaesemasu.", note: "なら mengangkat suatu hal sebagai kondisi atau topik: “kalau untuk/perihal ...”. Pada contoh, aturan pengembalian berlaku jika perpustakaannya berada di dalam kota tersebut." },
@@ -398,6 +399,7 @@ export default function IrodoriElementaryTwoLessonThirteenPage() {
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
             <p className="mt-2 font-mincho text-base leading-8 text-[rgb(var(--fp-success))]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-gold-bright))]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
+            {"conj" in item && item.conj ? <IrodoriConjNote forms={item.conj} /> : null}
           </article>
         ))}
       </section>

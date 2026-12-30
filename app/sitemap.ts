@@ -1,10 +1,19 @@
 import type { MetadataRoute } from "next";
+import jlptIndex from "@/data/jlpt-index.json";
 import { SSW_MATERIALS } from "@/lib/ssw-materials";
+import { PRACTICAL_CATEGORIES } from "@/lib/practical-categories";
+import { SITE_URL } from "@/lib/seo";
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://fude-jp.vercel.app").trim();
-const LAST_MODIFIED = "2026-12-28";
+type JlptIndexLevel = {
+  level: string;
+  sets: Array<{ id: string; title: string }>;
+};
 
-const STATIC_PATHS: Array<{ path: string; priority: number; changeFrequency?: "daily" | "weekly" | "monthly" }> = [
+const STATIC_PATHS: Array<{
+  path: string;
+  priority: number;
+  changeFrequency?: "daily" | "weekly" | "monthly";
+}> = [
   { path: "", priority: 1, changeFrequency: "daily" },
   { path: "/belajar", priority: 0.9, changeFrequency: "weekly" },
   { path: "/irodori", priority: 0.9, changeFrequency: "weekly" },
@@ -26,31 +35,77 @@ const STATIC_PATHS: Array<{ path: string; priority: number; changeFrequency?: "d
   { path: "/privasi", priority: 0.3, changeFrequency: "monthly" },
 ];
 
+const IRODORI_LEVELS = ["starter", "elementary-1", "elementary-2", "pre-intermediate"];
+const IRODORI_LESSON_COUNT = 18;
+const LAST_MODIFIED = "2026-12-31";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const entries: MetadataRoute.Sitemap = STATIC_PATHS.map(({ path, priority, changeFrequency }) => ({
-    url: `${SITE_URL}${path}`,
-    lastModified: LAST_MODIFIED,
-    changeFrequency,
-    priority,
-  }));
+  const lastModified = LAST_MODIFIED;
+  const entries: MetadataRoute.Sitemap = STATIC_PATHS.map(
+    ({ path, priority, changeFrequency }) => ({
+      url: `${SITE_URL}${path}`,
+      lastModified,
+      changeFrequency,
+      priority,
+    })
+  );
+
+  for (const category of PRACTICAL_CATEGORIES) {
+    entries.push({
+      url: `${SITE_URL}/ungkapan-praktis/${category.id}`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    });
+  }
+
+  for (const level of IRODORI_LEVELS) {
+    for (let lesson = 1; lesson <= IRODORI_LESSON_COUNT; lesson += 1) {
+      entries.push({
+        url: `${SITE_URL}/irodori/${level}/lesson-${lesson}`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.5,
+      });
+    }
+  }
+
+  for (const levelData of jlptIndex as JlptIndexLevel[]) {
+    if (!levelData.sets.length) continue;
+    const level = levelData.level.toUpperCase();
+    entries.push({
+      url: `${SITE_URL}/jlpt/${level}`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    });
+    for (const set of levelData.sets) {
+      entries.push({
+        url: `${SITE_URL}/jlpt/${level}/${set.id}`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.6,
+      });
+    }
+  }
 
   for (const field of SSW_MATERIALS) {
     entries.push(
       {
         url: `${SITE_URL}/ssw/${field.id}`,
-        lastModified: LAST_MODIFIED,
+        lastModified,
         changeFrequency: "weekly",
         priority: 0.8,
       },
       {
         url: `${SITE_URL}/ssw/${field.id}/istilah`,
-        lastModified: LAST_MODIFIED,
+        lastModified,
         changeFrequency: "monthly",
         priority: 0.6,
       },
       {
         url: `${SITE_URL}/ssw/${field.id}/tes`,
-        lastModified: LAST_MODIFIED,
+        lastModified,
         changeFrequency: "monthly",
         priority: 0.5,
       }
@@ -59,7 +114,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const chapter of field.chapters) {
       entries.push({
         url: `${SITE_URL}/ssw/${field.id}/${chapter.number}`,
-        lastModified: LAST_MODIFIED,
+        lastModified,
         changeFrequency: "monthly",
         priority: 0.6,
       });

@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { getAuraRenderScale } from "@/lib/device-tier";
 import { registerAuraRunner } from "@/lib/aura-scheduler";
+import { useAuraPreviewScale } from "@/components/aura-preview-scale";
 import { AURA_LIFT, AURA_SPAN, drawFx, surgeEnv } from "./aura-fx";
 
 type Theme = "dark" | "light" | "cute" | "circle" | "cyber";
@@ -1400,6 +1401,7 @@ const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
 export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 1, signature = 0, tier = 0, fx = 1 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const previewScale = useAuraPreviewScale();
   const kindNow: Theme = theme ?? (smoke > 0 ? "dark" : "light");
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
@@ -1441,7 +1443,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       cur.embers += (g0.embers - cur.embers) * k;
       cur.grade += (g0.grade - cur.grade) * k;
 
-      const size = Math.max(1, Math.round(canvas.clientWidth * RES * getAuraRenderScale()));
+      const size = Math.max(1, Math.round(canvas.clientWidth * RES * getAuraRenderScale() * previewScale));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
       // Pratinjau diam dimulai setelah ledakan surge awal, supaya detail FX terbaca tenang.

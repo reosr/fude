@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import BackButton from "@/components/BackButton";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Kebijakan Privasi — Fude",
+export const metadata: Metadata = pageMetadata({
+  title: "Kebijakan Privasi",
   description:
     "Kebijakan privasi Fude: data yang dikumpulkan, cara pemakaian, dan hak pengguna.",
-};
+  path: "/privasi",
+});
 
 const CONTACT_EMAIL = "fude.jp@gmail.com";
 const UPDATED_AT = "28 Desember 2026";

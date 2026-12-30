@@ -674,6 +674,8 @@ def check_server(base_url: str, timeout: float, required_voice_ids: set[str]) ->
 
 TTS_OVERRIDES = {
     "ほうほう": "方法",
+    "はいそう": "配送",
+    "うんこうけいかく": "運行計画",
 }
 
 

@@ -186,6 +186,198 @@
         "reading": "おむつ",
         "romaji": "omutsu",
         "meaning": "Popok"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "Aman / keselamatan"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>勤務表<rt>きんむひょう</rt></ruby>",
+        "reading": "きんむひょう",
+        "romaji": "kinmuhyou",
+        "meaning": "Jadwal kerja / shift"
+      },
+      {
+        "word": "<ruby>歩行<rt>ほこう</rt></ruby>",
+        "reading": "ほこう",
+        "romaji": "hokou",
+        "meaning": "Berjalan"
+      },
+      {
+        "word": "<ruby>薬<rt>くすり</rt></ruby>",
+        "reading": "くすり",
+        "romaji": "kusuri",
+        "meaning": "Obat"
+      },
+      {
+        "word": "<ruby>連絡帳<rt>れんらくちょう</rt></ruby>",
+        "reading": "れんらくちょう",
+        "romaji": "renrakuchou",
+        "meaning": "Buku catatan komunikasi"
+      },
+      {
+        "word": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>",
+        "reading": "きゅうきゅうしゃ",
+        "romaji": "kyuukyuusha",
+        "meaning": "Ambulans"
+      },
+      {
+        "word": "<ruby>浴室<rt>よくしつ</rt></ruby>",
+        "reading": "よくしつ",
+        "romaji": "yokushitsu",
+        "meaning": "Ruang mandi"
+      },
+      {
+        "word": "<ruby>記憶<rt>きおく</rt></ruby>",
+        "reading": "きおく",
+        "romaji": "kioku",
+        "meaning": "Ingatan / memori"
+      },
+      {
+        "word": "<ruby>清掃<rt>せいそう</rt></ruby>",
+        "reading": "せいそう",
+        "romaji": "seisou",
+        "meaning": "Pembersihan"
       }
     ],
     "phrases": [
@@ -348,6 +540,192 @@
         "reading": "あんぜん",
         "romaji": "anzen",
         "meaning": "Keselamatan"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "ゴミ<ruby>箱<rt>ばこ</rt></ruby>",
+        "reading": "ゴミばこ",
+        "romaji": "gomibako",
+        "meaning": "Tempat sampah"
+      },
+      {
+        "word": "<ruby>水拭<rt>みずぶ</rt></ruby>き",
+        "reading": "みずぶき",
+        "romaji": "mizubuki",
+        "meaning": "Menyeka dengan kain basah"
+      },
+      {
+        "word": "<ruby>消毒液<rt>しょうどくりょう</rt></ruby>",
+        "reading": "しょうどくりょう",
+        "romaji": "shoudokuryou",
+        "meaning": "Cairan disinfektan"
+      },
+      {
+        "word": "<ruby>備品<rt>びひん</rt></ruby>",
+        "reading": "びひん",
+        "romaji": "bihin",
+        "meaning": "Perlengkapan / stok barang"
+      },
+      {
+        "word": "<ruby>汚<rt>よご</rt></ruby>れ",
+        "reading": "よごれ",
+        "romaji": "yogore",
+        "meaning": "Kotoran / noda"
+      },
+      {
+        "word": "<ruby>転落<rt>てんらく</rt></ruby>",
+        "reading": "てんらく",
+        "romaji": "tenraku",
+        "meaning": "Terjatuh / jatuh"
+      },
+      {
+        "word": "<ruby>分別<rt>ぶんべつ</rt></ruby>",
+        "reading": "ぶんべつ",
+        "romaji": "bunbetsu",
+        "meaning": "Pemilahan sampah"
+      },
+      {
+        "word": "<ruby>満足<rt>まんぞく</rt></ruby>",
+        "reading": "まんぞく",
+        "romaji": "manzoku",
+        "meaning": "Kepuasan / puas"
       }
     ],
     "phrases": [
@@ -510,6 +888,156 @@
         "reading": "しゅっか",
         "romaji": "shukka",
         "meaning": "Pengiriman"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>仕様書<rt>しようしょ</rt></ruby>",
+        "reading": "しようしょ",
+        "romaji": "shiyousho",
+        "meaning": "Lembar spesifikasi"
+      },
+      {
+        "word": "<ruby>溶接面<rt>ようせつめん</rt></ruby>",
+        "reading": "ようせつめん",
+        "romaji": "yousetsumen",
+        "meaning": "Topeng las"
+      },
+      {
+        "word": "ノギス",
+        "reading": "ノギス",
+        "romaji": "nogisu",
+        "meaning": "Jangka sorong"
+      },
+      {
+        "word": "<ruby>計量<rt>けいりょう</rt></ruby>",
+        "reading": "けいりょう",
+        "romaji": "keiryou",
+        "meaning": "Penimbangan / pengukuran"
+      },
+      {
+        "word": "ベルト",
+        "reading": "ベルト",
+        "romaji": "beruto",
+        "meaning": "Sabuk mesin"
+      },
+      {
+        "word": "<ruby>定位置<rt>ていいち</rt></ruby>",
+        "reading": "ていいち",
+        "romaji": "teiichi",
+        "meaning": "Posisi tetap"
+      },
+      {
+        "word": "<ruby>申<rt>もう</rt></ruby>し<ruby>送<rt>おく</rt></ruby>り",
+        "reading": "もうしおくり",
+        "romaji": "moushiokuri",
+        "meaning": "Serah terima lisan"
+      },
+      {
+        "word": "<ruby>生産性<rt>せいさんせい</rt></ruby>",
+        "reading": "せいさんせい",
+        "romaji": "seisansei",
+        "meaning": "Produktivitas"
       }
     ],
     "phrases": [
@@ -732,6 +1260,180 @@
         "reading": "やね",
         "romaji": "yane",
         "meaning": "Atap"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "Aman / keselamatan"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>保護具<rt>ほごぐ</rt></ruby>",
+        "reading": "ほごぐ",
+        "romaji": "hogogu",
+        "meaning": "Alat pelindung diri"
+      },
+      {
+        "word": "<ruby>排水<rt>はいすい</rt></ruby>",
+        "reading": "はいすい",
+        "romaji": "haisui",
+        "meaning": "Drainase / pembuangan air"
+      },
+      {
+        "word": "<ruby>資格<rt>しかく</rt></ruby>",
+        "reading": "しかく",
+        "romaji": "shikaku",
+        "meaning": "Kualifikasi / lisensi"
+      },
+      {
+        "word": "<ruby>墜落<rt>ついらく</rt></ruby>",
+        "reading": "ついらく",
+        "romaji": "tsuiraku",
+        "meaning": "Jatuh dari ketinggian"
+      },
+      {
+        "word": "<ruby>生<rt>なま</rt></ruby>コン",
+        "reading": "なまコン",
+        "romaji": "namakon",
+        "meaning": "Beton siap pakai"
+      },
+      {
+        "word": "<ruby>工具<rt>こうぐ</rt></ruby>",
+        "reading": "こうぐ",
+        "romaji": "kougu",
+        "meaning": "Perkakas"
+      },
+      {
+        "word": "<ruby>危険予知<rt>きけんよち</rt></ruby>",
+        "reading": "きけんよち",
+        "romaji": "kikenyochi",
+        "meaning": "Prediksi bahaya"
+      },
+      {
+        "word": "<ruby>是正<rt>ぜせい</rt></ruby>",
+        "reading": "ぜせい",
+        "romaji": "zesei",
+        "meaning": "Perbaikan / tindakan koreksi"
       }
     ],
     "phrases": [
@@ -894,6 +1596,186 @@
         "reading": "あんぜん",
         "romaji": "anzen",
         "meaning": "Keselamatan"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>溶接棒<rt>ようせつぼう</rt></ruby>",
+        "reading": "ようせつぼう",
+        "romaji": "yousetsubou",
+        "meaning": "Batang las"
+      },
+      {
+        "word": "<ruby>継手<rt>つぎて</rt></ruby>",
+        "reading": "つぎて",
+        "romaji": "tsugite",
+        "meaning": "Sambungan komponen / pipa"
+      },
+      {
+        "word": "<ruby>酸欠<rt>さんけつ</rt></ruby>",
+        "reading": "さんけつ",
+        "romaji": "sanketsu",
+        "meaning": "Kekurangan oksigen"
+      },
+      {
+        "word": "<ruby>完成<rt>かんせい</rt></ruby>",
+        "reading": "かんせい",
+        "romaji": "kansei",
+        "meaning": "Selesai / penyelesaian"
+      },
+      {
+        "word": "<ruby>漏水<rt>ろうすい</rt></ruby>",
+        "reading": "ろうすい",
+        "romaji": "rousui",
+        "meaning": "Kebocoran air"
+      },
+      {
+        "word": "<ruby>玉掛<rt>たまか</rt></ruby>け",
+        "reading": "たまかけ",
+        "romaji": "tamakake",
+        "meaning": "Pemasangan sling"
+      },
+      {
+        "word": "<ruby>試運転<rt>しうんてん</rt></ruby>",
+        "reading": "しうんてん",
+        "romaji": "shiunten",
+        "meaning": "Uji fungsi / uji coba"
+      },
+      {
+        "word": "<ruby>可燃物<rt>かねんぶつ</rt></ruby>",
+        "reading": "かねんぶつ",
+        "romaji": "kanenbutsu",
+        "meaning": "Bahan mudah terbakar"
       }
     ],
     "phrases": [
@@ -1056,6 +1938,192 @@
         "reading": "あんぜん",
         "romaji": "anzen",
         "meaning": "Keselamatan"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>整備士<rt>せいびし</rt></ruby>",
+        "reading": "せいびし",
+        "romaji": "seibishi",
+        "meaning": "Mekanik / teknisi otomotif"
+      },
+      {
+        "word": "トルクレンチ",
+        "reading": "トルクレンチ",
+        "romaji": "torukurenchi",
+        "meaning": "Kunci torsi"
+      },
+      {
+        "word": "<ruby>保証<rt>ほしょう</rt></ruby>",
+        "reading": "ほしょう",
+        "romaji": "hoshou",
+        "meaning": "Garansi"
+      },
+      {
+        "word": "<ruby>記録簿<rt>きろくぼ</rt></ruby>",
+        "reading": "きろくぼ",
+        "romaji": "kirokubo",
+        "meaning": "Buku catatan"
+      },
+      {
+        "word": "<ruby>予約表<rt>よやくひょう</rt></ruby>",
+        "reading": "よやくひょう",
+        "romaji": "yoyakuhyou",
+        "meaning": "Jadwal reservasi"
+      },
+      {
+        "word": "<ruby>回路図<rt>かいろず</rt></ruby>",
+        "reading": "かいろず",
+        "romaji": "kairozu",
+        "meaning": "Diagram rangkaian"
+      },
+      {
+        "word": "<ruby>純正部品<rt>じゅんせいぶひん</rt></ruby>",
+        "reading": "じゅんせいぶひん",
+        "romaji": "junseibuhin",
+        "meaning": "Suku cadang asli"
+      },
+      {
+        "word": "<ruby>絶縁<rt>ぜついん</rt></ruby>",
+        "reading": "ぜついん",
+        "romaji": "zetsuin",
+        "meaning": "Isolasi listrik"
       }
     ],
     "phrases": [
@@ -1218,6 +2286,198 @@
         "reading": "あんない",
         "romaji": "annai",
         "meaning": "Panduan / informasi"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "チェックイン",
+        "reading": "チェックイン",
+        "romaji": "chekkuin",
+        "meaning": "Check-in"
+      },
+      {
+        "word": "<ruby>出発便<rt>しゅっぱつびん</rt></ruby>",
+        "reading": "しゅっぱつびん",
+        "romaji": "shuppatsubin",
+        "meaning": "Penerbangan keberangkatan"
+      },
+      {
+        "word": "<ruby>電子機器<rt>でんしきき</rt></ruby>",
+        "reading": "でんしきき",
+        "romaji": "denshikiki",
+        "meaning": "Perangkat elektronik"
+      },
+      {
+        "word": "<ruby>介助<rt>かいじょ</rt></ruby>",
+        "reading": "かいじょ",
+        "romaji": "kaijo",
+        "meaning": "Bantuan / pendampingan"
+      },
+      {
+        "word": "<ruby>機内清掃<rt>きないせいそう</rt></ruby>",
+        "reading": "きないせいそう",
+        "romaji": "kinaiseisou",
+        "meaning": "Pembersihan kabin"
+      },
+      {
+        "word": "<ruby>紛失届<rt>ふんしつとどけ</rt></ruby>",
+        "reading": "ふんしつとどけ",
+        "romaji": "funshitsutodoke",
+        "meaning": "Surat laporan kehilangan"
+      },
+      {
+        "word": "<ruby>遅延証明書<rt>ちえんしょうめいしょ</rt></ruby>",
+        "reading": "ちえんしょうめいしょ",
+        "romaji": "chienshoumeisho",
+        "meaning": "Surat keterangan keterlambatan"
+      },
+      {
+        "word": "<ruby>代替便<rt>だいたいびん</rt></ruby>",
+        "reading": "だいたいびん",
+        "romaji": "daitaibin",
+        "meaning": "Penerbangan pengganti"
       }
     ],
     "phrases": [
@@ -1440,6 +2700,204 @@
         "reading": "へや",
         "romaji": "heya",
         "meaning": "Kamar"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "Aman / keselamatan"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "ロビー",
+        "reading": "ロビー",
+        "romaji": "robii",
+        "meaning": "Lobi"
+      },
+      {
+        "word": "ルームサービス",
+        "reading": "ルームサービス",
+        "romaji": "ruumusaabisu",
+        "meaning": "Layanan kamar"
+      },
+      {
+        "word": "<ruby>要望<rt>ようぼう</rt></ruby>",
+        "reading": "ようぼう",
+        "romaji": "youbou",
+        "meaning": "Permintaan / keinginan tamu"
+      },
+      {
+        "word": "<ruby>精算<rt>せいさん</rt></ruby>",
+        "reading": "せいさん",
+        "romaji": "seisan",
+        "meaning": "Pelunasan / pembayaran"
+      },
+      {
+        "word": "リネン",
+        "reading": "リネン",
+        "romaji": "rinen",
+        "meaning": "Linen / perlengkapan kain"
+      },
+      {
+        "word": "<ruby>配膳<rt>はいぜん</rt></ruby>",
+        "reading": "はいぜん",
+        "romaji": "haizen",
+        "meaning": "Menyajikan makanan"
+      },
+      {
+        "word": "<ruby>車椅子<rt>くるまいす</rt></ruby>",
+        "reading": "くるまいす",
+        "romaji": "kurumaisu",
+        "meaning": "Kursi roda"
+      },
+      {
+        "word": "<ruby>避難経路<rt>ひなんけいろ</rt></ruby>",
+        "reading": "ひなんけいろ",
+        "romaji": "hinankeiro",
+        "meaning": "Jalur evakuasi"
       }
     ],
     "phrases": [
@@ -1602,6 +3060,198 @@
         "reading": "じこ",
         "romaji": "jiko",
         "meaning": "Kecelakaan"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "Aman / keselamatan"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>朝礼<rt>ちょうれい</rt></ruby>",
+        "reading": "ちょうれい",
+        "romaji": "chourei",
+        "meaning": "Apel pagi"
+      },
+      {
+        "word": "<ruby>積載量<rt>せきさいりょう</rt></ruby>",
+        "reading": "せきさいりょう",
+        "romaji": "sekisairyou",
+        "meaning": "Kapasitas muatan"
+      },
+      {
+        "word": "<ruby>到着<rt>とうちゃく</rt></ruby>",
+        "reading": "とうちゃく",
+        "romaji": "touchaku",
+        "meaning": "Kedatangan / tiba"
+      },
+      {
+        "word": "<ruby>徐行<rt>じょこう</rt></ruby>",
+        "reading": "じょこう",
+        "romaji": "jokou",
+        "meaning": "Melaju pelan"
+      },
+      {
+        "word": "<ruby>棚卸<rt>たなおろ</rt></ruby>し",
+        "reading": "たなおろし",
+        "romaji": "tanaoroshi",
+        "meaning": "Stock opname"
+      },
+      {
+        "word": "<ruby>点検記録<rt>てんけんきろく</rt></ruby>",
+        "reading": "てんけんきろく",
+        "romaji": "tenkenkiroku",
+        "meaning": "Catatan pemeriksaan"
+      },
+      {
+        "word": "<ruby>車間距離<rt>しゃかんきょり</rt></ruby>",
+        "reading": "しゃかんきょり",
+        "romaji": "shakankyori",
+        "meaning": "Jarak antar kendaraan"
+      },
+      {
+        "word": "<ruby>不在票<rt>ふざいひょう</rt></ruby>",
+        "reading": "ふざいひょう",
+        "romaji": "fuzaihyou",
+        "meaning": "Surat pemberitahuan penerima tidak ada"
       }
     ],
     "phrases": [
@@ -1764,6 +3414,204 @@
         "reading": "あんぜん",
         "romaji": "anzen",
         "meaning": "Keselamatan"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>踏切<rt>ふみきり</rt></ruby>",
+        "reading": "ふみきり",
+        "romaji": "fumikiri",
+        "meaning": "Perlintasan kereta"
+      },
+      {
+        "word": "<ruby>行<rt>い</rt></ruby>き<ruby>先<rt>さき</rt></ruby>",
+        "reading": "いきさき",
+        "romaji": "ikisaki",
+        "meaning": "Tujuan / arah tujuan"
+      },
+      {
+        "word": "<ruby>発車<rt>はっしゃ</rt></ruby>ベル",
+        "reading": "はっしゃベル",
+        "romaji": "hasshaberu",
+        "meaning": "Bel keberangkatan"
+      },
+      {
+        "word": "<ruby>車両基地<rt>しゃりょうきち</rt></ruby>",
+        "reading": "しゃりょうきち",
+        "romaji": "sharyoukichi",
+        "meaning": "Depo kereta"
+      },
+      {
+        "word": "<ruby>定期券<rt>ていきけん</rt></ruby>",
+        "reading": "ていきけん",
+        "romaji": "teikiken",
+        "meaning": "Tiket langganan"
+      },
+      {
+        "word": "<ruby>点字<rt>てんじ</rt></ruby>ブロック",
+        "reading": "てんじブロック",
+        "romaji": "tenjiburokku",
+        "meaning": "Ubin pemandu tunanetra"
+      },
+      {
+        "word": "<ruby>振替券<rt>ふりかえけん</rt></ruby>",
+        "reading": "ふりかえけん",
+        "romaji": "furikaeken",
+        "meaning": "Tiket pengganti"
+      },
+      {
+        "word": "<ruby>容体<rt>ようだい</rt></ruby>",
+        "reading": "ようだい",
+        "romaji": "youdai",
+        "meaning": "Kondisi / keadaan pasien"
       }
     ],
     "phrases": [
@@ -1986,6 +3834,180 @@
         "reading": "のうか",
         "romaji": "nouka",
         "meaning": "Petani / rumah tangga tani"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "Aman / keselamatan"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>耕<rt>たがや</rt></ruby>す",
+        "reading": "たがやす",
+        "romaji": "tagayasu",
+        "meaning": "Membajak / mengolah tanah"
+      },
+      {
+        "word": "<ruby>摘<rt>つ</rt></ruby>む",
+        "reading": "つむ",
+        "romaji": "tsumu",
+        "meaning": "Memetik"
+      },
+      {
+        "word": "<ruby>農道<rt>のうどう</rt></ruby>",
+        "reading": "のうどう",
+        "romaji": "noudou",
+        "meaning": "Jalan usaha tani"
+      },
+      {
+        "word": "<ruby>防除<rt>ぼうじょ</rt></ruby>",
+        "reading": "ぼうじょ",
+        "romaji": "boujo",
+        "meaning": "Pengendalian hama"
+      },
+      {
+        "word": "<ruby>保温<rt>ほおん</rt></ruby>",
+        "reading": "ほおん",
+        "romaji": "hoon",
+        "meaning": "Menjaga suhu hangat"
+      },
+      {
+        "word": "<ruby>規格<rt>きかく</rt></ruby>",
+        "reading": "きかく",
+        "romaji": "kikaku",
+        "meaning": "Standar ukuran / spesifikasi"
+      },
+      {
+        "word": "<ruby>休息<rt>きゅうそく</rt></ruby>",
+        "reading": "きゅうそく",
+        "romaji": "kyuusoku",
+        "meaning": "Istirahat sejenak"
+      },
+      {
+        "word": "<ruby>目標<rt>もくひょう</rt></ruby>",
+        "reading": "もくひょう",
+        "romaji": "mokuhyou",
+        "meaning": "Target / tujuan"
       }
     ],
     "phrases": [
@@ -2148,6 +4170,204 @@
         "reading": "あんぜん",
         "romaji": "anzen",
         "meaning": "Keselamatan"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>出港<rt>しゅっこう</rt></ruby>",
+        "reading": "しゅっこう",
+        "romaji": "shukkou",
+        "meaning": "Keberangkatan kapal dari pelabuhan"
+      },
+      {
+        "word": "<ruby>漁獲量<rt>ぎょかくりょう</rt></ruby>",
+        "reading": "ぎょかくりょう",
+        "romaji": "gyokakuryou",
+        "meaning": "Jumlah hasil tangkapan"
+      },
+      {
+        "word": "<ruby>波高<rt>はこう</rt></ruby>",
+        "reading": "はこう",
+        "romaji": "hakou",
+        "meaning": "Tinggi gelombang"
+      },
+      {
+        "word": "<ruby>転落防止<rt>てんらくぼうし</rt></ruby>",
+        "reading": "てんらくぼうし",
+        "romaji": "tenrakuboushi",
+        "meaning": "Pencegahan jatuh"
+      },
+      {
+        "word": "<ruby>衛生管理<rt>えいせいかんり</rt></ruby>",
+        "reading": "えいせいかんり",
+        "romaji": "eiseikanri",
+        "meaning": "Manajemen higiene"
+      },
+      {
+        "word": "<ruby>真空包装<rt>しんくうほうそう</rt></ruby>",
+        "reading": "しんくうほうそう",
+        "romaji": "shinkuuhousou",
+        "meaning": "Pengemasan vakum"
+      },
+      {
+        "word": "<ruby>先入<rt>さきい</rt></ruby>れ<ruby>先出<rt>さきだ</rt></ruby>し",
+        "reading": "さきいれさきだし",
+        "romaji": "sakiiresakidashi",
+        "meaning": "Masuk pertama keluar pertama (FIFO)"
+      },
+      {
+        "word": "<ruby>安全柵<rt>あんぜんさく</rt></ruby>",
+        "reading": "あんぜんさく",
+        "romaji": "anzensaku",
+        "meaning": "Pagar pengaman"
       }
     ],
     "phrases": [
@@ -2370,6 +4590,204 @@
         "reading": "かねつ",
         "romaji": "kanetsu",
         "meaning": "Pemanasan"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "Aman / keselamatan"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "アレルギー",
+        "reading": "アレルギー",
+        "romaji": "arerugii",
+        "meaning": "Alergen / alergi"
+      },
+      {
+        "word": "<ruby>計量器<rt>けいりょうき</rt></ruby>",
+        "reading": "けいりょうき",
+        "romaji": "keiryouki",
+        "meaning": "Alat timbangan / ukur"
+      },
+      {
+        "word": "<ruby>包装機<rt>ほうそうき</rt></ruby>",
+        "reading": "ほうそうき",
+        "romaji": "housouki",
+        "meaning": "Mesin pengemas"
+      },
+      {
+        "word": "<ruby>冷却<rt>れいきゃく</rt></ruby>",
+        "reading": "れいきゃく",
+        "romaji": "reikyaku",
+        "meaning": "Pendinginan"
+      },
+      {
+        "word": "<ruby>健康<rt>けんこう</rt></ruby>チェック",
+        "reading": "けんこうチェック",
+        "romaji": "kenkouchekku",
+        "meaning": "Pemeriksaan kesehatan"
+      },
+      {
+        "word": "<ruby>温度記録<rt>おんどきろく</rt></ruby>",
+        "reading": "おんどきろく",
+        "romaji": "ondokiroku",
+        "meaning": "Catatan suhu"
+      },
+      {
+        "word": "<ruby>重量検査<rt>じゅうりょうけんさ</rt></ruby>",
+        "reading": "じゅうりょうけんさ",
+        "romaji": "juuryoukensa",
+        "meaning": "Pemeriksaan berat"
+      },
+      {
+        "word": "<ruby>返品<rt>へんぴん</rt></ruby>",
+        "reading": "へんぴん",
+        "romaji": "henpin",
+        "meaning": "Barang retur"
       }
     ],
     "phrases": [
@@ -2592,6 +5010,192 @@
         "reading": "のみもの",
         "romaji": "nomimono",
         "meaning": "Minuman"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "Aman / keselamatan"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "お<ruby>通<rt>とお</rt></ruby>し",
+        "reading": "おとおし",
+        "romaji": "otooshi",
+        "meaning": "Hidangan pembuka kecil"
+      },
+      {
+        "word": "<ruby>支払<rt>しはら</rt></ruby>い",
+        "reading": "しはらい",
+        "romaji": "shiharai",
+        "meaning": "Pembayaran"
+      },
+      {
+        "word": "おすすめ",
+        "reading": "おすすめ",
+        "romaji": "osusume",
+        "meaning": "Rekomendasi / menu andalan"
+      },
+      {
+        "word": "<ruby>順番待<rt>じゅんばんま</rt></ruby>ち",
+        "reading": "じゅんばんまち",
+        "romaji": "junbanmachi",
+        "meaning": "Menunggu giliran"
+      },
+      {
+        "word": "<ruby>下<rt>した</rt></ruby>ごしらえ",
+        "reading": "したごしらえ",
+        "romaji": "shitagoshirae",
+        "meaning": "Persiapan bahan masakan"
+      },
+      {
+        "word": "<ruby>返金<rt>へんきん</rt></ruby>",
+        "reading": "へんきん",
+        "romaji": "henkin",
+        "meaning": "Pengembalian uang"
+      },
+      {
+        "word": "<ruby>取<rt>と</rt></ruby>り<ruby>分<rt>わ</rt></ruby>け",
+        "reading": "とりわけ",
+        "romaji": "toriwake",
+        "meaning": "Membagi makanan ke piring kecil"
+      },
+      {
+        "word": "<ruby>戸締<rt>とじ</rt></ruby>まり",
+        "reading": "とじまり",
+        "romaji": "tojimari",
+        "meaning": "Penguncian pintu dan jendela"
       }
     ],
     "phrases": [
@@ -2754,6 +5358,192 @@
         "reading": "さぎょうぎ",
         "romaji": "sagyougi",
         "meaning": "Seragam kerja"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>伐倒<rt>ばっとう</rt></ruby>",
+        "reading": "ばっとう",
+        "romaji": "battou",
+        "meaning": "Penebangan pohon (rebah)"
+      },
+      {
+        "word": "<ruby>安全確認<rt>あんぜんかくにん</rt></ruby>",
+        "reading": "あんぜんかくにん",
+        "romaji": "anzenkakunin",
+        "meaning": "Pengecekan keselamatan"
+      },
+      {
+        "word": "<ruby>枝払<rt>えだばら</rt></ruby>い",
+        "reading": "えだばらい",
+        "romaji": "edabarai",
+        "meaning": "Pemangkasan dahan"
+      },
+      {
+        "word": "<ruby>入山届<rt>にゅうざんとどけ</rt></ruby>",
+        "reading": "にゅうざんとどけ",
+        "romaji": "nyuuzantodoke",
+        "meaning": "Laporan masuk hutan"
+      },
+      {
+        "word": "<ruby>獣害<rt>じゅうがい</rt></ruby>",
+        "reading": "じゅうがい",
+        "romaji": "juugai",
+        "meaning": "Kerusakan akibat satwa liar"
+      },
+      {
+        "word": "<ruby>目立<rt>めた</rt></ruby>て",
+        "reading": "めたて",
+        "romaji": "metate",
+        "meaning": "Pengasahan gigi gergaji"
+      },
+      {
+        "word": "<ruby>積載量<rt>せきさいりょう</rt></ruby>",
+        "reading": "せきさいりょう",
+        "romaji": "sekisairyou",
+        "meaning": "Kapasitas muatan"
+      },
+      {
+        "word": "<ruby>雨具<rt>あまぐ</rt></ruby>",
+        "reading": "あまぐ",
+        "romaji": "amagu",
+        "meaning": "Pakaian hujan"
       }
     ],
     "phrases": [
@@ -2916,6 +5706,198 @@
         "reading": "てんけん",
         "romaji": "tenken",
         "meaning": "Pemeriksaan"
+      },
+      {
+        "word": "<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "じかん",
+        "romaji": "jikan",
+        "meaning": "Waktu / jam"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      },
+      {
+        "word": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "reading": "じょうし",
+        "romaji": "joushi",
+        "meaning": "Atasan"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>同僚<rt>どうりょう</rt></ruby>",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "Rekan kerja"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan / melapor"
+      },
+      {
+        "word": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "Kontak / pemberitahuan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Pengecekan / konfirmasi"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya / berbahaya"
+      },
+      {
+        "word": "<ruby>注意<rt>ちゅうい</rt></ruby>",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "Perhatian / hati-hati"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas / alat"
+      },
+      {
+        "word": "<ruby>準備<rt>じゅんび</rt></ruby>",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "Persiapan / menyiapkan"
+      },
+      {
+        "word": "<ruby>片付<rt>かたづ</rt></ruby>け",
+        "reading": "かたづけ",
+        "romaji": "katazuke",
+        "meaning": "Beres-beres / merapikan"
+      },
+      {
+        "word": "<ruby>手伝<rt>てつだ</rt></ruby>う",
+        "reading": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "Membantu"
+      },
+      {
+        "word": "<ruby>終<rt>お</rt></ruby>わる",
+        "reading": "おわる",
+        "romaji": "owaru",
+        "meaning": "Selesai / berakhir"
+      },
+      {
+        "word": "<ruby>始<rt>はじ</rt></ruby>まる",
+        "reading": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "Mulai / dimulai"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaning": "Istirahat / tidak bekerja"
+      },
+      {
+        "word": "<ruby>分<rt>わ</rt></ruby>かる",
+        "reading": "わかる",
+        "romaji": "wakaru",
+        "meaning": "Paham / mengerti"
+      },
+      {
+        "word": "できる",
+        "reading": "できる",
+        "romaji": "dekiru",
+        "meaning": "Bisa / mampu"
+      },
+      {
+        "word": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "reading": "おねがい",
+        "romaji": "onegai",
+        "meaning": "Permintaan / tolong"
+      },
+      {
+        "word": "ありがとう",
+        "reading": "ありがとう",
+        "romaji": "arigatou",
+        "meaning": "Terima kasih"
+      },
+      {
+        "word": "すみません",
+        "reading": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "Maaf / permisi"
+      },
+      {
+        "word": "ください",
+        "reading": "ください",
+        "romaji": "kudasai",
+        "meaning": "Tolong / mohon"
+      },
+      {
+        "word": "<ruby>切削<rt>せっさく</rt></ruby>",
+        "reading": "せっさく",
+        "romaji": "sessaku",
+        "meaning": "Pemotongan / perautan"
+      },
+      {
+        "word": "<ruby>含水率<rt>がんすいりつ</rt></ruby>",
+        "reading": "がんすいりつ",
+        "romaji": "gansuiritsu",
+        "meaning": "Kadar air"
+      },
+      {
+        "word": "クランプ",
+        "reading": "クランプ",
+        "romaji": "kuranpu",
+        "meaning": "Penjepit / klem"
+      },
+      {
+        "word": "<ruby>検品<rt>けんぴん</rt></ruby>",
+        "reading": "けんぴん",
+        "romaji": "kenpin",
+        "meaning": "Pemeriksaan produk"
+      },
+      {
+        "word": "<ruby>反<rt>そ</rt></ruby>り",
+        "reading": "そり",
+        "romaji": "sori",
+        "meaning": "Lengkungan / papan melengkung"
+      },
+      {
+        "word": "<ruby>研磨<rt>けんま</rt></ruby>",
+        "reading": "けんま",
+        "romaji": "kenma",
+        "meaning": "Pengasahan / pemolesan"
+      },
+      {
+        "word": "<ruby>通路<rt>つうろ</rt></ruby>",
+        "reading": "つうろ",
+        "romaji": "tsuuro",
+        "meaning": "Lorong / jalur lintas"
+      },
+      {
+        "word": "<ruby>安全点検<rt>あんぜんてんけん</rt></ruby>",
+        "reading": "あんぜんてんけん",
+        "romaji": "anzentenken",
+        "meaning": "Pemeriksaan keselamatan"
       }
     ],
     "phrases": [

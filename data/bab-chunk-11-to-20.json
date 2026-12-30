@@ -2340,7 +2340,32 @@
             "id": "Kelompok III: 来ます dibaca きます dan berubah menjadi 来て, dibaca きて."
           }
         ],
-        "explanation": "Bentuk て adalah bentuk sambung kata kerja. Fungsinya menghubungkan kata kerja dengan ungkapan atau tindakan berikutnya, sehingga satu kata kerja dapat digunakan dalam beberapa pola tata bahasa. Pada Bab 14, bentuk ini dipakai untuk meminta seseorang melakukan sesuatu melalui pola Vてください dan menyatakan tindakan yang sedang berlangsung melalui pola Vています. Pada bab berikutnya, bentuk て juga menjadi dasar untuk meminta izin, menyatakan larangan, dan menghubungkan beberapa tindakan secara berurutan. Bentuk て sendiri tidak menunjukkan waktu; makna kalimat ditentukan oleh pola yang mengikutinya."
+        "explanation": "Bentuk て adalah bentuk sambung kata kerja. Fungsinya menghubungkan kata kerja dengan ungkapan atau tindakan berikutnya, sehingga satu kata kerja dapat digunakan dalam beberapa pola tata bahasa. Pada Bab 14, bentuk ini dipakai untuk meminta seseorang melakukan sesuatu melalui pola Vてください dan menyatakan tindakan yang sedang berlangsung melalui pola Vています. Pada bab berikutnya, bentuk て juga menjadi dasar untuk meminta izin, menyatakan larangan, dan menghubungkan beberapa tindakan secara berurutan. Bentuk て sendiri tidak menunjukkan waktu; makna kalimat ditentukan oleh pola yang mengikutinya.",
+        "teachingSections": [
+          {
+            "heading": "Apa itu bentuk て?",
+            "paragraphs": [
+              "Bentuk て adalah bentuk sambung kata kerja yang dipakai untuk menghubungkan beberapa tindakan atau keadaan dalam satu kalimat. Bentuk ini juga menjadi dasar bagi banyak pola penting, seperti Vてください, Vています, dan Vてもいいです.",
+              "Contoh: <ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べて、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます berarti “Setelah makan pagi, pergi ke sekolah”. Urutan tindakan mengikuti urutan bentuk て."
+            ]
+          },
+          {
+            "heading": "Cara membentuk bentuk て",
+            "points": [
+              "Kelompok I: ganti bunyi akhir pangkal ます-stem. い・ち・り → って (contoh: <ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>って, <ruby>待<rt>ま</rt></ruby>ちます → <ruby>待<rt>ま</rt></ruby>って, <ruby>帰<rt>かえ</rt></ruby>ります → <ruby>帰<rt>かえ</rt></ruby>って).",
+              "Kelompok I: み・び・に → んで (contoh: <ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>んで, <ruby>遊<rt>あそ</rt></ruby>びます → <ruby>遊<rt>あそ</rt></ruby>んで, <ruby>死<rt>し</rt></ruby>にます → <ruby>死<rt>し</rt></ruby>んで). き → いて, kecuali <ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>って. ぎ → いで, し → して.",
+              "Kelompok II: hilangkan ます lalu tambahkan て (contoh: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べて, <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby>て).",
+              "Kelompok III: します → して, <ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby>て."
+            ]
+          },
+          {
+            "heading": "Kapan bentuk て dipakai?",
+            "paragraphs": [
+              "Bentuk て sering dipakai untuk menyebut dua tindakan atau lebih secara berurutan, misalnya <ruby>昨日<rt>きのう</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>会<rt>あ</rt></ruby>って、<ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ました.",
+              "Selain itu, bentuk て menjadi dasar pola lain di bab ini: Vてください untuk permintaan sopan, Vています untuk kegiatan yang sedang berlangsung, dan Vましょうか untuk menawarkan bantuan. Karena itu, hafalkan perubahan bentuk て sejak awal agar pola lanjutan lebih mudah dipakai."
+            ]
+          }
+        ]
       },
       {
         "pattern": "Vてください — Tolong lakukan ...",

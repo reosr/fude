@@ -26,6 +26,7 @@ import {
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import "../../../profil/fude-profile-themes.css";
 import InFeedAd from "@/components/InFeedAd";
+import IrodoriConjNote from "@/components/irodori/IrodoriConjNote";
 
 const speakers = IRODORI_SPEAKERS;
 const friendYui = { ...speakers.yui, name: "Yui", role: "Teman" };
@@ -144,8 +145,8 @@ const progressExamples = [
 ];
 
 const grammarNotes = [
-  { title: "01 · Kemampuan yang berkembang", pattern: "V-（られ）るようになりました", example: <>前より、日本語が話せるようになりました。<br />短いニュースが読めるようになりました。</>, romaji: "Mae yori, Nihongo ga hanaseru you ni narimashita. / Mijikai nyuusu ga yomeru you ni narimashita.", note: "Gunakan bentuk potensial kata kerja + ようになりました untuk menyatakan kemampuan yang sebelumnya belum dimiliki, tetapi sekarang sudah bisa dilakukan. Contoh: 話す → 話せるようになりました, 読む → 読めるようになりました, 書く → 書けるようになりました. Untuk わかる dan できる, gunakan langsung わかるようになりました dan できるようになりました." },
-  { title: "02 · Menyatakan perubahan keadaan atau kebiasaan", pattern: "N／ナA-になる · イA-くなる · V-るようになる · V-なくなる", example: <>友達が増えて、生活が楽しくなりました。<br />毎日、日記を書くようになりました。<br />前ほど困らなくなりました。</>, romaji: "Tomodachi ga fuete, seikatsu ga tanoshiku narimashita. / Mainichi, nikki o kaku you ni narimashita. / Mae hodo komaranaku narimashita.", note: "Pola ini merangkum beberapa bentuk perubahan: kata benda + になる (学生になりました), kata sifat な + になる (元気になりました), kata sifat い dengan い → く + なる (楽しくなりました), bentuk kamus kata kerja + ようになる untuk kebiasaan baru, serta bentuk ない dengan ない → なく + なる untuk kebiasaan yang berhenti dilakukan. Perhatikan bahwa V-るようになる membicarakan perubahan kebiasaan, sedangkan V-（られ）るようになる pada pola pertama menekankan kemampuan." },
+  { title: "01 · Kemampuan yang berkembang", conj: ["potential"] as const, pattern: "V-（られ）るようになりました", example: <>前より、日本語が話せるようになりました。<br />短いニュースが読めるようになりました。</>, romaji: "Mae yori, Nihongo ga hanaseru you ni narimashita. / Mijikai nyuusu ga yomeru you ni narimashita.", note: "Gunakan bentuk potensial kata kerja + ようになりました untuk menyatakan kemampuan yang sebelumnya belum dimiliki, tetapi sekarang sudah bisa dilakukan. Contoh: 話す → 話せるようになりました, 読む → 読めるようになりました, 書く → 書けるようになりました. Untuk わかる dan できる, gunakan langsung わかるようになりました dan できるようになりました." },
+  { title: "02 · Menyatakan perubahan keadaan atau kebiasaan", conj: ["dict", "nai"] as const, pattern: "N／ナA-になる · イA-くなる · V-るようになる · V-なくなる", example: <>友達が増えて、生活が楽しくなりました。<br />毎日、日記を書くようになりました。<br />前ほど困らなくなりました。</>, romaji: "Tomodachi ga fuete, seikatsu ga tanoshiku narimashita. / Mainichi, nikki o kaku you ni narimashita. / Mae hodo komaranaku narimashita.", note: "Pola ini merangkum beberapa bentuk perubahan: kata benda + になる (学生になりました), kata sifat な + になる (元気になりました), kata sifat い dengan い → く + なる (楽しくなりました), bentuk kamus kata kerja + ようになる untuk kebiasaan baru, serta bentuk ない dengan ない → なく + なる untuk kebiasaan yang berhenti dilakukan. Perhatikan bahwa V-るようになる membicarakan perubahan kebiasaan, sedangkan V-（られ）るようになる pada pola pertama menekankan kemampuan." },
 ];
 
 const ratingOptions: { value: IrodoriRating; label: string }[] = [
@@ -359,6 +360,7 @@ export default function IrodoriElementaryTwoLessonSeventeenPage() {
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
             <p className="mt-2 font-mincho text-base leading-8 text-[rgb(var(--fp-accent))]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-gold-bright))]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
+            {"conj" in item && item.conj ? <IrodoriConjNote forms={item.conj} /> : null}
           </article>
         ))}
       </section>

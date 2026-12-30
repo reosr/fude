@@ -171,6 +171,22 @@ export function completeSswField(fieldId: string): void {
   }
 }
 
+export function completeSswFieldTest(fieldId: string): void {
+  if (typeof fieldId !== "string" || !/^[a-z0-9-]{1,80}$/.test(fieldId)) return;
+
+  const categoryId = `ssw-test-${fieldId}`;
+  if (isServerEconomyActive()) {
+    void claimServerActivity("practical", categoryId).catch((error) =>
+      console.error("Gagal mengklaim hadiah tes SSW ke server:", error)
+    );
+  } else {
+    awardXpOnce(
+      `practical-category:${categoryId}`,
+      PRACTICAL_CATEGORY_COMPLETION_XP
+    );
+  }
+}
+
 export function completeSswChapter(
   fieldId: string,
   chapterId: string,

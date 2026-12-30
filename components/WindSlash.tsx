@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { getAuraRenderScale } from "@/lib/device-tier";
 import { registerAuraRunner } from "@/lib/aura-scheduler";
+import { useAuraPreviewScale } from "@/components/aura-preview-scale";
 
 /**
  * TENPUU 天風 (v4, konsep baru). Bukan lagi cincin noise layar penuh: sekarang geometri 3D sungguhan
@@ -572,6 +573,7 @@ export default function WindCyclone({
   colors: [string, string, string];
   compact?: boolean;
 }) {
+  const previewScale = useAuraPreviewScale();
   const wrapRef = useRef<HTMLSpanElement>(null);
   const cvRef = useRef<HTMLCanvasElement>(null);
 
@@ -606,7 +608,7 @@ export default function WindCyclone({
 
     const resize = () => {
       const box = Math.max(1, wrap.clientWidth || 1);
-      dpr = Math.min(2, window.devicePixelRatio || 1) * getAuraRenderScale();
+      dpr = Math.min(2, window.devicePixelRatio || 1) * getAuraRenderScale() * previewScale;
       const px = Math.max(1, Math.round(box * SPAN * dpr));
       if (canvas.width !== px || canvas.height !== px) {
         canvas.width = canvas.height = px;

@@ -83,6 +83,7 @@ const contentSecurityPolicy = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  devIndicators: false,
   // Do not publish browser source maps with production assets.
   productionBrowserSourceMaps: false,
   // Bundle question JSON files with the server endpoint that reads them at runtime.
@@ -170,6 +171,11 @@ const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: true,
+    // Validasi instant-navigation hanya untuk segmen yang opt-in lewat `export const instant`.
+    // Halaman pelajaran Irodori adalah Client Component yang tidak bisa memakai `instant = false`.
+    instantInsights: {
+      validationLevel: "manual-warning",
+    },
   },
   cacheComponents: true,
   partialPrefetching: true,

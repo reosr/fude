@@ -237,6 +237,67 @@ export async function getProfilePhotoSnapshot(): Promise<ProfilePhotoSnapshot> {
   };
 }
 
+type SharedProfilePhotoUrl = {
+  key: string | null;
+  url: string | null;
+};
+
+let sharedProfilePhotoUrl: SharedProfilePhotoUrl | null = null;
+const sharedProfilePhotoUrlListeners = new Set<() => void>();
+
+export function subscribeSharedProfilePhotoUrl(
+  listener: () => void
+): () => void {
+  sharedProfilePhotoUrlListeners.add(listener);
+  return () => {
+    sharedProfilePhotoUrlListeners.delete(listener);
+  };
+}
+
+export function getSharedProfilePhotoUrlSnapshot(): string | null {
+  return sharedProfilePhotoUrl?.url ?? null;
+}
+
+export function isSharedProfilePhotoUrlLoaded(): boolean {
+  return sharedProfilePhotoUrl !== null;
+}
+
+// Satu URL blob dipakai bersama semua komponen supaya foto profil tidak
+// dimuat ulang dan tidak berkedip saat komponen di-mount ulang (mis. kembali
+// ke beranda).
+let sharedRefreshPromise: Promise<void> | null = null;
+let sharedRefreshQueued = false;
+
+export function refreshSharedProfilePhotoUrl(): Promise<void> {
+  if (sharedRefreshPromise) {
+    sharedRefreshQueued = true;
+    return sharedRefreshPromise;
+  }
+  sharedRefreshPromise = (async () => {
+    try {
+      do {
+        sharedRefreshQueued = false;
+        const snapshot = await getProfilePhotoSnapshot();
+        if (sharedProfilePhotoUrl && sharedProfilePhotoUrl.key === snapshot.key) {
+          continue;
+        }
+        const previous = sharedProfilePhotoUrl?.url ?? null;
+        const url = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
+        sharedProfilePhotoUrl = { key: snapshot.key, url };
+        if (previous) {
+          window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
+        }
+        sharedProfilePhotoUrlListeners.forEach((listener) => listener());
+      } while (sharedRefreshQueued);
+    } catch (error) {
+      console.error("Gagal memuat foto profil:", error);
+    } finally {
+      sharedRefreshPromise = null;
+    }
+  })();
+  return sharedRefreshPromise;
+}
+
 type AccountCachedProfilePhoto = {
   blob: Blob;
   cloudVersion: string;

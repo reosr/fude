@@ -228,8 +228,8 @@ export default function Flashcard() {
   });
   const [wordTypeFilter, setWordTypeFilter] = useState<"all" | "verbs" | "general">("all");
   const [isModalOpen, setIsModalOpen] = useState(false);
-  useBodyScrollLock(isModalOpen);
   const [isDeckListOpen, setIsDeckListOpen] = useState(false);
+  useBodyScrollLock(isModalOpen || isDeckListOpen);
   // Admin bisa mematikan bypass materi supaya melihat deck yang sama dengan pelajar biasa.
   const [previewAsStudent, setPreviewAsStudent] = useState(false);
   const unlockAll = isAdmin && !previewAsStudent;
@@ -353,6 +353,18 @@ useEffect(() => {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  // Escape menutup modal yang sedang terbuka.
+  useEffect(() => {
+    if (!isModalOpen && !isDeckListOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setIsModalOpen(false);
+      setIsDeckListOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [isModalOpen, isDeckListOpen]);
+
   // Audio hasil generate (sama seperti halaman daftar kosakata). Kalau file
   // audio gagal dimuat, jatuh ke suara bahasa Jepang bawaan perangkat.
   const playCard = useCallback(
@@ -362,7 +374,7 @@ useEffect(() => {
       audioRef.current?.pause();
       window.speechSynthesis?.cancel();
 
-      const audioUrl = sourceFilter === "irodori" ? card.audioUrl : card.minnaAudioUrl;
+      const audioUrl = deckKey.source === "irodori" ? card.audioUrl : card.minnaAudioUrl;
       const audio = new Audio(assetUrl(audioUrl || `/audio/vocab/${encodeURIComponent(card.kana)}.mp3`));
       audio.playbackRate = speed;
       audio.preservesPitch = true;
@@ -393,7 +405,7 @@ useEffect(() => {
         else stop();
       });
     },
-    [sourceFilter, speed]
+    [deckKey.source, speed]
   );
 
   // Kecepatan dari kontrol "1.0x" berlaku juga untuk audio yang sedang diputar.
@@ -454,9 +466,17 @@ useEffect(() => {
   const safeCurrentIndex = filteredDeck.length > 0
     ? currentIndex % filteredDeck.length
     : 0;
+  const activeCard = filteredDeck[safeCurrentIndex];
 
   const handleNext = useCallback(() => {
-    if (isAdvancing || isRewinding || filteredDeck.length <= 1) return;
+    if (isAdvancing || isRewinding) return;
+    if (filteredDeck.length <= 1) {
+      if (filteredDeck.length === 1) {
+        setIsFlipped(false);
+        setTimeLeft(TIMER_FRONT * 20);
+      }
+      return;
+    }
 
     // Begin the next card on its front side with a fresh five-second phase.
     setIsFlipped(false);
@@ -477,12 +497,12 @@ useEffect(() => {
       if (typeof window !== "undefined") window.speechSynthesis?.cancel();
       setIsSpeaking(false);
     };
-  }, [safeCurrentIndex]);
+  }, [safeCurrentIndex, activeCard, sourceFilter, wordTypeFilter, categoryFilter, deckKey.source, deckKey.category, unlockAll]);
 
   // Reset only when the active card/deck changes—not when a card flips.
   useEffect(() => {
     setTimeLeft(TIMER_FRONT * 20);
-  }, [safeCurrentIndex, filteredDeck.length]);
+  }, [safeCurrentIndex, filteredDeck.length, activeCard]);
 
   // One continuous clock runs through both sides. It never stops at zero;
   // the phase controller below immediately loads the next five-second phase.
@@ -518,6 +538,7 @@ useEffect(() => {
     setIsFlipped(false);
     setTimeLeft(TIMER_FRONT * 20);
     setCurrentIndex(0);
+    setUndoKey(null);
     window.history.replaceState(null, "", "/flashcard");
   };
 
@@ -527,57 +548,15 @@ useEffect(() => {
     <BackButton label="Beranda" href="/" />
   );
 
-  if (filteredDeck.length === 0) return (
-    <>
-    {mobileBackControl}
-    <div className="mx-auto mt-10 flex max-w-md flex-col items-center gap-4 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-6 text-center">
-      <p className="text-sm leading-relaxed text-[#C5C0B7]">
-        {deck.length === 0
-          ? "Belum ada kosakata yang terbuka."
-          : sourceDeck.length === 0
-            ? "Belum ada kosakata yang terbuka untuk jalur ini. Coba pilih jalur lain atau buka materi terlebih dahulu."
-            : typeFilteredDeck.length === 0
-              ? "Belum ada kartu untuk jenis kata ini di jalur ini."
-              : selectedPracticalCategory
-                ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
-                : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
-      </p>
-      <div className="flex flex-wrap items-center justify-center gap-2">
-        {wordTypeFilter !== "all" && (
-          <button
-            type="button"
-            onClick={() => {
-              setWordTypeFilter("all");
-              setCurrentIndex(0);
-              setIsFlipped(false);
-            }}
-            className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
-          >
-            Tampilkan semua jenis kata
-          </button>
-        )}
-        {categoryFilter && (
-          <button
-            type="button"
-            onClick={handleBackToAllCards}
-            className="hidden md:inline-flex rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
-          >
-            Kembali
-          </button>
-        )}
-        <Link
-          href="/kosakata"
-          className="rounded-xl border border-[#33312E] px-3 py-2 text-xs font-semibold text-[#C5C0B7] hover:text-[#EAE6DD]"
-        >
-          Buka Daftar Kosakata
-        </Link>
-      </div>
-    </div>
-    </>
-  );
-
   const handlePrev = () => {
-    if (isAdvancing || isRewinding || filteredDeck.length <= 1) return;
+    if (isAdvancing || isRewinding) return;
+    if (filteredDeck.length <= 1) {
+      if (filteredDeck.length === 1) {
+        setIsFlipped(false);
+        setTimeLeft(TIMER_FRONT * 20);
+      }
+      return;
+    }
     setIsFlipped(false);
     setTimeLeft(TIMER_FRONT * 20);
     setSwipeDir("right");
@@ -593,6 +572,7 @@ useEffect(() => {
   };
 
   const toggleMemorized = () => {
+    if (isAdvancing || isRewinding) return;
     const currentCard = filteredDeck[safeCurrentIndex];
     if (!currentCard) return;
 
@@ -626,9 +606,10 @@ useEffect(() => {
     const newMemorized = memorized.filter((item) => item !== key);
     setMemorized(newMemorized);
     saveMemorizedVocabKeys(newMemorized);
+    if (undoKey === key) setUndoKey(null);
   };
 
-  const currentCard = filteredDeck[safeCurrentIndex];
+  const currentCard = activeCard;
   const isMemorized = currentCard
     ? memorized.includes(getMemorizedVocabKey(currentCard))
     : false;
@@ -644,6 +625,7 @@ useEffect(() => {
 
   const learnedInTrack = sourceDeck.filter((card) => memorized.includes(getMemorizedVocabKey(card))).length;
   const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
+  const hasCards = filteredDeck.length > 0;
   const fmt = (n: number) => n.toLocaleString("id-ID");
   // Sebelum N3 terbuka, n3Count dari server = 0.
   const trackTabs: { key: "minna" | "n3" | "irodori"; label: string }[] = [
@@ -676,13 +658,13 @@ useEffect(() => {
     setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
   };
   const anyModalOpen = isModalOpen || isDeckListOpen;
-  keyActionsRef.current = {
+  keyActionsRef.current = currentCard ? {
     next: () => { if (!anyModalOpen) handleNext(); },
     prev: () => { if (!anyModalOpen) handlePrev(); },
     flip: () => { if (!anyModalOpen) flipCard(); },
     memo: () => { if (!anyModalOpen) toggleMemorized(); },
     speak: () => { if (!anyModalOpen && currentCard) playCard(currentCard); },
-  };
+  } : null;
 
   return (
     <>
@@ -722,6 +704,7 @@ useEffect(() => {
               setCurrentIndex(0);
               setIsFlipped(false);
               setTimeLeft(TIMER_FRONT * 20);
+              setUndoKey(null);
             }}
             className={`relative h-7 w-12 shrink-0 rounded-full border transition-colors duration-200 ${
               previewAsStudent
@@ -753,6 +736,7 @@ useEffect(() => {
             setCurrentIndex(0);
             setIsFlipped(false);
             setTimeLeft(TIMER_FRONT * 20);
+            setUndoKey(null);
           }}
         />
       )}
@@ -771,14 +755,17 @@ useEffect(() => {
           setCurrentIndex(0);
           setIsFlipped(false);
           setTimeLeft(TIMER_FRONT * 20);
+          setUndoKey(null);
         }}
       />
 
+      {hasCards ? (
+        <>
       <div className="w-full max-w-md mt-1 md:mt-2 relative z-20">
         <div className="flex items-center justify-between gap-3">
           <div className="min-w-0 text-xs font-medium tabular-nums text-[var(--fude-text-muted,#A3A099)]">
             <p>Kartu <b className="text-sm font-bold text-[var(--fude-text,#EAE6DD)]">{fmt(safeCurrentIndex + 1)}</b> dari {fmt(filteredDeck.length)}</p>
-            {memorized.length > 0 ? (
+            {learnedInTrack > 0 ? (
               <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
@@ -828,8 +815,8 @@ useEffect(() => {
 
       <div 
         className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_490px),460px)] sm:h-[min(420px,52svh)] md:h-[clamp(280px,calc(100svh_-_500px),500px)] [perspective:1200px] mt-0 md:mt-4"
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
+        onPointerEnter={(e) => { if (e.pointerType === "mouse") setIsHovered(true); }}
+        onPointerLeave={(e) => { if (e.pointerType === "mouse") setIsHovered(false); }}
         onTouchStart={(e) => {
           e.currentTarget.dataset.sx = String(e.touches[0].clientX);
           e.currentTarget.dataset.sy = String(e.touches[0].clientY);
@@ -1008,6 +995,69 @@ useEffect(() => {
           <ArrowRight size={18} />
         </button>
       </div>
+        </>
+      ) : (
+        <div className="mx-auto mt-4 flex w-full max-w-md flex-col items-center gap-4 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-6 text-center relative z-20">
+          {undoKey && (
+            <div role="status" className="flex w-full items-center justify-between rounded-2xl border border-emerald-400/30 bg-emerald-500/15 px-4 py-3 text-xs font-semibold text-[var(--fude-text,#EAE6DD)]">
+              <span className="flex items-center gap-2"><CheckCircle2 size={15} className="text-emerald-400" />Ditandai hafal</span>
+              <button type="button" onClick={handleUndo} className="px-2 py-1 font-bold text-emerald-300 hover:text-emerald-200">Urungkan</button>
+            </div>
+          )}
+          <p className="text-sm leading-relaxed text-[#C5C0B7]">
+            {deck.length === 0
+              ? "Belum ada kosakata yang terbuka."
+              : sourceDeck.length === 0
+                ? "Belum ada kosakata yang terbuka untuk jalur ini. Coba pilih jalur lain atau buka materi terlebih dahulu."
+                : typeFilteredDeck.length === 0
+                  ? "Belum ada kartu untuk jenis kata ini di jalur ini."
+                  : selectedPracticalCategory
+                    ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
+                    : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            {wordTypeFilter !== "all" && (
+              <button
+                type="button"
+                onClick={() => {
+                  setWordTypeFilter("all");
+                  setCurrentIndex(0);
+                  setIsFlipped(false);
+                  setTimeLeft(TIMER_FRONT * 20);
+                }}
+                className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
+              >
+                Tampilkan semua jenis kata
+              </button>
+            )}
+            {categoryFilter && (
+              <button
+                type="button"
+                onClick={handleBackToAllCards}
+                className="hidden md:inline-flex rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
+              >
+                Kembali
+              </button>
+            )}
+            {learnedInTrack > 0 && (
+              <button
+                type="button"
+                onClick={() => setIsModalOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-400/30 bg-emerald-500/10 px-3 py-2 text-xs font-bold text-emerald-300 hover:bg-emerald-500/20"
+              >
+                <BookOpen size={14} />
+                Lihat daftar hafalan
+              </button>
+            )}
+            <Link
+              href="/kosakata"
+              className="rounded-xl border border-[#33312E] px-3 py-2 text-xs font-semibold text-[#C5C0B7] hover:text-[#EAE6DD]"
+            >
+              Buka Daftar Kosakata
+            </Link>
+          </div>
+        </div>
+      )}
 
       {isDeckListOpen && (
         <div
@@ -1083,16 +1133,21 @@ useEffect(() => {
           onClick={() => setIsModalOpen(false)}
         >
           <div 
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="memorized-list-title"
             className="bg-[#1A1918] border border-[#33312E] rounded-t-[28px] md:rounded-[28px] w-full max-w-2xl max-h-[85svh] flex flex-col shadow-2xl animate-in slide-in-from-bottom-8 md:slide-in-from-bottom-0 md:zoom-in-95 duration-300 pb-[env(safe-area-inset-bottom)]"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-white/20 md:hidden" aria-hidden="true" />
             <div className="flex justify-between items-center p-5 border-b border-[#33312E]">
               <div>
-                <h3 className="text-xl font-bold text-[#EAE6DD]">Daftar Hafalan</h3>
+                <h3 id="memorized-list-title" className="text-xl font-bold text-[#EAE6DD]">Daftar Hafalan</h3>
               </div>
               <button 
+                type="button"
                 onClick={() => setIsModalOpen(false)}
+                aria-label="Tutup daftar hafalan"
                 className="text-[#A3A099] hover:text-[#EAE6DD] transition-colors p-2 bg-[#262523] rounded-full"
               >
                 <X size={20} />

@@ -177,6 +177,7 @@ const content: IrodoriLessonContent = {
     },
     {
       title: "02 · Meminta pendapat tentang rencana",
+      conj: ["volitional"],
       pattern: "Bentuk volisional kata kerja + と思うんですが",
       example: <>友だちの結婚祝いを選ぼうと思うんですが、何がいいですか。<br />週末、みんなで食事をしようと思うんですが、どうですか。</>, romaji: "Tomodachi no kekkon iwai o erabou to omou n desu ga, nani ga ii desu ka? / Shuumatsu, minna de shokuji o shiyou to omou n desu ga, dou desu ka?",
       note: "Ungkapan ini menjadi pembuka saat ingin berkonsultasi tentang rencana yang sedang dipikirkan. Bentuk volisional menunjukkan niat, sedangkan んですが membuat pembicara terdengar sedang membuka topik dan meminta pendapat. Contoh: 選びます → 選ぼう, します → しよう.",

@@ -1,0 +1,39 @@
+/* Widget cara ubah bentuk di catatan tata bahasa Irodori. */
+.iro-conj {
+  --ls-ink: rgb(var(--fp-text, 241 235 221));
+  --ls-mut: rgb(var(--fp-muted, 163 160 153));
+  --ls-line: rgb(var(--fp-muted, 163 160 153) / 0.28);
+  --ls-gold: rgb(var(--fp-gold-bright, 217 182 109));
+  --ls-red: rgb(var(--fp-accent, 201 52 56));
+  --ls-green: rgb(var(--fp-success, 142 216 180));
+  --ink: var(--ls-ink);
+  --mut: var(--ls-mut);
+  --line: var(--ls-line);
+  --gold: var(--ls-gold);
+  --red: var(--ls-red);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1rem;
+  color: var(--ls-ink);
+  font: 400 0.98rem/1.75 "Literata", Georgia, serif;
+}
+.iro-conj * {
+  box-sizing: border-box;
+}
+.iro-conj button {
+  font-family: inherit;
+  color: inherit;
+}
+.iro-conj :focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.iro-conj .jp {
+  font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
+.iro-conj .lv2-lab {
+  margin: 0;
+  border-color: var(--ls-line);
+  background: color-mix(in srgb, var(--ls-ink) 3%, transparent);
+}

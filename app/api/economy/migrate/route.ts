@@ -57,7 +57,10 @@ async function loadMigrationContent(): Promise<GuestMigrationContent> {
     if (typeof category.id === "string") practicalIds.add(category.id);
   }
   for (const field of ssw) {
-    if (typeof field.id === "string") practicalIds.add(`ssw-${field.id}`);
+    if (typeof field.id === "string") {
+      practicalIds.add(`ssw-${field.id}`);
+      practicalIds.add(`ssw-test-${field.id}`);
+    }
   }
 
   const irodoriLessonIds = new Set<string>();

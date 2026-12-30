@@ -27,6 +27,7 @@ import {
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import "../../../profil/fude-profile-themes.css";
 import InFeedAd from "@/components/InFeedAd";
+import IrodoriConjNote from "@/components/irodori/IrodoriConjNote";
 
 const speakers = IRODORI_SPEAKERS;
 const friendYui = { ...speakers.yui, name: "Yui", role: "Teman" };
@@ -177,7 +178,7 @@ const grammarNotes = [
   { title: "01 · Meminta izin untuk mencoba sesuatu", pattern: "V-てみてもいいですか？", example: <>このセーター、着てみてもいいですか。<br />このペン、使ってみてもいいですか。</>, romaji: "Kono seetaa, kite mite mo ii desu ka? / Kono pen, tsukatte mite mo ii desu ka?", note: "Gunakan pola ini untuk meminta izin mencoba sesuatu. Gabungkan bentuk て dari kata kerja dengan みてもいいですか. Contoh: 着る → 着てみてもいいですか、使う → 使ってみてもいいですか." },
   { title: "02 · Menyatakan sesuatu terlalu ...", pattern: "イ形容詞 (hapus い) + すぎます\nナ形容詞 (hapus な) + すぎます", example: <>この服は大きすぎます。<br />この色は派手すぎます。</>, romaji: "Kono fuku wa ookisugimasu. / Kono iro wa hadesugimasu.", note: "～すぎます berarti terlalu atau melebihi tingkat yang diinginkan. Untuk イ形容詞, hapus い: 大きい → 大きすぎます. Untuk ナ形容詞, hapus な: 派手な → 派手すぎます." },
   { title: "03 · Menggantikan kata benda dengan の", pattern: "ナ形容詞-な／イ形容詞-い + の", example: <>もう少し小さいの、ありますか。<br />きれいなのを見せてください。</>, romaji: "Mou sukoshi chiisai no, arimasu ka? / Kirei na no o misete kudasai.", note: "の menggantikan kata benda yang sudah diketahui dari konteks. 小さいの berarti barang yang kecil; きれいなの berarti barang yang bagus atau cantik." },
-  { title: "04 · Bentuk pasif yang menunjukkan pihak yang terdampak", pattern: "Orang は／が + N を + V-(ら)れます", example: <>私は弟にノートを使われました。<br />私は友だちに水筒を使われました。</>, romaji: "Watashi wa otouto ni nooto o tsukawaremashita. / Watashi wa tomodachi ni suitou o tsukawaremashita.", note: "Bentuk pasif ini dapat digunakan saat barang milik seseorang digunakan orang lain dan pembicara merasa terdampak. Fokus kalimat berada pada orang yang mengalami situasi itu. Contoh: 使う → 使われる." },
+  { title: "04 · Bentuk pasif yang menunjukkan pihak yang terdampak", conj: ["passive"] as const, pattern: "Orang は／が + N を + V-(ら)れます", example: <>私は弟にノートを使われました。<br />私は友だちに水筒を使われました。</>, romaji: "Watashi wa otouto ni nooto o tsukawaremashita. / Watashi wa tomodachi ni suitou o tsukawaremashita.", note: "Bentuk pasif ini dapat digunakan saat barang milik seseorang digunakan orang lain dan pembicara merasa terdampak. Fokus kalimat berada pada orang yang mengalami situasi itu. Contoh: 使う → 使われる." },
   { title: "05 · Menyatakan kemungkinan", pattern: "Kalimat bentuk biasa + かもしれません", example: <>水筒をフードコートに忘れたかもしれません。<br />今日は店が休みかもしれません。</>, romaji: "Suitou o fuudo kooto ni wasureta kamoshiremasen. / Kyou wa mise ga yasumi kamoshiremasen.", note: "Gunakan かもしれません saat sesuatu mungkin terjadi, tetapi pembicara belum yakin. Kata benda dan ナ形容詞 tidak memakai だ sebelum かもしれません: 休みかもしれません." },
   { title: "06 · Menyatakan penyesalan atau kejadian yang tidak diharapkan", pattern: "V-てしまいました\nBentuk percakapan: V-ちゃいました／V-ちゃった", example: <>ポイントカードを忘れてしまいました。<br />水筒をなくしちゃいました。</>, romaji: "Pointo kaado o wasurete shimaimashita. / Suitou o nakushichaimashita.", note: "Pola ini digunakan saat pembicara menyesali sesuatu atau merasa sayang terhadap kejadian yang sudah terjadi. Dalam percakapan santai, ～てしまいました dapat berubah menjadi ～ちゃいました atau ～ちゃった." },
 ];
@@ -562,6 +563,7 @@ export default function IrodoriElementaryTwoLessonElevenPage() {
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
             <p className="mt-2 font-mincho text-base leading-8 text-[rgb(var(--fp-info))]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-gold-bright))]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
+            {"conj" in item && item.conj ? <IrodoriConjNote forms={item.conj} /> : null}
           </article>
         ))}
       </section>

@@ -206,6 +206,7 @@ const content: IrodoriLessonContent = {
     },
     {
       title: "06 · Menyatakan terpaksa melakukan sesuatu",
+      conj: ["causative-passive"],
       pattern: "V-さ(せ)られる",
       example: <>友だちに長い時間待たされました。<br />みんなの希望で、何度も店を探させられました。</>, romaji: "Tomodachi ni nagai jikan matasaremashita. / Minna no kibou de, nando mo mise o sagasaseraremashita.",
       note: "Bentuk kausatif-pasif menyatakan bahwa seseorang terpaksa melakukan sesuatu karena diminta, dipaksa, atau keadaan membuatnya tidak punya banyak pilihan. Bandingkan たくさん歩きました (saya banyak berjalan, tanpa makna dipaksa) dengan たくさん歩かされました (saya terpaksa berjalan banyak). Untuk banyak kata kerja kelompok 1, bentuk ringkas berakhir dengan 〜される: 待つ → 待たされる. Kata kerja tertentu memakai 〜させられる: 話す → 話させられる; kelompok 2: 食べる → 食べさせられる; する → させられる; 来る → 来させられる.",

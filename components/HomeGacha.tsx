@@ -39,7 +39,7 @@ import {
   type FudeProfile,
 } from "../lib/gamification";
 
-import { getProfilePhotoSnapshot, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { useProfilePhotoState } from "./useProfilePhotoUrl";
 import { usePerfTier } from "../lib/use-perf-tier";
 import {
   deferServerGachaXpUntilGachaCloses,
@@ -506,41 +506,8 @@ export default function HomeGacha() {
 
   // Profil pemain, dipakai untuk mengisi tengah Aura Frame dengan foto profil.
   const [profile, setProfile] = useState<FudeProfile | null>(null);
-  // URL blob foto profil asli dari IndexedDB, supaya Bingkai/Aura tidak kosong.
-  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
-  useEffect(() => {
-    let active = true;
-    let photoUrl: string | null = null;
-    let photoKey: string | null | undefined = undefined;
-    const refreshPhoto = async () => {
-      try {
-        const snapshot = await getProfilePhotoSnapshot();
-        if (!active) return;
-        if (snapshot.key === photoKey) return;
-        photoKey = snapshot.key;
-        const previous = photoUrl;
-        photoUrl = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
-        setPhotoSrc(photoUrl);
-        if (previous) {
-          window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
-        }
-      } catch {
-        // IndexedDB tidak tersedia: bingkai memakai foto cadangan atau avatar huruf.
-      }
-    };
-    void refreshPhoto();
-    const onUpdated = () => void refreshPhoto();
-    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, onUpdated);
-    window.addEventListener(PROFILE_UPDATED_EVENT, onUpdated);
-    window.addEventListener("storage", onUpdated);
-    return () => {
-      active = false;
-      if (photoUrl) URL.revokeObjectURL(photoUrl);
-      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, onUpdated);
-      window.removeEventListener(PROFILE_UPDATED_EVENT, onUpdated);
-      window.removeEventListener("storage", onUpdated);
-    };
-  }, []);
+  // URL blob foto profil asli dari IndexedDB (cache bersama), supaya Bingkai/Aura tidak kosong.
+  const { url: photoSrc } = useProfilePhotoState();
   useEffect(() => {
     const refreshProfile = () => setProfile(getFudeProfile());
     refreshProfile();

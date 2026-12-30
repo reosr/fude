@@ -46,6 +46,22 @@ function shuffle<T>(list: readonly T[], rand: () => number): T[] {
   return next;
 }
 
+function promptKey(item: SswWord): string {
+  return `${item.word}\u0000${item.reading}`;
+}
+
+function uniqueByPrompt(list: readonly SswWord[]): SswWord[] {
+  const seen = new Set<string>();
+  const result: SswWord[] = [];
+  for (const item of list) {
+    const key = promptKey(item);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    result.push(item);
+  }
+  return result;
+}
+
 export function patternAsWord(pattern: SswChapter["patterns"][number]): SswWord {
   return {
     word: pattern.pattern,
@@ -67,11 +83,14 @@ export function buildWordQuestions({
   size: number;
 }): SswWordQuestion[] {
   const rand = mulberry32(hashSeed(seed));
-  const picked = shuffle(pool, rand).slice(0, Math.min(size, pool.length));
+  const candidates = uniqueByPrompt(pool);
+  const picked = shuffle(candidates, rand).slice(0, Math.min(size, candidates.length));
 
   return picked.map((item) => {
     const wrongMeanings: string[] = [];
+    const itemKey = promptKey(item);
     for (const candidate of shuffle(distractors, rand)) {
+      if (promptKey(candidate) === itemKey) continue;
       if (candidate.meaning === item.meaning) continue;
       if (wrongMeanings.includes(candidate.meaning)) continue;
       wrongMeanings.push(candidate.meaning);
@@ -136,45 +155,72 @@ export function buildChapterQuiz({
   return shuffle([...work, ...words], rand);
 }
 
+export const FIELD_TEST_WORK_PER_CHAPTER = 3;
+export const FIELD_TEST_VOCAB_COUNT = 12;
+export const FIELD_TEST_TERM_COUNT = 4;
+export const FIELD_TEST_QUESTION_COUNT = 40;
+
 export function buildFieldTestQuiz({
   fieldId,
   fieldVocab,
   material,
   round,
-  workCount = 10,
-  wordCount = 10,
+  workPerChapter = FIELD_TEST_WORK_PER_CHAPTER,
+  wordCount = FIELD_TEST_VOCAB_COUNT,
+  termCount = FIELD_TEST_TERM_COUNT,
 }: {
   fieldId: string;
   fieldVocab: SswWord[];
   material: SswMaterial;
   round: number;
-  workCount?: number;
+  workPerChapter?: number;
   wordCount?: number;
+  termCount?: number;
 }): SswQuizQuestion[] {
-  const allWork = material.chapters.flatMap(workQuestionsFromChapter);
-  const workRand = mulberry32(hashSeed(`${fieldId}:tes:${round}:work`));
-  const work = shuffle(allWork, workRand).slice(0, Math.min(workCount, allWork.length));
+  const work: SswWorkQuestion[] = [];
+  for (const chapter of material.chapters) {
+    const chapterWork = workQuestionsFromChapter(chapter);
+    const chapterRand = mulberry32(hashSeed(`${fieldId}:tes:${round}:work:${chapter.id}`));
+    work.push(
+      ...shuffle(chapterWork, chapterRand).slice(0, Math.min(workPerChapter, chapterWork.length))
+    );
+  }
 
-  const pool: SswWord[] = [];
-  const seen = new Set<string>();
-  for (const item of [
+  const pool = uniqueByPrompt([
     ...fieldVocab,
     ...material.chapters.flatMap((chapter) => [
       ...chapter.vocab,
       ...chapter.patterns.map(patternAsWord),
     ]),
-  ]) {
-    const key = `${item.reading}:${item.meaning}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    pool.push(item);
-  }
+  ]);
+  const termPool = uniqueByPrompt(
+    material.chapters.flatMap((chapter) =>
+      (chapter.work?.terms ?? []).map((term) => ({
+        word: term.word,
+        reading: term.reading,
+        romaji: term.romaji,
+        meaning: term.meaning,
+      }))
+    )
+  );
+
   const words = buildWordQuestions({
     seed: `${fieldId}:tes:${round}:words`,
     pool,
     distractors: pool,
     size: wordCount,
   });
+  const usedPrompts = new Set(words.map((question) => promptKey(question.item)));
+  const remainingTerms = termPool.filter((term) => !usedPrompts.has(promptKey(term)));
+  const terms =
+    remainingTerms.length > 0
+      ? buildWordQuestions({
+          seed: `${fieldId}:tes:${round}:terms`,
+          pool: remainingTerms,
+          distractors: [...pool, ...termPool],
+          size: termCount,
+        })
+      : [];
   const rand = mulberry32(hashSeed(`${fieldId}:tes:${round}:mixed`));
-  return shuffle([...work, ...words], rand);
+  return shuffle([...work, ...words, ...terms], rand);
 }

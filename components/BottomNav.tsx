@@ -33,7 +33,7 @@ import {
 } from "lucide-react";
 import FudeTranslator from "@/components/FudeTranslator";
 import ProfilePicture from "@/components/ProfilePicture";
-import { getProfilePhotoSnapshot, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
+import { useProfilePhotoState } from "./useProfilePhotoUrl";
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
@@ -369,7 +369,7 @@ export default function BottomNav() {
   const [panel, setPanel] = useState<Panel>(null);
 
   const [profile, setProfile] = useState<FudeProfile>({ ...DEFAULT_PROFILE });
-  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const { url: photoSrc, loaded: photoLoaded } = useProfilePhotoState();
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [ready, setReady] = useState(false);
   const ringRef = useRingProgress(levelInfo.progressPercent, 900, ready);
@@ -427,33 +427,11 @@ export default function BottomNav() {
   // Profil, foto, level, dan tema.
   useEffect(() => {
     let active = true;
-    let photoUrl: string | null = null;
-    let photoSig: string | null | undefined = undefined;
-
-    // Foto hanya dibuat ulang bila isinya benar-benar berbeda. Sebelumnya setiap
-    // event profil/XP/storage membuat blob URL baru, sehingga <img> dimuat ulang dan berkedip.
-    const refreshPhoto = async () => {
-      try {
-        const snapshot = await getProfilePhotoSnapshot();
-        if (!active) return;
-        if (snapshot.key === photoSig) return;
-        photoSig = snapshot.key;
-        const previous = photoUrl;
-        photoUrl = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
-        setPhotoSrc(photoUrl);
-        if (previous) {
-          window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
-        }
-      } catch (error) {
-        console.error("Gagal memuat foto profil:", error);
-      }
-    };
 
     const refreshProfile = () => {
       const next = getFudeProfile();
       setProfile((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
       setCurrentTheme(isFudeThemeId(next.themeId) ? next.themeId : "default");
-      void refreshPhoto();
     };
 
     const refreshXp = () => setLevelInfo(getLevelInfo(getFudeXp()));
@@ -463,8 +441,6 @@ export default function BottomNav() {
       refreshXp();
     };
 
-    const onPhotoUpdated = () => void refreshPhoto();
-    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, onPhotoUpdated);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
     window.addEventListener(XP_UPDATED_EVENT, refreshXp);
     window.addEventListener("storage", refreshAll);
@@ -473,18 +449,19 @@ export default function BottomNav() {
     // Tampilkan bulatan setelah data pertama siap (atau maksimal 600 ms), supaya tidak ada
     // loncatan LV 1 -> LV 2 atau inisial -> foto saat refresh.
     const readyTimer = window.setTimeout(() => active && setReady(true), 600);
-    void refreshPhoto().finally(() => active && setReady(true));
 
     return () => {
       active = false;
       window.clearTimeout(readyTimer);
-      if (photoUrl) URL.revokeObjectURL(photoUrl);
-      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, onPhotoUpdated);
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
       window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
       window.removeEventListener("storage", refreshAll);
     };
   }, []);
+
+  useEffect(() => {
+    if (photoLoaded) setReady(true);
+  }, [photoLoaded]);
 
   // Ganti halaman: dock kembali jadi bulatan.
   useEffect(() => {

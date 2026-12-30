@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useCallback, useEffect, useMemo, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { Lock, X } from "lucide-react";
 import ProfilePicture from "@/components/ProfilePicture";
@@ -30,6 +30,7 @@ import {
 } from "@/lib/gacha-rewards";
 import "./frame-selector-new.css";
 import { setAuraModalOpen } from "@/lib/use-aura-pause";
+import { AuraPreviewScaleProvider } from "@/components/aura-preview-scale";
 import RankFrame, {
   RANK_TIER_COUNT,
   UNLOCK_ALL_FRAMES,
@@ -56,10 +57,12 @@ import type { Rarity } from "@/lib/gacha-rewards";
 
 // Ukuran bingkai di tiap kotak (px). Ruang kosong di atas kotak dipakai untuk mahkota, tanduk, halo, dan api aura.
 const PREVIEW_SIZE = 88;
+// Skala resolusi kanvas aura khusus pratinjau modal supaya WebGL lebih ringan.
+const PREVIEW_AURA_SCALE = 0.7;
 // Kartu dipasang beberapa per gelombang (saat idle) supaya dialog terbuka tanpa satu longtask besar.
 const GRID_BATCH = 2;
-// Saat pindah tab setelah dialog siap, batch pertama lebih banyak agar grid langsung terlihat penuh.
-const GRID_BATCH_READY = 6;
+// Setelah bingkai live siap, gelombang berikutnya tetap kecil agar grid tidak berat mendadak.
+const GRID_BATCH_READY = 3;
 
 const getGachaXpSnapshot = () => getGachaXp();
 const getServerGachaXp = () => 0;
@@ -198,7 +201,7 @@ type FrameGridProps = {
   side: RankSide;
   viewSide: RankSide;
   equipped: number;
-  /** true setelah buka pertama selesai: pindah tab langsung menampilkan semua kartu. */
+  /** true setelah bingkai live tab ini siap; selama menunggu, batch kartu tetap kecil. */
   ready: boolean;
   photoSrc: string | null;
   photoPositionX?: number;
@@ -307,10 +310,21 @@ export default function FrameSelector({ level }: { level: number }) {
     return () => setAuraModalOpen(false);
   }, []);
 
-  // Pratinjau live (WebGL) baru dipasang setelah dialog sempat tampil & idle,
-  // supaya pembukaan pertama tidak menanggung kompilasi shader + mount bingkai berat.
-  // Hanya untuk pembukaan pertama; setelah siap, pindah tab langsung memakai bingkai live.
-  const [stageReady, setStageReady] = useState(false);
+  const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
+  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const [previewTier, setPreviewTier] = useState<number | null>(null);
+  // Crossfade halus saat mode pratinjau (simpel/penuh) berganti: bingkai lama
+  // memudar keluar sementara bingkai baru muncul perlahan di posisi yang sama.
+  const [previewMode, setPreviewMode] = useState<RankDockDetail>(dockDetail);
+  const [leavingMode, setLeavingMode] = useState<RankDockDetail | null>(null);
+
+  // Pratinjau live (WebGL) baru dipasang setelah dialog sempat tampil & idle.
+  // Diulang setiap pindah tab, supaya perpindahan tab tidak menanggung kompilasi shader
+  // + mount bingkai berat secara mendadak. Ganti mode tidak mengulang karena bingkai
+  // live yang sama cukup diperbarui propertinya.
+  const previewKey = viewSide;
+  const [readyKey, setReadyKey] = useState<string | null>(null);
+  const hasReadyOnceRef = useRef(false);
   useEffect(() => {
     let cancelled = false;
     const idleWindow = window as Window & {
@@ -322,7 +336,8 @@ export default function FrameSelector({ level }: { level: number }) {
     const show = () => {
       if (cancelled) return;
       cancelled = true;
-      setStageReady(true);
+      hasReadyOnceRef.current = true;
+      setReadyKey(previewKey);
     };
     const queueIdle = () => {
       if (cancelled) return;
@@ -332,8 +347,8 @@ export default function FrameSelector({ level }: { level: number }) {
         timer = window.setTimeout(show, 60);
       }
     };
-    // Beri waktu animasi buka dialog selesai dulu, baru pasang bingkai live.
-    timer = window.setTimeout(queueIdle, 450);
+    // Buka pertama beri waktu animasi dialog selesai dulu; pindah tab cukup jeda pendek.
+    timer = window.setTimeout(queueIdle, hasReadyOnceRef.current ? 120 : 450);
     return () => {
       cancelled = true;
       if (idleId && typeof idleWindow.cancelIdleCallback === "function") {
@@ -341,15 +356,8 @@ export default function FrameSelector({ level }: { level: number }) {
       }
       if (timer) window.clearTimeout(timer);
     };
-  }, []);
-
-  const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
-  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
-  const [previewTier, setPreviewTier] = useState<number | null>(null);
-  // Crossfade halus saat mode pratinjau (simpel/penuh) berganti: bingkai lama
-  // memudar keluar sementara bingkai baru muncul perlahan di posisi yang sama.
-  const [previewMode, setPreviewMode] = useState<RankDockDetail>(dockDetail);
-  const [leavingMode, setLeavingMode] = useState<RankDockDetail | null>(null);
+  }, [previewKey]);
+  const stageReady = readyKey === previewKey;
 
   const changePreviewMode = (next: RankDockDetail) => {
     if (next !== previewMode) {
@@ -647,44 +655,46 @@ export default function FrameSelector({ level }: { level: number }) {
       {previewItem && (
         <div className="fsn-stage" style={{ "--rarity-color": RARITY_FX[previewItem.rarity].css } as CSSProperties}>
           <div className="fsn-stage__stack">
-            {stageReady ? (
-              <>
-                {leavingMode && (
+            <AuraPreviewScaleProvider value={PREVIEW_AURA_SCALE}>
+              {stageReady ? (
+                <>
+                  {leavingMode && (
+                    <div
+                      key={`leave-${viewSide}-${previewItem.index}-${leavingMode}`}
+                      className="fsn-stage__frame fsn-stage__frame--leave"
+                      aria-hidden="true"
+                    >
+                      <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={leavingMode === "simple"} still className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+                        <span className="flex h-full w-full items-center justify-center">
+                          <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
+                        </span>
+                      </RankFrame>
+                    </div>
+                  )}
                   <div
-                    key={`leave-${viewSide}-${previewItem.index}-${leavingMode}`}
-                    className="fsn-stage__frame fsn-stage__frame--leave"
-                    aria-hidden="true"
+                    key={viewSide}
+                    className="fsn-stage__frame"
                   >
-                    <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={leavingMode === "simple"} still className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+                    <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={previewMode === "simple"} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
                       <span className="flex h-full w-full items-center justify-center">
                         <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
                       </span>
                     </RankFrame>
                   </div>
-                )}
+                </>
+              ) : (
+                // Placeholder ringan dulu: dialog langsung terlihat, bingkai WebGL menyusul saat idle.
                 <div
-                  key={`${viewSide}-${previewItem.index}-${previewMode}`}
-                  className="fsn-stage__frame"
+                  key={`placeholder-${viewSide}`}
+                  className="fsn-stage__frame fsn-stage__frame--fallback"
+                  aria-hidden="true"
                 >
-                  <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={previewMode === "simple"} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
-                    <span className="flex h-full w-full items-center justify-center">
-                      <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
-                    </span>
-                  </RankFrame>
+                  <span className="fsn-fallback">
+                    <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
+                  </span>
                 </div>
-              </>
-            ) : (
-              // Placeholder ringan dulu: dialog langsung terlihat, bingkai WebGL menyusul saat idle.
-              <div
-                key={`placeholder-${viewSide}-${previewItem.index}`}
-                className="fsn-stage__frame fsn-stage__frame--fallback"
-                aria-hidden="true"
-              >
-                <span className="fsn-fallback">
-                  <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
-                </span>
-              </div>
-            )}
+              )}
+            </AuraPreviewScaleProvider>
           </div>
           <p className="fsn-stage__name font-mincho">{previewItem.kanji} {previewItem.name}</p>
           <p className="fsn-stage__info">

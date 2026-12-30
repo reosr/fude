@@ -191,8 +191,8 @@ export type ConjStage = { text: string; note: string };
 export type ConjWord = { id: string; word: string; meaning: string; stages: ConjStage[] };
 export type ConjGroup = { label: string; hint: string; words: ConjWord[] };
 export type ConjSet = { formLabel: string; formHint: string; groups: ConjGroup[] };
-export type ConjFormId = "dict" | "te" | "nai" | "ta" | "potential" | "volitional" | "passive" | "causative";
-type TargetForm = Exclude<ConjFormId, "dict">;
+export type ConjFormId = "dict" | "masu" | "te" | "te-iru" | "nai" | "ta" | "potential" | "volitional" | "conditional" | "imperative" | "prohibitive" | "passive" | "causative" | "causative-passive";
+type TargetForm = Exclude<ConjFormId, "dict" | "masu" | "te-iru" | "prohibitive">;
 
 type Verb = { masu: string; dict: string; meaning: string; group: 1 | 2 | 3 };
 
@@ -227,16 +227,22 @@ const GROUP_META: Record<1 | 2 | 3, { label: string; hint: string }> = {
 
 export const CONJ_FORMS: Record<ConjFormId, { label: string; tab: string; hint: string }> = {
   dict: { label: "Bentuk kamus", tab: "Kamus", hint: "Bentuk dasar kata kerja. Dipakai sebelum こと, と, 前に, dan sebagainya." },
+  masu: { label: "Bentuk ます", tab: "ます", hint: "Bentuk sopan yang dipakai dalam percakapan sehari-hari dan menjadi dasar perubahan bentuk." },
   te: { label: "Bentuk て", tab: "て", hint: "Untuk meminta, menyambung kegiatan, dan menyatakan keadaan yang sedang berlangsung." },
+  "te-iru": { label: "Bentuk ている", tab: "ている", hint: "Menyatakan kegiatan yang sedang berlangsung atau keadaan yang masih berlanjut." },
   nai: { label: "Bentuk ない", tab: "ない", hint: "Bentuk negatif biasa untuk larangan, kewajiban, dan 'tanpa melakukan'." },
   ta: { label: "Bentuk た", tab: "た", hint: "Bentuk lampau, dasar pengalaman, dan rangkaian kegiatan." },
   potential: { label: "Bentuk potensial", tab: "Potensial", hint: "Menyatakan kemampuan atau kemungkinan: 'bisa melakukan'." },
   volitional: { label: "Bentuk volisional", tab: "Volisional", hint: "Bentuk ajakan dan niat: 'ayo' atau 'mari'." },
+  conditional: { label: "Bentuk ば", tab: "ば", hint: "Menyatakan syarat: 'jika melakukan', 'kalau terjadi'." },
+  imperative: { label: "Bentuk perintah", tab: "Perintah", hint: "Perintah langsung yang tegas: 'lakukan'." },
+  prohibitive: { label: "Bentuk larangan", tab: "Larangan", hint: "Larangan tegas dengan menambahkan な pada bentuk kamus: 'jangan melakukan'." },
   passive: { label: "Bentuk pasif", tab: "Pasif", hint: "Subjek menerima tindakan atau terdampak oleh tindakan itu." },
   causative: { label: "Bentuk kausatif", tab: "Kausatif", hint: "Menyuruh atau mengizinkan orang lain melakukan sesuatu." },
+  "causative-passive": { label: "Bentuk kausatif-pasif", tab: "Kausatif-pasif", hint: "Menyatakan terpaksa melakukan sesuatu karena disuruh atau dipaksa orang lain." },
 };
 
-const CONJ_FORM_ORDER: ConjFormId[] = ["dict", "te", "nai", "ta", "potential", "volitional", "passive", "causative"];
+const CONJ_FORM_ORDER: ConjFormId[] = ["dict", "masu", "te", "te-iru", "nai", "ta", "potential", "volitional", "conditional", "imperative", "prohibitive", "passive", "causative", "causative-passive"];
 
 type GodanStemRule = {
   dict: string;
@@ -313,7 +319,13 @@ function conjugate(v: Verb, form: TargetForm): ConjStage {
     if (form === "nai") return { text: base + rule.nai, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan ない.` };
     if (form === "potential") return { text: base + rule.potential, note: `Akhiran ${ending} pindah ke ${rule.eRow}, lalu tambahkan る.` };
     if (form === "volitional") return { text: base + rule.volitional, note: `Akhiran ${ending} pindah ke ${rule.oRow}, lalu tambahkan う.` };
+    if (form === "conditional") return { text: base + rule.eRow + "ば", note: `Akhiran ${ending} pindah ke ${rule.eRow}, lalu tambahkan ば.` };
+    if (form === "imperative") return { text: base + rule.eRow, note: `Akhiran ${ending} pindah ke ${rule.eRow} → ${base + rule.eRow}.` };
     if (form === "passive") return { text: base + rule.passive, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan れる.` };
+    if (form === "causative-passive") {
+      if (ending === "し") return { text: base + "させられる", note: "Akhiran す pada kelompok I: ubah menjadi させられる." };
+      return { text: base + rule.aRow + "される", note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan される.` };
+    }
     return { text: base + rule.causative, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan せる.` };
   }
 
@@ -323,7 +335,10 @@ function conjugate(v: Verb, form: TargetForm): ConjStage {
     if (form === "nai") return { text: stem + "ない", note: "Tambahkan ない." };
     if (form === "potential") return { text: stem + "られる", note: "Tambahkan られる." };
     if (form === "volitional") return { text: stem + "よう", note: "Tambahkan よう." };
+    if (form === "conditional") return { text: stem + "れば", note: "Tambahkan れば." };
+    if (form === "imperative") return { text: stem + "ろ", note: "Tambahkan ろ." };
     if (form === "passive") return { text: stem + "られる", note: "Tambahkan られる." };
+    if (form === "causative-passive") return { text: stem + "させられる", note: "Tambahkan させられる." };
     return { text: stem + "させる", note: "Tambahkan させる." };
   }
 
@@ -333,7 +348,10 @@ function conjugate(v: Verb, form: TargetForm): ConjStage {
     if (form === "nai") return { text: "来ない", note: "来 (き) berubah menjadi こ, lalu tambahkan ない → 来ない (こない)." };
     if (form === "potential") return { text: "来られる", note: "来 (き) berubah menjadi こ, lalu tambahkan られる → 来られる (こられる)." };
     if (form === "volitional") return { text: "来よう", note: "来 (き) berubah menjadi こ, lalu tambahkan よう → 来よう (こよう)." };
+    if (form === "conditional") return { text: "来れば", note: "来 (き) berubah menjadi く, lalu tambahkan れば → 来れば (くれば)." };
+    if (form === "imperative") return { text: "来い", note: "来 (き) berubah menjadi こ, lalu tambahkan い → 来い (こい)." };
     if (form === "passive") return { text: "来られる", note: "来 (き) berubah menjadi こ, lalu tambahkan られる → 来られる (こられる)." };
+    if (form === "causative-passive") return { text: "来させられる", note: "来 (き) berubah menjadi こ, lalu tambahkan させられる → 来させられる (こさせられる)." };
     return { text: "来させる", note: "来 (き) berubah menjadi こ, lalu tambahkan させる → 来させる (こさせる)." };
   }
 
@@ -343,8 +361,48 @@ function conjugate(v: Verb, form: TargetForm): ConjStage {
   if (form === "nai") return { text: stem + "ない", note: "Tambahkan ない." };
   if (form === "potential") return { text: stem.slice(0, -1) + "できる", note: "Ubah し menjadi できる." };
   if (form === "volitional") return { text: stem + "よう", note: "Tambahkan よう." };
+  if (form === "conditional") return { text: stem.slice(0, -1) + "すれば", note: "Ubah し menjadi すれば." };
+  if (form === "imperative") return { text: stem.slice(0, -1) + "しろ", note: "Ubah し menjadi しろ." };
   if (form === "passive") return { text: stem.slice(0, -1) + "される", note: "Ubah し menjadi される." };
+  if (form === "causative-passive") return { text: stem.slice(0, -1) + "させられる", note: "Ubah し menjadi させられる." };
   return { text: stem.slice(0, -1) + "させる", note: "Ubah し menjadi させる." };
+}
+
+function buildStages(v: Verb, form: ConjFormId): ConjStage[] {
+  const stem = masuStem(v);
+
+  if (form === "masu") {
+    const dict = dictStage(v);
+    return [
+      dict,
+      { text: stem, note: `Bentuk batang ます: ${stem}.` },
+      { text: v.masu, note: `Tambahkan ます pada ${stem} → ${v.masu}.` },
+    ];
+  }
+
+  if (form === "te-iru") {
+    const te = conjugate(v, "te");
+    return [
+      { text: v.masu, note: masuNote(v) },
+      { text: te.text, note: te.note },
+      { text: te.text + "いる", note: `Tambahkan いる pada ${te.text} → ${te.text}いる.` },
+    ];
+  }
+
+  if (form === "prohibitive") {
+    const dict = dictStage(v);
+    return [
+      { text: v.masu, note: masuNote(v) },
+      { text: dict.text, note: dict.note },
+      { text: dict.text + "な", note: `Bentuk kamus ${dict.text} + な → ${dict.text}な.` },
+    ];
+  }
+
+  return [
+    { text: v.masu, note: masuNote(v) },
+    { text: stem, note: stemNote(v) },
+    form === "dict" ? dictStage(v) : conjugate(v, form),
+  ];
 }
 
 function buildSet(form: ConjFormId): ConjSet {
@@ -352,11 +410,7 @@ function buildSet(form: ConjFormId): ConjSet {
   const groups: ConjGroup[] = ([1, 2, 3] as const).map((group) => ({
     ...GROUP_META[group],
     words: VERBS.filter((v) => v.group === group).map((v) => {
-      const stages: ConjStage[] = [
-        { text: v.masu, note: masuNote(v) },
-        { text: masuStem(v), note: stemNote(v) },
-        form === "dict" ? dictStage(v) : conjugate(v, form),
-      ];
+      const stages = buildStages(v, form);
       return { id: `${v.masu}-${v.meaning}`, word: v.masu, meaning: v.meaning, stages };
     }),
   }));
@@ -365,31 +419,59 @@ function buildSet(form: ConjFormId): ConjSet {
 
 export const CONJ_SETS: Record<ConjFormId, ConjSet> = {
   dict: buildSet("dict"),
+  masu: buildSet("masu"),
   te: buildSet("te"),
+  "te-iru": buildSet("te-iru"),
   nai: buildSet("nai"),
   ta: buildSet("ta"),
   potential: buildSet("potential"),
   volitional: buildSet("volitional"),
+  conditional: buildSet("conditional"),
+  imperative: buildSet("imperative"),
+  prohibitive: buildSet("prohibitive"),
   passive: buildSet("passive"),
   causative: buildSet("causative"),
+  "causative-passive": buildSet("causative-passive"),
 };
 
-/* Bab yang materi pertamanya membahas pembentukan satu bentuk kata kerja. */
-const CONJ_BAB_FORM: Record<number, ConjFormId> = {
-  14: "te",
-  17: "nai",
-  18: "dict",
-  19: "ta",
-  27: "potential",
-  31: "volitional",
-  37: "passive",
-  48: "causative",
+export type ConjLesson = { forms: ConjFormId[]; label: string; hint: string };
+
+/* Bab dan pola yang materi pertamanya membahas pembentukan satu bentuk kata kerja. */
+const CONJ_BAB_FORMS: Record<string, { forms: ConjFormId[]; label?: string; hint?: string }> = {
+  "14:0": { forms: ["te"] },
+  "14:3": { forms: ["te-iru"] },
+  "17:0": { forms: ["nai"] },
+  "18:0": { forms: ["dict"] },
+  "19:0": { forms: ["ta"] },
+  "20:0": {
+    forms: ["dict", "nai", "ta"],
+    label: "Bentuk biasa",
+    hint: "Bentuk biasa kata kerja dipakai dalam percakapan akrab: bentuk kamus untuk nonlampau positif, ない untuk nonlampau negatif, dan た untuk lampau positif.",
+  },
+  "27:0": { forms: ["potential"] },
+  "31:0": { forms: ["volitional"] },
+  "33:0": { forms: ["imperative"] },
+  "33:1": { forms: ["prohibitive"] },
+  "35:0": { forms: ["conditional"] },
+  "37:0": { forms: ["passive"] },
+  "48:0": { forms: ["causative"] },
+  "48:2": { forms: ["causative-passive"] },
 };
 
 /** Bentuk konjugasi yang perlu dipelajari lebih dulu untuk pola ini, bila ada. */
+export function getConjugationLesson(bab: number, patternIndex: number): ConjLesson | null {
+  const entry = CONJ_BAB_FORMS[`${bab}:${patternIndex}`];
+  if (!entry) return null;
+  const primary = CONJ_FORMS[entry.forms[0]];
+  return {
+    forms: entry.forms,
+    label: entry.label ?? primary.label,
+    hint: entry.hint ?? primary.hint,
+  };
+}
+
 export function getConjugationForm(bab: number, patternIndex: number): ConjFormId | null {
-  if (patternIndex !== 0) return null;
-  return CONJ_BAB_FORM[bab] ?? null;
+  return getConjugationLesson(bab, patternIndex)?.forms[0] ?? null;
 }
 
 /* ---------- animasi perubahan kalimat (beberapa kata berubah bersamaan) ---------- */
@@ -416,6 +498,30 @@ const SENTENCE_CHANGES: Record<ConjFormId, SentenceChange> = {
       { text: "日本語を " },
       { old: "勉強します。", next: "勉強して、", note: "Kelompok III (する): します → して." },
       { text: "家へ 帰ります。" },
+    ],
+  },
+  masu: {
+    afterLabel: "Bentuk ます · sopan",
+    meaning: "Setiap hari belajar bahasa Jepang, bangun pagi, lalu minum air.",
+    tokens: [
+      { text: "毎日 日本語を " },
+      { old: "勉強する。", next: "勉強します。", note: "Kelompok III (する): 勉強する → 勉強します." },
+      { text: " 朝は 早く " },
+      { old: "起きる。", next: "起きます。", note: "Kelompok II: 起きる → 起きます." },
+      { text: " そして 水を " },
+      { old: "飲む。", next: "飲みます。", note: "Kelompok I (-む): 飲む → 飲みます." },
+    ],
+  },
+  "te-iru": {
+    afterLabel: "Bentuk ている · sedang/keadaan",
+    meaning: "Sekarang sedang makan nasi, sedang membaca buku, dan sedang menunggu teman.",
+    tokens: [
+      { text: "今 " },
+      { old: "ご飯を 食べます。", next: "ご飯を 食べています。", note: "Kelompok II: 食べます → 食べて + います." },
+      { text: " 本を " },
+      { old: "読みます。", next: "読んでいます。", note: "Kelompok I (-む): 読みます → 読んで + います." },
+      { text: " 友だちを " },
+      { old: "待ちます。", next: "待っています。", note: "Kelompok I (-つ): 待ちます → 待って + います." },
     ],
   },
   nai: {
@@ -475,6 +581,41 @@ const SENTENCE_CHANGES: Record<ConjFormId, SentenceChange> = {
       { old: "勉強します。", next: "勉強しよう。", note: "Kelompok III (する): します → しよう." },
     ],
   },
+  conditional: {
+    afterLabel: "Bentuk ば · syarat",
+    meaning: "Kalau musim semi tiba, sakura mekar. Kalau ada waktu, saya menonton film. Kalau belajar setiap hari, bahasa Jepang jadi mahir.",
+    tokens: [
+      { text: "春に " },
+      { old: "なります。", next: "なれば、", note: "Kelompok I (-る): なります → なれば." },
+      { text: "桜が 咲きます。 時間が " },
+      { old: "あります。", next: "あれば、", note: "Kelompok I (-る): あります → あれば." },
+      { text: "映画を 見ます。 毎日 " },
+      { old: "勉強します。", next: "勉強すれば、", note: "Kelompok III (する): 勉強します → 勉強すれば." },
+      { text: "日本語が 上手に なります。" },
+    ],
+  },
+  imperative: {
+    afterLabel: "Bentuk perintah · tegas",
+    meaning: "Lari! Baca buku! Belajar!",
+    tokens: [
+      { old: "走ります。", next: "走れ！", note: "Kelompok I (-る): 走ります → 走れ." },
+      { text: " " },
+      { old: "本を 読みます。", next: "本を 読め！", note: "Kelompok I (-む): 読みます → 読め." },
+      { text: " " },
+      { old: "勉強します。", next: "勉強しろ！", note: "Kelompok III (する): 勉強します → 勉強しろ." },
+    ],
+  },
+  prohibitive: {
+    afterLabel: "Bentuk larangan · tegas",
+    meaning: "Jangan lari! Jangan buka pintu! Jangan bicara!",
+    tokens: [
+      { old: "走ります。", next: "走るな！", note: "Kelompok I (-る): 走ります → 走る + な." },
+      { text: " " },
+      { old: "ドアを 開けます。", next: "ドアを 開けるな！", note: "Kelompok II: 開けます → 開ける + な." },
+      { text: " " },
+      { old: "話します。", next: "話すな！", note: "Kelompok I (-す): 話します → 話す + な." },
+    ],
+  },
   passive: {
     afterLabel: "Bentuk pasif · dikenai tindakan",
     meaning: "Saya dipanggil guru, ditanya di depan teman-teman, dan difoto.",
@@ -499,6 +640,18 @@ const SENTENCE_CHANGES: Record<ConjFormId, SentenceChange> = {
       { old: "寝ます。", next: "寝させます。", note: "Kelompok II: 寝ます → 寝させます." },
     ],
   },
+  "causative-passive": {
+    afterLabel: "Bentuk kausatif-pasif · terpaksa",
+    meaning: "Saya disuruh menunggu lama oleh manajer toko, adik disuruh makan sayur oleh ibu, dan setiap hari dipaksa belajar.",
+    tokens: [
+      { text: "私は 店長に 長い 時間 " },
+      { old: "待ちます。", next: "待たされました。", note: "Kelompok I (-つ): 待ちます → 待たされます." },
+      { text: " 弟は 母に 野菜を " },
+      { old: "食べます。", next: "食べさせられました。", note: "Kelompok II: 食べます → 食べさせられます." },
+      { text: " 毎日 " },
+      { old: "勉強します。", next: "勉強させられました。", note: "Kelompok III (する): 勉強します → 勉強させられます." },
+    ],
+  },
 };
 
 /** Animasi kalimat: semua kata yang berubah (bentuk ます → bentuk target) berganti bersamaan. */
@@ -519,7 +672,7 @@ export function SentenceChangeDemo({ form }: { form: ConjFormId }) {
         <span className="ls-sent__sub">Semua kata yang berubah diganti bersamaan</span>
       </div>
       <p className="ls-sent__caption" aria-hidden="true">
-        <span className="ls-sent__cap1">1 · Bentuk ます</span>
+        <span className="ls-sent__cap1">1 · {form === "masu" ? "Bentuk kamus" : "Bentuk ます"}</span>
         <span className="ls-sent__cap2">2 · Ubah akhirannya</span>
         <span className="ls-sent__cap3">3 · {demo.afterLabel}</span>
       </p>
@@ -563,10 +716,21 @@ export function SentenceChangeDemo({ form }: { form: ConjFormId }) {
 const STAGE_MS = 1800;
 
 /** Konjugasi: pilih bentuk → kelompok → kata → tahap perubahan naik satu per satu, berulang saat terlihat. */
-export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormId }) {
+export function ConjugationLab({
+  initialForm = "te",
+  forms,
+  onFormChange,
+}: {
+  initialForm?: ConjFormId;
+  forms?: readonly ConjFormId[];
+  onFormChange?: (id: ConjFormId) => void;
+}) {
+  const allowed: readonly ConjFormId[] = forms && forms.length > 0 ? forms : CONJ_FORM_ORDER;
   const [ref, inView] = useInView<HTMLDivElement>(0.3, false);
   const [pageVisible, setPageVisible] = useState(true);
-  const [formId, setFormId] = useState<ConjFormId>(initialForm);
+  const [formId, setFormId] = useState<ConjFormId>(() =>
+    allowed.includes(initialForm) ? initialForm : allowed[0],
+  );
   const [groupIdx, setGroupIdx] = useState(0);
   const [wordIdx, setWordIdx] = useState(0);
   const [stage, setStage] = useState(0);
@@ -587,6 +751,17 @@ export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormI
     document.addEventListener("visibilitychange", onVisibility);
     return () => document.removeEventListener("visibilitychange", onVisibility);
   }, []);
+
+  const prevInitial = useRef(initialForm);
+  useEffect(() => {
+    if (prevInitial.current === initialForm) return;
+    prevInitial.current = initialForm;
+    if (!allowed.includes(initialForm)) return;
+    setFormId(initialForm);
+    setGhost(null);
+    setStage(0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [initialForm]);
 
   useEffect(() => {
     setGhost(null);
@@ -622,6 +797,7 @@ export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormI
       return;
     }
     setFormId(id);
+    onFormChange?.(id);
     setGhost(null);
     setStage(0);
   };
@@ -648,13 +824,15 @@ export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormI
           <span className="lv2-lab-form">{set.formLabel}</span>
           <span className="lv2-lab-hint">{set.formHint}</span>
         </div>
-        <div className="lv2-lab-forms" role="group" aria-label="Bentuk konjugasi">
-          {CONJ_FORM_ORDER.map((id) => (
-            <button key={id} type="button" aria-pressed={id === formId} onClick={() => pickForm(id)}>
-              {CONJ_FORMS[id].tab}
-            </button>
-          ))}
-        </div>
+        {allowed.length > 1 && (
+          <div className="lv2-lab-forms" role="group" aria-label="Bentuk konjugasi">
+            {allowed.map((id) => (
+              <button key={id} type="button" aria-pressed={id === formId} onClick={() => pickForm(id)}>
+                {CONJ_FORMS[id].tab}
+              </button>
+            ))}
+          </div>
+        )}
         <div className="lv2-lab-groups" role="group" aria-label="Kelompok kata kerja">
           {set.groups.map((g, i) => (
             <button key={g.label} type="button" aria-pressed={i === groupIdx} onClick={() => pickGroup(i)}>

@@ -8,6 +8,7 @@ import XpFeedback from "@/components/XpFeedback";
 import TokenFeedback from "@/components/TokenFeedback";
 import UniversalRewardUnlock from "@/components/UniversalRewardUnlock";
 import DisableRightClick from "@/components/DisableRightClick";
+import HideLinkPreview from "@/components/HideLinkPreview";
 import FudeSyncManager from "@/components/FudeSyncManager";
 import MobileBackButton from "@/components/MobileBackButton";
 import FeedbackButton from "@/components/FeedbackButton";
@@ -26,6 +27,19 @@ import DeviceTierMarker from "@/components/DeviceTierMarker";
 import SiteFooter from "@/components/SiteFooter";
 import AdsterraGlobalBanner from "@/components/AdsterraGlobalBanner";
 import AiNotice from "@/components/AiNotice";
+import JsonLd from "@/components/JsonLd";
+import {
+  DEFAULT_KEYWORDS,
+  OG_IMAGE,
+  OG_IMAGE_ALT,
+  OG_IMAGE_HEIGHT,
+  OG_IMAGE_WIDTH,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+  absoluteUrl,
+} from "@/lib/seo";
 
 
 // Font untuk tulisan Jepang (kanji/kana)
@@ -38,6 +52,9 @@ const FUDE_DEVICE_BOOTSTRAP_SCRIPT =
 
 const ADSENSE_CLIENT = (process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "").trim();
 const ADSTERRA_VERIFICATION = (process.env.NEXT_PUBLIC_ADSTERRA_VERIFICATION ?? "").trim();
+const GOOGLE_SITE_VERIFICATION = (
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ?? ""
+).trim();
 
 // Font untuk teks biasa
 const inter = Inter({
@@ -47,18 +64,112 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Fude — Belajar Bahasa Jepang",
-  description: "Belajar bahasa Jepang dari nol sampai N1.",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  keywords: DEFAULT_KEYWORDS,
+  applicationName: SITE_NAME,
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  category: "education",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: "/",
+    siteName: SITE_NAME,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [
+      {
+        url: OG_IMAGE,
+        width: OG_IMAGE_WIDTH,
+        height: OG_IMAGE_HEIGHT,
+        alt: OG_IMAGE_ALT,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [OG_IMAGE],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   manifest: "/manifest.webmanifest",
-  icons: { apple: "/icons/apple-touch-icon.png" },
+  icons: {
+    icon: [{ url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" }],
+    apple: "/icons/apple-touch-icon.png",
+  },
   appleWebApp: {
     capable: true,
     title: "Fude",
     statusBarStyle: "black-translucent",
   },
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   ...(ADSTERRA_VERIFICATION
     ? { other: { "adsterra-site-verification": ADSTERRA_VERIFICATION } }
     : {}),
+  ...(GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: GOOGLE_SITE_VERIFICATION } }
+    : {}),
+};
+
+const SITE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: SITE_NAME,
+      alternateName: "Fude — Belajar Bahasa Jepang",
+      description: SITE_DESCRIPTION,
+      inLanguage: "id-ID",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: absoluteUrl("/icons/icon-512.png"),
+        width: 512,
+        height: 512,
+      },
+    },
+    {
+      "@type": "WebApplication",
+      "@id": `${SITE_URL}/#webapp`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      description: SITE_DESCRIPTION,
+      applicationCategory: "EducationalApplication",
+      operatingSystem: "Any",
+      inLanguage: "id-ID",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "IDR" },
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+  ],
 };
 
 export const viewport: Viewport = {
@@ -101,6 +212,7 @@ export default function RootLayout({
         className={`${inter.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
       >
+        <JsonLd data={SITE_JSON_LD} />
         <AudioSpeedProvider>
           <AdminAccessProvider>
             <Suspense fallback={null}>
@@ -119,6 +231,7 @@ export default function RootLayout({
               <AiNotice />
             </Suspense>
             <DisableRightClick />
+            <HideLinkPreview />
             <FudeThemeManager />
             <ScrollbarAutoHide />
             <AnimationOptimizer />

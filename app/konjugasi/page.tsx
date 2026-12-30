@@ -81,12 +81,27 @@ type FormDefinition = {
   desc: string;
 };
 
+type FormExample = {
+  html: string;
+  romaji?: string;
+  translation: string;
+};
+
+type ConjugatedVariant = {
+  id: string;
+  label: string;
+  kana: string;
+  ruby: string;
+  romaji: string;
+  example?: FormExample;
+};
+
 type ConjugatedForm = FormDefinition & {
   ruby: string;
   romaji: string;
   meaning: string;
-  example?: string;
-  exampleTranslation?: string;
+  example?: FormExample;
+  variants?: ConjugatedVariant[];
 };
 
 type ConjugatedVerb = VerbData & {
@@ -229,6 +244,9 @@ function romanizeFormWithSpacing(verb: VerbData, formKana: string, formId: strin
     // Pisahkan verba bentuk て/で dari verba bantu いる: aite iru, yonde iru.
     return romanized.replace(/(te|de)iru$/i, "$1 iru");
   }
+  if (formId === "masenDeshita") {
+    return romanized.replace(/masendeshita$/i, "masen deshita");
+  }
   return romanized;
 }
 
@@ -257,6 +275,8 @@ const grammarFormReadings: Record<string, string> = {
   "命令形": "めいれいけい",
   "受身形": "うけみけい",
   "使役形": "しえきけい",
+  "たい形": "たいけい",
+  "使役受身形": "しえきうけみけい",
 };
 
 function makeGrammarFormRuby(value: string): string {
@@ -419,6 +439,10 @@ function getFormMeaning(verb: VerbData, formId: string): string {
       return `Bentuk perintah langsung untuk meminta seseorang melakukan tindakan terkait ${base}. Tingkat ketegasannya bergantung konteks.`;
     case "passive":
       return `Bentuk pasif. Pada verba transitif, subjek menerima tindakan; pada beberapa verba intransitif, bentuk pasif tidak langsung dapat menyatakan pihak yang terkena dampak.`;
+    case "tai":
+      return `Bentuk keinginan 〜たい: menyatakan ingin melakukan atau mengalami ${base}.`;
+    case "causative-passive":
+      return `Bentuk kausatif-pasif: menyatakan dipaksa atau terpaksa melakukan tindakan terkait ${base}.`;
     case "causative":
       return `Bentuk kausatif: membuat, menyuruh, atau membiarkan seseorang melakukan tindakan terkait ${base}.`;
     default:
@@ -426,19 +450,426 @@ function getFormMeaning(verb: VerbData, formId: string): string {
   }
 }
 
-function getFormExample(
+type ExampleToken = { html: string; romaji: string };
+
+const exampleWords: Record<string, ExampleToken> = {
+  ashita: { html: "<ruby>明日<rt>あした</rt></ruby>", romaji: "ashita" },
+  kinou: { html: "<ruby>昨日<rt>きのう</rt></ruby>", romaji: "kinou" },
+  mainichi: { html: "<ruby>毎日<rt>まいにち</rt></ruby>", romaji: "mainichi" },
+  watashi: { html: "<ruby>私<rt>わたし</rt></ruby>", romaji: "watashi" },
+  jikan: { html: "<ruby>時間<rt>じかん</rt></ruby>", romaji: "jikan" },
+  sensei: { html: "<ruby>先生<rt>せんせい</rt></ruby>", romaji: "sensei" },
+  gakusei: { html: "<ruby>学生<rt>がくせい</rt></ruby>", romaji: "gakusei" },
+  hayaku: { html: "<ruby>早<rt>はや</rt></ruby>く", romaji: "hayaku" },
+  issho: { html: "<ruby>一緒<rt>いっしょ</rt></ruby>に", romaji: "issho ni" },
+  ima: { html: "<ruby>今<rt>いま</rt></ruby>", romaji: "ima" },
+  sore: { html: "それ", romaji: "sore" },
+  comma: { html: "、", romaji: "," },
+  period: { html: "。", romaji: "." },
+  bang: { html: "！", romaji: "!" },
+};
+
+function composeExample(tokens: ExampleToken[], translation: string): FormExample {
+  const html = tokens.map((token) => token.html).join("");
+  let romaji = "";
+  for (const token of tokens) {
+    if (!token.romaji) continue;
+    if (/^[,.!?]/.test(token.romaji)) {
+      romaji += token.romaji;
+    } else {
+      if (romaji && !/ $/.test(romaji)) romaji += " ";
+      romaji += token.romaji;
+    }
+  }
+  return { html, romaji, translation };
+}
+
+function getExampleGloss(verb: VerbData): string {
+  return verb.meaning
+    .split(";")[0]
+    .replace(/\([^)]*\)/g, "")
+    .replace(/（[^）]*）/g, "")
+    .split("/")[0]
+    .trim();
+}
+
+function negateGloss(gloss: string): string {
+  return /^tidak\s+/i.test(gloss) ? gloss.replace(/^tidak\s+/i, "") : `tidak ${gloss}`;
+}
+
+const passiveGlossOverrides: Record<string, string> = {
+  "makan": "dimakan",
+  "minum": "diminum",
+  "memasak": "dimasak",
+  "memakai": "dipakai",
+  "meminjam": "dipinjam",
+  "meminjamkan": "dipinjamkan",
+  "memotong": "dipotong",
+  "mematikan": "dimatikan",
+  "meminta": "diminta",
+  "memanggil": "dipanggil",
+  "memilih": "dipilih",
+  "memukul": "dipukul",
+  "memutar": "diputar",
+  "memeriksa": "diperiksa",
+  "memulai": "dimulai",
+  "memasukkan": "dimasukkan",
+  "memanaskan": "dipanaskan",
+  "mengirim": "dikirim",
+  "mengeluarkan": "dikeluarkan",
+  "mengambil": "diambil",
+  "mengajar": "diajar",
+  "menggunakan": "digunakan",
+  "mengajak": "diajak",
+  "mengangkat": "diangkat",
+  "mengundang": "diundang",
+  "mengukur": "diukur",
+  "mengikat": "diikat",
+  "mengolah": "diolah",
+  "mengisi": "diisi",
+};
+
+function toPassiveGloss(gloss: string): string | null {
+  const word = gloss.trim().toLowerCase();
+  if (!word || word.includes(" ")) return null;
+  if (passiveGlossOverrides[word]) return passiveGlossOverrides[word];
+  if (/^di/.test(word)) return word;
+  if (/^(ber|ter|ke|tidak|me)/.test(word) === false) {
+    return null;
+  }
+  if (/^meny/.test(word)) {
+    return word === "menyanyi" ? "dinyanyikan" : `di${"s"}${word.slice(4)}`;
+  }
+  if (/^meng/.test(word)) {
+    const rest = word.slice(4);
+    if (/^[aeiou]/.test(rest)) return null;
+    return `di${rest}`;
+  }
+  if (/^mem/.test(word)) {
+    const rest = word.slice(3);
+    if (/^[aeiou]/.test(rest) || rest.startsWith("m")) return null;
+    return `di${rest}`;
+  }
+  if (/^men/.test(word)) {
+    const rest = word.slice(3);
+    if (/^[aeiou]/.test(rest)) return `dit${rest}`;
+    return `di${rest}`;
+  }
+  if (/^me/.test(word)) {
+    const rest = word.slice(2);
+    if (/^[aeiou]/.test(rest)) return null;
+    return `di${rest}`;
+  }
+  return null;
+}
+
+const stateVerbKeys = new Set([
+  "ある|ある",
+  "居る|いる",
+  "要る|いる",
+  "おる|おる",
+  "居る|おる",
+  "出来る|できる",
+  "分かる|わかる",
+  "知る|しる",
+  "見える|みえる",
+  "聞こえる|きこえる",
+  "違う|ちがう",
+  "困る|こまる",
+]);
+
+const natureVerbKeys = new Set([
+  "降る|ふる",
+  "吹く|ふく",
+  "晴れる|はれる",
+  "曇る|くもる",
+  "咲く|さく",
+  "鳴く|なく",
+  "鳴る|なる",
+  "光る|ひかる",
+  "燃える|もえる",
+  "乾く|かわく",
+  "暮れる|くれる",
+  "止む|やむ",
+  "降り出す|ふりだす",
+]);
+
+const changeVerbKeys = new Set([
+  "なる|なる",
+  "生まれる|うまれる",
+  "死ぬ|しぬ",
+  "終わる|おわる",
+  "始まる|はじまる",
+  "遅れる|おくれる",
+  "驚く|おどろく",
+  "届く|とどく",
+  "残る|のこる",
+  "変わる|かわる",
+  "上がる|あがる",
+  "下がる|さがる",
+  "怪我する|けがする",
+  "存在する|そんざいする",
+]);
+
+const honorificVerbKeys = new Set([
+  "いらっしゃる|いらっしゃる",
+  "お出でになる|おいでになる",
+  "ご覧になる|ごらんになる",
+  "召し上がる|めしあがる",
+  "伺う|うかがう",
+  "申し上げる|もうしあげる",
+  "差し上げる|さしあげる",
+  "くださる|くださる",
+  "おっしゃる|おっしゃる",
+  "なさる|なさる",
+  "参る|まいる",
+  "お休みになる|おやすみになる",
+]);
+
+const nonActionVerbKeys = new Set([
+  ...stateVerbKeys,
+  ...natureVerbKeys,
+  ...changeVerbKeys,
+]);
+
+const noBasicExampleKeys = new Set([
+  ...stateVerbKeys,
+  "なる|なる",
+  "生まれる|うまれる",
+  "死ぬ|しぬ",
+]);
+
+const noTeIruExampleKeys = new Set([
+  "ある|ある",
+  "居る|いる",
+  "要る|いる",
+  "おる|おる",
+  "居る|おる",
+  "なる|なる",
+  "出来る|できる",
+]);
+
+const noRequestExampleKeys = new Set([
+  ...stateVerbKeys,
+  ...natureVerbKeys,
+  ...changeVerbKeys,
+]);
+
+function example(html: string, romaji: string, translation: string): FormExample {
+  return { html, romaji, translation };
+}
+
+const verbExampleOverrides: Record<string, Record<string, FormExample>> = {
+  "ある|ある": {
+    dict: example("<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>がある。", "tsukue no ue ni hon ga aru.", "Di atas meja ada buku."),
+    masu: example("<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。", "tsukue no ue ni hon ga arimasu.", "Di atas meja ada buku."),
+    masen: example("<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>はありません。", "tsukue no ue ni hon wa arimasen.", "Di atas meja tidak ada buku."),
+    mashita: example("<ruby>昨日<rt>きのう</rt></ruby>、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>がありました。", "kinou, tsukue no ue ni hon ga arimashita.", "Kemarin di atas meja ada buku."),
+    masenDeshita: example("<ruby>昨日<rt>きのう</rt></ruby>、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>はありませんでした。", "kinou, tsukue no ue ni hon wa arimasen deshita.", "Kemarin di atas meja tidak ada buku."),
+    ta: example("<ruby>昨日<rt>きのう</rt></ruby>、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があった。", "kinou, tsukue no ue ni hon ga atta.", "Kemarin di atas meja ada buku."),
+    nai: example("<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>はない。", "tsukue no ue ni hon wa nai.", "Di atas meja tidak ada buku."),
+    nakatta: example("<ruby>昨日<rt>きのう</rt></ruby>、<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>はなかった。", "kinou, tsukue no ue ni hon wa nakatta.", "Kemarin di atas meja tidak ada buku."),
+    potential: example("そんなこともありうる。", "sonna koto mo ariuru.", "Hal seperti itu pun mungkin terjadi."),
+    conditional: example("<ruby>お金<rt>おかね</rt></ruby>があれば、<ruby>買<rt>か</rt></ruby>います。", "okane ga areba, kaimasu.", "Kalau ada uang, (saya) beli."),
+  },
+  "なる|なる": {
+    dict: example("<ruby>春<rt>はる</rt></ruby>になる。", "haru ni naru.", "Menjadi musim semi."),
+    masu: example("<ruby>春<rt>はる</rt></ruby>になります。", "haru ni narimasu.", "Menjadi musim semi."),
+    masen: example("まだ<ruby>春<rt>はる</rt></ruby>になりません。", "mada haru ni narimasen.", "Belum menjadi musim semi."),
+    mashita: example("やっと<ruby>春<rt>はる</rt></ruby>になりました。", "yatto haru ni narimashita.", "Akhirnya menjadi musim semi."),
+    masenDeshita: example("まだ<ruby>春<rt>はる</rt></ruby>になりませんでした。", "mada haru ni narimasen deshita.", "Belum menjadi musim semi."),
+    te: example("<ruby>春<rt>はる</rt></ruby>になって、<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>きました。", "haru ni natte, hana ga sakimashita.", "Musim semi tiba, bunga bermekaran."),
+    "te-iru": example("<ruby>春<rt>はる</rt></ruby>になっている。", "haru ni natte iru.", "Sudah menjadi musim semi."),
+    ta: example("<ruby>春<rt>はる</rt></ruby>になった。", "haru ni natta.", "Menjadi musim semi."),
+    nai: example("まだ<ruby>春<rt>はる</rt></ruby>にならない。", "mada haru ni naranai.", "Belum menjadi musim semi."),
+    nakatta: example("まだ<ruby>春<rt>はる</rt></ruby>にならなかった。", "mada haru ni naranakatta.", "Belum menjadi musim semi."),
+    conditional: example("<ruby>春<rt>はる</rt></ruby>になれば、<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>きます。", "haru ni nareba, hana ga sakimasu.", "Kalau musim semi tiba, bunga bermekaran."),
+  },
+  "分かる|わかる": {
+    "te-iru": example("<ruby>私<rt>わたし</rt></ruby>はもう<ruby>分<rt>わ</rt></ruby>かっている。", "watashi wa mou wakatte iru.", "Saya sudah paham."),
+  },
+  "知る|しる": {
+    "te-iru": example("<ruby>私<rt>わたし</rt></ruby>は<ruby>彼<rt>かれ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>知<rt>し</rt></ruby>っている。", "watashi wa kare no namae o shitte iru.", "Saya tahu namanya."),
+  },
+  "見える|みえる": {
+    "te-iru": example("<ruby>窓<rt>まど</rt></ruby>から<ruby>山<rt>やま</rt></ruby>が<ruby>見<rt>み</rt></ruby>えている。", "mado kara yama ga miete iru.", "Dari jendela gunung terlihat."),
+  },
+  "聞こえる|きこえる": {
+    "te-iru": example("<ruby>隣<rt>となり</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>から<ruby>音<rt>おと</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえている。", "tonari no heya kara oto ga kikoete iru.", "Dari kamar sebelah terdengar suara."),
+  },
+};
+
+function buildFormExample(
   verb: VerbData,
-  formId: string
-): { example?: string; exampleTranslation?: string } {
-  if (formId !== "te-iru" || !verb.teIruExample) return {};
+  formId: string,
+  ruby: string,
+  romaji: string
+): FormExample | undefined {
+  if (formId === "te-iru" && verb.teIruExample) {
+    const separatorIndex = verb.teIruExample.indexOf("—");
+    if (separatorIndex >= 0) {
+      return {
+        html: escapeHtml(verb.teIruExample.slice(0, separatorIndex).trim()),
+        translation: verb.teIruExample.slice(separatorIndex + 1).trim(),
+      };
+    }
+    return {
+      html: escapeHtml(verb.teIruExample.trim()),
+      translation: "",
+    };
+  }
 
-  const separatorIndex = verb.teIruExample.indexOf("—");
-  if (separatorIndex < 0) return { example: verb.teIruExample.trim() || undefined };
+  const key = `${verb.kanji}|${verb.kana}`;
+  const override = verbExampleOverrides[key]?.[formId];
+  if (override) return override;
 
-  return {
-    example: verb.teIruExample.slice(0, separatorIndex).trim() || undefined,
-    exampleTranslation: verb.teIruExample.slice(separatorIndex + 1).trim() || undefined,
-  };
+  const gloss = getExampleGloss(verb);
+  if (!gloss) return undefined;
+
+  const { comma, period, bang } = exampleWords;
+  const verbToken: ExampleToken = { html: ruby, romaji };
+  const isHonorific = honorificVerbKeys.has(key);
+  const isNonAction = nonActionVerbKeys.has(key);
+  const isBlockedProductive = isHonorific || isNonAction;
+  const canBasic = !noBasicExampleKeys.has(key);
+
+  let tokens: ExampleToken[];
+  let translation: string;
+
+  switch (formId) {
+    case "dict":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.ashita, comma, verbToken, period];
+      translation = `Besok ${gloss}.`;
+      break;
+    case "masu":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.mainichi, comma, verbToken, period];
+      translation = `Setiap hari ${gloss}.`;
+      break;
+    case "masen":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.ashita, comma, verbToken, period];
+      translation = `Besok ${negateGloss(gloss)}.`;
+      break;
+    case "mashita":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.kinou, comma, verbToken, period];
+      translation = `Kemarin ${gloss}.`;
+      break;
+    case "masenDeshita":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.kinou, comma, verbToken, period];
+      translation = `Kemarin ${negateGloss(gloss)}.`;
+      break;
+    case "te":
+      if (noRequestExampleKeys.has(key)) return undefined;
+      tokens = [verbToken, { html: "ください", romaji: "kudasai" }, exampleWords.period];
+      translation = `Tolong ${gloss}.`;
+      break;
+    case "te-iru":
+      if (noTeIruExampleKeys.has(key)) return undefined;
+      tokens = [exampleWords.ima, comma, verbToken, period];
+      translation = `Sekarang sedang ${gloss}.`;
+      break;
+    case "ta":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.kinou, comma, verbToken, period];
+      translation = `Kemarin ${gloss}.`;
+      break;
+    case "tai":
+      if (isBlockedProductive) return undefined;
+      tokens = [exampleWords.watashi, { html: "は", romaji: "wa" }, verbToken, period];
+      translation = `Saya ingin ${gloss}.`;
+      break;
+    case "nai":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.ashita, comma, verbToken, period];
+      translation = `Besok ${negateGloss(gloss)}.`;
+      break;
+    case "nakatta":
+      if (!canBasic) return undefined;
+      tokens = [exampleWords.kinou, comma, verbToken, period];
+      translation = `Kemarin ${negateGloss(gloss)}.`;
+      break;
+    case "potential": {
+      if (isBlockedProductive) return undefined;
+      const passiveGloss = toPassiveGloss(gloss);
+      if (passiveGloss && getTransitivity(verb) === "transitive") {
+        tokens = [exampleWords.sore, { html: "は", romaji: "wa" }, verbToken, period];
+        translation = `Itu bisa ${passiveGloss}.`;
+      } else {
+        tokens = [exampleWords.watashi, { html: "は", romaji: "wa" }, verbToken, period];
+        translation = `Saya bisa ${gloss}.`;
+      }
+      break;
+    }
+    case "volitional":
+      if (isBlockedProductive) return undefined;
+      tokens = [exampleWords.issho, comma, verbToken, period];
+      translation = `Ayo ${gloss} bersama.`;
+      break;
+    case "conditional":
+      if (isBlockedProductive) return undefined;
+      tokens = [
+        exampleWords.jikan,
+        { html: "が", romaji: "ga" },
+        { html: "あれば", romaji: "areba" },
+        comma,
+        verbToken,
+        period,
+      ];
+      translation = `Kalau ada waktu, ${gloss}.`;
+      break;
+    case "imperative":
+      if (isBlockedProductive) return undefined;
+      tokens = [exampleWords.hayaku, verbToken, bang];
+      translation = `Cepat ${gloss}!`;
+      break;
+    case "passive": {
+      if (isBlockedProductive) return undefined;
+      if (getTransitivity(verb) !== "transitive") return undefined;
+      const passiveGloss = toPassiveGloss(gloss);
+      if (!passiveGloss) return undefined;
+      tokens = [
+        exampleWords.sore,
+        { html: "は", romaji: "wa" },
+        exampleWords.sensei,
+        { html: "に", romaji: "ni" },
+        verbToken,
+        period,
+      ];
+      translation = `Itu ${passiveGloss} oleh guru.`;
+      break;
+    }
+    case "causative":
+      if (isBlockedProductive) return undefined;
+      tokens = [
+        exampleWords.sensei,
+        { html: "は", romaji: "wa" },
+        exampleWords.gakusei,
+        { html: "に", romaji: "ni" },
+        verbToken,
+        period,
+      ];
+      translation = `Guru menyuruh siswa ${gloss}.`;
+      break;
+    case "causative-passive":
+      if (isBlockedProductive) return undefined;
+      tokens = [
+        exampleWords.watashi,
+        { html: "は", romaji: "wa" },
+        exampleWords.mainichi,
+        verbToken,
+        period,
+      ];
+      translation = `Saya dipaksa ${gloss} setiap hari.`;
+      break;
+    default:
+      return undefined;
+  }
+
+  return composeExample(tokens, translation);
 }
 
 function conjugate(verb: VerbData): ConjugatedForm[] {
@@ -453,6 +884,7 @@ function conjugate(verb: VerbData): ConjugatedForm[] {
   let imperative: string;
   let passive: string;
   let causative: string;
+  let honorificTai: string | undefined;
 
   if (type === "Godan") {
     const kanaChars = Array.from(kana);
@@ -480,11 +912,11 @@ function conjugate(verb: VerbData): ConjugatedForm[] {
     }
 
     // Bentuk hormat ini punya konjugasi masu/te/ta khusus.
-    const honorificGodanForms: Record<string, { masu: string; te: string; ta: string; nai: string; imperative?: string }> = {
-      "くださる": { masu: "くださいます", te: "くださって", ta: "くださった", nai: "くださらない", imperative: "ください" },
-      "おっしゃる": { masu: "おっしゃいます", te: "おっしゃって", ta: "おっしゃった", nai: "おっしゃらない", imperative: "おっしゃい" },
-      "なさる": { masu: "なさいます", te: "なさって", ta: "なさった", nai: "なさらない", imperative: "なさい" },
-      "いらっしゃる": { masu: "いらっしゃいます", te: "いらっしゃって", ta: "いらっしゃった", nai: "いらっしゃらない", imperative: "いらっしゃい" },
+    const honorificGodanForms: Record<string, { masu: string; te: string; ta: string; tai: string; nai: string; imperative?: string }> = {
+      "くださる": { masu: "くださいます", te: "くださって", ta: "くださった", tai: "くださりたい", nai: "くださらない", imperative: "ください" },
+      "おっしゃる": { masu: "おっしゃいます", te: "おっしゃって", ta: "おっしゃった", tai: "おっしゃりたい", nai: "おっしゃらない", imperative: "おっしゃい" },
+      "なさる": { masu: "なさいます", te: "なさって", ta: "なさった", tai: "なさりたい", nai: "なさらない", imperative: "なさい" },
+      "いらっしゃる": { masu: "いらっしゃいます", te: "いらっしゃって", ta: "いらっしゃった", tai: "いらっしゃりたい", nai: "いらっしゃらない", imperative: "いらっしゃい" },
     };
     const honorific = honorificGodanForms[kana];
     if (honorific) {
@@ -492,6 +924,7 @@ function conjugate(verb: VerbData): ConjugatedForm[] {
       te = honorific.te;
       ta = honorific.ta;
       nai = honorific.nai;
+      honorificTai = honorific.tai;
       if (honorific.imperative) imperative = honorific.imperative;
     }
 
@@ -543,30 +976,101 @@ function conjugate(verb: VerbData): ConjugatedForm[] {
   }
 
   const teIru = `${te}いる`;
+  const masuStem = masu.slice(0, -2);
+  const masen = masuStem + "ません";
+  const mashita = masuStem + "ました";
+  const masenDeshita = masuStem + "ませんでした";
+  const tai = honorificTai ?? masuStem + "たい";
+  const nakatta = nai.slice(0, -2) + "なかった";
 
-  const definitions: FormDefinition[] = [
+  let causativePassive: string;
+  if (type === "Godan") {
+    const kanaChars = Array.from(kana);
+    const lastChar = kanaChars[kanaChars.length - 1] || "";
+    const base = kanaChars.slice(0, -1).join("");
+    const ending = godanEndings[lastChar];
+    if (!ending) return [];
+    causativePassive = base + ending.a + "せられる";
+  } else if (type === "Ichidan") {
+    causativePassive = kana.slice(0, -1) + "させられる";
+  } else if (type === "Irregular" && kana.endsWith("する")) {
+    causativePassive = kana.slice(0, -2) + "させられる";
+  } else {
+    causativePassive = kana.slice(0, -2) + "こさせられる";
+  }
+
+  type RawForm = {
+    id: string;
+    name: string;
+    jpName: string;
+    kana: string;
+    desc: string;
+    variants?: { id: string; label: string; kana: string }[];
+  };
+
+  const definitions: RawForm[] = [
     { id: "dict", name: "Bentuk Kamus", jpName: "辞書形", kana, desc: "Bentuk dasar." },
-    { id: "masu", name: "Bentuk Masu", jpName: "ます形", kana: masu, desc: "Bentuk sopan." },
+    {
+      id: "masu",
+      name: "Bentuk Masu",
+      jpName: "ます形",
+      kana: masu,
+      desc: "Bentuk sopan.",
+      variants: [
+        { id: "masen", label: "Sopan negatif", kana: masen },
+        { id: "mashita", label: "Sopan lampau", kana: mashita },
+        { id: "masenDeshita", label: "Sopan lampau negatif", kana: masenDeshita },
+      ],
+    },
     { id: "te", name: "Bentuk Te", jpName: "て形", kana: te, desc: "Menyambung klausa atau membentuk pola tata bahasa." },
     { id: "te-iru", name: "Bentuk ている", jpName: "〜ている", kana: teIru, desc: "Aksi berlangsung, keadaan hasil, atau kebiasaan (bergantung verba)." },
     { id: "ta", name: "Bentuk Lampau", jpName: "た形", kana: ta, desc: "Menyatakan lampau." },
-    { id: "nai", name: "Bentuk Negatif", jpName: "ない形", kana: nai, desc: "Bentuk negatif." },
+    { id: "tai", name: "Bentuk たい", jpName: "たい形", kana: tai, desc: "Menyatakan keinginan." },
+    {
+      id: "nai",
+      name: "Bentuk Negatif",
+      jpName: "ない形",
+      kana: nai,
+      desc: "Bentuk negatif.",
+      variants: [{ id: "nakatta", label: "Lampau negatif", kana: nakatta }],
+    },
     { id: "potential", name: "Bentuk Potensial", jpName: "可能形", kana: potential, desc: "Menyatakan kemampuan melakukan sesuatu." },
     { id: "volitional", name: "Bentuk Ajakan / Niat", jpName: "意向形", kana: volitional, desc: "Menyatakan ajakan atau niat." },
     { id: "conditional", name: "Bentuk Kondisional", jpName: "条件形", kana: conditional, desc: "Menyatakan kondisi dengan ば." },
     { id: "imperative", name: "Bentuk Perintah", jpName: "命令形", kana: imperative, desc: "Bentuk perintah langsung." },
     { id: "passive", name: "Bentuk Pasif", jpName: "受身形", kana: passive, desc: "Menyatakan dikenai suatu tindakan." },
     { id: "causative", name: "Bentuk Kausatif", jpName: "使役形", kana: causative, desc: "Menyuruh atau membiarkan seseorang melakukan sesuatu." },
+    { id: "causative-passive", name: "Bentuk Kausatif-Pasif", jpName: "使役受身形", kana: causativePassive, desc: "Menyatakan dipaksa atau terpaksa melakukan sesuatu." },
   ];
 
-  return definitions.map((form): ConjugatedForm => ({
-    ...form,
-    ruby: makeRubyHtml(verb, form.kana),
-    // Generate all forms from kana so DB typos in the romaji field do not leak into UI.
-    romaji: romanizeFormWithSpacing(verb, form.kana, form.id),
-    meaning: getFormMeaning(verb, form.id),
-    ...getFormExample(verb, form.id),
-  }));
+  return definitions.map((form): ConjugatedForm => {
+    const formRuby = makeRubyHtml(verb, form.kana);
+    const formRomaji = romanizeFormWithSpacing(verb, form.kana, form.id);
+    return {
+      id: form.id,
+      name: form.name,
+      jpName: form.jpName,
+      kana: form.kana,
+      desc: form.desc,
+      ruby: formRuby,
+      // Generate all forms from kana so DB typos in the romaji field do not leak into UI.
+      romaji: formRomaji,
+      meaning: getFormMeaning(verb, form.id),
+      example: buildFormExample(verb, form.id, formRuby, formRomaji),
+      variants: form.variants?.map((variant) => {
+        const variantRuby = makeRubyHtml(verb, variant.kana);
+        const variantRomaji = romanizeFormWithSpacing(verb, variant.kana, variant.id);
+        return {
+          id: variant.id,
+          label: variant.label,
+          kana: variant.kana,
+          ruby: variantRuby,
+          romaji: variantRomaji,
+          example: buildFormExample(verb, variant.id, variantRuby, variantRomaji),
+        };
+      }),
+    };
+  });
 }
 
 function verbTypeLabel(type: string): string {
@@ -1166,11 +1670,13 @@ return (
         <SlidingTabs
           variant="tonal"
           wrap
-          options={transitivityFilters.map((filter) => ({
-            key: filter.id,
-            label: filter.id === "all" ? "Semua transitivitas" : filter.label,
-            count: filter.id === "all" ? availableVerbs.length : counts[`trans:${filter.id}`] || 0,
-          }))}
+          options={transitivityFilters
+            .map((filter) => ({
+              key: filter.id,
+              label: filter.id === "all" ? "Semua transitivitas" : filter.label,
+              count: filter.id === "all" ? availableVerbs.length : counts[`trans:${filter.id}`] || 0,
+            }))
+            .filter((option) => option.key === "all" || option.count > 0)}
           value={transitivityFilter}
           onChange={setTransitivityFilter}
         />
@@ -1256,7 +1762,7 @@ return (
             </div>
 
             <div ref={scrollRef} className="flex-1 min-h-0 overflow-y-auto overscroll-contain custom-scrollbar relative z-10">
-              <div className="md:sticky md:top-0 md:z-30 p-4 sm:p-5 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-8 border-b border-[#4A4743] bg-[#1E1D1B]/95 backdrop-blur-xl shadow-xl md:shrink-0">
+              <div className="md:sticky md:top-0 md:z-30 p-3 sm:p-4 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-5 border-b border-[#4A4743] bg-[#1E1D1B]/95 backdrop-blur-xl shadow-xl md:shrink-0">
                 <div className="w-full sm:flex-1 sm:max-w-md min-w-0 text-center">
                   <JapaneseReading
                     allowIndexFallback
@@ -1268,11 +1774,11 @@ return (
                     romajiClassName="mt-1 text-sm md:text-lg text-[#A3A099] break-words"
                     translationClassName="mt-2 text-sm md:text-base text-[#A3A099] leading-relaxed break-words"
                   >
-                    <FitText maxSize={60} minSize={28} className="font-mincho text-[#EAE6DD]">{selectedVerb.kanji}</FitText>
+                    <FitText maxSize={52} minSize={26} className="font-mincho text-[#EAE6DD]">{selectedVerb.kanji}</FitText>
                   </JapaneseReading>
                 </div>
                 <div
-                  className="relative h-auto min-h-[148px] bg-[#121110] rounded-2xl p-2 flex items-center justify-center border border-[#33312E] shadow-inner shrink-0 overflow-visible"
+                  className="relative h-auto min-h-[120px] bg-[#121110] rounded-2xl p-2 flex items-center justify-center border border-[#33312E] shadow-inner shrink-0 overflow-visible"
                   style={{
                     // Lebar mengikuti jumlah kanji; tetap dibatasi lebar layar pada mobile.
                     width: `${Math.max(176, Array.from(String(selectedVerb.kanji ?? "")).filter((char: string) => /[\u4e00-\u9faf\u3400-\u4dbf]/.test(char)).length * 108 + 48)}px`,
@@ -1283,39 +1789,70 @@ return (
                 </div>
               </div>
 
-              <section className="px-4 md:px-8 pt-5">
+              <section className="px-3 md:px-6 pt-4">
                 <h4 className="text-sm font-bold text-[#EAE6DD]">Daftar Konjugasi</h4>
               </section>
-              <div className="p-4 md:p-8">
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
+              <div className="p-3 md:px-6 md:pb-6 md:pt-3">
+                <div className="columns-1 sm:columns-2 lg:columns-3 gap-2.5 md:gap-3">
                   {selectedVerb.forms.map((form: ConjugatedForm) => (
-                    <div key={form.id} className={`bg-[#1E1D1B]/90 backdrop-blur-sm border border-[#33312E] border-l-[3px] ${typeAccentClass(selectedVerb.type)} rounded-xl p-4 md:p-5 shadow-lg hover:border-[#C93438]/40 transition-colors flex flex-col h-full`}>
-                      <div className="mb-2 md:mb-3">
-                        <p className="text-sm md:text-base font-bold text-[#C93438]">{form.name}</p>
-                        <div className="mt-1 text-xs text-[#A3A099]"><JapaneseReading html={makeGrammarFormRuby(form.jpName)} showKana={false} showRomaji={false} contentClassName="text-xs text-[#A3A099] [&_rt]:text-[0.75em] [&_rt]:text-[#D6AD4F]" /></div>
-                      </div>
+                    <div key={form.id} className={`break-inside-avoid mb-2.5 md:mb-3 bg-[#1E1D1B]/90 backdrop-blur-sm border border-[#33312E] border-l-[3px] ${typeAccentClass(selectedVerb.type)} rounded-xl p-3 md:p-4 shadow-lg hover:border-[#C93438]/40 transition-colors`}>
+                      <p className="text-sm font-bold text-[#C93438]">{form.name}</p>
+                      <div className="mt-0.5 text-[11px] text-[#A3A099]"><JapaneseReading html={makeGrammarFormRuby(form.jpName)} showKana={false} showRomaji={false} contentClassName="text-[11px] text-[#A3A099] [&_rt]:text-[0.75em] [&_rt]:text-[#D6AD4F]" /></div>
                       <JapaneseReading
                         html={form.ruby}
-                        contentClassName="text-2xl md:text-3xl text-[#EAE6DD] font-mincho mb-1 leading-[2.2] break-words [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                        kanaClassName="mt-1 font-mincho text-sm md:text-base text-[#D6AD4F]"
+                        contentClassName="text-xl md:text-2xl text-[#EAE6DD] font-mincho mt-1.5 leading-[1.8] break-words [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                        kanaClassName="mt-0.5 font-mincho text-xs md:text-sm text-[#D6AD4F]"
                         showRomaji={false}
                       />
-                      <p className="text-sm text-[#B8860B] italic mb-3 md:mb-4 break-words">{form.romaji}</p>
-                      <div className="mt-auto">
-                        <p className="text-sm text-[#B9B3A9] mb-2 border-t border-[#33312E]/80 pt-3 leading-relaxed">{form.desc}</p>
-                        <div className="text-sm text-[#EAE6DD] bg-[#121110]/60 p-3 rounded-lg border border-[#33312E]/50 leading-relaxed">
-                          <span className="text-[#A3A099] block text-[10px] uppercase tracking-wide mb-1">Fungsi / makna bentuk</span>
-                          {form.meaning}
-                        </div>
-                        {form.example && (
-                          <p className="text-sm text-[#EAE6DD] bg-[#121110]/60 p-3 mt-2 rounded-lg border border-[#33312E]/50 leading-relaxed">
-                            <span className="text-[#A3A099] block text-[10px] uppercase tracking-wide mb-1">Contoh pemakaian</span>
-                            <JapaneseReading allowIndexFallback translation={form.exampleTranslation}>
-                              {form.example}
-                            </JapaneseReading>
-                          </p>
-                        )}
+                      <p className="text-xs text-[#B8860B] italic break-words">{form.romaji}</p>
+                      <p className="text-xs md:text-sm text-[#B9B3A9] mt-2 pt-2 border-t border-[#33312E]/80 leading-relaxed">{form.desc}</p>
+                      <div className="text-xs md:text-sm text-[#EAE6DD] bg-[#121110]/60 px-2.5 py-2 mt-2 rounded-lg border border-[#33312E]/50 leading-relaxed">
+                        <span className="text-[#A3A099] block text-[10px] uppercase tracking-wide mb-0.5">Fungsi / makna bentuk</span>
+                        {form.meaning}
                       </div>
+                      {form.example && (
+                        <div className="text-xs md:text-sm text-[#EAE6DD] bg-[#121110]/60 px-2.5 py-2 mt-1.5 rounded-lg border border-[#33312E]/50 leading-relaxed">
+                          <span className="text-[#A3A099] block text-[10px] uppercase tracking-wide mb-0.5">Contoh kalimat</span>
+                          <JapaneseReading
+                            allowIndexFallback
+                            html={form.example.html}
+                            romaji={form.example.romaji}
+                            translation={form.example.translation}
+                            contentClassName="text-sm md:text-[15px] text-[#EAE6DD] font-mincho leading-relaxed"
+                            romajiClassName="mt-0.5 text-xs text-[#B8860B] italic break-words"
+                            translationClassName="mt-0.5 text-xs text-[#D0CAC0] leading-relaxed"
+                          />
+                        </div>
+                      )}
+                      {form.variants?.length ? (
+                        <div className="mt-1.5 space-y-1.5">
+                          {form.variants.map((variant) => (
+                            <div key={variant.id} className="text-xs md:text-sm text-[#EAE6DD] bg-[#121110]/60 px-2.5 py-2 rounded-lg border border-[#33312E]/50 leading-relaxed">
+                              <span className="text-[#A3A099] block text-[10px] uppercase tracking-wide mb-0.5">{variant.label}</span>
+                              <JapaneseReading
+                                html={variant.ruby}
+                                contentClassName="text-lg md:text-xl text-[#EAE6DD] font-mincho leading-[1.7] break-words [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
+                                kanaClassName="mt-0.5 font-mincho text-xs text-[#D6AD4F]"
+                                showRomaji={false}
+                              />
+                              <p className="text-xs text-[#B8860B] italic break-words">{variant.romaji}</p>
+                              {variant.example && (
+                                <div className="mt-1.5 pt-1.5 border-t border-[#33312E]/70">
+                                  <JapaneseReading
+                                    allowIndexFallback
+                                    html={variant.example.html}
+                                    romaji={variant.example.romaji}
+                                    translation={variant.example.translation}
+                                    contentClassName="text-sm text-[#EAE6DD] font-mincho leading-relaxed"
+                                    romajiClassName="mt-0.5 text-[11px] text-[#B8860B] italic break-words"
+                                    translationClassName="mt-0.5 text-xs text-[#D0CAC0] leading-relaxed"
+                                  />
+                                </div>
+                              )}
+                            </div>
+                          ))}
+                        </div>
+                      ) : null}
                     </div>
                   ))}
                 </div>

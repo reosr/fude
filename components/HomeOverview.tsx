@@ -9,7 +9,7 @@ import GoogleAuthButton from "./GoogleAuthButton";
 import LevelBadge from "./LevelBadge";
 import ProfilePicture from "./ProfilePicture";
 import RankFrame, { useRankStyle } from "./RankFrame";
-import { getProfilePhotoSnapshot, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { useProfilePhotoState } from "./useProfilePhotoUrl";
 import { assetUrl } from "../lib/asset-url";
 import { CountUp } from "./CountUp";
 import {
@@ -37,15 +37,32 @@ const TOTAL_BAB = 50;
 // (/belajar?sesi=<bab>); Peta Belajar tetap jadi fallback kalau sesi tak tersedia.
 const CONTINUE_HREF = "/belajar";
 
+// Cache antar-navigasi klien supaya beranda tidak fade-in ulang saat kembali.
+let homeOverviewSeen = false;
+let homeOverviewProfileCache: FudeProfile | null = null;
+let homeOverviewLevelCache: ReturnType<typeof getLevelInfo> | null = null;
+
 export default function HomeOverview({ babTitles }: HomeOverviewProps) {
-  const [currentBab, setCurrentBab] = useState<number>(1);
-  const [ready, setReady] = useState(false);
+  const [returning] = useState(
+    () => typeof window !== "undefined" && homeOverviewSeen
+  );
+  const [currentBab, setCurrentBab] = useState<number>(() =>
+    returning ? getProgress() : 1
+  );
+  const [ready, setReady] = useState(returning);
   const [barOn, setBarOn] = useState(false);
-  const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
-  const [profileReady, setProfileReady] = useState(false);
-  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
-  const [photoReady, setPhotoReady] = useState(false);
-  const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
+  const [profile, setProfile] = useState<FudeProfile>(() =>
+    returning && homeOverviewProfileCache ? homeOverviewProfileCache : DEFAULT_PROFILE
+  );
+  const [profileReady, setProfileReady] = useState(
+    returning && homeOverviewProfileCache !== null
+  );
+  const { url: photoSrc, loaded: photoLoaded } = useProfilePhotoState();
+  const [photoFallbackReady, setPhotoFallbackReady] = useState(false);
+  const photoReady = photoLoaded || photoFallbackReady;
+  const [levelInfo, setLevelInfo] = useState(() =>
+    returning && homeOverviewLevelCache ? homeOverviewLevelCache : getLevelInfo(0)
+  );
   // Animasi naik level: bar diisi sampai penuh dulu, baru di-reset ke 0 dan mengisi progres level baru.
   const displayedInfoRef = useRef(levelInfo);
   const latestInfoRef = useRef<ReturnType<typeof getLevelInfo> | null>(null);
@@ -56,6 +73,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const heroBg = assetUrl("/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.webp");
 
   useEffect(() => {
+    homeOverviewSeen = true;
     let outer = 0;
     let inner = 0;
 
@@ -76,38 +94,21 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
     };
   }, []);
 
-  // Profil, foto, dan EXP untuk avatar berbingkai di hero.
   useEffect(() => {
-    let active = true;
-    let photoUrl: string | null = null;
-    let photoKey: string | null | undefined = undefined;
+    const fallback = window.setTimeout(() => setPhotoFallbackReady(true), 1500);
+    return () => window.clearTimeout(fallback);
+  }, []);
 
-    const refreshPhoto = async () => {
-      try {
-        const snapshot = await getProfilePhotoSnapshot();
-        if (!active) return;
-        if (snapshot.key !== photoKey) {
-          photoKey = snapshot.key;
-          const previous = photoUrl;
-          photoUrl = snapshot.blob ? URL.createObjectURL(snapshot.blob) : null;
-          setPhotoSrc(photoUrl);
-          if (previous) {
-            window.setTimeout(() => URL.revokeObjectURL(previous), 1500);
-          }
-        }
-      } catch (error) {
-        console.error("Gagal memuat foto profil:", error);
-      } finally {
-        if (active) setPhotoReady(true);
-      }
-    };
-    const photoFallback = window.setTimeout(() => setPhotoReady(true), 1500);
+  // Profil dan EXP untuk avatar berbingkai di hero.
+  useEffect(() => {
     const refreshProfile = () => {
-      setProfile(getFudeProfile());
+      const next = getFudeProfile();
+      homeOverviewProfileCache = next;
+      setProfile(next);
       setProfileReady(true);
-      void refreshPhoto();
     };
     const applyInfo = (info: ReturnType<typeof getLevelInfo>) => {
+      homeOverviewLevelCache = info;
       displayedInfoRef.current = info;
       setLevelInfo(info);
     };
@@ -151,20 +152,15 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       refreshXp();
     };
 
-    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
     window.addEventListener(XP_UPDATED_EVENT, refreshXp);
     window.addEventListener("storage", refreshAll);
     refreshAll();
 
     return () => {
-      active = false;
-      if (photoUrl) URL.revokeObjectURL(photoUrl);
-      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
       window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
       window.removeEventListener("storage", refreshAll);
-      window.clearTimeout(photoFallback);
       if (levelUpTimerRef.current !== null) {
         window.clearTimeout(levelUpTimerRef.current);
         levelUpTimerRef.current = null;

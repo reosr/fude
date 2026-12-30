@@ -51,9 +51,66 @@
         "reading": "はじめて",
         "romaji": "hajimete",
         "meaning": "Untuk pertama kali"
+      },
+      {
+        "word": "<ruby>自己紹介<rt>じこしょうかい</rt></ruby>",
+        "reading": "じこしょうかい",
+        "romaji": "jikoshoukai",
+        "meaning": "Perkenalan diri"
+      },
+      {
+        "word": "よろしくお<ruby>願<rt>ねが</rt></ruby>いします",
+        "reading": "よろしくおねがいします",
+        "romaji": "yoroshikuonegaishimasu",
+        "meaning": "Mohon kerja sama / senang berkenalan"
+      },
+      {
+        "word": "<ruby>国<rt>くに</rt></ruby>",
+        "reading": "くに",
+        "romaji": "kuni",
+        "meaning": "Negara"
+      },
+      {
+        "word": "<ruby>学生<rt>がくせい</rt></ruby>",
+        "reading": "がくせい",
+        "romaji": "gakusei",
+        "meaning": "Pelajar / mahasiswa"
+      },
+      {
+        "word": "<ruby>先生<rt>せんせい</rt></ruby>",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaning": "Guru / dosen"
+      },
+      {
+        "word": "<ruby>友達<rt>ともだち</rt></ruby>",
+        "reading": "ともだち",
+        "romaji": "tomodachi",
+        "meaning": "Teman"
+      },
+      {
+        "word": "<ruby>休日<rt>きゅうじつ</rt></ruby>",
+        "reading": "きゅうじつ",
+        "romaji": "kyuujitsu",
+        "meaning": "Hari libur"
+      },
+      {
+        "word": "<ruby>歳<rt>さい</rt></ruby>",
+        "reading": "さい",
+        "romaji": "sai",
+        "meaning": "Tahun (usia)"
       }
     ],
-    "relatedStories": []
+    "relatedStories": [
+      {
+        "id": "n5-hari-pertama",
+        "title": "Hari Pertama di Tokyo"
+      },
+      {
+        "id": "n5-kegiatan-baru",
+        "title": "Kegiatan Baru dan Obrolan Santai"
+      }
+    ]
   },
   {
     "id": "belanja-minimarket",
@@ -107,6 +164,54 @@
         "reading": "かいけい",
         "romaji": "kaikei",
         "meaning": "Pembayaran / kasir"
+      },
+      {
+        "word": "レジ",
+        "reading": "レジ",
+        "romaji": "reji",
+        "meaning": "Kasir"
+      },
+      {
+        "word": "お<ruby>弁当<rt>べんとう</rt></ruby>",
+        "reading": "おべんとう",
+        "romaji": "obentou",
+        "meaning": "Bento / makanan kotak"
+      },
+      {
+        "word": "<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>",
+        "reading": "のみもの",
+        "romaji": "nomimono",
+        "meaning": "Minuman"
+      },
+      {
+        "word": "お<ruby>菓子<rt>かし</rt></ruby>",
+        "reading": "おかし",
+        "romaji": "okashi",
+        "meaning": "Makanan ringan / permen"
+      },
+      {
+        "word": "<ruby>日用品<rt>にちようひん</rt></ruby>",
+        "reading": "にちようひん",
+        "romaji": "nichiyouhin",
+        "meaning": "Kebutuhan sehari-hari"
+      },
+      {
+        "word": "<ruby>割引<rt>わりびき</rt></ruby>",
+        "reading": "わりびき",
+        "romaji": "waribiki",
+        "meaning": "Diskon"
+      },
+      {
+        "word": "レシート",
+        "reading": "レシート",
+        "romaji": "reshiito",
+        "meaning": "Struk pembayaran"
+      },
+      {
+        "word": "ポイントカード",
+        "reading": "ポイントカード",
+        "romaji": "pointokaado",
+        "meaning": "Kartu poin"
       }
     ],
     "relatedStories": [
@@ -121,6 +226,10 @@
       {
         "id": "n4-vending-machine",
         "title": "Membeli Minuman di Vending Machine"
+      },
+      {
+        "id": "n5-belanja-perlengkapan",
+        "title": "Beli Perlengkapan Kuliah"
       }
     ]
   },
@@ -176,9 +285,66 @@
         "reading": "からい",
         "romaji": "karai",
         "meaning": "Pedas"
+      },
+      {
+        "word": "メニュー",
+        "reading": "メニュー",
+        "romaji": "menyuu",
+        "meaning": "Menu"
+      },
+      {
+        "word": "<ruby>席<rt>せき</rt></ruby>",
+        "reading": "せき",
+        "romaji": "seki",
+        "meaning": "Kursi / tempat duduk"
+      },
+      {
+        "word": "<ruby>水<rt>みず</rt></ruby>",
+        "reading": "みず",
+        "romaji": "mizu",
+        "meaning": "Air"
+      },
+      {
+        "word": "お<ruby>茶<rt>ちゃ</rt></ruby>",
+        "reading": "おちゃ",
+        "romaji": "ocha",
+        "meaning": "Teh"
+      },
+      {
+        "word": "<ruby>箸<rt>はし</rt></ruby>",
+        "reading": "はし",
+        "romaji": "hashi",
+        "meaning": "Sumpit"
+      },
+      {
+        "word": "おしぼり",
+        "reading": "おしぼり",
+        "romaji": "oshibori",
+        "meaning": "Handuk basah / tisu basah"
+      },
+      {
+        "word": "デザート",
+        "reading": "デザート",
+        "romaji": "dezaato",
+        "meaning": "Hidangan penutup"
+      },
+      {
+        "word": "<ruby>味<rt>あじ</rt></ruby>",
+        "reading": "あじ",
+        "romaji": "aji",
+        "meaning": "Rasa"
       }
     ],
-    "relatedStories": []
+    "relatedStories": [
+      {
+        "id": "n3-verba-gabungan",
+        "title": "Kue Apel Baru"
+      },
+      {
+        "id": "n5-jalan-jalan-shinjuku",
+        "title": "Jalan-Jalan ke Shinjuku"
+      }
+    ]
   },
   {
     "id": "transportasi-perjalanan",
@@ -232,12 +398,72 @@
         "reading": "ちえん",
         "romaji": "chien",
         "meaning": "Keterlambatan"
+      },
+      {
+        "word": "ホーム",
+        "reading": "ホーム",
+        "romaji": "hoomu",
+        "meaning": "Peron / platform"
+      },
+      {
+        "word": "<ruby>駅<rt>えき</rt></ruby>",
+        "reading": "えき",
+        "romaji": "eki",
+        "meaning": "Stasiun"
+      },
+      {
+        "word": "<ruby>時刻表<rt>じこくひょう</rt></ruby>",
+        "reading": "じこくひょう",
+        "romaji": "jikokuhyou",
+        "meaning": "Jadwal keberangkatan"
+      },
+      {
+        "word": "<ruby>特急<rt>とっきゅう</rt></ruby>",
+        "reading": "とっきゅう",
+        "romaji": "tokkyuu",
+        "meaning": "Kereta ekspres khusus"
+      },
+      {
+        "word": "<ruby>定期券<rt>ていきけん</rt></ruby>",
+        "reading": "ていきけん",
+        "romaji": "teikiken",
+        "meaning": "Tiket langganan"
+      },
+      {
+        "word": "<ruby>空港<rt>くうこう</rt></ruby>",
+        "reading": "くうこう",
+        "romaji": "kuukou",
+        "meaning": "Bandara"
+      },
+      {
+        "word": "<ruby>地図<rt>ちず</rt></ruby>",
+        "reading": "ちず",
+        "romaji": "chizu",
+        "meaning": "Peta"
+      },
+      {
+        "word": "<ruby>道<rt>みち</rt></ruby>",
+        "reading": "みち",
+        "romaji": "michi",
+        "meaning": "Jalan"
       }
     ],
     "relatedStories": [
       {
         "id": "n4-densha",
         "title": "Naik Kereta dan Bertanya Arah"
+      },
+      {
+        "id": "n3-ke-polisi",
+        "title": "Bertanya Arah ke Polisi"
+      },
+      {
+        "id": "n3-penegasan-pengecualian",
+        "title": "Rencana ke Kyoto"
+      },
+      {
+        "id": "n3-kosakata-perjalanan-informasi",
+        "title": "Pendakian ke Gunung"
       }
     ]
   },
@@ -278,13 +504,13 @@
       },
       {
         "word": "<ruby>燃<rt>も</rt></ruby>えるゴミ",
-        "reading": "もえるごみ",
+        "reading": "もえるゴミ",
         "romaji": "moeru gomi",
         "meaning": "Sampah yang dapat dibakar"
       },
       {
         "word": "<ruby>粗大<rt>そだい</rt></ruby>ゴミ",
-        "reading": "そだいごみ",
+        "reading": "そだいゴミ",
         "romaji": "sodai gomi",
         "meaning": "Sampah berukuran besar"
       },
@@ -293,6 +519,54 @@
         "reading": "たくはいびん",
         "romaji": "takuhaibin",
         "meaning": "Layanan pengiriman paket"
+      },
+      {
+        "word": "<ruby>部屋<rt>へや</rt></ruby>",
+        "reading": "へや",
+        "romaji": "heya",
+        "meaning": "Kamar"
+      },
+      {
+        "word": "<ruby>家賃<rt>やちん</rt></ruby>",
+        "reading": "やちん",
+        "romaji": "yachin",
+        "meaning": "Uang sewa"
+      },
+      {
+        "word": "<ruby>契約<rt>けいやく</rt></ruby>",
+        "reading": "けいやく",
+        "romaji": "keiyaku",
+        "meaning": "Kontrak / perjanjian"
+      },
+      {
+        "word": "<ruby>鍵<rt>かぎ</rt></ruby>",
+        "reading": "かぎ",
+        "romaji": "kagi",
+        "meaning": "Kunci"
+      },
+      {
+        "word": "エアコン",
+        "reading": "エアコン",
+        "romaji": "eakon",
+        "meaning": "AC"
+      },
+      {
+        "word": "<ruby>水道<rt>すいどう</rt></ruby>",
+        "reading": "すいどう",
+        "romaji": "suidou",
+        "meaning": "Air ledeng"
+      },
+      {
+        "word": "<ruby>電気代<rt>でんきだい</rt></ruby>",
+        "reading": "でんきだい",
+        "romaji": "denkidai",
+        "meaning": "Tagihan listrik"
+      },
+      {
+        "word": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>し",
+        "reading": "ひっこし",
+        "romaji": "hikkoshi",
+        "meaning": "Pindah rumah"
       }
     ],
     "relatedStories": [
@@ -303,6 +577,14 @@
       {
         "id": "n3-pindah-rumah",
         "title": "Persiapan Pindah Rumah"
+      },
+      {
+        "id": "n4-pindah-kos",
+        "title": "Bersiap Pindah Apartemen"
+      },
+      {
+        "id": "n5-hobi-dan-kamar",
+        "title": "Hobi Baru dan Isi Kamar"
       }
     ]
   },
@@ -358,12 +640,64 @@
         "reading": "ほけん",
         "romaji": "hoken",
         "meaning": "Asuransi"
+      },
+      {
+        "word": "<ruby>病院<rt>びょういん</rt></ruby>",
+        "reading": "びょういん",
+        "romaji": "byouin",
+        "meaning": "Rumah sakit"
+      },
+      {
+        "word": "<ruby>医者<rt>いしゃ</rt></ruby>",
+        "reading": "いしゃ",
+        "romaji": "isha",
+        "meaning": "Dokter"
+      },
+      {
+        "word": "<ruby>怪我<rt>けが</rt></ruby>",
+        "reading": "けが",
+        "romaji": "kega",
+        "meaning": "Luka / cedera"
+      },
+      {
+        "word": "<ruby>頭痛<rt>ずつう</rt></ruby>",
+        "reading": "ずつう",
+        "romaji": "zutsuu",
+        "meaning": "Sakit kepala"
+      },
+      {
+        "word": "<ruby>腹痛<rt>ふくつう</rt></ruby>",
+        "reading": "ふくつう",
+        "romaji": "fukutsuu",
+        "meaning": "Sakit perut"
+      },
+      {
+        "word": "<ruby>風邪<rt>かぜ</rt></ruby>",
+        "reading": "かぜ",
+        "romaji": "kaze",
+        "meaning": "Flu / masuk angin"
+      },
+      {
+        "word": "<ruby>救急<rt>きゅうきゅう</rt></ruby>",
+        "reading": "きゅうきゅう",
+        "romaji": "kyuukyuu",
+        "meaning": "Darurat"
+      },
+      {
+        "word": "<ruby>警察<rt>けいさつ</rt></ruby>",
+        "reading": "けいさつ",
+        "romaji": "keisatsu",
+        "meaning": "Polisi"
       }
     ],
     "relatedStories": [
       {
         "id": "n4-apotek",
         "title": "Membeli Obat di Apotek"
+      },
+      {
+        "id": "n3-kosakata-tubuh-keluarga",
+        "title": "Telepon dari Ibu"
       }
     ]
   },
@@ -419,12 +753,72 @@
         "reading": "しゅっせき",
         "romaji": "shusseki",
         "meaning": "Kehadiran"
+      },
+      {
+        "word": "<ruby>学校<rt>がっこう</rt></ruby>",
+        "reading": "がっこう",
+        "romaji": "gakkou",
+        "meaning": "Sekolah"
+      },
+      {
+        "word": "<ruby>教室<rt>きょうしつ</rt></ruby>",
+        "reading": "きょうしつ",
+        "romaji": "kyoushitsu",
+        "meaning": "Ruang kelas"
+      },
+      {
+        "word": "<ruby>先生<rt>せんせい</rt></ruby>",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaning": "Guru"
+      },
+      {
+        "word": "<ruby>学生<rt>がくせい</rt></ruby>",
+        "reading": "がくせい",
+        "romaji": "gakusei",
+        "meaning": "Pelajar / mahasiswa"
+      },
+      {
+        "word": "<ruby>試験<rt>しけん</rt></ruby>",
+        "reading": "しけん",
+        "romaji": "shiken",
+        "meaning": "Ujian"
+      },
+      {
+        "word": "<ruby>図書館<rt>としょかん</rt></ruby>",
+        "reading": "としょかん",
+        "romaji": "toshokan",
+        "meaning": "Perpustakaan"
+      },
+      {
+        "word": "<ruby>黒板<rt>こくばん</rt></ruby>",
+        "reading": "こくばん",
+        "romaji": "kokuban",
+        "meaning": "Papan tulis"
+      },
+      {
+        "word": "<ruby>休<rt>やす</rt></ruby>み<ruby>時間<rt>じかん</rt></ruby>",
+        "reading": "やすみじかん",
+        "romaji": "yasumijikan",
+        "meaning": "Waktu istirahat"
       }
     ],
     "relatedStories": [
       {
         "id": "n4-perpustakaan",
         "title": "Meminjam Buku di Perpustakaan"
+      },
+      {
+        "id": "n5-aturan-kampus",
+        "title": "Aturan Kampus dan Kehidupan Baru"
+      },
+      {
+        "id": "n3-kosakata-kehidupan-sosial",
+        "title": "Lomba Poster Sekolah"
+      },
+      {
+        "id": "n4-presentasi-kantor",
+        "title": "Presentasi Bahasa Jepang"
       }
     ]
   },
@@ -480,12 +874,76 @@
         "reading": "きゅうか",
         "romaji": "kyuuka",
         "meaning": "Cuti"
+      },
+      {
+        "word": "<ruby>先輩<rt>せんぱい</rt></ruby>",
+        "reading": "せんぱい",
+        "romaji": "senpai",
+        "meaning": "Senior / kakak kerja"
+      },
+      {
+        "word": "<ruby>残業<rt>ざんぎょう</rt></ruby>",
+        "reading": "ざんぎょう",
+        "romaji": "zangyou",
+        "meaning": "Kerja lembur"
+      },
+      {
+        "word": "<ruby>出張<rt>しゅっちょう</rt></ruby>",
+        "reading": "しゅっちょう",
+        "romaji": "shutchou",
+        "meaning": "Perjalanan dinas"
+      },
+      {
+        "word": "<ruby>給料<rt>きゅうりょう</rt></ruby>",
+        "reading": "きゅうりょう",
+        "romaji": "kyuuryou",
+        "meaning": "Gaji"
+      },
+      {
+        "word": "<ruby>面接<rt>めんせつ</rt></ruby>",
+        "reading": "めんせつ",
+        "romaji": "mensetsu",
+        "meaning": "Wawancara kerja"
+      },
+      {
+        "word": "<ruby>挨拶<rt>あいさつ</rt></ruby>",
+        "reading": "あいさつ",
+        "romaji": "aisatsu",
+        "meaning": "Salam / sapaan"
+      },
+      {
+        "word": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "reading": "そうだん",
+        "romaji": "soudan",
+        "meaning": "Konsultasi / berdiskusi"
+      },
+      {
+        "word": "<ruby>名刺<rt>めいし</rt></ruby>",
+        "reading": "めいし",
+        "romaji": "meishi",
+        "meaning": "Kartu nama"
       }
     ],
     "relatedStories": [
       {
         "id": "n4-pekerjaan",
         "title": "Wawancara Kerja Part-time"
+      },
+      {
+        "id": "n4-kerja-part-time",
+        "title": "Interview Kerja Part-Time"
+      },
+      {
+        "id": "n4-kondisi-kerja",
+        "title": "Kondisi Kerja Baru"
+      },
+      {
+        "id": "n4-kesalahan-kantor",
+        "title": "Kesalahan di Kasir"
+      },
+      {
+        "id": "n3-ungkapan-waktu",
+        "title": "Presentasi Pertama"
       }
     ]
   },
@@ -541,9 +999,66 @@
         "reading": "かぎ",
         "romaji": "kagi",
         "meaning": "Kunci"
+      },
+      {
+        "word": "チェックイン",
+        "reading": "チェックイン",
+        "romaji": "chekkuin",
+        "meaning": "Check-in"
+      },
+      {
+        "word": "チェックアウト",
+        "reading": "チェックアウト",
+        "romaji": "chekkuauto",
+        "meaning": "Check-out"
+      },
+      {
+        "word": "フロント",
+        "reading": "フロント",
+        "romaji": "furonto",
+        "meaning": "Resepsionis / meja depan"
+      },
+      {
+        "word": "<ruby>禁煙<rt>きんえん</rt></ruby>",
+        "reading": "きんえん",
+        "romaji": "kinen",
+        "meaning": "Dilarang merokok / non-rokok"
+      },
+      {
+        "word": "<ruby>空室<rt>くうしつ</rt></ruby>",
+        "reading": "くうしつ",
+        "romaji": "kuushitsu",
+        "meaning": "Kamar tersedia"
+      },
+      {
+        "word": "<ruby>満室<rt>まんしつ</rt></ruby>",
+        "reading": "まんしつ",
+        "romaji": "manshitsu",
+        "meaning": "Kamar penuh"
+      },
+      {
+        "word": "タオル",
+        "reading": "タオル",
+        "romaji": "taoru",
+        "meaning": "Handuk"
+      },
+      {
+        "word": "<ruby>大浴場<rt>だいよくじょう</rt></ruby>",
+        "reading": "だいよくじょう",
+        "romaji": "daiyokujou",
+        "meaning": "Pemandian umum besar"
       }
     ],
-    "relatedStories": []
+    "relatedStories": [
+      {
+        "id": "n3-penegasan-pengecualian",
+        "title": "Rencana ke Kyoto"
+      },
+      {
+        "id": "n3-kosakata-publik-layanan",
+        "title": "Urus Dokumen dan Rencana Liburan"
+      }
+    ]
   },
   {
     "id": "komunikasi-hubungan-sosial",
@@ -597,8 +1112,69 @@
         "reading": "さらいしゅう",
         "romaji": "saraishuu",
         "meaning": "Dua minggu lagi"
+      },
+      {
+        "word": "<ruby>電話<rt>でんわ</rt></ruby>",
+        "reading": "でんわ",
+        "romaji": "denwa",
+        "meaning": "Telepon"
+      },
+      {
+        "word": "メール",
+        "reading": "メール",
+        "romaji": "meeru",
+        "meaning": "Email"
+      },
+      {
+        "word": "<ruby>約束<rt>やくそく</rt></ruby>",
+        "reading": "やくそく",
+        "romaji": "yakusoku",
+        "meaning": "Janji"
+      },
+      {
+        "word": "<ruby>謝<rt>あやま</rt></ruby>る",
+        "reading": "あやまる",
+        "romaji": "ayamaru",
+        "meaning": "Meminta maaf"
+      },
+      {
+        "word": "<ruby>質問<rt>しつもん</rt></ruby>",
+        "reading": "しつもん",
+        "romaji": "shitsumon",
+        "meaning": "Pertanyaan"
+      },
+      {
+        "word": "<ruby>話<rt>はな</rt></ruby>す",
+        "reading": "はなす",
+        "romaji": "hanasu",
+        "meaning": "Berbicara"
+      },
+      {
+        "word": "<ruby>伝<rt>つた</rt></ruby>える",
+        "reading": "つたえる",
+        "romaji": "tsutaeru",
+        "meaning": "Menyampaikan"
+      },
+      {
+        "word": "お<ruby>礼<rt>れい</rt></ruby>",
+        "reading": "おれい",
+        "romaji": "orei",
+        "meaning": "Ucapan terima kasih"
       }
     ],
-    "relatedStories": []
+    "relatedStories": [
+      {
+        "id": "n5-dibantu-teman",
+        "title": "Dibantu Teman"
+      },
+      {
+        "id": "n5-opini-teman",
+        "title": "Obrolan Tentang Masa Depan"
+      },
+      {
+        "id": "n3-nasihat-sudut-pandang",
+        "title": "Nasihat Haruto"
+      }
+    ]
   }
 ]

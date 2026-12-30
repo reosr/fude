@@ -158,6 +158,7 @@ const content: IrodoriLessonContent = {
     },
     {
       title: "04 · Menjelaskan perubahan kebiasaan atau kemampuan",
+      conj: ["dict", "nai", "potential"],
       pattern: "V（辞書形・ない形・可能形）＋ようになりました",
       example: <>最近、日本語で簡単な会話ができるようになりました。<br />週末に写真を撮りに出かけるようになりました。</>, romaji: "Saikin, Nihongo de kantan na kaiwa ga dekiru you ni narimashita. / Shuumatsu ni shashin o tori ni dekakeru you ni narimashita.",
       note: "ようになりました menyatakan perubahan yang terjadi secara bertahap. Bentuk kamus dapat menunjukkan kebiasaan baru, bentuk negatif dapat menunjukkan perubahan menjadi tidak melakukan sesuatu, dan bentuk potensial dapat menunjukkan kemampuan yang mulai dimiliki. Contoh: 写真を撮るようになりました (mulai terbiasa memotret) dan 日本語で話せるようになりました (mulai bisa berbicara dalam bahasa Jepang).",

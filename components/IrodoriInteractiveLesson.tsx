@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, type ReactNode } from "react";
+import { Fragment, useState, type ReactNode } from "react";
 import {
   ArrowLeft,
   CheckCircle2,
@@ -16,6 +16,8 @@ import JapaneseReading, { IrodoriRubyText } from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import InFeedAd from "@/components/InFeedAd";
 import GrammarPatternDisplay, { type GrammarPatternVisual } from "@/components/GrammarPatternDisplay";
+import IrodoriConjNote from "@/components/irodori/IrodoriConjNote";
+import type { ConjFormId } from "@/components/lesson/widgets";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -54,7 +56,7 @@ export type IrodoriLessonContent = {
   readingArticle?: { title: string; lead: string; paragraphs: { japanese: ReactNode; romaji?: string; translation: string }[] };
   vocabRows: [string, string, string][];
   kanjiWords: [string, string, string][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode; visual?: GrammarPatternVisual }[];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode; visual?: GrammarPatternVisual; conj?: readonly ConjFormId[] }[];
   writingPractice: {
     title: string;
     instruction: string;
@@ -170,14 +172,16 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pola penting dalam pelajaran ini</h2></div>
         {content.grammarNotes.map((item) => (
-          <GrammarPatternDisplay
-            key={item.title}
-            title={item.title}
-            formula={item.pattern}
-            examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
-            intro={item.note}
-            visual={item.visual}
-          />
+          <Fragment key={item.title}>
+            <GrammarPatternDisplay
+              title={item.title}
+              formula={item.pattern}
+              examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
+              intro={item.note}
+              visual={item.visual}
+            />
+            {item.conj ? <IrodoriConjNote forms={item.conj} /> : null}
+          </Fragment>
         ))}
       </section>
 

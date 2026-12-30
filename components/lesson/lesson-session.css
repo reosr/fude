@@ -856,7 +856,12 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   font-size: 0.92rem;
   line-height: 1.7;
 }
-.ls-conj__lab.lv2 {
+.ls-conj__lab {
+  --ink: var(--ls-ink);
+  --mut: var(--ls-mut);
+  --line: var(--ls-line);
+  --gold: var(--ls-gold);
+  --red: var(--ls-red);
   width: 100%;
   max-width: none;
   margin: 0;
@@ -868,6 +873,16 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   margin: 0;
   border-color: var(--ls-line);
   background: color-mix(in srgb, var(--ls-ink) 3%, transparent);
+}
+.ls-conj__lab .fude-ref {
+  margin: 0;
+}
+.ls-conj__lab .fude-ref-panel {
+  border-color: var(--ls-line);
+  background: color-mix(in srgb, var(--ls-ink) 3%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ls-conj__lab * { animation: none !important; transition: none !important; }
 }
 .ls-conj__next {
   margin: 0;

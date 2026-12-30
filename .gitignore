@@ -45,9 +45,21 @@ next-env.d.ts
 
 # Local Fude audio generation artifacts
 /audio-manifest.json
-/audio-generation-state.json
-/audio-generation-state.json.tmp
-/audio-generation-report.json
-/audio-staging-n3/
-/audio-staging-n4n5/
+/audio-generation-state*.json
+/audio-generation-state*.json.tmp
+/audio-generation-report*.json
+/audio-generation-debug*.log
+/audio-staging-*/
 audio-recompress-cache/
+/audio-production-logs/
+/public/audio/
+/scripts/audio/__pycache__/
+__pycache__/
+
+# Local uploads, reports, and scratch files
+/uploads/
+/reports/sentence-practice-audit.json
+/390
+/fude-gacha-xp-server.patch
+/scr_flashcard.png
+/.cloud-attachments/

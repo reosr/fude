@@ -78,7 +78,14 @@ export default function FeedbackInbox({
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState("");
-  const [updatingId, setUpdatingId] = useState<string | null>(null);
+  const [updatingIds, setUpdatingIds] = useState<Set<string>>(() => new Set());
+  const [unreadCount, setUnreadCount] = useState(0);
+  const [filter, setFilter] = useState<"all" | "unread" | "read">("all");
+  const [visibleCount, setVisibleCount] = useState(10);
+
+  useEffect(() => {
+    onUnreadChange(unreadCount);
+  }, [unreadCount, onUnreadChange]);
 
   useEffect(() => {
     let mounted = true;
@@ -87,7 +94,7 @@ export default function FeedbackInbox({
       if (!mounted) return;
       if (result.ok) {
         setMessages(result.messages);
-        onUnreadChange(result.unread);
+        setUnreadCount(result.unread);
       } else {
         setError(result.error);
       }
@@ -97,15 +104,17 @@ export default function FeedbackInbox({
     return () => {
       mounted = false;
     };
-  }, [onUnreadChange]);
+  }, []);
 
   const refresh = async () => {
+    if (updatingIds.size > 0) return;
     setRefreshing(true);
     setError("");
     const result = await fetchFeedback();
     if (result.ok) {
       setMessages(result.messages);
-      onUnreadChange(result.unread);
+      setUnreadCount(result.unread);
+      setVisibleCount(10);
     } else {
       setError(result.error);
     }
@@ -113,8 +122,9 @@ export default function FeedbackInbox({
   };
 
   const toggleRead = async (item: FeedbackMessage) => {
+    if (updatingIds.has(item.id)) return;
     const nextRead = !item.is_read;
-    setUpdatingId(item.id);
+    setUpdatingIds((previous) => new Set(previous).add(item.id));
     setError("");
 
     try {
@@ -129,17 +139,38 @@ export default function FeedbackInbox({
         return;
       }
 
-      const updated = messages.map((message) =>
-        message.id === item.id ? { ...message, is_read: nextRead } : message
+      setMessages((previous) =>
+        previous.map((message) =>
+          message.id === item.id ? { ...message, is_read: nextRead } : message
+        )
       );
-      setMessages(updated);
-      onUnreadChange(updated.filter((message) => !message.is_read).length);
+      setUnreadCount((previous) => Math.max(0, previous + (nextRead ? -1 : 1)));
     } catch {
       setError("Status masukan belum berubah. Coba lagi.");
     } finally {
-      setUpdatingId(null);
+      setUpdatingIds((previous) => {
+        const next = new Set(previous);
+        next.delete(item.id);
+        return next;
+      });
     }
   };
+
+  const unreadLoaded = messages.filter((message) => !message.is_read).length;
+  const readLoaded = messages.length - unreadLoaded;
+  const filteredMessages =
+    filter === "unread"
+      ? messages.filter((message) => !message.is_read)
+      : filter === "read"
+        ? messages.filter((message) => message.is_read)
+        : messages;
+  const visibleMessages = filteredMessages.slice(0, visibleCount);
+  const remainingCount = filteredMessages.length - visibleMessages.length;
+  const filterOptions: { key: "all" | "unread" | "read"; label: string; count: number }[] = [
+    { key: "all", label: "Semua", count: messages.length },
+    { key: "unread", label: "Belum dibaca", count: unreadLoaded },
+    { key: "read", label: "Sudah dibaca", count: readLoaded },
+  ];
 
   return (
     <section className={active ? "space-y-4" : "hidden"}>
@@ -161,7 +192,7 @@ export default function FeedbackInbox({
           <button
             type="button"
             onClick={() => void refresh()}
-            disabled={refreshing || loading}
+            disabled={refreshing || loading || updatingIds.size > 0}
             className="inline-flex min-h-10 items-center gap-2 rounded-xl border border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] px-3 text-xs font-bold text-[rgb(var(--fp-text))] transition hover:border-[rgb(var(--fp-gold)/0.4)] disabled:cursor-not-allowed disabled:opacity-50"
           >
             <RefreshCw size={14} className={refreshing ? "animate-spin" : ""} />
@@ -187,8 +218,38 @@ export default function FeedbackInbox({
             Belum ada masukan.
           </p>
         ) : (
-          <div className="mt-5 space-y-3">
-            {messages.map((item) => (
+          <>
+            <div className="mt-5 flex flex-wrap items-center gap-2">
+              {filterOptions.map((option) => {
+                const isActive = filter === option.key;
+                return (
+                  <button
+                    key={option.key}
+                    type="button"
+                    onClick={() => {
+                      setFilter(option.key);
+                      setVisibleCount(10);
+                    }}
+                    aria-pressed={isActive}
+                    className={
+                      "min-h-9 rounded-lg border px-3 text-[11px] font-bold transition " +
+                      (isActive
+                        ? "border-[rgb(var(--fp-gold-bright)/0.45)] bg-[rgb(var(--fp-gold-bright)/0.12)] text-[rgb(var(--fp-gold-bright))]"
+                        : "border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))] hover:border-[rgb(var(--fp-gold)/0.4)]")
+                    }
+                  >
+                    {option.label} ({option.count})
+                  </button>
+                );
+              })}
+            </div>
+            {visibleMessages.length === 0 ? (
+              <p className="mt-4 rounded-xl border border-dashed border-white/[0.09] p-8 text-center text-xs text-[rgb(var(--fp-muted))]">
+                Belum ada masukan.
+              </p>
+            ) : (
+              <div className="mt-4 space-y-3">
+                {visibleMessages.map((item) => (
               <article
                 key={item.id}
                 className={
@@ -221,10 +282,10 @@ export default function FeedbackInbox({
                     <button
                       type="button"
                       onClick={() => void toggleRead(item)}
-                      disabled={updatingId === item.id}
+                      disabled={updatingIds.has(item.id)}
                       className="min-h-9 rounded-lg border border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] px-2.5 text-[11px] font-bold text-[rgb(var(--fp-text))] transition hover:border-[rgb(var(--fp-gold)/0.4)] disabled:cursor-not-allowed disabled:opacity-50"
                     >
-                      {updatingId === item.id
+                      {updatingIds.has(item.id)
                         ? "Menyimpan..."
                         : item.is_read
                           ? "Tandai belum dibaca"
@@ -236,8 +297,21 @@ export default function FeedbackInbox({
                   {item.message}
                 </p>
               </article>
-            ))}
-          </div>
+                ))}
+              </div>
+            )}
+            {remainingCount > 0 && (
+              <div className="mt-4 flex justify-center">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((count) => count + 10)}
+                  className="min-h-10 rounded-xl border border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] px-4 text-xs font-bold text-[rgb(var(--fp-text))] transition hover:border-[rgb(var(--fp-gold)/0.4)]"
+                >
+                  Tampilkan lebih banyak ({remainingCount})
+                </button>
+              </div>
+            )}
+          </>
         )}
       </div>
     </section>

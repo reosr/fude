@@ -45,6 +45,13 @@ export default function FudeAudioPlayer({
     audio.preservesPitch = true;
   }, [speed, examMode]);
 
+  useEffect(() => {
+    const audio = audioRef.current;
+    return () => {
+      audio?.pause();
+    };
+  }, []);
+
   const handleTogglePlayback = async () => {
     const audio = audioRef.current;
     if (!audio || !isReady || playbackLocked) return;

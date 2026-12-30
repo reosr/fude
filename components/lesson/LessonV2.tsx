@@ -29,7 +29,7 @@ import {
   ConditionFlow,
   ConjugationLab,
   DirectionDiagram,
-  getConjugationForm,
+  getConjugationLesson,
   GiveReceiveDiagram,
   MoDemo,
   PermissionCards,
@@ -95,8 +95,10 @@ function topicLabel(g: LearningGrammarEntry, index: number): string {
 
 /* ---------- widget interaktif per materi: tambah baris baru untuk bab lain ---------- */
 function getWidget(bab: number, index: number): ReactNode {
-  const conjForm = getConjugationForm(bab, index);
-  if (conjForm) return <ConjugationLab initialForm={conjForm} />;
+  const conjLesson = getConjugationLesson(bab, index);
+  if (conjLesson) {
+    return <ConjugationLab initialForm={conjLesson.forms[0]} forms={conjLesson.forms} />;
+  }
   if (bab === 1 && index === 4) return <MoDemo />; // pola も
   if (bab === 5 && index === 0) return <DirectionDiagram />;
   if (bab === 12 && index === 1) return <CompareBars />;

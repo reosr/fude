@@ -26,6 +26,7 @@ import {
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import "../../../profil/fude-profile-themes.css";
 import InFeedAd from "@/components/InFeedAd";
+import IrodoriConjNote from "@/components/irodori/IrodoriConjNote";
 
 const speakers = IRODORI_SPEAKERS;
 const friendYui = { ...speakers.yui, name: "Yui", role: "Teman" };
@@ -155,7 +156,7 @@ const preparednessItems = [
 ];
 
 const grammarNotes = [
-  { title: "01 · Bentuk perintah dan larangan", pattern: "V（命令形）／ V-るな", example: <>集まる → 集まれ。<br />走る → 走るな。</>, romaji: "Atsumaru → atsumare. / Hashiru → hashiru na.", note: "Bentuk perintah digunakan untuk memberi instruksi dengan sangat tegas. Untuk kata kerja kelompok 1, akhiran bunyi -u berubah menjadi -e (行く → 行け, 待つ → 待て). Kelompok 2 mengubah る menjadi ろ (逃げる → 逃げろ). する menjadi しろ dan 来る menjadi 来い. Bentuk larangan dibuat dengan menambahkan な pada bentuk kamus: 行くな、見るな、するな. Bentuk ini perlu dikenali saat membaca atau mendengar instruksi; dalam percakapan biasa, gunakan bentuk yang lebih sopan." },
+  { title: "01 · Bentuk perintah dan larangan", conj: ["imperative", "prohibitive"] as const, pattern: "V（命令形）／ V-るな", example: <>集まる → 集まれ。<br />走る → 走るな。</>, romaji: "Atsumaru → atsumare. / Hashiru → hashiru na.", note: "Bentuk perintah digunakan untuk memberi instruksi dengan sangat tegas. Untuk kata kerja kelompok 1, akhiran bunyi -u berubah menjadi -e (行く → 行け, 待つ → 待て). Kelompok 2 mengubah る menjadi ろ (逃げる → 逃げろ). する menjadi しろ dan 来る menjadi 来い. Bentuk larangan dibuat dengan menambahkan な pada bentuk kamus: 行くな、見るな、するな. Bentuk ini perlu dikenali saat membaca atau mendengar instruksi; dalam percakapan biasa, gunakan bentuk yang lebih sopan." },
   { title: "02 · Meminta orang berusaha menghindari sesuatu", pattern: "V-ないようにしてください", example: <>あわてないようにしてください。<br />説明を聞き逃さないようにしてください。</>, romaji: "Awateranai you ni shite kudasai. / Setsumei o kikinogasanai you ni shite kudasai.", note: "Pola ini digunakan untuk meminta seseorang berusaha agar tidak melakukan sesuatu. Bentuk dasarnya adalah kata kerja bentuk ない + ようにしてください. Contoh: 忘れないようにしてください (usahakan jangan lupa)." },
   { title: "03 · Menyatakan perubahan menjadi tidak bisa atau tidak terjadi", pattern: "V-（られ）なくなります", example: <>停電すると、電気が使えなくなります。<br />道が通れなくなりました。</>, romaji: "Teiden suru to, denki ga tsukaenaku narimasu. / Michi ga toorenaku narimashita.", note: "Ubah bentuk negatif ない menjadi なく, lalu tambahkan なります. Pola ini menyatakan perubahan keadaan atau menjadi tidak dapat melakukan sesuatu. Contoh: 使えない → 使えなくなります, 通れない → 通れなくなります." },
   { title: "04 · Menyatakan 'meskipun ...'", pattern: "Sでも", example: <>雨が降っても、イベントは行われます。<br />忙しくても、連絡してください。</>, romaji: "Ame ga futte mo, ibento wa okonawaremasu. / Isogashikute mo, renraku shite kudasai.", note: "Untuk kata kerja, gunakan bentuk て + も (降っても). Kata sifat い berubah menjadi くても (忙しくても), sedangkan kata benda dan kata sifat な menggunakan でも (雨でも、静かでも). Artinya, keadaan pada bagian pertama tidak menghalangi peristiwa pada bagian berikutnya." },
@@ -400,6 +401,7 @@ export default function IrodoriElementaryTwoLessonSixteenPage() {
             <p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p>
             <p className="mt-2 font-mincho text-base leading-8 text-[rgb(var(--fp-success))]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-gold-bright))]">{item.example}</JapaneseReading></p>
             <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p>
+            {"conj" in item && item.conj ? <IrodoriConjNote forms={item.conj} /> : null}
           </article>
         ))}
       </section>

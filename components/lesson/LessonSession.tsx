@@ -36,6 +36,8 @@ import { getLessonIdKeywords } from "@/lib/lesson-id-keywords";
 import type { PracticeSentence } from "@/lib/sentence-practice";
 import MateriIllustration from "./MateriIllustration";
 import KanjiTooltipLayer from "./KanjiTooltip";
+import ReferenceLab from "@/components/ReferenceLab";
+import { getReferenceLesson, type ReferenceLesson } from "@/lib/reference-lists";
 import type {
   LearningBabData,
   LearningGrammarEntry,
@@ -53,6 +55,7 @@ import {
   ConjugationLab,
   SentenceChangeDemo,
   getConjugationForm,
+  getConjugationLesson,
   type ConjFormId,
 } from "./widgets";
 import "./lesson-v2.css";
@@ -1305,7 +1308,8 @@ function buildKanjiNotes(tokens: Token[], vocab: LearningBabData["vocab"]): Kanj
 /* ------------------------------------------------------------------ */
 
 type SessionItem =
-  | { kind: "conj"; form: ConjFormId }
+  | { kind: "conj"; forms: ConjFormId[]; label: string; hint: string }
+  | { kind: "ref"; lesson: ReferenceLesson }
   | { kind: "intro"; sentence: PracticeSentence; examples: PracticeSentence[] }
   | { kind: "arrange"; sentence: PracticeSentence; caption: string; review?: boolean }
   | { kind: "translate"; sentence: PracticeSentence; caption: string; review?: boolean }
@@ -1420,10 +1424,15 @@ function buildSessionItems(
     if (examples.length >= 2) break;
   }
   // Sesi khusus cara mengubah bentuk kata kerja, baru sesi materi.
-  const conjForm = getConjugationForm(bab, patternIndex);
-  const conjItem: SessionItem[] = conjForm ? [{ kind: "conj", form: conjForm }] : [];
+  const conjLesson = getConjugationLesson(bab, patternIndex);
+  const conjItem: SessionItem[] = conjLesson
+    ? [{ kind: "conj", forms: conjLesson.forms, label: conjLesson.label, hint: conjLesson.hint }]
+    : [];
+  const refLesson = getReferenceLesson(bab, patternIndex);
+  const refItem: SessionItem[] = refLesson ? [{ kind: "ref", lesson: refLesson }] : [];
   return [
     ...conjItem,
+    ...refItem,
     { kind: "intro", sentence: at(0), examples },
     { kind: "arrange", sentence: at(0), caption: "Rangkai kartu kata jadi kalimat" },
     { kind: "arrange", sentence: at(1), caption: "Sekarang coba kalimat lain" },
@@ -3175,20 +3184,24 @@ function pickVocabPatternExample<T extends { kanji: string; translation: string 
 }
 
 function ConjCard({
-  form,
+  forms,
+  label,
+  hint,
   patternNumber,
   totalPatterns,
   onNext,
   onBack,
 }: {
-  form: ConjFormId;
+  forms: ConjFormId[];
+  label: string;
+  hint: string;
   patternNumber: number;
   totalPatterns: number;
   onNext: () => void;
   onBack?: () => void;
 }) {
-  const formInfo = CONJ_FORMS[form];
-  const formName = formInfo.label.charAt(0).toLowerCase() + formInfo.label.slice(1);
+  const [active, setActive] = useState<ConjFormId>(forms[0]);
+  const formName = label.charAt(0).toLowerCase() + label.slice(1);
   return (
     <div className="ls-intro ls-conj">
       {onBack && (
@@ -3199,15 +3212,53 @@ function ConjCard({
       <p className="ls-kicker">CARA UBAH BENTUK · MATERI {patternNumber}/{totalPatterns}</p>
       <h2 className="ls-goal">Cara mengubah kata kerja ke {formName}</h2>
       <p className="ls-conj__lead">
-        {formInfo.hint} Perhatikan kalimat di bawah: semua kata yang berubah diganti bersamaan, lalu coba
+        {hint} Perhatikan kalimat di bawah: semua kata yang berubah diganti bersamaan, lalu coba
         kata kerjanya satu per satu.
       </p>
-      <SentenceChangeDemo form={form} />
-      <div className="lv2 ls-conj__lab">
-        <ConjugationLab initialForm={form} />
+      <SentenceChangeDemo form={active} />
+      <div className="ls-conj__lab">
+        <ConjugationLab initialForm={active} forms={forms} onFormChange={setActive} />
       </div>
       <p className="ls-conj__next">
         Setelah paham cara mengubahnya, lanjut ke <b>contoh kalimat</b> yang memakai {formName}.
+      </p>
+      <div className="ls-actions">
+        <button type="button" className="ls-btn ls-btn--primary ls-btn--cta" onClick={onNext}>
+          Lanjut ke materi <ArrowRight size={17} />
+        </button>
+      </div>
+    </div>
+  );
+}
+
+function RefCard({
+  lesson,
+  patternNumber,
+  totalPatterns,
+  onNext,
+  onBack,
+}: {
+  lesson: ReferenceLesson;
+  patternNumber: number;
+  totalPatterns: number;
+  onNext: () => void;
+  onBack?: () => void;
+}) {
+  return (
+    <div className="ls-intro ls-conj ls-ref">
+      {onBack && (
+        <button type="button" className="ls-back" onClick={onBack}>
+          <ArrowLeft size={14} /> Kembali
+        </button>
+      )}
+      <p className="ls-kicker">DAFTAR BACAAN · MATERI {patternNumber}/{totalPatterns}</p>
+      <h2 className="ls-goal">{lesson.title}</h2>
+      <p className="ls-conj__lead">{lesson.hint}</p>
+      <div className="ls-conj__lab">
+        <ReferenceLab categories={lesson.categories} />
+      </div>
+      <p className="ls-conj__next">
+        Setelah paham cara membacanya, lanjut ke <b>materi</b> dan contoh kalimatnya.
       </p>
       <div className="ls-actions">
         <button type="button" className="ls-btn ls-btn--primary ls-btn--cta" onClick={onNext}>
@@ -4396,11 +4447,11 @@ function PatternSession({
   const currentItem = items[itemIndex];
   const introIndex = useMemo(() => items.findIndex((item) => item.kind === "intro"), [items]);
   const firstExerciseIndex = useMemo(
-    () => items.findIndex((item) => item.kind !== "intro" && item.kind !== "conj"),
+    () => items.findIndex((item) => item.kind !== "intro" && item.kind !== "conj" && item.kind !== "ref"),
     [items],
   );
   const exerciseTotal = Math.max(1, items.length - Math.max(0, firstExerciseIndex));
-  const conjForm = !sessionDone && currentItem?.kind === "conj" ? currentItem.form : null;
+  const activeConj = !sessionDone && currentItem?.kind === "conj" ? currentItem : null;
   const navRef = useRef<HTMLElement>(null);
   const stageRef = useRef<HTMLElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
@@ -4668,7 +4719,7 @@ function PatternSession({
   // Contoh di kepala materi ikut pola yang sedang dibuka, dan ambil kalimat
   // berbeda dari contoh di kartu materi (items[2] = kalimat kedua di bank).
   const sentenceOf = (item: SessionItem | undefined) =>
-    item && item.kind !== "conj" ? item.sentence : undefined;
+    item && "sentence" in item ? item.sentence : undefined;
   const headSentence =
     sentenceOf(items[firstExerciseIndex + 1]) ??
     sentenceOf(introIndex >= 0 ? items[introIndex] : undefined);
@@ -4677,7 +4728,11 @@ function PatternSession({
 
   // Saat mengerjakan soal, contoh kalimat tidak ditampilkan — materi bisa dibuka lewat tombol.
   const inExercise =
-    !sessionDone && !!currentItem && currentItem.kind !== "intro" && currentItem.kind !== "conj";
+    !sessionDone &&
+    !!currentItem &&
+    currentItem.kind !== "intro" &&
+    currentItem.kind !== "conj" &&
+    currentItem.kind !== "ref";
 
   // Daftar kanji seluruh bab: hanya kata ber-kanji yang dipakai di materi ini
   // (kosakata, contoh grammar, dan bank soal), lengkap dengan bacaan & arti.
@@ -4749,12 +4804,12 @@ function PatternSession({
         <div className="ls-nav__row">
           <div className="ls-nav__mid">
             <span className="ls-nav__kicker">
-              {conjForm
+              {activeConj
                 ? `BAB ${babNumber} · CARA UBAH BENTUK`
                 : `BAB ${babNumber} · MATERI ${patternIndex + 1}/${totalPatterns}`}
             </span>
             <span className="ls-nav__title">
-              {conjForm ? `Cara ubah bentuk · ${CONJ_FORMS[conjForm].label}` : meta.goal}
+              {activeConj ? `Cara ubah bentuk · ${activeConj.label}` : meta.goal}
             </span>
           </div>
           <div className="ls-dots" role="group" aria-label="Pilih materi dalam bab">
@@ -4942,7 +4997,22 @@ function PatternSession({
           >
             {currentItem.kind === "conj" ? (
               <ConjCard
-                form={currentItem.form}
+                forms={currentItem.forms}
+                label={currentItem.label}
+                hint={currentItem.hint}
+                patternNumber={patternIndex + 1}
+                totalPatterns={totalPatterns}
+                onNext={() =>
+                  transitionStage(() => {
+                    setDirection("next");
+                    setItemIndex(itemIndex + 1);
+                  })
+                }
+                onBack={canGoBack ? handleBack : undefined}
+              />
+            ) : currentItem.kind === "ref" ? (
+              <RefCard
+                lesson={currentItem.lesson}
                 patternNumber={patternIndex + 1}
                 totalPatterns={totalPatterns}
                 onNext={() =>

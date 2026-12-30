@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { getAuraRenderScale } from "@/lib/device-tier";
 import { registerAuraRunner } from "@/lib/aura-scheduler";
+import { useAuraPreviewScale } from "@/components/aura-preview-scale";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
 /**
@@ -1063,6 +1064,7 @@ function hueShift([r, g, b]: number[], deg: number): number[] {
 
 export default function TokyoAura({ colors, strength, grade, speed = 1, prism = false, compact = false }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const previewScale = useAuraPreviewScale();
   const goal = useRef({ colors, strength, grade, speed, prism, compact });
   goal.current = { colors, strength, grade, speed, prism, compact };
 
@@ -1100,7 +1102,7 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
       if (root && (surge > 0.004 || lastSurge > 0.004)) root.style.setProperty("--cp-surge", (Math.min(1.3, surge) * (1 - 0.4 * legend)).toFixed(3));
       lastSurge = surge;
 
-      const size = Math.max(1, Math.round(canvas.clientWidth * getAuraRenderScale()));
+      const size = Math.max(1, Math.round(canvas.clientWidth * getAuraRenderScale() * previewScale));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
       const shift = g0.prism ? (clock * 40) % 360 : 0;
