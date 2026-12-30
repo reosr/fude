@@ -23,21 +23,22 @@ export async function resolveViewer(): Promise<ViewerState> {
   const userId = await getSessionUserId();
   if (!userId) return { kind: "guest" };
 
-  try {
-    if (await isEconomyAdmin(userId)) {
-      return { kind: "admin", userId };
-    }
-  } catch {
-    // Gagal memeriksa admin: perlakukan sebagai pengguna biasa.
+  // Cek admin dan progres bab paralel untuk menghemat satu round-trip.
+  const [adminResult, babResult] = await Promise.allSettled([
+    isEconomyAdmin(userId),
+    getServerLearningBab(userId),
+  ]);
+
+  if (adminResult.status === "fulfilled" && adminResult.value) {
+    return { kind: "admin", userId };
   }
 
-  try {
-    const currentBab = await getServerLearningBab(userId);
+  if (babResult.status === "fulfilled") {
     // Baris progres belum ada berarti belum ada bab yang terbuka (bab 1).
-    return { kind: "user", userId, currentBab: currentBab ?? 1 };
-  } catch {
-    return { kind: "unavailable" };
+    return { kind: "user", userId, currentBab: babResult.value ?? 1 };
   }
+
+  return { kind: "unavailable" };
 }
 
 export function isN3Locked(viewer: ViewerState): boolean {

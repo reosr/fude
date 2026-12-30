@@ -87,16 +87,17 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
-  const limited = await enforceApiRateLimit(request, "oni-stats", {
-    perMinute: 30,
-    perHour: 240,
-  });
+  // Rate limit, cek sesi, dan baca body berjalan paralel.
+  const [limited, userId, parsed] = await Promise.all([
+    enforceApiRateLimit(request, "oni-stats", {
+      perMinute: 30,
+      perHour: 240,
+    }),
+    getSessionUserId(),
+    readJsonBody(request, MAX_AI_BODY_BYTES),
+  ]);
   if (limited) return limited;
-
-  const userId = await getSessionUserId();
   if (!userId) return jsonError(401, "AUTH_REQUIRED");
-
-  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
   if (!parsed.ok) return parsed.response;
   const body = parsed.body as {
     difficulty?: unknown;

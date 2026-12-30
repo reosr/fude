@@ -42,9 +42,21 @@ const CHUNK_FILES = [
   "bab-chunk-41-to-50.json",
 ];
 
-async function readJson<T>(file: string): Promise<T> {
-  const raw = await readFile(path.join(process.cwd(), "data", file), "utf8");
-  return JSON.parse(raw) as T;
+// Data soal statis: parse sekali per instance function, lalu pakai ulang.
+const jsonCache = new Map<string, Promise<unknown>>();
+
+function readJson<T>(file: string): Promise<T> {
+  const cached = jsonCache.get(file);
+  if (cached) return cached as Promise<T>;
+
+  const pending = readFile(path.join(process.cwd(), "data", file), "utf8").then(
+    (raw) => JSON.parse(raw) as unknown
+  );
+  jsonCache.set(file, pending);
+  pending.catch(() => {
+    if (jsonCache.get(file) === pending) jsonCache.delete(file);
+  });
+  return pending as Promise<T>;
 }
 
 const KANJI_PATTERN = /[\u3400-\u9fff\uf900-\ufaff]/;
@@ -75,24 +87,34 @@ function toFullVocab(entry: VocabEntry): FullVocab | null {
   };
 }
 
-async function loadChunkBabs(): Promise<{ babs: BabEntry[]; n3: BabEntry[] }> {
-  const babs: BabEntry[] = [];
-  for (let i = 0; i < CHUNK_FILES.length; i++) {
-    const chunk = await readJson<BabEntry[]>(CHUNK_FILES[i]);
-    const offset = i * 10;
-    for (const bab of chunk) {
-      babs.push({ ...bab, bab: Number(bab.bab) || offset + 1 });
-    }
-  }
-  const n3 = await readJson<BabEntry[]>("n3-bunpou.json");
-  return { babs, n3 };
+async function loadMinnaChunks(maxBab: number): Promise<BabEntry[]> {
+  const chunkCount = Math.min(
+    CHUNK_FILES.length,
+    Math.max(0, Math.ceil(Math.min(maxBab, 50) / 10))
+  );
+  if (chunkCount === 0) return [];
+
+  const chunks = await Promise.all(
+    CHUNK_FILES.slice(0, chunkCount).map(async (file, i) => {
+      const chunk = await readJson<BabEntry[]>(file);
+      const offset = i * 10;
+      return chunk.map((bab) => ({ ...bab, bab: Number(bab.bab) || offset + 1 }));
+    })
+  );
+  return chunks.flat();
 }
 
 async function loadUnlockedVocab(
   progress: number,
   n3Progress: number
 ): Promise<FullVocab[]> {
-  const { babs, n3 } = await loadChunkBabs();
+  // Hanya muat chunk Minna yang diperlukan dan n3 hanya bila sudah terbuka.
+  const [babs, n3] = await Promise.all([
+    loadMinnaChunks(progress),
+    n3Progress >= 1
+      ? readJson<BabEntry[]>("n3-bunpou.json")
+      : Promise.resolve<BabEntry[]>([]),
+  ]);
   const unlockedBabs: BabEntry[] = [];
 
   for (const bab of babs) {
@@ -124,22 +146,27 @@ async function loadUnlockedVocab(
 async function findVocabByKey(
   key: string
 ): Promise<{ vocab: FullVocab; isN3: boolean; bab: number } | null> {
-  const { babs, n3 } = await loadChunkBabs();
-  const banks: Array<{ entries: BabEntry[]; isN3: boolean }> = [
-    { entries: babs, isN3: false },
-    { entries: n3, isN3: true },
-  ];
-  for (const bank of banks) {
-    for (let index = 0; index < bank.entries.length; index += 1) {
-      const bab = bank.entries[index];
-      const babNumber = bank.isN3
-        ? 51 + index
-        : Number(bab.bab) || 0;
+  // Cek chunk Minna satu per satu agar kata bab awal tidak perlu memuat n3.
+  for (let i = 0; i < CHUNK_FILES.length; i++) {
+    const chunk = await readJson<BabEntry[]>(CHUNK_FILES[i]);
+    const offset = i * 10;
+    for (const bab of chunk) {
+      const babNumber = Number(bab.bab) || offset + 1;
       for (const entry of bab.vocab ?? []) {
         const full = toFullVocab(entry);
         if (full && full.key === key) {
-          return { vocab: full, isN3: bank.isN3, bab: babNumber };
+          return { vocab: full, isN3: false, bab: babNumber };
         }
+      }
+    }
+  }
+
+  const n3 = await readJson<BabEntry[]>("n3-bunpou.json");
+  for (let index = 0; index < n3.length; index += 1) {
+    for (const entry of n3[index].vocab ?? []) {
+      const full = toFullVocab(entry);
+      if (full && full.key === key) {
+        return { vocab: full, isN3: true, bab: 51 + index };
       }
     }
   }
@@ -152,13 +179,18 @@ function parseProgress(value: unknown): number {
 }
 
 export async function POST(request: Request) {
-  const limited = await enforceApiRateLimit(request, "quiz-vocab", {
-    perMinute: 40,
-    perHour: 400,
-  });
+  // Rate limit, pembacaan body, cek viewer, dan preload chunk pertama
+  // berjalan paralel supaya latensi tidak menumpuk berurutan.
+  const viewerPromise = resolveViewer();
+  const [limited, parsed] = await Promise.all([
+    enforceApiRateLimit(request, "quiz-vocab", {
+      perMinute: 40,
+      perHour: 400,
+    }),
+    readJsonBody(request, MAX_AI_BODY_BYTES),
+    readJson<BabEntry[]>(CHUNK_FILES[0]).catch(() => null),
+  ]);
   if (limited) return limited;
-
-  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
   if (!parsed.ok) return parsed.response;
   const body = parsed.body as {
     action?: unknown;
@@ -177,7 +209,10 @@ export async function POST(request: Request) {
         return jsonError(400, "INVALID_ANSWER");
       }
 
-      const found = await findVocabByKey(body.key);
+      const [found, viewer] = await Promise.all([
+        findVocabByKey(body.key),
+        viewerPromise,
+      ]);
       if (!found) return jsonError(404, "VOCAB_NOT_FOUND");
       const { vocab, isN3, bab } = found;
 
@@ -185,7 +220,6 @@ export async function POST(request: Request) {
       // - tamu: hanya kosakata bab 1 Minna (gratis).
       // - user login: bab <= progres resmi server; N3 hanya bila Minna selesai.
       // - admin: lolos semua kunci.
-      const viewer = await resolveViewer();
       if (viewer.kind === "unavailable") {
         return jsonError(503, "VOCAB_ACCESS_UNAVAILABLE");
       }
@@ -211,14 +245,14 @@ export async function POST(request: Request) {
             : null;
 
         if (userId) {
-          await recordCompletion(userId, "vocab", vocab.key);
-          const granted = await grantReward(
-            userId,
-            `vocab-practice:${vocab.key}`,
-            VOCAB_QUIZ_XP,
-            0
-          );
-          economy = granted.economy ?? (await getEconomyState(userId));
+          const [completion, granted] = await Promise.allSettled([
+            recordCompletion(userId, "vocab", vocab.key),
+            grantReward(userId, `vocab-practice:${vocab.key}`, VOCAB_QUIZ_XP, 0),
+          ]);
+          if (granted.status === "rejected") throw granted.reason;
+          if (completion.status === "rejected") throw completion.reason;
+          economy =
+            granted.value.economy ?? (await getEconomyState(userId));
         }
       }
 
@@ -241,7 +275,7 @@ export async function POST(request: Request) {
     // Untuk akun login, progres Minna dibatasi progres resmi server dan
     // progres N3 dinolkan sampai Minna selesai (current_bab >= 51).
     // Tamu hanya mendapat kosakata bab 1. Admin tetap memakai nilai klien.
-    const viewer = await resolveViewer();
+    const viewer = await viewerPromise;
     if (viewer.kind === "user") {
       progress = Math.min(clientProgress, Math.min(viewer.currentBab, 50));
       if (viewer.currentBab < 51) n3Progress = 0;

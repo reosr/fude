@@ -107,29 +107,37 @@ export async function POST(request: Request) {
     perMinute: 20,
     perHour: 200,
   });
+  const bodyPromise = readJsonBody(request, MAX_AI_BODY_BYTES);
   const userId = await getSessionUserId();
-  const limited = await limitedPromise;
-  if (limited) return limited;
-  if (!userId) return jsonError(401, "AUTH_REQUIRED");
-
-  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
-  if (!parsed.ok) return parsed.response;
-  const body = parsed.body as { count?: unknown };
-
-  const count = body?.count === 10 ? 10 : body?.count === 1 ? 1 : NaN;
-  if (count !== 1 && count !== 10) {
-    return jsonError(400, "INVALID_GACHA_COUNT");
-  }
 
   try {
-    const service = createEconomyServiceClient();
-    const [ownedResult, adminStatus] = await Promise.all([
-      service
-        .from("fude_owned_frames")
-        .select("frame_id")
-        .eq("user_id", userId),
-      isEconomyAdmin(userId),
-    ]);
+    const service = userId ? createEconomyServiceClient() : null;
+    // Query frame & status admin dimulai lebih awal, paralel dengan rate
+    // limit dan pembacaan body, untuk menekan latensi roll.
+    const lookupPromise =
+      service && userId
+        ? Promise.all([
+            service
+              .from("fude_owned_frames")
+              .select("frame_id")
+              .eq("user_id", userId),
+            isEconomyAdmin(userId),
+          ])
+        : null;
+    lookupPromise?.catch(() => undefined);
+
+    const [limited, parsed] = await Promise.all([limitedPromise, bodyPromise]);
+    if (limited) return limited;
+    if (!userId || !service) return jsonError(401, "AUTH_REQUIRED");
+    if (!parsed.ok) return parsed.response;
+    const body = parsed.body as { count?: unknown };
+
+    const count = body?.count === 10 ? 10 : body?.count === 1 ? 1 : NaN;
+    if (count !== 1 && count !== 10) {
+      return jsonError(400, "INVALID_GACHA_COUNT");
+    }
+
+    const [ownedResult, adminStatus] = await lookupPromise!;
     const { data: ownedRows, error: ownedError } = ownedResult;
 
     if (ownedError) return jsonError(503, "GACHA_FAILED");

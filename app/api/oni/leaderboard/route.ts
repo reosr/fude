@@ -23,6 +23,10 @@ const headers = { "Cache-Control": "private, no-store" };
 const LEADERBOARD_LIMIT = 10;
 const PHOTO_BUCKET = "profile-photos";
 const PHOTO_URL_TTL_SECONDS = 60 * 60 * 6;
+// URL bertanda tangan berlaku 6 jam; simpan di memori dan perbarui lebih awal
+// supaya papan peringkat tidak perlu meminta ulang ke storage tiap request.
+const PHOTO_URL_CACHE_TTL_MS = (PHOTO_URL_TTL_SECONDS - 300) * 1000;
+const photoUrlCache = new Map<string, { url: string; expiresAt: number }>();
 const UUID_PATTERN =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -109,8 +113,20 @@ async function createPhotoUrlMap(
   );
   if (userIds.length === 0) return map;
 
+  const now = Date.now();
+  const missing: string[] = [];
+  for (const id of userIds) {
+    const cached = photoUrlCache.get(id);
+    if (cached && cached.expiresAt > now) {
+      map.set(id, cached.url);
+    } else {
+      missing.push(id);
+    }
+  }
+  if (missing.length === 0) return map;
+
   try {
-    const paths = userIds.map((id) => `${id}/profile-photo`);
+    const paths = missing.map((id) => `${id}/profile-photo`);
     const { data, error } = await service.storage
       .from(PHOTO_BUCKET)
       .createSignedUrls(paths, PHOTO_URL_TTL_SECONDS);
@@ -118,10 +134,13 @@ async function createPhotoUrlMap(
       console.warn("Gagal membuat URL foto peringkat Oni:", error.message);
       return map;
     }
+    const expiresAt = now + PHOTO_URL_CACHE_TTL_MS;
     for (const item of data ?? []) {
       if (!item || item.error || !item.signedUrl || !item.path) continue;
       const userId = item.path.split("/")[0];
-      if (UUID_PATTERN.test(userId)) map.set(userId, item.signedUrl);
+      if (!UUID_PATTERN.test(userId)) continue;
+      map.set(userId, item.signedUrl);
+      photoUrlCache.set(userId, { url: item.signedUrl, expiresAt });
     }
   } catch (error) {
     console.warn("Gagal membuat URL foto peringkat Oni:", error);
@@ -130,13 +149,15 @@ async function createPhotoUrlMap(
 }
 
 export async function GET(request: Request) {
-  const limited = await enforceApiRateLimit(request, "oni-leaderboard", {
-    perMinute: 60,
-    perHour: 600,
-  });
+  // Rate limit dan cek sesi berjalan paralel.
+  const [limited, userId] = await Promise.all([
+    enforceApiRateLimit(request, "oni-leaderboard", {
+      perMinute: 60,
+      perHour: 600,
+    }),
+    getSessionUserId(),
+  ]);
   if (limited) return limited;
-
-  const userId = await getSessionUserId();
   if (!userId) return jsonError(401, "AUTH_REQUIRED");
 
   try {

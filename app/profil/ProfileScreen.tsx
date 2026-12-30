@@ -368,7 +368,7 @@ export default function ProfileScreen({
 
   useEffect(() => {
     let active = true;
-    fetch("/api/profil/oni-data", { cache: "no-store" })
+    fetch("/api/profil/oni-data")
       .then((response) => {
         if (!response.ok) throw new Error("load failed");
         return response.json() as Promise<{ vocabIndex: BabVocabJson[]; babIndex: BabIndexEntry[] }>;

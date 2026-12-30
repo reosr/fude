@@ -45,39 +45,52 @@ function jakartaDateKey(date: Date): string {
   }).format(date);
 }
 
-async function maxOniLevel(): Promise<number> {
-  const raw = await readFile(
+// Data statis: hitung sekali per instance function, lalu pakai ulang.
+let maxOniLevelCache: Promise<number> | null = null;
+
+function maxOniLevel(): Promise<number> {
+  if (maxOniLevelCache) return maxOniLevelCache;
+
+  const pending = readFile(
     path.join(process.cwd(), "data", "vocab-index.json"),
     "utf8"
-  );
-  const babs = JSON.parse(raw) as BabVocabJson[];
-  const seen = new Set<string>();
-  for (const entry of babs) {
-    for (const item of entry.vocab ?? []) {
-      const kanji = item.kanji?.trim();
-      const kana = item.kana?.trim();
-      if (!kanji || !kana || !KANJI_RE.test(kanji) || kanji === kana) continue;
-      if (BAD_VOCAB_RE.test(kanji) || BAD_VOCAB_RE.test(kana)) continue;
-      if (kanji.length > 6 || kana.length > 10) continue;
-      const key = `${kanji}|${kana}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-    }
-  }
-  return Math.max(1, Math.ceil(seen.size / ONI_WORDS_PER_LEVEL));
+  )
+    .then((raw) => {
+      const babs = JSON.parse(raw) as BabVocabJson[];
+      const seen = new Set<string>();
+      for (const entry of babs) {
+        for (const item of entry.vocab ?? []) {
+          const kanji = item.kanji?.trim();
+          const kana = item.kana?.trim();
+          if (!kanji || !kana || !KANJI_RE.test(kanji) || kanji === kana) continue;
+          if (BAD_VOCAB_RE.test(kanji) || BAD_VOCAB_RE.test(kana)) continue;
+          if (kanji.length > 6 || kana.length > 10) continue;
+          const key = `${kanji}|${kana}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+        }
+      }
+      return Math.max(1, Math.ceil(seen.size / ONI_WORDS_PER_LEVEL));
+    });
+  maxOniLevelCache = pending;
+  pending.catch(() => {
+    if (maxOniLevelCache === pending) maxOniLevelCache = null;
+  });
+  return pending;
 }
 
 export async function POST(request: Request) {
-  const limited = await enforceApiRateLimit(request, "economy-oni", {
-    perMinute: 20,
-    perHour: 160,
-  });
+  // Rate limit, cek sesi, dan baca body berjalan paralel.
+  const [limited, userId, parsed] = await Promise.all([
+    enforceApiRateLimit(request, "economy-oni", {
+      perMinute: 20,
+      perHour: 160,
+    }),
+    getSessionUserId(),
+    readJsonBody(request, MAX_AI_BODY_BYTES),
+  ]);
   if (limited) return limited;
-
-  const userId = await getSessionUserId();
   if (!userId) return jsonError(401, "AUTH_REQUIRED");
-
-  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
   if (!parsed.ok) return parsed.response;
   const body = parsed.body as { level?: unknown; difficulty?: unknown };
 
@@ -130,30 +143,39 @@ export async function POST(request: Request) {
       const roll = randomInt(ONI_ARC_TOKEN_MIN, ONI_ARC_TOKEN_MAX + 1);
       // Tingkat kesulitan lebih tinggi memperbesar token dan XP Scroll arc.
       const rewardTokens = scaledTokens(roll);
-      const tokenResult = await grantReward(
+      // XP Scroll Sedang memakai id klaim sendiri, jadi token dan scroll
+      // masing-masing idempoten (mengulang level/arc tidak memberi dobel).
+      // Keduanya dijalankan paralel supaya klaim arc tidak menumpuk round-trip.
+      const tokenPromise = grantReward(
         userId,
         `oni-arc:${arc}`,
         0,
         rewardTokens
       );
+      const scrollPromise = grantGachaXp(
+        userId,
+        `oni-arc-scroll:${arc}`,
+        scaledScrollXp
+      ).then(
+        (value) => ({ ok: true as const, value }),
+        (error: unknown) => ({ ok: false as const, error })
+      );
+      const tokenResult = await tokenPromise;
       const tokens = tokenResult.granted ? rewardTokens : 0;
       let economy = tokenResult.economy;
       let scrollXp = 0;
 
-      // XP Scroll Sedang memakai id klaim sendiri, jadi token dan scroll
-      // masing-masing idempoten (mengulang level/arc tidak memberi dobel).
-      try {
-        const scrollResult = await grantGachaXp(
-          userId,
-          `oni-arc-scroll:${arc}`,
-          scaledScrollXp
-        );
-        economy = scrollResult.economy;
-        if (scrollResult.granted) scrollXp = scaledScrollXp;
-      } catch (error) {
+      const scrollOutcome = await scrollPromise;
+      if (scrollOutcome.ok) {
+        economy = scrollOutcome.value.economy;
+        if (scrollOutcome.value.granted) scrollXp = scaledScrollXp;
+      } else {
         // RPC fude_gacha_xp_grant belum diterapkan: token tetap masuk,
         // scroll tidak diklaim supaya bisa diberikan saat arc berikutnya.
-        console.error("Gagal memberi EXP Hadiah arc Oni:", error);
+        console.error(
+          "Gagal memberi EXP Hadiah arc Oni:",
+          scrollOutcome.error
+        );
       }
 
       return Response.json(
