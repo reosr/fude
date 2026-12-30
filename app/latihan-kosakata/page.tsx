@@ -26,9 +26,12 @@ type Question = {
   key: string;
   vocab: { kanji: string; kana: string; romaji?: string };
   choices: string[];
+  answer: string;
 };
 
 type VocabListItem = { kanji: string; kana: string };
+
+type VocabRound = { vocab: VocabListItem[]; questions: Question[] };
 
 type AnswerFeedback = { correct: boolean; meaning: string; correctIndex: number };
 
@@ -87,11 +90,8 @@ function getMasteredVocabKeys(): Set<string> {
   return keys;
 }
 
-// Soal dan pilihan jawaban dibuat di server tanpa kunci jawaban.
-async function fetchVocabRound(mode: VocabMode): Promise<{
-  vocab: VocabListItem[];
-  questions: Question[];
-}> {
+// Soal dan pilihan jawaban dibuat di server.
+async function fetchVocabRound(mode: VocabMode): Promise<VocabRound> {
   const response = await fetch("/api/quiz/vocab", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -111,6 +111,44 @@ async function fetchVocabRound(mode: VocabMode): Promise<{
     vocab: Array.isArray(data.vocab) ? data.vocab : [],
     questions: Array.isArray(data.questions) ? data.questions : [],
   };
+}
+
+// Cache soal per mode di level modul supaya pindah mode / kembali ke halaman
+// tidak perlu menunggu request server lagi.
+const ROUND_CACHE_TTL_MS = 5 * 60 * 1000;
+const roundCache = new Map<VocabMode, { round: VocabRound; at: number }>();
+const roundInflight = new Map<VocabMode, Promise<VocabRound | null>>();
+
+function loadRound(mode: VocabMode): Promise<VocabRound | null> {
+  const cached = roundCache.get(mode);
+  if (cached && Date.now() - cached.at <= ROUND_CACHE_TTL_MS) {
+    return Promise.resolve(cached.round);
+  }
+  const pending = roundInflight.get(mode);
+  if (pending) return pending;
+
+  const next = fetchVocabRound(mode)
+    .then((round) => {
+      roundCache.set(mode, { round, at: Date.now() });
+      return round;
+    })
+    .catch((error) => {
+      console.error("Gagal memuat kosakata:", error);
+      return null;
+    })
+    .finally(() => {
+      if (roundInflight.get(mode) === next) roundInflight.delete(mode);
+    });
+  roundInflight.set(mode, next);
+  return next;
+}
+
+function takeCachedRound(mode: VocabMode): VocabRound | null {
+  const cached = roundCache.get(mode);
+  if (!cached) return null;
+  roundCache.delete(mode);
+  if (Date.now() - cached.at > ROUND_CACHE_TTL_MS) return null;
+  return cached.round;
 }
 
 type VocabMode = "normal" | "sulit";
@@ -190,7 +228,6 @@ export default function LatihanKosakataPage() {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [feedback, setFeedback] = useState<AnswerFeedback | null>(null);
-  const [checking, setChecking] = useState(false);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
@@ -219,17 +256,30 @@ export default function LatihanKosakataPage() {
       } catch {
         // Penyimpanan tidak tersedia: pakai mode bawaan.
       }
-      try {
-        const round = await fetchVocabRound(savedMode);
-        if (!active) return;
+      const otherMode: VocabMode = savedMode === "normal" ? "sulit" : "normal";
+      // Prefetch mode satunya di latar belakang supaya pindah mode instan.
+      void loadRound(otherMode);
+      const cached = takeCachedRound(savedMode);
+      if (cached) {
         setMode(savedMode);
+        setVocab(cached.vocab);
+        setQuestions(cached.questions);
+        setLoading(false);
+        // Siapkan soal baru untuk mode ini di latar belakang.
+        void loadRound(savedMode);
+        return;
+      }
+      const round = await loadRound(savedMode);
+      if (!active) return;
+      setMode(savedMode);
+      if (round) {
         setVocab(round.vocab);
         setQuestions(round.questions);
-      } catch (error) {
-        console.error("vocab load failed", error);
-      } finally {
-        if (active) setLoading(false);
       }
+      setLoading(false);
+      // Cache berisi soal yang baru saja dipakai; ambil versi baru nanti.
+      takeCachedRound(savedMode);
+      void loadRound(savedMode);
     })();
     return () => {
       active = false;
@@ -332,75 +382,70 @@ export default function LatihanKosakataPage() {
     tryAt(0);
   };
 
-  const handleSelect = async (i: number) => {
-    if (selected !== null || !current || checking) return;
+  const handleSelect = (i: number) => {
+    if (selected !== null || !current) return;
+    const chosen = current.choices[i];
+    const meaning = current.answer;
+    const correct = chosen === meaning;
+    const correctIndex = Math.max(0, current.choices.indexOf(meaning));
     setSelected(i);
-    setChecking(true);
-    try {
-      const response = await fetch("/api/quiz/vocab", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          action: "check",
-          key: current.key,
-          choice: current.choices[i],
-        }),
-      });
-      const data = (await response.json()) as {
-        correct?: boolean;
-        meaning?: string;
-        economy?: Parameters<typeof applyServerEconomy>[0];
-      };
-      if (
-        !response.ok ||
-        typeof data.correct !== "boolean" ||
-        typeof data.meaning !== "string"
-      ) {
-        throw new Error("CHECK_FAILED");
-      }
+    setFeedback({ correct, meaning, correctIndex });
 
-      const meaning = data.meaning;
-      setFeedback({
-        correct: data.correct,
-        meaning,
-        correctIndex: Math.max(0, current.choices.indexOf(meaning)),
+    if (correct) {
+      setScore((s) => s + 1);
+      setStreak((s) => {
+        const next = s + 1;
+        setBestStreak((b) => Math.max(b, next));
+        return next;
       });
-      setChecking(false);
-
-      if (data.correct) {
-        setScore((s) => s + 1);
-        if (isServerEconomyActive()) {
-          applyServerEconomy(data.economy);
-        } else {
-          awardXpOnce(`vocab-practice:${current.key}`, VOCAB_QUIZ_XP);
-        }
-        setStreak((s) => {
-          const next = s + 1;
-          setBestStreak((b) => Math.max(b, next));
-          return next;
-        });
-        setBurst((b) => b + 1);
-        if (burstTimer.current) window.clearTimeout(burstTimer.current);
-        burstTimer.current = window.setTimeout(() => setBurst(0), 1500);
-      } else {
-        setStreak(0);
-        setWrongAnswers((list) => [
-          ...list,
-          {
-            vocab: {
-              kanji: current.vocab.kanji,
-              kana: current.vocab.kana,
-              meaning,
-            },
-            picked: current.choices[i],
+      setBurst((b) => b + 1);
+      if (burstTimer.current) window.clearTimeout(burstTimer.current);
+      burstTimer.current = window.setTimeout(() => setBurst(0), 1500);
+    } else {
+      setStreak(0);
+      setWrongAnswers((list) => [
+        ...list,
+        {
+          vocab: {
+            kanji: current.vocab.kanji,
+            kana: current.vocab.kana,
+            meaning,
           },
-        ]);
-      }
-    } catch (error) {
-      console.error("Gagal memeriksa jawaban kosakata:", error);
-      setSelected(null);
-      setChecking(false);
+          picked: chosen,
+        },
+      ]);
     }
+
+    const serverEconomy = isServerEconomyActive();
+    if (!serverEconomy) {
+      if (correct) awardXpOnce(`vocab-practice:${current.key}`, VOCAB_QUIZ_XP);
+      return;
+    }
+
+    // Catat jawaban ke server di latar belakang untuk XP & progres; umpan balik
+    // sudah tampil instan tanpa menunggu jaringan.
+    void fetch("/api/quiz/vocab", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "check",
+        key: current.key,
+        choice: chosen,
+      }),
+      keepalive: true,
+    })
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = (await response.json()) as {
+          correct?: boolean;
+          economy?: Parameters<typeof applyServerEconomy>[0];
+        };
+        if (typeof data.correct !== "boolean") throw new Error("CHECK_FAILED");
+        if (data.correct) applyServerEconomy(data.economy);
+      })
+      .catch((error) => {
+        console.error("Gagal mencatat jawaban kosakata:", error);
+      });
   };
 
   const handleNext = () => {
@@ -417,13 +462,16 @@ export default function LatihanKosakataPage() {
 
   const resetRound = async (targetMode: VocabMode, showSkeleton: boolean) => {
     stopAudio();
-    if (showSkeleton) setLoading(true);
-    let round: { vocab: VocabListItem[]; questions: Question[] } | null = null;
-    try {
-      round = await fetchVocabRound(targetMode);
-    } catch (error) {
-      console.error("Gagal memuat ulang kosakata:", error);
+    const cached = takeCachedRound(targetMode);
+    let round: VocabRound | null = cached;
+    if (!round) {
+      if (showSkeleton) setLoading(true);
+      round = await loadRound(targetMode);
+      if (round) takeCachedRound(targetMode);
     }
+    // Siapkan soal baru untuk targetMode dan mode satunya di latar belakang.
+    void loadRound(targetMode);
+    void loadRound(targetMode === "normal" ? "sulit" : "normal");
     if (round) {
       setVocab(round.vocab);
       setQuestions(round.questions);
@@ -431,7 +479,6 @@ export default function LatihanKosakataPage() {
     setIndex(0);
     setSelected(null);
     setFeedback(null);
-    setChecking(false);
     setScore(0);
     setStreak(0);
     setBestStreak(0);
@@ -860,7 +907,7 @@ export default function LatihanKosakataPage() {
                     type="button"
                     onClick={() => void handleSelect(i)}
                     onPointerMove={handleChoiceMove}
-                    disabled={answered || checking}
+                    disabled={answered}
                     className={`lvk-choice flex min-h-[58px] items-center gap-3 rounded-2xl border border-[rgb(var(--fp-gold)/0.26)] bg-[rgb(var(--fp-card-raised)/0.82)] px-4 py-3 text-left text-[15px] font-semibold text-[rgb(var(--fp-text))] disabled:cursor-default ${stateCls}`}
                     style={{ animationDelay: !answered ? `${i * 60}ms` : undefined }}
                   >
@@ -880,12 +927,6 @@ export default function LatihanKosakataPage() {
                 );
               })}
             </div>
-
-            {selected !== null && feedback === null && checking && (
-              <p className="mt-4 text-center text-sm text-[rgb(var(--fp-muted))]">
-                Memeriksa jawaban...
-              </p>
-            )}
 
             {feedback !== null && (
               <div

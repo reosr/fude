@@ -324,6 +324,9 @@ export async function POST(request: Request) {
           romaji: entry.romaji,
         },
         choices,
+        // Umpan balik bisa ditampilkan instan; hadiah XP tetap dicatat lewat
+        // aksi "check" di server.
+        answer: entry.meaning,
       };
     });
 
