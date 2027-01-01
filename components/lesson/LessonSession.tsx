@@ -4255,7 +4255,13 @@ function ArrangeExercise({
                   data-flip={id}
                   data-token={tile.plain}
                   className={`ls-chip ls-chip--answer${mark ? ` is-${mark}` : ""}${status === "correct" ? " is-pop" : ""}${isDragging ? " is-dragging" : ""}`}
-                  style={{ ["--role" as string]: wordColor(tile.colorIndex) ?? NEUTRAL_TONE, ["--i" as string]: index }}
+                  style={{ ["--role" as string]: wordColor(tile.colorIndex) ?? NEUTRAL_TONE,
+                    ["--i" as string]: index,
+                    // Inline supaya tidak bisa kalah oleh aturan CSS lain.
+                    ...(isDragging
+                      ? { position: "absolute", visibility: "hidden", pointerEvents: "none", transition: "none" }
+                      : null),
+                  }}
                   onPointerDown={(event) => startDrag(event, id, "board")}
                   onClick={() => unplace(id)}
                   onKeyDown={(event) => {
