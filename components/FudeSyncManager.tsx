@@ -47,7 +47,7 @@ export default function FudeSyncManager() {
       return trackedTask;
     }
 
-    async function scheduleSyncAfterAccountReset(): Promise<void> {
+    async function scheduleSyncAfterAccountReset(delay = 0): Promise<void> {
       const resetTask = pendingAccountReset;
 
       if (resetTask) {
@@ -59,7 +59,7 @@ export default function FudeSyncManager() {
         }
       }
 
-      if (mounted) scheduleSync(0);
+      if (mounted) scheduleSync(delay);
     }
 
     function cancelScheduledSync() {
@@ -147,16 +147,16 @@ export default function FudeSyncManager() {
         void (async () => {
           try {
             const {
-              data: { user },
-              error,
-            } = await supabase.auth.getUser();
+              data: { session },
+            } = await supabase.auth.getSession();
+            const userId = session?.user?.id ?? null;
 
-            if (!mounted || error || !user) return;
+            if (!mounted || !userId) return;
 
-            await connectAndSyncFudeNow(user.id);
+            await connectAndSyncFudeNow(userId);
 
-            if (mounted && getFudeSyncAccount() === user.id) {
-              startRealtimeChannel(user.id);
+            if (mounted && getFudeSyncAccount() === userId) {
+              startRealtimeChannel(userId);
               window.dispatchEvent(new Event(FUDE_CLOUD_SYNCED_EVENT));
             }
           } catch (error) {
@@ -182,18 +182,18 @@ export default function FudeSyncManager() {
 
     function handleAccountBound() {
       void supabase.auth
-        .getUser()
-        .then(({ data, error }) => {
+        .getSession()
+        .then(({ data }) => {
+          const userId = data.session?.user?.id ?? null;
           if (
             !mounted ||
-            error ||
-            !data.user ||
-            getFudeSyncAccount() !== data.user.id
+            !userId ||
+            getFudeSyncAccount() !== userId
           ) {
             return;
           }
 
-          startRealtimeChannel(data.user.id);
+          startRealtimeChannel(userId);
         })
         .catch((error) => {
           console.warn("Gagal memeriksa akun setelah terhubung:", error);
@@ -252,7 +252,11 @@ export default function FudeSyncManager() {
         }
 
         // Jangan mulai sinkronisasi sebelum reset logout/pergantian akun selesai.
-        void scheduleSyncAfterAccountReset();
+        // Pada pemuatan awal beri jeda agar request halaman (kosakata/admin)
+        // selesai lebih dulu; login baru tetap langsung sinkron.
+        void scheduleSyncAfterAccountReset(
+          event === "INITIAL_SESSION" ? 1000 : 0
+        );
       }
 
       if (event === "SIGNED_OUT") {

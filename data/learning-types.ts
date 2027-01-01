@@ -35,6 +35,7 @@ export interface LearningTeachingSection {
   heading: string;
   paragraphs?: string[];
   points?: string[];
+  examples?: LearningExample[];
 }
 
 export interface LearningChapterIntro {

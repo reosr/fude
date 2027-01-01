@@ -724,7 +724,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "koko ga chichi no umareta tokoro desu."
       }
-    ]
+    ],
+    "transitivityPairId": "bear-umareru-umu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "生む",
+      "kana": "うむ"
+    }
   },
   {
     "kanji": "売る",
@@ -769,7 +775,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "tomu wa mearii ni baiku o utta."
       }
-    ]
+    ],
+    "transitivityPairId": "sell-uru-ureru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "売れる",
+      "kana": "うれる"
+    }
   },
   {
     "kanji": "起きる",
@@ -1073,7 +1085,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "koko de orimashou."
       }
-    ]
+    ],
+    "transitivityPairId": "descend-oriru-orosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "降ろす",
+      "kana": "おろす"
+    }
   },
   {
     "kanji": "終わる",
@@ -1111,7 +1129,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "end-owaru-oeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "終える",
+      "kana": "おえる"
+    }
   },
   {
     "kanji": "買う",
@@ -1187,7 +1211,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "kuruma wa itsu kaeshitara ii deshou ka."
       }
-    ]
+    ],
+    "transitivityPairId": "return-kaeru-kaesu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "返る",
+      "kana": "かえる"
+    }
   },
   {
     "kanji": "帰る",
@@ -1233,7 +1263,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "chichi wa choudo kaette kita tokoro da."
       }
-    ]
+    ],
+    "transitivityPairId": "return-home-kaeru-kaesu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "帰す",
+      "kana": "かえす"
+    }
   },
   {
     "kanji": "書く",
@@ -1309,7 +1345,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "hang-kakeru-kakaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "掛かる",
+      "kana": "かかる"
+    }
   },
   {
     "kanji": "貸す",
@@ -1484,7 +1526,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "dokoka de kiita you na ki mo suru ne."
       }
-    ]
+    ],
+    "transitivityPairId": "hear-kikoeru-kiku",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "聞こえる",
+      "kana": "きこえる"
+    }
   },
   {
     "kanji": "切る",
@@ -1522,7 +1570,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "eakon o kitte mo kamaimasen ka."
       }
-    ]
+    ],
+    "transitivityPairId": "cut-kiru-kireru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "切れる",
+      "kana": "きれる"
+    }
   },
   {
     "kanji": "着る",
@@ -1598,7 +1652,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "cloud-kumoru-kumorasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "曇らす",
+      "kana": "くもらす"
+    }
   },
   {
     "kanji": "来る",
@@ -1877,7 +1937,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "trouble-komaru-komarasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "困らす",
+      "kana": "こまらす"
+    }
   },
   {
     "kanji": "咲く",
@@ -1915,7 +1981,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "bloom-saku-sakasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "咲かす",
+      "kana": "さかす"
+    }
   },
   {
     "kanji": "散歩する",
@@ -2131,7 +2203,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "fasten-shimaru-shimeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "締まる",
+      "kana": "しまる"
+    }
   },
   {
     "kanji": "閉める",
@@ -2650,7 +2728,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "differ-chigau-chigaeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "違える",
+      "kana": "ちがえる"
+    }
   },
   {
     "kanji": "使う",
@@ -3155,7 +3239,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_01",
-    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples."
+    "exampleCoverageNote": "Satu contoh kalimat ditambahkan pada Batch 01; periksa provenance pada objek examples.",
+    "transitivityPairId": "fly-tobu-tobasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "飛ばす",
+      "kana": "とばす"
+    }
   },
   {
     "kanji": "止まる",
@@ -3240,7 +3330,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "take-toru-toreru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "取れる",
+      "kana": "とれる"
+    }
   },
   {
     "kanji": "撮る",
@@ -3278,7 +3374,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "shoot-toru-toreru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "撮れる",
+      "kana": "とれる"
+    }
   },
   {
     "kanji": "鳴く",
@@ -3354,7 +3456,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "lose-nakusu-nakunaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "無くなる",
+      "kana": "なくなる"
+    }
   },
   {
     "kanji": "習う",
@@ -3558,7 +3666,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "undress-nugu-nugeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "脱げる",
+      "kana": "ぬげる"
+    }
   },
   {
     "kanji": "寝る",
@@ -3596,7 +3710,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "sleep-neru-nekaseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "寝かせる",
+      "kana": "ねかせる"
+    }
   },
   {
     "kanji": "登る",
@@ -3733,7 +3853,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "ride-noru-noseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "乗せる",
+      "kana": "のせる"
+    }
   },
   {
     "kanji": "入る",
@@ -4091,7 +4217,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "clear-hareru-harasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "晴らす",
+      "kana": "はらす"
+    }
   },
   {
     "kanji": "引く",
@@ -4334,7 +4466,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "bend-magaru-mageru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "曲げる",
+      "kana": "まげる"
+    }
   },
   {
     "kanji": "待つ",
@@ -4493,7 +4631,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "watashi wa sore o mite gyotto shita."
       }
-    ]
+    ],
+    "transitivityPairId": "see-mieru-miru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "見える",
+      "kana": "みえる"
+    }
   },
   {
     "kanji": "持つ",
@@ -4622,7 +4766,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "rest-yasumu-yasumeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "休める",
+      "kana": "やすめる"
+    }
   },
   {
     "kanji": "呼ぶ",
@@ -4956,7 +5106,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "cross-wataru-watasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "渡る",
+      "kana": "わたる"
+    }
   },
   {
     "kanji": "渡る",
@@ -5002,7 +5158,13 @@
       }
     ],
     "exampleCoverageStatus": "example_added_batch_02",
-    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa."
+    "exampleCoverageNote": "Satu contoh kalimat orisinal ditambahkan pada Batch 02; romaji ditulis manual dan furigana diperiksa.",
+    "transitivityPairId": "cross-wataru-watasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "渡す",
+      "kana": "わたす"
+    }
   },
   {
     "kanji": "合う",
@@ -5054,7 +5216,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "fit-au-awaseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "合わせる",
+      "kana": "あわせる"
+    }
   },
   {
     "kanji": "急ぐ",
@@ -5745,7 +5913,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "pass-sugiru-sugosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "過ごす",
+      "kana": "すごす"
+    }
   },
   {
     "kanji": "する",
@@ -5871,7 +6045,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "deliver-todoku-todokeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "届ける",
+      "kana": "とどける"
+    }
   },
   {
     "kanji": "直す",
@@ -5954,7 +6134,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "chichi ga nakunatte kara san nen ni narimasu."
       }
-    ]
+    ],
+    "transitivityPairId": "lose-nakunaru-nakusu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "亡くす",
+      "kana": "なくす"
+    }
   },
   {
     "kanji": "残る",
@@ -5992,7 +6178,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "okane wa hotondo nokotte inakatta."
       }
-    ]
+    ],
+    "transitivityPairId": "remain-nokoru-nokosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "残す",
+      "kana": "のこす"
+    }
   },
   {
     "kanji": "伸びる",
@@ -6029,7 +6221,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "extend-nobiru-nobasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "伸ばす",
+      "kana": "のばす"
+    }
   },
   {
     "kanji": "始める",
@@ -6112,7 +6310,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "burn-moeru-moyasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "燃やす",
+      "kana": "もやす"
+    }
   },
   {
     "kanji": "持ってくる",
@@ -6640,7 +6844,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "live-ikiru-ikasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "生かす",
+      "kana": "いかす"
+    }
   },
   {
     "kanji": "致す",
@@ -6830,7 +7040,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "plant-ueru-uwaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "植わる",
+      "kana": "うわる"
+    }
   },
   {
     "kanji": "伺う",
@@ -6905,7 +7121,13 @@
         "translationNote": "Kalimat dan terjemahan disusun khusus untuk latihan kata kerja ini."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "pass-ukaru-ukeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "受かる",
+      "kana": "うかる"
+    }
   },
   {
     "kanji": "動く",
@@ -6943,7 +7165,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "mada ugoku uchi ni utte shimawanakya."
       }
-    ]
+    ],
+    "transitivityPairId": "move-ugoku-ugokasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "動かす",
+      "kana": "うごかす"
+    }
   },
   {
     "kanji": "打つ",
@@ -7017,7 +7245,13 @@
         "exampleReviewStatus": "original_sentence_written_and_furigana_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "copy-utsusu-utsuru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "写る",
+      "kana": "うつる"
+    }
   },
   {
     "kanji": "移る",
@@ -7055,7 +7289,13 @@
         "exampleReviewStatus": "original_sentence_written_and_furigana_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "shift-utsuru-utsusu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "移す",
+      "kana": "うつす"
+    }
   },
   {
     "kanji": "運動する",
@@ -7298,7 +7538,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "getsuyoubi ni wa basu wa taitei okureru."
       }
-    ]
+    ],
+    "transitivityPairId": "delay-okureru-okuraseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "遅らせる",
+      "kana": "おくらせる"
+    }
   },
   {
     "kanji": "起こす",
@@ -7540,7 +7786,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "sono hito wa sono shirase ni odorokimashita."
       }
-    ]
+    ],
+    "transitivityPairId": "surprise-odoroku-odorokasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "驚かす",
+      "kana": "おどろかす"
+    }
   },
   {
     "kanji": "思い出す",
@@ -7624,7 +7876,13 @@
         "exampleReviewStatus": "original_sentence_written_and_furigana_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "alight-oriru-orosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "下ろす",
+      "kana": "おろす"
+    }
   },
   {
     "kanji": "おる",
@@ -7928,7 +8186,13 @@
         "exampleReviewStatus": "original_sentence_written_and_furigana_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "hang-kakeru-kakaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "掛ける",
+      "kana": "かける"
+    }
   },
   {
     "kanji": "飾る",
@@ -8004,7 +8268,13 @@
         "exampleReviewStatus": "original_sentence_written_and_furigana_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "tidy-katadzukeru-katadzuku",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "片付く",
+      "kana": "かたづく"
+    }
   },
   {
     "kanji": "勝つ",
@@ -8391,7 +8661,13 @@
         "exampleReviewStatus": "original_sentence_written_and_furigana_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "hear-kikoeru-kiku",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "聞く",
+      "kana": "きく"
+    }
   },
   {
     "kanji": "決まる",
@@ -8955,7 +9231,13 @@
         "exampleReviewStatus": "original_sentence_written_and_furigana_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "fill-komu-komeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "込める",
+      "kana": "こめる"
+    }
   },
   {
     "kanji": "壊す",
@@ -9267,7 +9549,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "noisy-sawagu-sawagasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "騒がす",
+      "kana": "さわがす"
+    }
   },
   {
     "kanji": "触る",
@@ -9621,7 +9909,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "advance-susumu-susumeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "進める",
+      "kana": "すすめる"
+    }
   },
   {
     "kanji": "捨てる",
@@ -9694,7 +9988,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "slide-suberu-suberasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "滑らす",
+      "kana": "すべらす"
+    }
   },
   {
     "kanji": "済む",
@@ -9730,7 +10030,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "finish-sumu-sumaseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "済ませる",
+      "kana": "すませる"
+    }
   },
   {
     "kanji": "生活する",
@@ -9928,7 +10234,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "kare wa oosutoraria de sodaterareta."
       }
-    ]
+    ],
+    "transitivityPairId": "grow-sodatsu-sodateru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "育つ",
+      "kana": "そだつ"
+    }
   },
   {
     "kanji": "卒業する",
@@ -10049,7 +10361,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "sono ki wa ima ni mo taore sou datta."
       }
-    ]
+    ],
+    "transitivityPairId": "fall-taoreru-taosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "倒す",
+      "kana": "たおす"
+    }
   },
   {
     "kanji": "足す",
@@ -10086,7 +10404,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "suffice-tariru-tasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "足りる",
+      "kana": "たりる"
+    }
   },
   {
     "kanji": "尋ねる",
@@ -10196,7 +10520,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "build-tateru-tatsu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "建つ",
+      "kana": "たつ"
+    }
   },
   {
     "kanji": "立てる",
@@ -10313,7 +10643,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "suffice-tariru-tasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "足す",
+      "kana": "たす"
+    }
   },
   {
     "kanji": "注意する",
@@ -10424,7 +10760,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "catch-tsukamaru-tsukamaeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "捕まる",
+      "kana": "つかまる"
+    }
   },
   {
     "kanji": "付く",
@@ -10550,7 +10892,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "pickle-tsukeru-tsukaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "漬かる",
+      "kana": "つかる"
+    }
   },
   {
     "kanji": "点ける",
@@ -10636,7 +10984,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "convey-tsutawaru-tsutaeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "伝わる",
+      "kana": "つたわる"
+    }
   },
   {
     "kanji": "包む",
@@ -10798,7 +11152,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "fish-tsuru-tsureru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "釣れる",
+      "kana": "つれる"
+    }
   },
   {
     "kanji": "連れる",
@@ -10917,7 +11277,13 @@
         "exampleNote": "を menandai jalur yang dilewati; 通る tetap digunakan secara intransitif."
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "pass-tooru-toosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "通す",
+      "kana": "とおす"
+    }
   },
   {
     "kanji": "届ける",
@@ -10960,7 +11326,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "deliver-todoku-todokeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "届く",
+      "kana": "とどく"
+    }
   },
   {
     "kanji": "泊まる",
@@ -10999,7 +11371,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "watashi wa senshuu oji no ie ni tomarimashita."
       }
-    ]
+    ],
+    "transitivityPairId": "lodge-tomaru-tomeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "泊める",
+      "kana": "とめる"
+    }
   },
   {
     "kanji": "止める",
@@ -11117,7 +11495,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "cure-naoru-naosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "治す",
+      "kana": "なおす"
+    }
   },
   {
     "kanji": "直る",
@@ -11196,7 +11580,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "cry-naku-nakasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "泣かす",
+      "kana": "なかす"
+    }
   },
   {
     "kanji": "無くなる",
@@ -11233,7 +11623,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "lose-nakusu-nakunaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "無くす",
+      "kana": "なくす"
+    }
   },
   {
     "kanji": "投げる",
@@ -11346,7 +11742,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "sound-naru-narasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "鳴らす",
+      "kana": "ならす"
+    }
   },
   {
     "kanji": "慣れる",
@@ -11383,7 +11785,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "accustom-nareru-narasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "慣らす",
+      "kana": "ならす"
+    }
   },
   {
     "kanji": "逃げる",
@@ -11422,7 +11830,13 @@
         "exampleReviewStatus": "source_sentence_translated_and_furigana_checked",
         "romaji": "genjitsu kara nigeru koto wa dekinai."
       }
-    ]
+    ],
+    "transitivityPairId": "escape-nigeru-nigasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "逃がす",
+      "kana": "にがす"
+    }
   },
   {
     "kanji": "入院する",
@@ -11531,7 +11945,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "resemble-niru-niseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "似せる",
+      "kana": "にせる"
+    }
   },
   {
     "kanji": "盗む",
@@ -11642,7 +12062,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "wet-nureru-nurasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "濡らす",
+      "kana": "ぬらす"
+    }
   },
   {
     "kanji": "眠る",
@@ -11995,7 +12421,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "cool-hieru-hiyasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "冷やす",
+      "kana": "ひやす"
+    }
   },
   {
     "kanji": "光る",
@@ -12031,7 +12463,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "shine-hikaru-hikarasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "光らす",
+      "kana": "ひからす"
+    }
   },
   {
     "kanji": "引き出す",
@@ -12741,7 +13179,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "defeat-makeru-makasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "負かす",
+      "kana": "まかす"
+    }
   },
   {
     "kanji": "間違える",
@@ -12828,7 +13272,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "intime-maniau-maniawaseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "間に合わせる",
+      "kana": "まにあわせる"
+    }
   },
   {
     "kanji": "回す",
@@ -12967,7 +13417,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "see-mieru-miru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "見る",
+      "kana": "みる"
+    }
   },
   {
     "kanji": "見つかる",
@@ -13288,7 +13744,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "return-modoru-modosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "戻す",
+      "kana": "もどす"
+    }
   },
   {
     "kanji": "焼く",
@@ -13558,7 +14020,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "shake-yureru-yurasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "揺らす",
+      "kana": "ゆらす"
+    }
   },
   {
     "kanji": "用意する",
@@ -13804,7 +14272,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "approach-yoru-yoseru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "寄せる",
+      "kana": "よせる"
+    }
   },
   {
     "kanji": "喜ぶ",
@@ -14102,7 +14576,13 @@
         "exampleReviewStatus": "original_sentence_furigana_romaji_checked"
       }
     ],
-    "exampleCoverageStatus": "source_example_not_added_yet"
+    "exampleCoverageStatus": "source_example_not_added_yet",
+    "transitivityPairId": "laugh-warau-warawasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "笑わす",
+      "kana": "わらわす"
+    }
   },
   {
     "kanji": "割る",
@@ -14641,7 +15121,13 @@
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
     "transitivityAuditStatus": "reviewed",
-    "transitivityEvidence": "provisional_curriculum_assignment"
+    "transitivityEvidence": "provisional_curriculum_assignment",
+    "transitivityPairId": "sell-uru-ureru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "売る",
+      "kana": "うる"
+    }
   },
   {
     "kanji": "しまう",
@@ -14709,7 +15195,13 @@
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
     "transitivityAuditStatus": "reviewed",
-    "transitivityEvidence": "provisional_curriculum_assignment"
+    "transitivityEvidence": "provisional_curriculum_assignment",
+    "transitivityPairId": "return-modoru-modosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "戻る",
+      "kana": "もどる"
+    }
   },
   {
     "kanji": "残す",
@@ -14743,7 +15235,13 @@
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
     "transitivityAuditStatus": "reviewed",
-    "transitivityEvidence": "provisional_curriculum_assignment"
+    "transitivityEvidence": "provisional_curriculum_assignment",
+    "transitivityPairId": "remain-nokoru-nokosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "残る",
+      "kana": "のこる"
+    }
   },
   {
     "kanji": "間に合わせる",
@@ -14777,7 +15275,13 @@
     "usagePatternReviewStatus": "pending_manual_review",
     "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
     "transitivityAuditStatus": "reviewed",
-    "transitivityEvidence": "provisional_curriculum_assignment"
+    "transitivityEvidence": "provisional_curriculum_assignment",
+    "transitivityPairId": "intime-maniau-maniawaseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "間に合う",
+      "kana": "まにあう"
+    }
   },
   {
     "kanji": "無理をする",
@@ -15530,7 +16034,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "keep-azukaru-azukeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "預かる",
+      "kana": "あずかる"
+    }
   },
   {
     "kanji": "与える",
@@ -15606,7 +16116,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "hit-ataru-ateru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "当てる",
+      "kana": "あてる"
+    }
   },
   {
     "kanji": "扱う",
@@ -15682,7 +16198,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "appear-arawareru-arawasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "現す",
+      "kana": "あらわす"
+    }
   },
   {
     "kanji": "合わせる",
@@ -15720,7 +16242,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "fit-au-awaseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "合う",
+      "kana": "あう"
+    }
   },
   {
     "kanji": "受け取る",
@@ -15834,7 +16362,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "shift-utsuru-utsusu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "移る",
+      "kana": "うつる"
+    }
   },
   {
     "kanji": "疑う",
@@ -16062,7 +16596,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "join-kuwawaru-kuwaeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "加わる",
+      "kana": "くわわる"
+    }
   },
   {
     "kanji": "暮らす",
@@ -16190,7 +16730,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "join-kuwawaru-kuwaeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "加える",
+      "kana": "くわえる"
+    }
   },
   {
     "kanji": "越える",
@@ -16380,7 +16926,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "roll-korobu-korogasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "転がす",
+      "kana": "ころがす"
+    }
   },
   {
     "kanji": "逆らう",
@@ -16494,7 +17046,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "wake-sameru-samasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "覚める",
+      "kana": "さめる"
+    }
   },
   {
     "kanji": "覚める",
@@ -16532,7 +17090,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "wake-sameru-samasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "覚ます",
+      "kana": "さます"
+    }
   },
   {
     "kanji": "沈む",
@@ -16570,7 +17134,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "sink-shizumu-shizumeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "沈める",
+      "kana": "しずめる"
+    }
   },
   {
     "kanji": "従う",
@@ -16608,7 +17178,13 @@
       }
     ],
     "usagePatternReviewStatus": "pending_manual_review",
-    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik."
+    "usagePatternCaveat": "Pola ini merupakan panduan awal berdasarkan klasifikasi verba; penggunaan dan partikel perlu ditinjau bersama konteks dan makna spesifik.",
+    "transitivityPairId": "obey-shitagau-shitagaeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "従える",
+      "kana": "したがえる"
+    }
   },
   {
     "kanji": "支払う",
@@ -16866,7 +17442,13 @@
         "romaji": "keikaku o sukoshi zutsu susumete imasu."
       }
     ],
-    "transitivityAuditStatus": "reviewed"
+    "transitivityAuditStatus": "reviewed",
+    "transitivityPairId": "advance-susumu-susumeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "進む",
+      "kana": "すすむ"
+    }
   },
   {
     "kanji": "取り組む",
@@ -16928,7 +17510,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-5b9f9fdc86"
+    "sourceEntryId": "openjlpt-5b9f9fdc86",
+    "transitivityPairId": "dawn-akeru-akasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "明かす",
+      "kana": "あかす"
+    }
   },
   {
     "kanji": "当てる",
@@ -16944,7 +17532,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-bd36844c24"
+    "sourceEntryId": "openjlpt-bd36844c24",
+    "transitivityPairId": "hit-ataru-ateru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "当たる",
+      "kana": "あたる"
+    }
   },
   {
     "kanji": "現す",
@@ -16960,7 +17554,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-94e6dfb59c"
+    "sourceEntryId": "openjlpt-94e6dfb59c",
+    "transitivityPairId": "appear-arawareru-arawasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "現れる",
+      "kana": "あらわれる"
+    }
   },
   {
     "kanji": "表す",
@@ -16976,7 +17576,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-474e600ef2"
+    "sourceEntryId": "openjlpt-474e600ef2",
+    "transitivityPairId": "express-arawareru-arawasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "表れる",
+      "kana": "あらわれる"
+    }
   },
   {
     "kanji": "抱く",
@@ -17040,7 +17646,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-bb0ec0bbd4"
+    "sourceEntryId": "openjlpt-bb0ec0bbd4",
+    "transitivityPairId": "move-ugoku-ugokasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "動く",
+      "kana": "うごく"
+    }
   },
   {
     "kanji": "撃つ",
@@ -17168,7 +17780,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-4f56ad3962"
+    "sourceEntryId": "openjlpt-4f56ad3962",
+    "transitivityPairId": "end-owaru-oeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "終わる",
+      "kana": "おわる"
+    }
   },
   {
     "kanji": "覆う",
@@ -17216,7 +17834,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-e5d795cde2"
+    "sourceEntryId": "openjlpt-e5d795cde2",
+    "transitivityPairId": "store-osameru-osamaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "収まる",
+      "kana": "おさまる"
+    }
   },
   {
     "kanji": "恐れる",
@@ -17296,7 +17920,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-0b4ca53eb6"
+    "sourceEntryId": "openjlpt-0b4ca53eb6",
+    "transitivityPairId": "reach-oyobu-oyobosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "及ぶ",
+      "kana": "およぶ"
+    }
   },
   {
     "kanji": "居る",
@@ -17328,7 +17958,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-23538b01de"
+    "sourceEntryId": "openjlpt-23538b01de",
+    "transitivityPairId": "descend-oriru-orosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "降りる",
+      "kana": "おりる"
+    }
   },
   {
     "kanji": "飼う",
@@ -17360,7 +17996,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-2f3ce71d72"
+    "sourceEntryId": "openjlpt-2f3ce71d72",
+    "transitivityPairId": "exchange-kaeru-kawaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "換わる",
+      "kana": "かわる"
+    }
   },
   {
     "kanji": "替える",
@@ -17376,7 +18018,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-33a3172689"
+    "sourceEntryId": "openjlpt-33a3172689",
+    "transitivityPairId": "replace-kaeru-kawaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "替わる",
+      "kana": "かわる"
+    }
   },
   {
     "kanji": "抱える",
@@ -17408,7 +18056,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-b3f81ac90b"
+    "sourceEntryId": "openjlpt-b3f81ac90b",
+    "transitivityPairId": "glow-kagayaku-kagayakasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "輝かす",
+      "kana": "かがやかす"
+    }
   },
   {
     "kanji": "罹る",
@@ -17472,7 +18126,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-cb73559c84"
+    "sourceEntryId": "openjlpt-cb73559c84",
+    "transitivityPairId": "hide-kakureru-kakusu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "隠れる",
+      "kana": "かくれる"
+    }
   },
   {
     "kanji": "隠れる",
@@ -17488,7 +18148,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-2a8f495a2f"
+    "sourceEntryId": "openjlpt-2a8f495a2f",
+    "transitivityPairId": "hide-kakureru-kakusu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "隠す",
+      "kana": "かくす"
+    }
   },
   {
     "kanji": "欠ける",
@@ -17504,7 +18170,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-b5afc90a96"
+    "sourceEntryId": "openjlpt-b5afc90a96",
+    "transitivityPairId": "miss-kakeru-kakasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "欠かす",
+      "kana": "かかす"
+    }
   },
   {
     "kanji": "囲む",
@@ -17632,7 +18304,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-b921696612"
+    "sourceEntryId": "openjlpt-b921696612",
+    "transitivityPairId": "effect-kiku-kikasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "効かす",
+      "kana": "きかす"
+    }
   },
   {
     "kanji": "気付く",
@@ -17696,7 +18374,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-3dcb8b1eaf"
+    "sourceEntryId": "openjlpt-3dcb8b1eaf",
+    "transitivityPairId": "cut-kiru-kireru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "切る",
+      "kana": "きる"
+    }
   },
   {
     "kanji": "腐る",
@@ -17712,7 +18396,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-af84cff990"
+    "sourceEntryId": "openjlpt-af84cff990",
+    "transitivityPairId": "rot-kusaru-kusarasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "腐らす",
+      "kana": "くさらす"
+    }
   },
   {
     "kanji": "下す",
@@ -17728,7 +18418,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-591715a7f5"
+    "sourceEntryId": "openjlpt-591715a7f5",
+    "transitivityPairId": "descend-kudasu-kudaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "下る",
+      "kana": "くだる"
+    }
   },
   {
     "kanji": "組む",
@@ -17760,7 +18456,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-711e829034"
+    "sourceEntryId": "openjlpt-711e829034",
+    "transitivityPairId": "mad-kuruu-kuruwau",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "狂わす",
+      "kana": "くるわす"
+    }
   },
   {
     "kanji": "苦しむ",
@@ -17776,7 +18478,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-db6bc1eecf"
+    "sourceEntryId": "openjlpt-db6bc1eecf",
+    "transitivityPairId": "suffer-kurushimu-kurushimeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "苦しめる",
+      "kana": "くるしめる"
+    }
   },
   {
     "kanji": "凍る",
@@ -17792,7 +18500,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-76369c4c63"
+    "sourceEntryId": "openjlpt-76369c4c63",
+    "transitivityPairId": "freeze-kooru-koorasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "凍らす",
+      "kana": "こおらす"
+    }
   },
   {
     "kanji": "越す",
@@ -17872,7 +18586,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-ea15f9f78a"
+    "sourceEntryId": "openjlpt-ea15f9f78a",
+    "transitivityPairId": "pass-sugiru-sugosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "過ぎる",
+      "kana": "すぎる"
+    }
   },
   {
     "kanji": "勧める",
@@ -17904,7 +18624,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-e957aa6df9"
+    "sourceEntryId": "openjlpt-e957aa6df9",
+    "transitivityPairId": "finish-sumu-sumaseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "済む",
+      "kana": "すむ"
+    }
   },
   {
     "kanji": "責める",
@@ -17952,7 +18678,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-e62a18d68e"
+    "sourceEntryId": "openjlpt-e62a18d68e",
+    "transitivityPairId": "grow-sodatsu-sodateru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "育てる",
+      "kana": "そだてる"
+    }
   },
   {
     "kanji": "備える",
@@ -17968,7 +18700,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-0d7bfd0602"
+    "sourceEntryId": "openjlpt-0d7bfd0602",
+    "transitivityPairId": "equip-sonaeru-sonawaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "備わる",
+      "kana": "そなわる"
+    }
   },
   {
     "kanji": "倒す",
@@ -17984,7 +18722,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-20119e5c9b"
+    "sourceEntryId": "openjlpt-20119e5c9b",
+    "transitivityPairId": "fall-taoreru-taosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "倒れる",
+      "kana": "たおれる"
+    }
   },
   {
     "kanji": "確かめる",
@@ -18016,7 +18760,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-76cae35411"
+    "sourceEntryId": "openjlpt-76cae35411",
+    "transitivityPairId": "help-tasukeru-tasukaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "助かる",
+      "kana": "たすかる"
+    }
   },
   {
     "kanji": "戦う",
@@ -18064,7 +18814,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-700d08f6e3"
+    "sourceEntryId": "openjlpt-700d08f6e3",
+    "transitivityPairId": "rise-tachiagaru-tachiageru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "立ち上げる",
+      "kana": "たちあげる"
+    }
   },
   {
     "kanji": "経つ",
@@ -18096,7 +18852,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-bce12bb5a5"
+    "sourceEntryId": "openjlpt-bce12bb5a5",
+    "transitivityPairId": "silence-damaru-damarasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "黙らす",
+      "kana": "だまらす"
+    }
   },
   {
     "kanji": "頼る",
@@ -18144,7 +18906,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-2ddd05a675"
+    "sourceEntryId": "openjlpt-2ddd05a675",
+    "transitivityPairId": "catch-tsukamaru-tsukamaeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "捕まえる",
+      "kana": "つかまえる"
+    }
   },
   {
     "kanji": "掴む",
@@ -18176,7 +18944,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-d5a89e32c4"
+    "sourceEntryId": "openjlpt-d5a89e32c4",
+    "transitivityPairId": "take-tsuku-tsukeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "就ける",
+      "kana": "つける"
+    }
   },
   {
     "kanji": "繋ぐ",
@@ -18192,7 +18966,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-e629f70aca"
+    "sourceEntryId": "openjlpt-e629f70aca",
+    "transitivityPairId": "connect-tsunagu-tsunagaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "繋がる",
+      "kana": "つながる"
+    }
   },
   {
     "kanji": "詰める",
@@ -18240,7 +19020,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-d870dff504"
+    "sourceEntryId": "openjlpt-d870dff504",
+    "transitivityPairId": "pile-tsumu-tsumoru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "積む",
+      "kana": "つむ"
+    }
   },
   {
     "kanji": "出会う",
@@ -18272,7 +19058,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-8d8001f8cf"
+    "sourceEntryId": "openjlpt-8d8001f8cf",
+    "transitivityPairId": "pass-tooru-toosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "通る",
+      "kana": "とおる"
+    }
   },
   {
     "kanji": "通り過ぎる",
@@ -18304,7 +19096,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-a14ba106bc"
+    "sourceEntryId": "openjlpt-a14ba106bc",
+    "transitivityPairId": "solve-tokeru-toku",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "解ける",
+      "kana": "とける"
+    }
   },
   {
     "kanji": "解ける",
@@ -18320,7 +19118,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-13aa7b864c"
+    "sourceEntryId": "openjlpt-13aa7b864c",
+    "transitivityPairId": "solve-tokeru-toku",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "解く",
+      "kana": "とく"
+    }
   },
   {
     "kanji": "閉じる",
@@ -18352,7 +19156,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-d07f542720"
+    "sourceEntryId": "openjlpt-d07f542720",
+    "transitivityPairId": "fly-tobu-tobasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "飛ぶ",
+      "kana": "とぶ"
+    }
   },
   {
     "kanji": "飛び出す",
@@ -18384,7 +19194,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-4591eb1d00"
+    "sourceEntryId": "openjlpt-4591eb1d00",
+    "transitivityPairId": "stay-todomaru-tomeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "留まる",
+      "kana": "とどまる"
+    }
   },
   {
     "kanji": "取り上げる",
@@ -18416,7 +19232,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-58c5df73fd"
+    "sourceEntryId": "openjlpt-58c5df73fd",
+    "transitivityPairId": "take-toru-toreru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "取る",
+      "kana": "とる"
+    }
   },
   {
     "kanji": "流す",
@@ -18432,7 +19254,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-8a2b4c5ed1"
+    "sourceEntryId": "openjlpt-8a2b4c5ed1",
+    "transitivityPairId": "flow-nagareru-nagasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "流れる",
+      "kana": "ながれる"
+    }
   },
   {
     "kanji": "眺める",
@@ -18464,7 +19292,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-b7b23bf678"
+    "sourceEntryId": "openjlpt-b7b23bf678",
+    "transitivityPairId": "flow-nagareru-nagasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "流す",
+      "kana": "ながす"
+    }
   },
   {
     "kanji": "怠ける",
@@ -18512,7 +19346,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-7f56822dfc"
+    "sourceEntryId": "openjlpt-7f56822dfc",
+    "transitivityPairId": "worry-nayamu-nayamasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "悩ます",
+      "kana": "なやます"
+    }
   },
   {
     "kanji": "握る",
@@ -18544,7 +19384,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-d40e2575e0"
+    "sourceEntryId": "openjlpt-d40e2575e0",
+    "transitivityPairId": "pull-nukeru-nuku",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "抜ける",
+      "kana": "ぬける"
+    }
   },
   {
     "kanji": "抜ける",
@@ -18560,7 +19406,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-8af7987ba6"
+    "sourceEntryId": "openjlpt-8af7987ba6",
+    "transitivityPairId": "pull-nukeru-nuku",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "抜く",
+      "kana": "ぬく"
+    }
   },
   {
     "kanji": "願う",
@@ -18592,7 +19444,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-31f735aed4"
+    "sourceEntryId": "openjlpt-31f735aed4",
+    "transitivityPairId": "ride-noru-noseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "乗る",
+      "kana": "のる"
+    }
   },
   {
     "kanji": "望む",
@@ -18624,7 +19482,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-ad88f57a3e"
+    "sourceEntryId": "openjlpt-ad88f57a3e",
+    "transitivityPairId": "extend-nobiru-nobasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "伸びる",
+      "kana": "のびる"
+    }
   },
   {
     "kanji": "述べる",
@@ -18704,7 +19568,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-54c6e05e14"
+    "sourceEntryId": "openjlpt-54c6e05e14",
+    "transitivityPairId": "slip-hazureru-hazusu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "外れる",
+      "kana": "はずれる"
+    }
   },
   {
     "kanji": "話し合う",
@@ -18752,7 +19622,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-156957f2ed"
+    "sourceEntryId": "openjlpt-156957f2ed",
+    "transitivityPairId": "separate-hanareru-hanasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "離れる",
+      "kana": "はなれる"
+    }
   },
   {
     "kanji": "離れる",
@@ -18768,7 +19644,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-0024055e8e"
+    "sourceEntryId": "openjlpt-0024055e8e",
+    "transitivityPairId": "separate-hanareru-hanasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "離す",
+      "kana": "はなす"
+    }
   },
   {
     "kanji": "省く",
@@ -18864,7 +19746,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-05550395ae"
+    "sourceEntryId": "openjlpt-05550395ae",
+    "transitivityPairId": "spread-hirogaru-hirogeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "広げる",
+      "kana": "ひろげる"
+    }
   },
   {
     "kanji": "含む",
@@ -18928,7 +19816,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-f63274b0b2"
+    "sourceEntryId": "openjlpt-f63274b0b2",
+    "transitivityPairId": "swing-furu-fureru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "振れる",
+      "kana": "ふれる"
+    }
   },
   {
     "kanji": "震える",
@@ -18944,7 +19838,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-29031b2ba5"
+    "sourceEntryId": "openjlpt-29031b2ba5",
+    "transitivityPairId": "tremble-furueru-furuwasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "震わす",
+      "kana": "ふるわす"
+    }
   },
   {
     "kanji": "触れる",
@@ -18992,7 +19892,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-a054bbbb20"
+    "sourceEntryId": "openjlpt-a054bbbb20",
+    "transitivityPairId": "decrease-heru-herasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "減る",
+      "kana": "へる"
+    }
   },
   {
     "kanji": "減る",
@@ -19008,7 +19914,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-b459e9db8c"
+    "sourceEntryId": "openjlpt-b459e9db8c",
+    "transitivityPairId": "decrease-heru-herasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "減らす",
+      "kana": "へらす"
+    }
   },
   {
     "kanji": "吠える",
@@ -19136,7 +20048,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-38321ff824"
+    "sourceEntryId": "openjlpt-38321ff824",
+    "transitivityPairId": "satisfy-michiru-mitasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "満たす",
+      "kana": "みたす"
+    }
   },
   {
     "kanji": "認める",
@@ -19248,7 +20166,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-1210c0bf0b"
+    "sourceEntryId": "openjlpt-1210c0bf0b",
+    "transitivityPairId": "lift-mochiageru-mochiagaru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "持ち上がる",
+      "kana": "もちあがる"
+    }
   },
   {
     "kanji": "用いる",
@@ -19328,7 +20252,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-aa391c76da"
+    "sourceEntryId": "openjlpt-aa391c76da",
+    "transitivityPairId": "tear-yaburu-yabureru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "破れる",
+      "kana": "やぶれる"
+    }
   },
   {
     "kanji": "譲る",
@@ -19440,7 +20370,13 @@
     "source": "OpenJLPT",
     "sourceUrl": "https://github.com/evanclan/OpenJLPT",
     "license": "CC BY-SA 4.0",
-    "sourceEntryId": "openjlpt-1b8be0151e"
+    "sourceEntryId": "openjlpt-1b8be0151e",
+    "transitivityPairId": "divide-wakeru-wakareru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "分かれる",
+      "kana": "わかれる"
+    }
   },
   {
     "kanji": "合図する",
@@ -30463,5 +31399,1501 @@
         "translationNote": "Kalimat dan terjemahan Indonesia disusun khusus untuk latihan kata kerja ini."
       }
     ]
+  },
+  {
+    "kanji": "冷やす",
+    "kana": "ひやす",
+    "romaji": "hiyasu",
+    "meaning": "mendinginkan; menyejukkan",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "cool-hieru-hiyasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "冷える",
+      "kana": "ひえる"
+    }
+  },
+  {
+    "kanji": "燃やす",
+    "kana": "もやす",
+    "romaji": "moyasu",
+    "meaning": "membakar",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "burn-moeru-moyasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "燃える",
+      "kana": "もえる"
+    }
+  },
+  {
+    "kanji": "曲げる",
+    "kana": "まげる",
+    "romaji": "mageru",
+    "meaning": "membengkokkan; menekuk",
+    "type": "Ichidan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "bend-magaru-mageru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "曲がる",
+      "kana": "まがる"
+    }
+  },
+  {
+    "kanji": "助かる",
+    "kana": "たすかる",
+    "romaji": "tasukaru",
+    "meaning": "tertolong; selamat; terbantu",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "help-tasukeru-tasukaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "助ける",
+      "kana": "たすける"
+    }
+  },
+  {
+    "kanji": "沈める",
+    "kana": "しずめる",
+    "romaji": "shizumeru",
+    "meaning": "menenggelamkan",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "sink-shizumu-shizumeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "沈む",
+      "kana": "しずむ"
+    }
+  },
+  {
+    "kanji": "治す",
+    "kana": "なおす",
+    "romaji": "naosu",
+    "meaning": "menyembuhkan; mengobati",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "cure-naoru-naosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "治る",
+      "kana": "なおる"
+    }
+  },
+  {
+    "kanji": "下ろす",
+    "kana": "おろす",
+    "romaji": "orosu",
+    "meaning": "menurunkan; mengeluarkan dari kendaraan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "alight-oriru-orosu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "下りる",
+      "kana": "おりる"
+    }
+  },
+  {
+    "kanji": "建つ",
+    "kana": "たつ",
+    "romaji": "tatsu",
+    "meaning": "berdiri (bangunan); didirikan",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "build-tateru-tatsu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "建てる",
+      "kana": "たてる"
+    }
+  },
+  {
+    "kanji": "写る",
+    "kana": "うつる",
+    "romaji": "utsuru",
+    "meaning": "terpotret; terlihat (di foto)",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "copy-utsusu-utsuru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "写す",
+      "kana": "うつす"
+    }
+  },
+  {
+    "kanji": "破れる",
+    "kana": "やぶれる",
+    "romaji": "yabureru",
+    "meaning": "robek; sobek; rusak",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "tear-yaburu-yabureru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "破る",
+      "kana": "やぶる"
+    }
+  },
+  {
+    "kanji": "寝かせる",
+    "kana": "ねかせる",
+    "romaji": "nekaseru",
+    "meaning": "menidurkan; membaringkan",
+    "type": "Ichidan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "sleep-neru-nekaseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "寝る",
+      "kana": "ねる"
+    }
+  },
+  {
+    "kanji": "驚かす",
+    "kana": "おどろかす",
+    "romaji": "odorokasu",
+    "meaning": "mengejutkan; mengagetkan",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "surprise-odoroku-odorokasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "驚く",
+      "kana": "おどろく"
+    }
+  },
+  {
+    "kanji": "遅らせる",
+    "kana": "おくらせる",
+    "romaji": "okuraseru",
+    "meaning": "menunda; memperlambat",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "delay-okureru-okuraseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "遅れる",
+      "kana": "おくれる"
+    }
+  },
+  {
+    "kanji": "慣らす",
+    "kana": "ならす",
+    "romaji": "narasu",
+    "meaning": "membiasakan; melatih",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "accustom-nareru-narasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "慣れる",
+      "kana": "なれる"
+    }
+  },
+  {
+    "kanji": "濡らす",
+    "kana": "ぬらす",
+    "romaji": "nurasu",
+    "meaning": "membasahi",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "wet-nureru-nurasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "濡れる",
+      "kana": "ぬれる"
+    }
+  },
+  {
+    "kanji": "伝わる",
+    "kana": "つたわる",
+    "romaji": "tsutawaru",
+    "meaning": "terbawa; tersampaikan; menyebar",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "convey-tsutawaru-tsutaeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "伝える",
+      "kana": "つたえる"
+    }
+  },
+  {
+    "kanji": "返る",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaning": "kembali; pulang",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "return-kaeru-kaesu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "返す",
+      "kana": "かえす"
+    }
+  },
+  {
+    "kanji": "広げる",
+    "kana": "ひろげる",
+    "romaji": "hirogeru",
+    "meaning": "melebarkan; memperluas; membuka lebar",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "spread-hirogaru-hirogeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "広がる",
+      "kana": "ひろがる"
+    }
+  },
+  {
+    "kanji": "満たす",
+    "kana": "みたす",
+    "romaji": "mitasu",
+    "meaning": "memenuhi; memuaskan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "satisfy-michiru-mitasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "満ちる",
+      "kana": "みちる"
+    }
+  },
+  {
+    "kanji": "鳴らす",
+    "kana": "ならす",
+    "romaji": "narasu",
+    "meaning": "membunyikan",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "sound-naru-narasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "鳴る",
+      "kana": "なる"
+    }
+  },
+  {
+    "kanji": "揺らす",
+    "kana": "ゆらす",
+    "romaji": "yurasu",
+    "meaning": "menggoyangkan; mengguncang",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "shake-yureru-yurasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "揺れる",
+      "kana": "ゆれる"
+    }
+  },
+  {
+    "kanji": "外れる",
+    "kana": "はずれる",
+    "romaji": "hazureru",
+    "meaning": "terlepas; keluar (dari jalur); meleset",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "slip-hazureru-hazusu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "外す",
+      "kana": "はずす"
+    }
+  },
+  {
+    "kanji": "締まる",
+    "kana": "しまる",
+    "romaji": "shimaru",
+    "meaning": "menjadi kencang; tertutup rapat",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "fasten-shimaru-shimeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "締める",
+      "kana": "しめる"
+    }
+  },
+  {
+    "kanji": "泊める",
+    "kana": "とめる",
+    "romaji": "tomeru",
+    "meaning": "menginapkan; menampung bermalam",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "lodge-tomaru-tomeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "泊まる",
+      "kana": "とまる"
+    }
+  },
+  {
+    "kanji": "及ぶ",
+    "kana": "およぶ",
+    "romaji": "oyobu",
+    "meaning": "mencapai; meluas sampai; melibatkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "reach-oyobu-oyobosu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "及ぼす",
+      "kana": "およぼす"
+    }
+  },
+  {
+    "kanji": "預かる",
+    "kana": "あずかる",
+    "romaji": "azukaru",
+    "meaning": "menyimpan (titipan); menjaga titipan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "keep-azukaru-azukeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "預ける",
+      "kana": "あずける"
+    }
+  },
+  {
+    "kanji": "受かる",
+    "kana": "うかる",
+    "romaji": "ukaru",
+    "meaning": "lulus (ujian)",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "pass-ukaru-ukeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "受ける",
+      "kana": "うける"
+    }
+  },
+  {
+    "kanji": "積む",
+    "kana": "つむ",
+    "romaji": "tsumu",
+    "meaning": "menumpuk; memuat; menimbun",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "pile-tsumu-tsumoru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "積もる",
+      "kana": "つもる"
+    }
+  },
+  {
+    "kanji": "転がす",
+    "kana": "ころがす",
+    "romaji": "korogasu",
+    "meaning": "menggelindingkan; menjatuhkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "roll-korobu-korogasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "転ぶ",
+      "kana": "ころぶ"
+    }
+  },
+  {
+    "kanji": "滑らす",
+    "kana": "すべらす",
+    "romaji": "suberasu",
+    "meaning": "menggelincirkan; meluncurkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "slide-suberu-suberasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "滑る",
+      "kana": "すべる"
+    }
+  },
+  {
+    "kanji": "欠かす",
+    "kana": "かかす",
+    "romaji": "kakasu",
+    "meaning": "melewatkan; tidak pernah absen",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "miss-kakeru-kakasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "欠ける",
+      "kana": "かける"
+    }
+  },
+  {
+    "kanji": "表れる",
+    "kana": "あらわれる",
+    "romaji": "arawareru",
+    "meaning": "muncul; tampak; terlihat",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "express-arawareru-arawasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "表す",
+      "kana": "あらわす"
+    }
+  },
+  {
+    "kanji": "浮かぶ",
+    "kana": "うかぶ",
+    "romaji": "ukabu",
+    "meaning": "mengapung; terbayang; muncul (di pikiran)",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "float-ukabu-ukaberu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "浮かべる",
+      "kana": "うかべる"
+    }
+  },
+  {
+    "kanji": "浮かべる",
+    "kana": "うかべる",
+    "romaji": "ukaberu",
+    "meaning": "mengapungkan; menunjukkan (senyum/air mata)",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "float-ukabu-ukaberu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "浮かぶ",
+      "kana": "うかぶ"
+    }
+  },
+  {
+    "kanji": "固まる",
+    "kana": "かたまる",
+    "romaji": "katamaru",
+    "meaning": "mengeras; membeku; berkumpul",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "harden-katamaru-katameru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "固める",
+      "kana": "かためる"
+    }
+  },
+  {
+    "kanji": "固める",
+    "kana": "かためる",
+    "romaji": "katameru",
+    "meaning": "mengeraskan; memadatkan; menguatkan",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "harden-katamaru-katameru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "固まる",
+      "kana": "かたまる"
+    }
+  },
+  {
+    "kanji": "溶ける",
+    "kana": "とける",
+    "romaji": "tokeru",
+    "meaning": "meleleh; larut",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "melt-tokeru-tokasu",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "溶かす",
+      "kana": "とかす"
+    }
+  },
+  {
+    "kanji": "溶かす",
+    "kana": "とかす",
+    "romaji": "tokasu",
+    "meaning": "melelehkan; melarutkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "melt-tokeru-tokasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "溶ける",
+      "kana": "とける"
+    }
+  },
+  {
+    "kanji": "傷つく",
+    "kana": "きずつく",
+    "romaji": "kizutsuku",
+    "meaning": "terluka; rusak",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "hurt-kizutsuku-kizutsukeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "傷つける",
+      "kana": "きずつける"
+    }
+  },
+  {
+    "kanji": "傷つける",
+    "kana": "きずつける",
+    "romaji": "kizutsukeru",
+    "meaning": "melukai; merusak",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "hurt-kizutsuku-kizutsukeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "傷つく",
+      "kana": "きずつく"
+    }
+  },
+  {
+    "kanji": "明かす",
+    "kana": "あかす",
+    "romaji": "akasu",
+    "meaning": "mengungkapkan; menceritakan; membuka rahasia",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "dawn-akeru-akasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "明ける",
+      "kana": "あける"
+    }
+  },
+  {
+    "kanji": "生かす",
+    "kana": "いかす",
+    "romaji": "ikasu",
+    "meaning": "menghidupkan; memanfaatkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "live-ikiru-ikasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "生きる",
+      "kana": "いきる"
+    }
+  },
+  {
+    "kanji": "植わる",
+    "kana": "うわる",
+    "romaji": "uwaru",
+    "meaning": "tertanam",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "plant-ueru-uwaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "植える",
+      "kana": "うえる"
+    }
+  },
+  {
+    "kanji": "生む",
+    "kana": "うむ",
+    "romaji": "umu",
+    "meaning": "melahirkan; menghasilkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "bear-umareru-umu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "生まれる",
+      "kana": "うまれる"
+    }
+  },
+  {
+    "kanji": "帰す",
+    "kana": "かえす",
+    "romaji": "kaesu",
+    "meaning": "memulangkan; menyuruh pulang",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "return-home-kaeru-kaesu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "帰る",
+      "kana": "かえる"
+    }
+  },
+  {
+    "kanji": "換わる",
+    "kana": "かわる",
+    "romaji": "kawaru",
+    "meaning": "berganti; bertukar",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "exchange-kaeru-kawaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "換える",
+      "kana": "かえる"
+    }
+  },
+  {
+    "kanji": "替わる",
+    "kana": "かわる",
+    "romaji": "kawaru",
+    "meaning": "terganti; digantikan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "replace-kaeru-kawaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "替える",
+      "kana": "かえる"
+    }
+  },
+  {
+    "kanji": "収まる",
+    "kana": "おさまる",
+    "romaji": "osamaru",
+    "meaning": "masuk; muat; terselesaikan; tenang",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "store-osameru-osamaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "収める",
+      "kana": "おさめる"
+    }
+  },
+  {
+    "kanji": "片付く",
+    "kana": "かたづく",
+    "romaji": "katadzuku",
+    "meaning": "beres; rapi; selesai",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "tidy-katadzukeru-katadzuku",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "片付ける",
+      "kana": "かたづける"
+    }
+  },
+  {
+    "kanji": "下る",
+    "kana": "くだる",
+    "romaji": "kudaru",
+    "meaning": "turun; menurun; pergi ke bawah",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "descend-kudasu-kudaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "下す",
+      "kana": "くだす"
+    }
+  },
+  {
+    "kanji": "狂わす",
+    "kana": "くるわす",
+    "romaji": "kuruwau",
+    "meaning": "membuat gila; mengacaukan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "mad-kuruu-kuruwau",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "狂う",
+      "kana": "くるう"
+    }
+  },
+  {
+    "kanji": "苦しめる",
+    "kana": "くるしめる",
+    "romaji": "kurushimeru",
+    "meaning": "menyiksa; menyusahkan; membuat menderita",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "suffer-kurushimu-kurushimeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "苦しむ",
+      "kana": "くるしむ"
+    }
+  },
+  {
+    "kanji": "込める",
+    "kana": "こめる",
+    "romaji": "komeru",
+    "meaning": "memasukkan; mencurahkan (perasaan)",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "fill-komu-komeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "込む",
+      "kana": "こむ"
+    }
+  },
+  {
+    "kanji": "従える",
+    "kana": "したがえる",
+    "romaji": "shitagaeru",
+    "meaning": "menaklukkan; membawa (pengikut)",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "obey-shitagau-shitagaeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "従う",
+      "kana": "したがう"
+    }
+  },
+  {
+    "kanji": "備わる",
+    "kana": "そなわる",
+    "romaji": "sonawaru",
+    "meaning": "dilengkapi; terdapat; dimiliki",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "equip-sonaeru-sonawaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "備える",
+      "kana": "そなえる"
+    }
+  },
+  {
+    "kanji": "立ち上げる",
+    "kana": "たちあげる",
+    "romaji": "tachiageru",
+    "meaning": "mendirikan; menjalankan (sistem); membangunkan",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "rise-tachiagaru-tachiageru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "立ち上がる",
+      "kana": "たちあがる"
+    }
+  },
+  {
+    "kanji": "黙らす",
+    "kana": "だまらす",
+    "romaji": "damarasu",
+    "meaning": "membungkam; menyuruh diam",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "silence-damaru-damarasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "黙る",
+      "kana": "だまる"
+    }
+  },
+  {
+    "kanji": "違える",
+    "kana": "ちがえる",
+    "romaji": "chigaeru",
+    "meaning": "mengubah; salah (memakai/mengucapkan)",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "differ-chigau-chigaeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "違う",
+      "kana": "ちがう"
+    }
+  },
+  {
+    "kanji": "漬かる",
+    "kana": "つかる",
+    "romaji": "tsukaru",
+    "meaning": "terendam; teracup (diasinkan)",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "pickle-tsukeru-tsukaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "漬ける",
+      "kana": "つける"
+    }
+  },
+  {
+    "kanji": "就ける",
+    "kana": "つける",
+    "romaji": "tsukeru",
+    "meaning": "menempatkan (pada jabatan); mendudukkan",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "take-tsuku-tsukeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "就く",
+      "kana": "つく"
+    }
+  },
+  {
+    "kanji": "繋がる",
+    "kana": "つながる",
+    "romaji": "tsunagaru",
+    "meaning": "terhubung; tersambung; berhubungan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "connect-tsunagu-tsunagaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "繋ぐ",
+      "kana": "つなぐ"
+    }
+  },
+  {
+    "kanji": "釣れる",
+    "kana": "つれる",
+    "romaji": "tsureru",
+    "meaning": "terpancing; bisa ditangkap (ikan)",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "fish-tsuru-tsureru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "釣る",
+      "kana": "つる"
+    }
+  },
+  {
+    "kanji": "留まる",
+    "kana": "とどまる",
+    "romaji": "todomaru",
+    "meaning": "tetap tinggal; berhenti; bertahan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "stay-todomaru-tomeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "留める",
+      "kana": "とめる"
+    }
+  },
+  {
+    "kanji": "撮れる",
+    "kana": "とれる",
+    "romaji": "toreru",
+    "meaning": "terpotret; bisa difoto",
+    "type": "Ichidan",
+    "jlptLevel": "N4",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "shoot-toru-toreru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "撮る",
+      "kana": "とる"
+    }
+  },
+  {
+    "kanji": "泣かす",
+    "kana": "なかす",
+    "romaji": "nakasu",
+    "meaning": "menyebabkan menangis; membuat menangis",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "cry-naku-nakasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "泣く",
+      "kana": "なく"
+    }
+  },
+  {
+    "kanji": "亡くす",
+    "kana": "なくす",
+    "romaji": "nakusu",
+    "meaning": "kehilangan (orang yang meninggal)",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "lose-nakunaru-nakusu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "亡くなる",
+      "kana": "なくなる"
+    }
+  },
+  {
+    "kanji": "悩ます",
+    "kana": "なやます",
+    "romaji": "nayamasu",
+    "meaning": "mengganggu; menyusahkan; membuat cemas",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "worry-nayamu-nayamasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "悩む",
+      "kana": "なやむ"
+    }
+  },
+  {
+    "kanji": "逃がす",
+    "kana": "にがす",
+    "romaji": "nigasu",
+    "meaning": "membiarkan kabur; melepaskan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "escape-nigeru-nigasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "逃げる",
+      "kana": "にげる"
+    }
+  },
+  {
+    "kanji": "脱げる",
+    "kana": "ぬげる",
+    "romaji": "nugeru",
+    "meaning": "terlepas (pakaian); bisa dibuka",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "undress-nugu-nugeru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "脱ぐ",
+      "kana": "ぬぐ"
+    }
+  },
+  {
+    "kanji": "晴らす",
+    "kana": "はらす",
+    "romaji": "harasu",
+    "meaning": "menghilangkan (kesedihan/kemarahan); membalas",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "clear-hareru-harasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "晴れる",
+      "kana": "はれる"
+    }
+  },
+  {
+    "kanji": "振れる",
+    "kana": "ふれる",
+    "romaji": "fureru",
+    "meaning": "bergoyang; berayun",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "swing-furu-fureru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "振る",
+      "kana": "ふる"
+    }
+  },
+  {
+    "kanji": "震わす",
+    "kana": "ふるわす",
+    "romaji": "furuwasu",
+    "meaning": "menggetarkan; membuat bergetar",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "tremble-furueru-furuwasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "震える",
+      "kana": "ふるえる"
+    }
+  },
+  {
+    "kanji": "負かす",
+    "kana": "まかす",
+    "romaji": "makasu",
+    "meaning": "mengalahkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "defeat-makeru-makasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "負ける",
+      "kana": "まける"
+    }
+  },
+  {
+    "kanji": "持ち上がる",
+    "kana": "もちあがる",
+    "romaji": "mochiagaru",
+    "meaning": "terangkat; muncul (masalah)",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "lift-mochiageru-mochiagaru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "持ち上げる",
+      "kana": "もちあげる"
+    }
+  },
+  {
+    "kanji": "休める",
+    "kana": "やすめる",
+    "romaji": "yasumeru",
+    "meaning": "mengistirahatkan; membiarkan istirahat",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "rest-yasumu-yasumeru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "休む",
+      "kana": "やすむ"
+    }
+  },
+  {
+    "kanji": "寄せる",
+    "kana": "よせる",
+    "romaji": "yoseru",
+    "meaning": "mendekatkan; mengumpulkan; mampir",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "approach-yoru-yoseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "寄る",
+      "kana": "よる"
+    }
+  },
+  {
+    "kanji": "分かれる",
+    "kana": "わかれる",
+    "romaji": "wakareru",
+    "meaning": "terbagi; bercabang; berpisah",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "intransitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "divide-wakeru-wakareru",
+    "transitivityPairRole": "intransitive",
+    "pairedVerb": {
+      "kanji": "分ける",
+      "kana": "わける"
+    }
+  },
+  {
+    "kanji": "効かす",
+    "kana": "きかす",
+    "romaji": "kikasu",
+    "meaning": "membuat berlaku; memfungsikan (pengaruh)",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "effect-kiku-kikasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "効く",
+      "kana": "きく"
+    }
+  },
+  {
+    "kanji": "困らす",
+    "kana": "こまらす",
+    "romaji": "komarasu",
+    "meaning": "menyusahkan; membuat kesulitan",
+    "type": "Godan",
+    "jlptLevel": "N4",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "trouble-komaru-komarasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "困る",
+      "kana": "こまる"
+    }
+  },
+  {
+    "kanji": "腐らす",
+    "kana": "くさらす",
+    "romaji": "kusarasu",
+    "meaning": "membiarkan membusuk; membuat busuk",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "rot-kusaru-kusarasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "腐る",
+      "kana": "くさる"
+    }
+  },
+  {
+    "kanji": "曇らす",
+    "kana": "くもらす",
+    "romaji": "kumorasu",
+    "meaning": "mengaburkan; membuat mendung",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "cloud-kumoru-kumorasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "曇る",
+      "kana": "くもる"
+    }
+  },
+  {
+    "kanji": "凍らす",
+    "kana": "こおらす",
+    "romaji": "koorasu",
+    "meaning": "membekukan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "freeze-kooru-koorasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "凍る",
+      "kana": "こおる"
+    }
+  },
+  {
+    "kanji": "咲かす",
+    "kana": "さかす",
+    "romaji": "sakasu",
+    "meaning": "membuat berbunga; menumbuhkan bunga",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "bloom-saku-sakasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "咲く",
+      "kana": "さく"
+    }
+  },
+  {
+    "kanji": "騒がす",
+    "kana": "さわがす",
+    "romaji": "sawagasu",
+    "meaning": "membuat ribut; mengganggu",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "noisy-sawagu-sawagasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "騒ぐ",
+      "kana": "さわぐ"
+    }
+  },
+  {
+    "kanji": "似せる",
+    "kana": "にせる",
+    "romaji": "niseru",
+    "meaning": "menirukan; membuat mirip",
+    "type": "Ichidan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "resemble-niru-niseru",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "似る",
+      "kana": "にる"
+    }
+  },
+  {
+    "kanji": "光らす",
+    "kana": "ひからす",
+    "romaji": "hikarasu",
+    "meaning": "menyebabkan bersinar; memoles",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "shine-hikaru-hikarasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "光る",
+      "kana": "ひかる"
+    }
+  },
+  {
+    "kanji": "輝かす",
+    "kana": "かがやかす",
+    "romaji": "kagayakasu",
+    "meaning": "menyebabkan bersinar; mengharumkan",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "glow-kagayaku-kagayakasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "輝く",
+      "kana": "かがやく"
+    }
+  },
+  {
+    "kanji": "笑わす",
+    "kana": "わらわす",
+    "romaji": "warawasu",
+    "meaning": "membuat tertawa; mengocok perut",
+    "type": "Godan",
+    "jlptLevel": "N3",
+    "transitivity": "transitive",
+    "transitivityAuditStatus": "reviewed",
+    "transitivityEvidence": "manual_transitivity_pair_review",
+    "transitivityPairId": "laugh-warau-warawasu",
+    "transitivityPairRole": "transitive",
+    "pairedVerb": {
+      "kanji": "笑う",
+      "kana": "わらう"
+    }
   }
 ]

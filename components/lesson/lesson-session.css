@@ -94,12 +94,14 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 .ls-badge svg { color: var(--ls-gold); }
 .ls-nav__row {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
   padding-bottom: 0.5rem;
+  min-width: 0;
 }
 .ls-nav__mid {
-  flex: 1 1 auto;
+  flex: none;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -114,19 +116,22 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 .ls-nav__title {
   font-size: 13px;
   font-weight: 600;
+  line-height: 1.35;
   color: var(--ls-ink);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .ls-dots {
   flex: none;
+  min-width: 0;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 5px;
+  gap: 4px 5px;
 }
 .ls-dot {
+  flex: none;
   width: 28px;
   height: 30px;
   border-radius: 0;
@@ -711,11 +716,13 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   transition: background-size 0.25s ease-out, opacity 0.25s ease;
 }
 .ls-trword:last-child { margin-right: 0; }
-.ls-trword--punct { margin-left: -0.22em; }
+.ls-trword--punct { margin-left: 0.1em; }
 .ls-trword--punct:last-child { margin-right: 0; }
 .ls-trword:hover { background-size: 100% 3px; }
 .ls-trword.is-active { background-size: 100% 3px; }
 .ls-tr-parts.has .ls-trword:not(.is-active) { opacity: 0.38; }
+.ls-tr-plain { transition: opacity 0.25s ease; }
+.ls-tr-parts.has .ls-tr-plain { opacity: 0.38; }
 
 /* ---------- panggung soal (terbuka, tanpa kotak) ---------- */
 .ls-main { padding: 0; }
@@ -798,6 +805,70 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   font: 700 clamp(1.35rem, 1.15rem + 1vw, 1.7rem) / 1.35 "Shippori Mincho", serif;
   color: var(--ls-ink);
 }
+.ls-teaching {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.ls-teaching__lead {
+  display: block;
+  margin: 0;
+  color: var(--ls-ink);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.ls-teaching__section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid color-mix(in srgb, var(--ls-line) 70%, transparent);
+}
+.ls-teaching__text {
+  display: block;
+  margin: 0;
+  color: var(--ls-mut);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+.ls-teaching__points {
+  list-style: disc;
+  margin: 0.1rem 0 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.ls-teaching__points li {
+  padding-left: 0.15rem;
+  color: var(--ls-mut);
+}
+.ls-teaching__examples {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.45rem;
+}
+.ls-teaching__example {
+  padding: 0.65rem 0.85rem;
+  border-left: 2px solid var(--ls-gold);
+  border-radius: 0 4px 4px 0;
+  background: color-mix(in srgb, var(--ls-gold) 7%, transparent);
+}
+.ls-teaching__exjp {
+  margin: 0;
+  font-size: clamp(1.08rem, 0.98rem + 0.5vw, 1.22rem);
+  line-height: 1.7;
+  font-weight: 600;
+}
+.ls-teaching__exid {
+  margin: 3px 0 0;
+  color: var(--ls-mut);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.ls-teaching__lead b,
+.ls-teaching__text b { color: var(--ls-ink); }
 .ls-formula-row { display: flex; align-items: center; gap: 8px 10px; flex-wrap: wrap; }
 .ls-formula__label {
   flex: none;
@@ -1181,16 +1252,19 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 
 /* ---------- kosakata bantu (glosarium soal) ---------- */
 .ls-vocab {
-  padding: 6px 0 5px;
-  border-top: 1px solid color-mix(in srgb, var(--ls-ink) 9%, transparent);
-  border-bottom: 1px solid color-mix(in srgb, var(--ls-ink) 9%, transparent);
+  padding: 10px 12px 11px;
+  border: 1px solid color-mix(in srgb, var(--ls-ink) 10%, var(--ls-line));
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ls-ink) 3.5%, var(--ls-surface));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--ls-ink) 5%, transparent);
 }
 .ls-vocab__head {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 10px;
-  margin-bottom: 3px;
+  margin-bottom: 7px;
+  padding: 0 2px;
   color: var(--ls-mut);
   font-size: 9.5px;
   font-weight: 700;
@@ -1208,17 +1282,22 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   padding: 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 26px;
-  row-gap: 1px;
+  column-gap: 20px;
+  row-gap: 2px;
 }
 .ls-vocab__item {
   display: flex;
   align-items: baseline;
   gap: 6px;
   min-width: 0;
+  padding: 3px 6px;
+  margin: 0 -6px;
+  border-radius: 6px;
   font-size: 0.82rem;
   line-height: 1.6;
+  transition: background-color 0.15s ease;
 }
+.ls-vocab__item:hover { background: color-mix(in srgb, var(--ls-ink) 6%, transparent); }
 .ls-vocab__jp {
   flex: none;
   color: var(--c, var(--ls-ink));
@@ -1291,8 +1370,8 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   align-items: baseline;
   justify-content: space-between;
   gap: 10px;
-  padding: 0 2px;
-  margin-bottom: 3px;
+  padding: 0 4px;
+  margin-bottom: 6px;
   color: var(--ls-mut);
   font-size: 9.5px;
   font-weight: 700;
@@ -1305,63 +1384,142 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   opacity: 0.62;
   font-variant-numeric: tabular-nums;
 }
+.ls-board__count {
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  padding: 0 8px;
+  border: 1px solid color-mix(in srgb, var(--ls-ink) 14%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ls-ink) 5%, transparent);
+  letter-spacing: 0.05em !important;
+  opacity: 1 !important;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+.ls-board__count.is-full {
+  border-color: color-mix(in srgb, var(--ls-gold) 55%, transparent);
+  background: color-mix(in srgb, var(--ls-gold) 15%, transparent);
+  color: var(--ls-gold);
+  transform: scale(1.04);
+}
 .ls-board-wrap,
 .ls-tray-wrap { display: flex; flex-direction: column; }
-.ls-tray-wrap { margin-top: 4px; }
+.ls-tray-wrap { margin-top: 8px; }
 .ls-board {
-  min-height: 62px;
-  border-bottom: 1px solid var(--ls-line);
-  padding: 10px 2px;
+  position: relative;
+  min-height: 92px;
+  padding: 14px 12px;
+  border: 1.5px dashed color-mix(in srgb, var(--ls-gold) 48%, var(--ls-line));
+  border-radius: 10px;
+  background-color: color-mix(in srgb, var(--ls-gold) 5%, var(--ls-surface));
+  background-image: radial-gradient(color-mix(in srgb, var(--ls-ink) 7%, transparent) 1px, transparent 1.2px);
+  background-size: 16px 16px;
   display: flex;
   flex-wrap: wrap;
   align-content: center;
   align-items: center;
-  gap: 6px 12px;
-  transition: border-color 0.25s ease, background-color 0.25s ease;
+  gap: 8px;
+  box-shadow: inset 0 2px 8px color-mix(in srgb, #000 16%, transparent);
+  transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
-.ls-board.is-wrong { border-bottom-color: var(--ls-red); }
-.ls-board.is-correct { border-bottom-color: var(--ls-green); }
+.ls-board.is-wrong {
+  border-color: var(--ls-red);
+  border-style: solid;
+  background-color: color-mix(in srgb, var(--ls-red) 7%, var(--ls-surface));
+}
+.ls-board.is-correct {
+  border-color: var(--ls-green);
+  border-style: solid;
+  background-color: color-mix(in srgb, var(--ls-green) 8%, var(--ls-surface));
+}
 .ls-board.is-dragover {
-  border-bottom-color: var(--ls-gold);
-  background: color-mix(in srgb, var(--ls-gold) 5%, transparent);
+  border-color: var(--ls-gold);
+  border-style: solid;
+  background-color: color-mix(in srgb, var(--ls-gold) 12%, var(--ls-surface));
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--ls-gold) 18%, transparent);
 }
-.ls-board__empty { color: var(--ls-mut); font-size: 0.86rem; font-style: italic; opacity: 0.75; padding: 2px 0; }
+.ls-board__empty {
+  width: 100%;
+  color: var(--ls-mut);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  opacity: 0.85;
+  padding: 4px 6px;
+  text-align: center;
+}
 
 .ls-tray {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 16px;
-  padding: 2px 0;
-  border-radius: 4px;
-  transition: background-color 0.2s ease;
+  gap: 8px;
+  padding: 14px 12px;
+  border: 1px solid color-mix(in srgb, var(--ls-ink) 11%, var(--ls-line));
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ls-bg) 55%, var(--ls-surface));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--ls-ink) 5%, transparent);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
-.ls-tray.is-dragover { background: color-mix(in srgb, var(--ls-gold) 7%, transparent); }
-.ls-tray__empty { color: var(--ls-mut); font-size: 0.85rem; font-style: italic; opacity: 0.75; padding: 6px 0; }
+.ls-tray.is-dragover {
+  border-color: var(--ls-gold);
+  background: color-mix(in srgb, var(--ls-gold) 8%, var(--ls-surface));
+}
+.ls-tray__empty { color: var(--ls-mut); font-size: 0.85rem; font-style: italic; opacity: 0.75; padding: 4px 2px; }
 
 /* Kartu kata: tanpa kotak — cukup kata berwarna sesuai peran, seperti teks kalimat.
    Garis bawah tipis muncul saat hover / untuk kata yang sudah ditaruh di papan. */
 .ls-chip {
   --tc: var(--role, var(--ls-mut));
+  position: relative;
   min-height: 44px;
-  padding: 8px 2px;
-  border: 0;
-  border-radius: 0;
-  background: linear-gradient(var(--tc), var(--tc)) 0 100% / 0 1.5px no-repeat;
+  padding: 7px 14px;
+  border: 1px solid color-mix(in srgb, var(--tc) 42%, var(--ls-line));
+  border-radius: 8px;
+  background:
+    linear-gradient(color-mix(in srgb, var(--ls-ink) 8%, transparent), transparent 55%),
+    color-mix(in srgb, var(--tc) 12%, var(--ls-surface));
   color: var(--tc);
-  font: 600 1.12rem/1.25 "Shippori Mincho", "Yu Mincho", serif;
+  font: 600 1.1rem/1.25 "Shippori Mincho", "Yu Mincho", serif;
   white-space: nowrap;
   cursor: grab;
   touch-action: none;
   -webkit-user-select: none;
   user-select: none;
   -webkit-tap-highlight-color: transparent;
-  transition: background-size 0.28s ease-out, transform 0.14s, opacity 0.14s;
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--ls-ink) 10%, transparent),
+    0 2px 6px -3px color-mix(in srgb, #000 55%, transparent);
+  transition: background-color 0.18s, border-color 0.18s, transform 0.14s, opacity 0.14s, box-shadow 0.18s;
 }
 .ls .ls-chip { font-family: "Shippori Mincho", "Yu Mincho", serif; }
-.ls-chip:active:not(:disabled) { cursor: grabbing; transform: scale(0.96); }
+.ls-chip:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--tc) 78%, var(--ls-line));
+  background: color-mix(in srgb, var(--tc) 19%, var(--ls-surface));
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--ls-ink) 12%, transparent),
+    0 7px 14px -7px color-mix(in srgb, #000 75%, transparent);
+}
+.ls-chip:active:not(:disabled) { cursor: grabbing; transform: scale(0.95); }
+.ls-chip:focus-visible {
+  outline: 2px solid var(--ls-gold);
+  outline-offset: 2px;
+}
 .ls-chip:disabled { cursor: default; }
-.ls-chip--tray:hover:not(:disabled) { background-size: 100% 1.5px; }
-.ls-chip--answer { background-size: 100% 1.5px; animation: ls-place 0.2s ease-out both; }
+.ls-chip--tray { animation: ls-chip-in 0.24s ease-out backwards; animation-delay: calc(var(--i, 0) * 35ms); }
+@keyframes ls-chip-in {
+  from { opacity: 0; transform: translateY(5px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+.ls-chip--answer {
+  border-color: color-mix(in srgb, var(--tc) 72%, var(--ls-line));
+  background:
+    linear-gradient(color-mix(in srgb, var(--ls-ink) 10%, transparent), transparent 55%),
+    color-mix(in srgb, var(--tc) 21%, var(--ls-surface));
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--ls-ink) 12%, transparent),
+    0 3px 9px -4px color-mix(in srgb, #000 65%, transparent);
+  animation: ls-place 0.2s ease-out backwards;
+}
 @keyframes ls-place {
   from { opacity: 0; transform: translateY(-4px) scale(0.94); }
   to { opacity: 1; transform: none; }
@@ -1383,7 +1541,7 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   45% { transform: scale(1.1); }
   100% { transform: scale(1); }
 }
-.ls-chip--answer.is-pop { animation: ls-pop 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.ls-chip--answer.is-pop { animation: ls-pop 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
 
 /* Garis penanda posisi saat menyeret kartu di papan. */
 .ls-drop-line {
@@ -1432,15 +1590,16 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  padding: 6px 4px;
+  padding: 6px 12px;
   color: var(--tc);
-  font: 600 1.12rem/1.25 "Shippori Mincho", "Yu Mincho", serif;
+  font: 600 1.08rem/1.25 "Shippori Mincho", "Yu Mincho", serif;
   white-space: nowrap;
   pointer-events: none;
   will-change: transform;
-  background: color-mix(in srgb, var(--ls-bg) 90%, transparent);
-  border-bottom: 2px solid var(--tc);
-  box-shadow: 0 16px 22px -18px rgba(0, 0, 0, 0.95);
+  background: color-mix(in srgb, var(--tc) 20%, var(--ls-surface));
+  border: 1px solid color-mix(in srgb, var(--tc) 75%, var(--ls-line));
+  border-radius: 6px;
+  box-shadow: 0 16px 22px -14px rgba(0, 0, 0, 0.95);
   scale: 1.06;
   rotate: -1.2deg;
 }
@@ -1645,12 +1804,14 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   .ls-head__row { gap: 0.6rem; }
   .ls-title { line-height: 1.35; }
   .ls-nav { margin: 0 -0.25rem; padding-left: 0.25rem; padding-right: 0.25rem; }
-  .ls-nav__row { flex-wrap: wrap; row-gap: 4px; }
+  .ls-nav__row { gap: 5px; }
   .ls-nav__title { font-size: 12px; }
-  .ls-dot { width: 26px; height: 28px; font-size: 10px; }
-  .ls-dots { gap: 4px; }
+  .ls-dot { width: 24px; height: 28px; font-size: 10px; }
+  .ls-dots { gap: 3px; }
   .ls-intro, .ls-item, .ls-done { padding-top: 1.25rem; gap: 11px; }
-  .ls-chip { min-height: 42px; padding: 7px 2px; font-size: 1.04rem; }
+  .ls-chip { min-height: 40px; padding: 6px 10px; font-size: 1.02rem; }
+  .ls-board, .ls-tray { padding: 10px; gap: 7px; }
+  .ls-board { min-height: 70px; }
   .ls-word-group { margin-right: 0.22em; }
   .ls-btn { min-height: 44px; padding: 9px 13px; }
   .ls-btn--cta { width: 100%; min-width: 0; }
@@ -1662,7 +1823,6 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 }
 @media (max-width: 360px) {
   .ls-dot { width: 24px; height: 26px; }
-  .ls-nav__title { display: none; }
 }
 
 /* ---------- daftar kanji: lipatan di HP, panel sisi kanan di desktop lebar ---------- */
@@ -2067,7 +2227,7 @@ button.ls-vocaball__row:hover .ls-vocaball__jp { color: var(--ls-gold); }
 @media (prefers-reduced-motion: reduce) {
   .ls-illus *, .ls-illus .mi-line { animation: none !important; stroke-dashoffset: 0; }
   .ls-stage, .ls-stage.is-leaving, .ls-stage > div > *, .ls-stage .ls-options .ls-option,
-  .ls-chip--answer, .ls-chip--answer.is-pop, .ls-chip--answer.is-bad, .ls-stamp, .ls-drop-line,
+  .ls-chip--answer, .ls-chip--answer.is-pop, .ls-chip--answer.is-bad, .ls-chip--tray, .ls-stamp, .ls-drop-line,
   .ls-feedback, .ls-hint, .ls-brush path { animation: none; }
   .ls-brush path { stroke-dashoffset: 0; }
   .ls-progress > span, .ls-dot, .ls-btn, .ls-chip, .ls-option, .ls-back, .ls-board, .ls-tray { transition: none; }
@@ -2204,4 +2364,68 @@ html[data-fude-tier="low"] .ls-nav.is-stuck {
 html[data-fude-theme="akari"] .ls-kanji-tip__stroke-stage {
   background: #F0E4D9;
   border-color: rgba(102, 76, 65, 0.32);
+}
+
+/* ---------- interaksi susun kalimat ---------- */
+.ls-chip--answer, .ls-chip--answer.is-pop { animation: none; }
+.ls-item--arrange[data-moved] .ls-chip--tray { animation: none; }
+.ls-chip.is-dragging { opacity: 0.25; border-style: dashed; box-shadow: none; }
+.ls-chip--answer.is-dragging { position: absolute; opacity: 0; pointer-events: none; }
+body:has(.ls-drag-ghost) { cursor: grabbing; }
+
+/* Celah seukuran kartu: tempat kartu akan mendarat. */
+.ls-drop-slot {
+  flex: none;
+  border: 1.5px dashed var(--ls-gold);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--ls-gold) 16%, transparent);
+  animation: ls-slot-in 0.18s ease-out;
+}
+@keyframes ls-slot-in { from { opacity: 0; transform: scale(0.8); } }
+
+.ls-drag-ghost { margin: 0; padding: 0; border: 0; background: none; box-shadow: none; scale: none; rotate: none; }
+.ls-drag-ghost__card {
+  display: flex;
+  flex: 1;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--tc);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--tc) 24%, var(--ls-surface));
+  box-shadow: 0 18px 28px -12px rgba(0, 0, 0, 0.6), 0 0 0 4px color-mix(in srgb, var(--tc) 18%, transparent);
+  scale: 1.1;
+  transition: rotate 0.18s ease-out;
+  animation: ls-lift 0.18s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+@keyframes ls-lift { from { scale: 1; box-shadow: 0 2px 6px -3px rgba(0, 0, 0, 0.5); } }
+
+/* Jawaban benar: kartu melompat berurutan, stempel meninggalkan riak tinta. */
+.ls-chip--answer.is-pop { animation: ls-hop 0.5s ease both; animation-delay: calc(var(--i, 0) * 70ms); }
+@keyframes ls-hop { 40% { transform: translateY(-9px) scale(1.05); } 70% { transform: translateY(2px); } }
+.ls-stamp { position: relative; }
+.ls-stamp::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 2px solid var(--ls-green);
+  border-radius: 6px;
+  opacity: 0;
+  animation: ls-ink-ring 0.6s ease-out 0.25s;
+}
+@keyframes ls-ink-ring { from { opacity: 0.7; transform: scale(0.8); } to { opacity: 0; transform: scale(1.8); } }
+
+/* ---------- pilihan arti, progres, hasil ---------- */
+.ls-option:active:not(:disabled) { transform: scale(0.98); }
+.ls-stage .ls-options .ls-option.is-correct { animation: ls-pop 0.45s ease; }
+.ls-stage .ls-options .ls-option.is-wrong { animation: ls-shake 0.34s ease; }
+.ls-progress > span { transition: width 0.6s cubic-bezier(0.2, 1.3, 0.4, 1); }
+.ls-done__icon { animation: ls-trophy 0.7s cubic-bezier(0.2, 1.6, 0.4, 1) 0.15s both; }
+@keyframes ls-trophy { from { opacity: 0; transform: translateY(-14px) rotate(-18deg) scale(0.6); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ls-drop-slot, .ls-drag-ghost__card, .ls-stamp::after, .ls-done__icon,
+  .ls-chip--answer.is-pop, .ls-stage .ls-options .ls-option.is-correct,
+  .ls-stage .ls-options .ls-option.is-wrong { animation: none; }
+  .ls-progress > span { transition: none; }
 }

@@ -56,6 +56,13 @@ function hasSavedCloudProgressData(
   );
 }
 
+async function getLocalSessionUserId(
+  supabase: ReturnType<typeof createClient>
+): Promise<string | null> {
+  const { data } = await supabase.auth.getSession();
+  return data.session?.user?.id ?? null;
+}
+
 export interface FudeSyncReport {
   status: "synced";
   userId: string;
@@ -193,12 +200,9 @@ async function syncProfilePhoto(
   }
 
   if (cachedPhoto?.cloudVersion === cloudVersion) {
-    const {
-      data: { user },
-      error,
-    } = await createClient().auth.getUser();
+    const currentUserId = await getLocalSessionUserId(createClient());
 
-    if (error || !user || user.id !== expectedUserId) {
+    if (currentUserId !== expectedUserId) {
       throw new Error("Akun berubah. Pemulihan cache foto dibatalkan.");
     }
 
@@ -215,12 +219,9 @@ async function syncProfilePhoto(
   }
 
   // Pastikan akun belum berubah.
-  const {
-    data: { user },
-    error,
-  } = await createClient().auth.getUser();
+  const currentUserId = await getLocalSessionUserId(createClient());
 
-  if (error || !user || user.id !== expectedUserId) {
+  if (currentUserId !== expectedUserId) {
     throw new Error("Akun berubah. Pemulihan foto dibatalkan.");
   }
 
@@ -232,43 +233,49 @@ async function syncProfilePhoto(
 }
 
 async function performSync(
-  expectedUserId: string
+  expectedUserId: string,
+  userVerified = false
 ): Promise<FudeSyncReport> {
   const supabase = createClient();
 
-  const {
-    data: { user },
-    error: authError,
-  } = await supabase.auth.getUser();
+  if (userVerified) {
+    // Caller baru saja memverifikasi sesi ke server; cukup cocokkan sesi lokal.
+    if ((await getLocalSessionUserId(supabase)) !== expectedUserId) {
+      throw new Error("Akun berubah. Sinkronisasi dibatalkan.");
+    }
+  } else {
+    const {
+      data: { user },
+      error: authError,
+    } = await supabase.auth.getUser();
 
-  if (authError) {
-    throw new Error(`Gagal memeriksa akun: ${authError.message}`);
+    if (authError) {
+      throw new Error(`Gagal memeriksa akun: ${authError.message}`);
+    }
+
+    if (!user || user.id !== expectedUserId) {
+      throw new Error("Akun berubah. Sinkronisasi dibatalkan.");
+    }
   }
 
-  if (!user || user.id !== expectedUserId) {
-    throw new Error("Akun berubah. Sinkronisasi dibatalkan.");
-  }
-
-  if (getFudeSyncAccount() !== user.id) {
+  if (getFudeSyncAccount() !== expectedUserId) {
     throw new Error("Perangkat belum tertaut ke akun ini.");
   }
 
-  checkFudeSyncAccount(user.id);
+  checkFudeSyncAccount(expectedUserId);
+
+  // Sinkron foto tidak bergantung pada data progres; jalankan paralel dengan
+  // pembacaan cloud. Error ditangkap agar tidak menjadi unhandled rejection.
+  const photoErrorPromise = syncProfilePhoto(expectedUserId).then(
+    () => null,
+    (error: unknown) => error
+  );
 
   // Baca cloud terlebih dahulu.
   const cloud = await readCloudFudeData();
 
-  // Pastikan sesi masih sama setelah membaca cloud.
-  const {
-    data: { user: currentUser },
-    error: currentAuthError,
-  } = await supabase.auth.getUser();
-
-  if (
-    currentAuthError ||
-    !currentUser ||
-    currentUser.id !== user.id
-  ) {
+  // Pastikan sesi masih sama setelah membaca cloud (cek lokal, tanpa round-trip).
+  if ((await getLocalSessionUserId(supabase)) !== expectedUserId) {
     throw new Error("Sesi berubah. Sinkronisasi dibatalkan.");
   }
 
@@ -301,27 +308,37 @@ async function performSync(
     // Ekonomi server mungkin belum siap; abaikan agar sinkronisasi tetap jalan.
   }
 
-  // Kirim hasil merge ke akun yang sama.
-  const writtenAt = await writeCloudFudeData(merged, user.id, cloud);
-  await syncProfilePhoto(user.id);
+  // Kirim hasil merge ke akun yang sama, sambil menunggu sinkron foto.
+  const [writeResult, photoError] = await Promise.all([
+    writeCloudFudeData(merged, expectedUserId, cloud).then(
+      (writtenAt) => ({ ok: true as const, writtenAt }),
+      (error: unknown) => ({ ok: false as const, error })
+    ),
+    photoErrorPromise,
+  ]);
 
-  // Saldo resmi berasal dari server; timpa cache lokal dengan nilai server.
-  try {
-    await refreshServerEconomy();
-  } catch {
-    // Ekonomi server mungkin belum siap; abaikan agar sinkronisasi tetap jalan.
-  }
+  if (!writeResult.ok) throw writeResult.error;
+  if (photoError) throw photoError;
+  const writtenAt = writeResult.writtenAt;
 
-  // Jangan hapus penanda jika akun berubah.
-  const {
-    data: { user: finalUser },
-    error: finalAuthError,
-  } = await supabase.auth.getUser();
+  // Saldo resmi berasal dari server dan verifikasi sesi akhir berjalan paralel.
+  const [
+    {
+      data: { user: finalUser },
+      error: finalAuthError,
+    },
+  ] = await Promise.all([
+    supabase.auth.getUser(),
+    refreshServerEconomy().catch(() => {
+      // Ekonomi server mungkin belum siap; abaikan agar sinkronisasi tetap jalan.
+      return null;
+    }),
+  ]);
 
   if (
     finalAuthError ||
     !finalUser ||
-    finalUser.id !== user.id
+    finalUser.id !== expectedUserId
   ) {
     throw new Error(
       "Sesi berubah setelah pengiriman. Penanda perubahan tetap dipertahankan."
@@ -336,7 +353,7 @@ async function performSync(
 
   return {
     status: "synced",
-    userId: user.id,
+    userId: expectedUserId,
     jlptSets: merged.jlptResults.length,
     syncedAt: new Date().toISOString(),
   };
@@ -370,7 +387,7 @@ export async function connectAndSyncFudeNow(
   checkFudeSyncAccount(user.id);
 
   if (!getFudeSyncAccount()) {
-    const [cloud] = await Promise.all([readCloudFudeData()]);
+    const cloud = await readCloudFudeData();
     const preferCloud = hasSavedCloudProgressData(cloud);
     const preferCloudProfile = Boolean(cloud.profile);
 
@@ -382,16 +399,7 @@ export async function connectAndSyncFudeNow(
       preferCloudProfile,
     });
 
-    const {
-      data: { user: currentUser },
-      error: currentAuthError,
-    } = await supabase.auth.getUser();
-
-    if (
-      currentAuthError ||
-      !currentUser ||
-      currentUser.id !== expectedUserId
-    ) {
+    if ((await getLocalSessionUserId(supabase)) !== expectedUserId) {
       throw new Error("Sesi berubah. Penghubungan perangkat dibatalkan.");
     }
 
@@ -418,11 +426,12 @@ export async function connectAndSyncFudeNow(
     window.dispatchEvent(new Event(FUDE_SYNC_ACCOUNT_BOUND_EVENT));
   }
 
-  return syncFudeNow(user.id);
+  return syncFudeNow(user.id, { userVerified: true });
 }
 
 export async function syncFudeNow(
-  expectedUserId: string
+  expectedUserId: string,
+  options: { userVerified?: boolean } = {}
 ): Promise<FudeSyncReport> {
   // Cegah dua proses sinkronisasi berjalan bersamaan.
   if (activeSync) {
@@ -432,10 +441,13 @@ export async function syncFudeNow(
 
   const runLoop = async (): Promise<FudeSyncReport> => {
     let report: FudeSyncReport;
+    let verified = options.userVerified === true;
 
     do {
       syncAgainRequested = false;
-      report = await performSync(expectedUserId);
+      report = await performSync(expectedUserId, verified);
+      // performSync selalu memvalidasi sesi di akhir; iterasi berikutnya aman.
+      verified = true;
     } while (syncAgainRequested);
 
     return report;

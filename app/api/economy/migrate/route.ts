@@ -32,7 +32,20 @@ type VocabGroup = { bab?: number; vocab?: VocabEntry[] };
 // - Irodori: hanya Pelajaran 1 tiap jalur (4 lesson)
 // - Kosakata: hanya Bab 1 Minna (chunk 1, grup bab 1)
 // - Cerita (/baca) & Ungkapan Praktis: semuanya gratis untuk tamu
-async function loadMigrationContent(): Promise<GuestMigrationContent> {
+let migrationContentCache: Promise<GuestMigrationContent> | null = null;
+
+function loadMigrationContent(): Promise<GuestMigrationContent> {
+  if (!migrationContentCache) {
+    const pending = loadMigrationContentUncached();
+    migrationContentCache = pending;
+    pending.catch(() => {
+      if (migrationContentCache === pending) migrationContentCache = null;
+    });
+  }
+  return migrationContentCache;
+}
+
+async function loadMigrationContentUncached(): Promise<GuestMigrationContent> {
   const [jlptIndex, stories, practical, ssw, irodori, chunkFirst] = await Promise.all([
     readJson<Array<{ level?: string; sets?: Array<{ id?: string }> }>>("jlpt-index.json"),
     readJson<Array<{ id?: string }>>("story-index.json"),
@@ -90,16 +103,17 @@ async function loadMigrationContent(): Promise<GuestMigrationContent> {
 }
 
 export async function POST(request: Request) {
-  const limited = await enforceApiRateLimit(request, "economy-migrate", {
-    perMinute: 5,
-    perHour: 20,
-  });
+  // Rate limit, cek sesi, dan baca body berjalan paralel.
+  const [limited, userId, parsed] = await Promise.all([
+    enforceApiRateLimit(request, "economy-migrate", {
+      perMinute: 5,
+      perHour: 20,
+    }),
+    getSessionUserId(),
+    readJsonBody(request, MAX_MIGRATE_BODY_BYTES),
+  ]);
   if (limited) return limited;
-
-  const userId = await getSessionUserId();
   if (!userId) return jsonError(401, "AUTH_REQUIRED");
-
-  const parsed = await readJsonBody(request, MAX_MIGRATE_BODY_BYTES);
   if (!parsed.ok) return parsed.response;
   const body =
     parsed.body && typeof parsed.body === "object" && !Array.isArray(parsed.body)
@@ -132,22 +146,26 @@ export async function POST(request: Request) {
 
   try {
     // Cek apakah ekonomi server sudah memiliki data (akun lama / sudah migrasi).
-    const { data: claimRows, error: claimError } = await service
-      .from("fude_reward_claims")
-      .select("reward_id")
-      .eq("user_id", userId)
-      .limit(1);
+    // Kedua query independen, jalankan paralel untuk menghemat satu round-trip.
+    const [claimResult, economyResult] = await Promise.all([
+      service
+        .from("fude_reward_claims")
+        .select("reward_id")
+        .eq("user_id", userId)
+        .limit(1),
+      service
+        .from("fude_economy")
+        .select("total_xp")
+        .eq("user_id", userId)
+        .maybeSingle(),
+    ]);
 
+    const { data: claimRows, error: claimError } = claimResult;
     if (claimError) {
       return jsonError(500, "MIGRATE_CLAIM_CHECK_FAILED");
     }
 
-    const { data: economyRow } = await service
-      .from("fude_economy")
-      .select("total_xp")
-      .eq("user_id", userId)
-      .maybeSingle();
-
+    const economyRow = economyResult.data;
     const serverTotalXp = Number(economyRow?.total_xp ?? 0);
     const hasServerData =
       (claimRows?.length ?? 0) > 0 || serverTotalXp > 0;

@@ -11,14 +11,15 @@ async function getAuthenticatedUser() {
   const supabase = createClient();
 
   const {
-    data: { user },
+    data: { session },
     error,
-  } = await supabase.auth.getUser();
+  } = await supabase.auth.getSession();
 
   if (error) {
     throw new Error(`Gagal memeriksa akun: ${error.message}`);
   }
 
+  const user = session?.user;
   if (!user) {
     throw new Error("Silakan login terlebih dahulu.");
   }

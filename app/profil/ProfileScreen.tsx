@@ -36,6 +36,8 @@ import GoogleAuthButton from "@/components/GoogleAuthButton";
 import InFeedAd from "@/components/InFeedAd";
 import RankFrame from "@/components/RankFrame";
 import XpScrollArt from "@/components/XpScrollArt";
+import vocabIndexData from "@/data/vocab-index.json";
+import babIndexData from "@/data/bab-index.json";
 import OniSprite, { type OniClip } from "./OniSprite";
 import TeraBackdrop from "./TeraBackdrop";
 import "./profil-screen.css";
@@ -363,29 +365,16 @@ export default function ProfileScreen({
   const [helpOpen, setHelpOpen] = useState(false);
   const helpRef = useRef<HTMLDivElement>(null);
   const difficultyInfo = ONI_DIFFICULTIES[difficulty];
-  const [oniData, setOniData] = useState<{ vocabIndex: BabVocabJson[]; babIndex: BabIndexEntry[] } | null>(null);
-  const [oniDataError, setOniDataError] = useState(false);
-
-  useEffect(() => {
-    let active = true;
-    fetch("/api/profil/oni-data")
-      .then((response) => {
-        if (!response.ok) throw new Error("load failed");
-        return response.json() as Promise<{ vocabIndex: BabVocabJson[]; babIndex: BabIndexEntry[] }>;
-      })
-      .then((payload) => {
-        if (active) setOniData(payload);
-      })
-      .catch(() => {
-        if (active) setOniDataError(true);
-      });
-    return () => {
-      active = false;
-    };
-  }, []);
+  // Data kosakata statis ikut bundle supaya Oni Kanji tidak menunggu request API.
+  const oniData = useMemo<{ vocabIndex: BabVocabJson[]; babIndex: BabIndexEntry[] }>(
+    () => ({
+      vocabIndex: vocabIndexData as BabVocabJson[],
+      babIndex: babIndexData as BabIndexEntry[],
+    }),
+    []
+  );
 
   const vocabWords = useMemo<VocabWord[]>(() => {
-    if (!oniData) return [];
     const seen = new Set<string>();
     const words: VocabWord[] = [];
     for (const entry of oniData.vocabIndex) {
@@ -405,17 +394,17 @@ export default function ProfileScreen({
   }, [oniData]);
 
   // Bab yang sudah terbuka: bab yang sedang dipelajari + bab sebelumnya.
-  const maxBabAvailable = oniData ? Math.max(1, ...oniData.vocabIndex.map((e) => e.bab)) : 50;
+  const maxBabAvailable = Math.max(1, ...oniData.vocabIndex.map((e) => e.bab));
   const unlockedBab = Math.min(maxBabAvailable, Math.max(1, completed + 1));
 
   const [answered, setAnswered] = useState<Set<string>>(readAnswered);
   const [quiz, setQuiz] = useState<DuelQuestion | null>(null);
 
   useEffect(() => {
-    if (!oniData || quiz || vocabWords.length === 0) return;
+    if (quiz || vocabWords.length === 0) return;
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setQuiz(makeQuestion(answered, unlockedBab, vocabWords));
-  }, [oniData, quiz, vocabWords, answered, unlockedBab]);
+  }, [quiz, vocabWords, answered, unlockedBab]);
   const [picked, setPicked] = useState<string | null>(null);
   const [run, setRun] = useState(false);
   const [oniLevel, setOniLevel] = useState(readOniLevel);
@@ -1297,11 +1286,7 @@ export default function ProfileScreen({
         )}
         {!run ? (
           <div className="ps-verdict is-intro">
-            {oniDataError ? (
-              <p className="ps-verdict__lead">Gagal memuat data Oni. Muat ulang halaman.</p>
-            ) : !oniData ? (
-              <p className="ps-verdict__lead">Memuat data Oni…</p>
-            ) : poolEmpty ? (
+            {poolEmpty ? (
               <>
                 <p className="ps-verdict__lead">
                   <b>Kosakata Bab 1{unlockedBab > 1 ? `–${unlockedBab}` : ""}</b> sudah kamu jawab benar semua.
@@ -1633,9 +1618,7 @@ export default function ProfileScreen({
             </span>
           </div>
           <p className="ps-mapcard__bab">
-            {oniData
-              ? `Kosakata Bab 1${unlockedBab > 1 ? `–${unlockedBab}` : ""} · ${unlockedWords.length} kata · ${freshCount} sisa`
-              : "Memuat kosakata…"}
+            {`Kosakata Bab 1${unlockedBab > 1 ? `–${unlockedBab}` : ""} · ${unlockedWords.length} kata · ${freshCount} sisa`}
           </p>
           <div className="ps-mapcard__stats">
             <span><b>{oniScaledHp(safeViewLevel, difficulty)}</b> HP</span>

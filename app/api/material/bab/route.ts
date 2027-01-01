@@ -1,8 +1,7 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { isAllowedBrowserRequest, jsonError } from "@/lib/api-security";
+import { readCachedDataJson } from "@/lib/server/cached-json";
 import { isN3Locked, resolveViewer } from "@/lib/server/n3-access";
 
 type LearningBab = { bab?: number };
@@ -15,9 +14,8 @@ const CHUNK_FILES = [
   "bab-chunk-41-to-50.json",
 ];
 
-async function readJson<T>(file: string): Promise<T> {
-  const raw = await readFile(path.join(process.cwd(), "data", file), "utf8");
-  return JSON.parse(raw) as T;
+function readJson<T>(file: string): Promise<T> {
+  return readCachedDataJson<T>(file);
 }
 
 export async function GET(request: Request) {

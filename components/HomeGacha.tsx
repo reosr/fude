@@ -447,7 +447,13 @@ export default function HomeGacha() {
   const [revealIndex, setRevealIndex] = useState(0);
   const reward: GachaReward | null = queue[revealIndex] ?? null;
   const [rewards, setRewards] = useState<GachaReward[]>([]);
-  const [ready, setReady] = useState(false);
+  const [readyPos, setReadyPos] = useState<{ reward: GachaReward; index: number } | null>(null);
+  const ready =
+    phase === "reveal" &&
+    reward !== null &&
+    readyPos !== null &&
+    readyPos.reward === reward &&
+    readyPos.index === revealIndex;
   // Klik layar saat reveal: animasi item utama dilompati ke keadaan akhir.
   const [fastReveal, setFastReveal] = useState(false);
   // Kartu yang sedang dipilih di galeri ringkasan (interaktif).
@@ -481,11 +487,26 @@ export default function HomeGacha() {
   const burstedRef = useRef(false);
   // Pemain mengetuk layar saat menunggu hasil server: hasil langsung reveal tanpa charge.
   const pendingSkipRef = useRef(false);
+  const noticeIdRef = useRef(0);
   // XP dari XP Scroll ditunda: baru diberikan saat daftar hadiah ditutup dan kembali ke beranda,
   // supaya animasi naik level muncul di depan pengguna.
   const pendingXpRef = useRef<{ id: string; xp: number }[]>([]);
   const serverEconomyRollRef = useRef(false);
   const releaseServerGachaXpRef = useRef<(() => void) | null>(null);
+  const warmupRef = useRef(false);
+
+  // Hangatkan endpoint gacha (function + verifikasi sesi) sebelum tombol ditekan.
+  const warmGachaApi = useCallback(() => {
+    if (warmupRef.current || !isServerEconomyActive()) return;
+    warmupRef.current = true;
+    void fetch("/api/economy/gacha", { method: "GET", cache: "no-store" }).catch(() => undefined);
+  }, []);
+
+  useEffect(() => {
+    // Tunda sedikit supaya tidak berebut dengan muatan awal halaman.
+    const timeout = window.setTimeout(() => warmGachaApi(), 1200);
+    return () => window.clearTimeout(timeout);
+  }, [warmGachaApi]);
 
   useEffect(() => {
     return () => {
@@ -549,12 +570,11 @@ export default function HomeGacha() {
 
   // Tombol lanjut aktif sesudah sekuens reveal selesai (rarity tinggi = lebih lama).
   useEffect(() => {
-    setReady(false);
     if (phase !== "reveal" || !reward) return;
     const delay = 2300 + RARITY_FX[reward.rarity].index * 100;
-    const timeout = window.setTimeout(() => setReady(true), delay);
+    const timeout = window.setTimeout(() => setReadyPos({ reward, index: revealIndex }), delay);
     return () => window.clearTimeout(timeout);
-  }, [phase, reward]);
+  }, [phase, reward, revealIndex]);
 
 
   const handleRoll = (count: PullCount) => {
@@ -564,7 +584,7 @@ export default function HomeGacha() {
     // tersimpan ke akun. Admin tetap bebas.
     if (!isAdmin && !isServerEconomyActive()) {
       setNotice({
-        id: Date.now(),
+        id: ++noticeIdRef.current,
         text: "Login dengan Google dulu untuk memanggil Gacha. Token dan hadiahmu akan tersimpan resmi di akun.",
       });
       return;
@@ -581,7 +601,7 @@ export default function HomeGacha() {
       setRewards([]);
       setQueue([]);
       setRevealIndex(0);
-      setReady(false);
+      setReadyPos(null);
       setFastReveal(false);
       // Baca ulang profil tepat sebelum animasi, supaya foto terbaru yang dipakai.
       setProfile(getFudeProfile());
@@ -610,7 +630,7 @@ export default function HomeGacha() {
         } catch (error) {
           const code = error instanceof Error ? error.message : "";
           setNotice({
-            id: Date.now(),
+            id: ++noticeIdRef.current,
             text:
               code === "INSUFFICIENT_TOKENS"
                 ? `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${getFudeTokens()}). Selesaikan materi untuk mendapatkan token.`
@@ -634,7 +654,7 @@ export default function HomeGacha() {
           if (tokens < count) {
             // Pemberitahuan tampil di dalam kartu gacha, bukan prompt bawaan browser.
             setNotice({
-              id: Date.now(),
+              id: ++noticeIdRef.current,
               text: `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). Selesaikan materi untuk mendapatkan token.`,
             });
             pendingSkipRef.current = false;
@@ -742,7 +762,7 @@ export default function HomeGacha() {
     setQueue([]);
     setRevealIndex(0);
     setRewards([]);
-    setReady(false);
+    setReadyPos(null);
     setFastReveal(false);
   }, []);
 
@@ -751,7 +771,7 @@ export default function HomeGacha() {
   const finishReveal = useCallback(() => {
     if (revealIndex < queue.length - 1) {
       setRevealIndex(revealIndex + 1);
-      setReady(false);
+      setReadyPos(null);
       setFastReveal(false);
       setPhase("charging");
     } else if (rewardsRef.current.length > 1) {
@@ -781,14 +801,14 @@ export default function HomeGacha() {
       }
       handleBurst();
     } else if (phase === "reveal") {
-      if (!ready) {
+      if (!ready && reward) {
         setFastReveal(true);
-        setReady(true);
-      } else {
+        setReadyPos({ reward, index: revealIndex });
+      } else if (ready) {
         finishReveal();
       }
     }
-  }, [phase, reward, ready, handleBurst, finishReveal]);
+  }, [phase, reward, ready, revealIndex, handleBurst, finishReveal]);
 
   // Timer cadangan: kalau WebGL gagal dan onBurst tidak pernah datang, jangan nyangkut di charging.
   useEffect(() => {
@@ -1172,6 +1192,9 @@ export default function HomeGacha() {
                 <button
                   type="button"
                   onClick={() => handleRoll(pullCount)}
+                  onPointerEnter={warmGachaApi}
+                  onFocus={warmGachaApi}
+                  onTouchStart={warmGachaApi}
                   disabled={phase !== "idle" || rolling}
                   aria-busy={rolling}
                   aria-label={

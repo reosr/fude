@@ -236,6 +236,25 @@ const tests = [
     },
     expected: "kono setsumei wa wakarinikukatta desu.",
   },
+  {
+    name: "分かりやすく dengan ruby sebagian tetap satu kata",
+    source: {
+      surface: "分かりやすく説明します",
+      rubySpans: [
+        { start: 0, end: 1, reading: "わ" },
+        { start: 6, end: 8, reading: "せつめい" },
+      ],
+    },
+    expected: "wakariyasuku setsumei shimasu",
+  },
+  {
+    name: "勉強しやすい menyatukan batang verba dan sufiks",
+    source: {
+      surface: "勉強しやすいです",
+      rubySpans: [{ start: 0, end: 2, reading: "べんきょう" }],
+    },
+    expected: "benkyou shiyasui desu",
+  },
 ];
 
 const corpusRegressionTests = [

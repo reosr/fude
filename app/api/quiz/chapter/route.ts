@@ -1,13 +1,12 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import {
   enforceApiRateLimit,
   jsonError,
   MAX_AI_BODY_BYTES,
   readJsonBody,
 } from "@/lib/api-security";
+import { readCachedDataJson } from "@/lib/server/cached-json";
 import { isN3Locked, resolveViewer } from "@/lib/server/n3-access";
 
 type BankQuestion = {
@@ -51,7 +50,6 @@ function buildValidQuestions(group: QuizGroup): ValidQuestion[] {
     const sentence = item.sentence?.trim();
     const answer = item.answer?.trim();
     if (!sentence || !answer) return;
-    if (!sentence.includes("___")) return;
     if (!Array.isArray(item.options)) return;
 
     const uniqueOptions = Array.from(
@@ -84,8 +82,7 @@ function buildValidQuestions(group: QuizGroup): ValidQuestion[] {
 
 async function loadGroupQuestions(bab: number): Promise<ValidQuestion[]> {
   const file = bab >= 51 ? "n3-grammar-quiz.json" : "grammar-quiz.json";
-  const raw = await readFile(path.join(process.cwd(), "data", file), "utf8");
-  const groups = JSON.parse(raw) as QuizGroup[];
+  const groups = await readCachedDataJson<QuizGroup[]>(file);
   const group = groups.find((item) => Number(item.bab) === bab);
   return group ? buildValidQuestions(group) : [];
 }

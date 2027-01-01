@@ -3101,20 +3101,6 @@
         "explanation": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たいです berarti ingin menonton film. Pola ～たい menyatakan keinginan melakukan tindakan."
       },
       {
-        "id": "b13-g12",
-        "type": "grammar",
-        "question": "Pilih bentuk ～たい dari kata kerja <ruby>行きます<rt>いきます</rt></ruby>.",
-        "sentence": "<ruby>日本<rt>にほん</rt></ruby>へ（ ___ ）です。",
-        "answer": "<ruby>行<rt>い</rt></ruby>きたい",
-        "options": [
-          "<ruby>行<rt>い</rt></ruby>きます",
-          "<ruby>行<rt>い</rt></ruby>きました",
-          "<ruby>行<rt>い</rt></ruby>きたい",
-          "<ruby>行<rt>い</rt></ruby>く"
-        ],
-        "explanation": "Untuk membentuk ～たい, hilangkan ます dari <ruby>行きます<rt>いきます</rt></ruby> lalu tambahkan たい."
-      },
-      {
         "id": "b13-g13",
         "type": "grammar",
         "question": "Saya pergi ke Kyoto untuk melihat bunga. Pilih bentuk pangkal kata kerja yang tepat sebelum に.",
@@ -5289,7 +5275,7 @@
           "<ruby>学生<rt>がくせい</rt></ruby>な",
           "<ruby>学生<rt>がくせい</rt></ruby>です"
         ],
-        "explanation": "Kata benda sebagai predikat dalam bentuk biasa positif nonlampau menggunakan だ. Jadi, <ruby>学生<rt>がくせい</rt></ruby>になります? Bukan: bentuk yang benar adalah <ruby>学生<rt>がくせい</rt></ruby>だ."
+        "explanation": "Kata benda sebagai predikat dalam bentuk biasa positif nonlampau menggunakan だ. Jadi, bentuk yang benar adalah <ruby>学生<rt>がくせい</rt></ruby>だ."
       },
       {
         "id": "b20-g20",
@@ -13615,20 +13601,6 @@
         "explanation": "いただきました menyatakan bahwa pembicara sudah menerima bantuan berupa penjelasan. くださいませんか justru merupakan permintaan kepada lawan bicara."
       },
       {
-        "id": "b41-g28",
-        "type": "grammar",
-        "question": "Pilih pasangan sudut pandang yang tepat: pertama saya menerima buku dari guru, lalu guru menjadi fokus sebagai pemberi.",
-        "sentence": "わたしは<ruby>先生<rt>せんせい</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>を（ ___ ）。",
-        "answer": "いただきました",
-        "options": [
-          "やりました",
-          "いただきました",
-          "くださいませんか",
-          "くださいました"
-        ],
-        "explanation": "Jika saya menjadi penerima, gunakan いただきました. Jika guru menjadi fokus sebagai pemberi, kalimatnya dapat diubah menjadi <ruby>先生<rt>せんせい</rt></ruby>が<ruby>本<rt>ほん</rt></ruby>をくださいました."
-      },
-      {
         "id": "b41-g29",
         "type": "grammar",
         "question": "Pilih kalimat yang tepat untuk menyatakan bahwa guru berkenan memberikan kamus kepada saya.",
@@ -16177,20 +16149,6 @@
           "みたいな"
         ],
         "explanation": "みたいに digunakan untuk menerangkan cara melakukan tindakan. <ruby>子<rt>こ</rt></ruby>どもみたいに<ruby>笑<rt>わら</rt></ruby>う berarti tertawa seperti anak kecil."
-      },
-      {
-        "id": "b47-g29",
-        "type": "grammar",
-        "question": "Bandingkan kabar dan dugaan berdasarkan bukti. Pilih bentuk untuk menyampaikan informasi dari orang lain bahwa Suzuki sehat.",
-        "sentence": "<ruby>鈴木<rt>すずき</rt></ruby>さんは<ruby>元気<rt>げんき</rt></ruby>（ ___ ）そうです。",
-        "answer": "だ",
-        "options": [
-          "だ",
-          "の",
-          "な",
-          "で"
-        ],
-        "explanation": "Untuk kabar dari orang lain, な-adjektiva menggunakan だ sebelum そうです: <ruby>元気<rt>げんき</rt></ruby>だそうです. Jika menggunakan ようです, bentuknya <ruby>元気<rt>げんき</rt></ruby>なようです."
       },
       {
         "id": "b47-g30",

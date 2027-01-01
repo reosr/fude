@@ -70,6 +70,10 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 @keyframes lv2-swap{from{opacity:0;transform:translateX(8px)}}
 .lv2-pane p{margin:0 0 .8rem}
 .lv2-pane ul{margin:.4rem 0 0;padding-left:1.1rem}
+.lv2-pane-ex{display:flex;flex-direction:column;gap:.55rem;margin-top:.35rem}
+.lv2-pane-ex-item{padding:.6rem .8rem;border-left:2px solid var(--gold);border-radius:0 4px 4px 0;background:color-mix(in srgb,var(--gold) 7%,transparent)}
+.lv2-pane-ex-jp{margin:0;font:400 1.15rem/1.8 'Shippori Mincho','Yu Mincho',serif;color:var(--ink);white-space:pre-wrap}
+.lv2-pane-ex-id{margin:.15rem 0 0;color:var(--mut);font-size:.86rem;line-height:1.5}
 
 /* contoh */
 .lv2-ex{position:relative;padding:1rem 0;border-bottom:1px solid var(--line)}

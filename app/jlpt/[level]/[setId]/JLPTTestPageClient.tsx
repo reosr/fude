@@ -33,6 +33,8 @@ export default function JLPTTestPage() {
     available && !isJlptLevelUnlockedBySets(level, completedSetIds);
   const levelLocked =
     lockedByPrerequisite && !isAdmin && !adminLoading;
+  // Level yang belum punya materi selalu terkunci, termasuk untuk admin.
+  const levelUnavailable = !available && /^N[1-5]$/.test(level);
   const indexedLevel = (jlptIndex as JLPTLevelIndex[]).find(
     (item) => String(item.level).toUpperCase() === level
   );
@@ -71,7 +73,7 @@ export default function JLPTTestPage() {
       setTestSet(null);
       setLevelSetIds([]);
 
-      if (levelLocked) {
+      if (levelLocked || levelUnavailable) {
         if (active) setIsLoading(false);
         return;
       }
@@ -151,6 +153,7 @@ export default function JLPTTestPage() {
     setId,
     lockedByPrerequisite,
     levelLocked,
+    levelUnavailable,
     adminLoading,
     guestStatusPending,
     guestSetBlocked,
@@ -160,6 +163,29 @@ export default function JLPTTestPage() {
     return (
       <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Memuat soal ujian...
+      </div>
+    );
+  }
+
+  if (levelUnavailable) {
+    return (
+      <div className="fude-jlpt-page jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
+        <div className="rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_60px_rgba(0,0,0,0.35)]">
+          <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-gold-bright))]">
+            <Lock size={24} aria-hidden="true" />
+          </span>
+          <h2 className="mt-4 text-2xl font-bold text-[rgb(var(--fp-text))]">
+            Latihan JLPT {level} segera hadir
+          </h2>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/jlpt"
+              className="rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-4 py-2.5 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
+            >
+              Kembali ke daftar level
+            </Link>
+          </div>
+        </div>
       </div>
     );
   }

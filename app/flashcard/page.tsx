@@ -9,7 +9,7 @@ import { getUnlockedVocab, resolveVocabTrack, type VocabItem } from "../../lib/v
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight, Volume2, List, Eye } from "lucide-react";
+import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight, ChevronDown, Check, Volume2, List, Eye } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
@@ -227,6 +227,9 @@ export default function Flashcard() {
     category: null,
   });
   const [wordTypeFilter, setWordTypeFilter] = useState<"all" | "verbs" | "general">("all");
+  const [babFilter, setBabFilter] = useState<number | null>(null);
+  const [isBabMenuOpen, setIsBabMenuOpen] = useState(false);
+  const babMenuRef = useRef<HTMLDivElement | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isDeckListOpen, setIsDeckListOpen] = useState(false);
   useBodyScrollLock(isModalOpen || isDeckListOpen);
@@ -235,6 +238,20 @@ export default function Flashcard() {
   const unlockAll = isAdmin && !previewAsStudent;
   // Tab N3 hanya muncul setelah seluruh materi Minna selesai (atau untuk admin).
   const canUseN3 = unlockAll || n3Count > 0;
+  // Pratinjau pelajar: kalau jalur N3 terkunci untuk pelajar, kembali ke Minna.
+  const [prevTrackGuard, setPrevTrackGuard] = useState({ trackReady, categoryFilter, sourceFilter, canUseN3 });
+  if (
+    prevTrackGuard.trackReady !== trackReady ||
+    prevTrackGuard.categoryFilter !== categoryFilter ||
+    prevTrackGuard.sourceFilter !== sourceFilter ||
+    prevTrackGuard.canUseN3 !== canUseN3
+  ) {
+    setPrevTrackGuard({ trackReady, categoryFilter, sourceFilter, canUseN3 });
+    if (trackReady && !categoryFilter && sourceFilter === "n3" && !canUseN3) {
+      setSourceFilter("minna");
+      setBabFilter(null);
+    }
+  }
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
   const [isWindowFocused, setIsWindowFocused] = useState(true);
@@ -265,15 +282,18 @@ export default function Flashcard() {
 
   
 useEffect(() => {
-  const requestedCategory = new URLSearchParams(window.location.search).get("category");
-  const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
-  if (practicalCategory) {
-    setCategoryFilter(practicalCategory.id);
-    setSourceFilter("practical");
-  } else {
-    setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
-  }
-  setTrackReady(true);
+  const timer = window.setTimeout(() => {
+    const requestedCategory = new URLSearchParams(window.location.search).get("category");
+    const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
+    if (practicalCategory) {
+      setCategoryFilter(practicalCategory.id);
+      setSourceFilter("practical");
+    } else {
+      setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
+    }
+    setTrackReady(true);
+  }, 0);
+  return () => window.clearTimeout(timer);
 }, []);
 
 useEffect(() => {
@@ -434,12 +454,6 @@ useEffect(() => {
   }, []);
 
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
-  // Pratinjau pelajar: kalau jalur N3 terkunci untuk pelajar, kembali ke Minna.
-  useEffect(() => {
-    if (trackReady && !categoryFilter && sourceFilter === "n3" && !canUseN3) {
-      setSourceFilter("minna");
-    }
-  }, [trackReady, categoryFilter, sourceFilter, canUseN3]);
 
   const sourceDeck = deck.filter((card) =>
     deckKey.source === "minna"
@@ -451,13 +465,36 @@ useEffect(() => {
           : card.sources?.some((source) => source.type === "practical" && (!deckKey.category || source.categoryId === deckKey.category))
   );
   const isVerbCard = (card: VocabItem) => card.verbType !== undefined;
-  const verbDeck = sourceDeck.filter(isVerbCard);
-  const generalDeck = sourceDeck.filter((card) => !isVerbCard(card));
+  // Nomor bab yang tersedia untuk jalur Minna/N3 (diambil dari kartu yang sudah terbuka).
+  const babOptions: number[] = [];
+  if (deckKey.source === "minna" || deckKey.source === "n3") {
+    const babTrack = deckKey.source;
+    for (const card of sourceDeck) {
+      for (const source of card.sources ?? []) {
+        if (source.type === babTrack && !babOptions.includes(source.bab)) {
+          babOptions.push(source.bab);
+        }
+      }
+    }
+    babOptions.sort((a, b) => a - b);
+  }
+  const babDeck = babFilter === null
+    ? sourceDeck
+    : sourceDeck.filter((card) =>
+        (card.sources ?? []).some(
+          (source) =>
+            (source.type === "minna" || source.type === "n3") &&
+            source.type === deckKey.source &&
+            source.bab === babFilter
+        )
+      );
+  const verbDeck = babDeck.filter(isVerbCard);
+  const generalDeck = babDeck.filter((card) => !isVerbCard(card));
   const typeFilteredDeck = wordTypeFilter === "verbs"
     ? verbDeck
     : wordTypeFilter === "general"
       ? generalDeck
-      : sourceDeck;
+      : babDeck;
   const filteredDeck = typeFilteredDeck.filter((card) => !memorized.includes(getMemorizedVocabKey(card)));
   const memorizedDeck = deck.filter((v, i, self) => {
     const key = getMemorizedVocabKey(v);
@@ -467,11 +504,13 @@ useEffect(() => {
     ? currentIndex % filteredDeck.length
     : 0;
   const activeCard = filteredDeck[safeCurrentIndex];
+  const filteredDeckLength = filteredDeck.length;
+  const nextCardIndex = filteredDeckLength > 0 ? (safeCurrentIndex + 1) % filteredDeckLength : 0;
 
   const handleNext = useCallback(() => {
     if (isAdvancing || isRewinding) return;
-    if (filteredDeck.length <= 1) {
-      if (filteredDeck.length === 1) {
+    if (filteredDeckLength <= 1) {
+      if (filteredDeckLength === 1) {
         setIsFlipped(false);
         setTimeLeft(TIMER_FRONT * 20);
       }
@@ -485,10 +524,10 @@ useEffect(() => {
     setIsAdvancing(true);
 
     window.setTimeout(() => {
-      setCurrentIndex((safeCurrentIndex + 1) % filteredDeck.length);
+      setCurrentIndex(nextCardIndex);
       setIsAdvancing(false);
     }, 400);
-  }, [isAdvancing, isRewinding, filteredDeck.length, safeCurrentIndex]);
+  }, [isAdvancing, isRewinding, filteredDeckLength, nextCardIndex]);
 
   useEffect(() => {
     return () => {
@@ -497,12 +536,7 @@ useEffect(() => {
       if (typeof window !== "undefined") window.speechSynthesis?.cancel();
       setIsSpeaking(false);
     };
-  }, [safeCurrentIndex, activeCard, sourceFilter, wordTypeFilter, categoryFilter, deckKey.source, deckKey.category, unlockAll]);
-
-  // Reset only when the active card/deck changes—not when a card flips.
-  useEffect(() => {
-    setTimeLeft(TIMER_FRONT * 20);
-  }, [safeCurrentIndex, filteredDeck.length, activeCard]);
+  }, [safeCurrentIndex, activeCard, sourceFilter, wordTypeFilter, babFilter, categoryFilter, deckKey.source, deckKey.category, unlockAll]);
 
   // One continuous clock runs through both sides. It never stops at zero;
   // the phase controller below immediately loads the next five-second phase.
@@ -519,27 +553,72 @@ useEffect(() => {
   useEffect(() => {
     if (timeLeft !== 0 || !isAutoPlay || isHovered || !isWindowFocused || isModalOpen || isDeckListOpen || isAdvancing) return;
 
-    if (!isFlipped) {
-      // Flip first, then reset the clock in the same state transition.
-      // This avoids a zero-delay timeout racing the phase-reset effect.
-      setIsFlipped(true);
-      setTimeLeft(TIMER_BACK * 20);
-      return;
-    }
+    const timer = window.setTimeout(() => {
+      if (!isFlipped) {
+        // Flip first, then reset the clock in the same state transition.
+        setIsFlipped(true);
+        setTimeLeft(TIMER_BACK * 20);
+        return;
+      }
+      handleNext();
+    }, 0);
 
-    handleNext();
+    return () => window.clearTimeout(timer);
   }, [timeLeft, isAutoPlay, isHovered, isWindowFocused, isModalOpen, isDeckListOpen, isAdvancing, isFlipped, handleNext]);
 
-  if (!isLoaded) return null;
+  const babMenuOpen = isBabMenuOpen && babOptions.length > 0;
+
+  useEffect(() => {
+    if (!babMenuOpen) return;
+    const onPointerDown = (event: PointerEvent) => {
+      if (babMenuRef.current && !babMenuRef.current.contains(event.target as Node)) {
+        setIsBabMenuOpen(false);
+      }
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsBabMenuOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [babMenuOpen]);
+
+  // Reset only when the active card/deck changes—not when a card flips.
+  const [prevCardReset, setPrevCardReset] = useState<{
+    index: number;
+    length: number;
+    card: VocabItem | undefined;
+  }>({ index: 0, length: 0, card: undefined });
+  if (
+    prevCardReset.index !== safeCurrentIndex ||
+    prevCardReset.length !== filteredDeck.length ||
+    prevCardReset.card !== activeCard
+  ) {
+    setPrevCardReset({ index: safeCurrentIndex, length: filteredDeck.length, card: activeCard });
+    setTimeLeft(TIMER_FRONT * 20);
+  }
 
   const handleBackToAllCards = () => {
     setCategoryFilter(null);
     setSourceFilter(getActiveVocabularyTrack());
+    setBabFilter(null);
     setIsFlipped(false);
     setTimeLeft(TIMER_FRONT * 20);
     setCurrentIndex(0);
     setUndoKey(null);
     window.history.replaceState(null, "", "/flashcard");
+  };
+
+  const selectBab = (value: number | null) => {
+    setBabFilter(value);
+    setIsBabMenuOpen(false);
+    setCurrentIndex(0);
+    setIsFlipped(false);
+    setTimeLeft(TIMER_FRONT * 20);
+    setUndoKey(null);
   };
 
   const mobileBackControl = categoryFilter ? (
@@ -623,8 +702,8 @@ useEffect(() => {
     }
   }
 
-  const learnedInTrack = sourceDeck.filter((card) => memorized.includes(getMemorizedVocabKey(card))).length;
-  const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
+  const learnedInTrack = babDeck.filter((card) => memorized.includes(getMemorizedVocabKey(card))).length;
+  const learnedPct = babDeck.length ? (learnedInTrack / babDeck.length) * 100 : 0;
   const hasCards = filteredDeck.length > 0;
   const fmt = (n: number) => n.toLocaleString("id-ID");
   // Sebelum N3 terbuka, n3Count dari server = 0.
@@ -658,13 +737,17 @@ useEffect(() => {
     setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
   };
   const anyModalOpen = isModalOpen || isDeckListOpen;
-  keyActionsRef.current = currentCard ? {
-    next: () => { if (!anyModalOpen) handleNext(); },
-    prev: () => { if (!anyModalOpen) handlePrev(); },
-    flip: () => { if (!anyModalOpen) flipCard(); },
-    memo: () => { if (!anyModalOpen) toggleMemorized(); },
-    speak: () => { if (!anyModalOpen && currentCard) playCard(currentCard); },
-  } : null;
+  useEffect(() => {
+    keyActionsRef.current = currentCard ? {
+      next: () => { if (!anyModalOpen) handleNext(); },
+      prev: () => { if (!anyModalOpen) handlePrev(); },
+      flip: () => { if (!anyModalOpen) flipCard(); },
+      memo: () => { if (!anyModalOpen) toggleMemorized(); },
+      speak: () => { if (!anyModalOpen && currentCard) playCard(currentCard); },
+    } : null;
+  });
+
+  if (!isLoaded) return null;
 
   return (
     <>
@@ -701,6 +784,7 @@ useEffect(() => {
             aria-label="Pratinjau sebagai pelajar biasa"
             onClick={() => {
               setPreviewAsStudent((previous) => !previous);
+              setBabFilter(null);
               setCurrentIndex(0);
               setIsFlipped(false);
               setTimeLeft(TIMER_FRONT * 20);
@@ -733,6 +817,7 @@ useEffect(() => {
             // Simpan ke profil (memicu sync + event) setelah animasi tab selesai,
             // supaya main thread tidak sibuk saat penanda bergeser.
             window.setTimeout(() => setActiveVocabularyTrack(key), TAB_ANIMATION_MS + 50);
+            setBabFilter(null);
             setCurrentIndex(0);
             setIsFlipped(false);
             setTimeLeft(TIMER_FRONT * 20);
@@ -745,7 +830,7 @@ useEffect(() => {
         variant="tonal"
         className="w-full max-w-md z-20"
         options={[
-          { key: "all", label: "Semua", count: sourceDeck.length },
+          { key: "all", label: "Semua", count: babDeck.length },
           { key: "verbs", label: "Kata kerja", count: verbDeck.length },
           { key: "general", label: "Umum", count: generalDeck.length },
         ] as const}
@@ -758,6 +843,83 @@ useEffect(() => {
           setUndoKey(null);
         }}
       />
+
+      {babOptions.length > 0 && (
+        <div ref={babMenuRef} className="relative z-30 w-full max-w-md">
+          <button
+            type="button"
+            onClick={() => setIsBabMenuOpen((open) => !open)}
+            aria-haspopup="listbox"
+            aria-expanded={babMenuOpen}
+            aria-controls="flashcard-bab-menu"
+            className={`flex h-10 w-full items-center justify-between gap-2 rounded-xl border px-3.5 text-xs font-semibold text-[var(--fude-text,#EAE6DD)] transition-colors ${
+              babMenuOpen
+                ? "border-[#B8860B]/60 bg-[#262523]"
+                : "border-[#33312E] bg-[#1E1D1B] hover:border-[#B8860B]/40"
+            }`}
+          >
+            <span className="flex min-w-0 items-center gap-2">
+              <span className="shrink-0 text-[var(--fude-text-muted,#A3A099)]">Bab</span>
+              <span className="truncate">
+                {babFilter === null ? "Semua bab" : `Bab ${babFilter}`}
+              </span>
+            </span>
+            <ChevronDown
+              size={16}
+              aria-hidden="true"
+              className={`shrink-0 text-[#A3A099] transition-transform duration-200 ${
+                babMenuOpen ? "rotate-180" : ""
+              }`}
+            />
+          </button>
+          {babMenuOpen && (
+            <div
+              id="flashcard-bab-menu"
+              role="listbox"
+              aria-label="Pilih bab"
+              className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-2xl border border-[#B8860B]/30 bg-[#1E1D1B] p-2 shadow-2xl shadow-black/50"
+            >
+              <button
+                type="button"
+                role="option"
+                aria-selected={babFilter === null}
+                onClick={() => selectBab(null)}
+                className={`flex h-9 w-full items-center justify-between gap-2 rounded-lg px-2.5 text-left text-xs font-semibold transition-colors ${
+                  babFilter === null
+                    ? "bg-[#B8860B]/20 text-[#E7C46A]"
+                    : "text-[#C5C0B7] hover:bg-[var(--fude-surface-raised,#262523)] hover:text-[#EAE6DD]"
+                }`}
+              >
+                Semua bab
+                {babFilter === null && <Check size={14} aria-hidden="true" />}
+              </button>
+              <div className="my-1.5 h-px bg-white/10" aria-hidden="true" />
+              <div className="grid max-h-48 grid-cols-5 gap-1 overflow-y-auto overscroll-contain">
+                {babOptions.map((bab) => {
+                  const active = babFilter === bab;
+                  return (
+                    <button
+                      key={bab}
+                      type="button"
+                      role="option"
+                      aria-selected={active}
+                      aria-label={`Bab ${bab}`}
+                      onClick={() => selectBab(bab)}
+                      className={`grid h-9 place-items-center rounded-lg text-xs font-semibold tabular-nums transition-colors ${
+                        active
+                          ? "bg-[#B8860B]/20 text-[#E7C46A] ring-1 ring-inset ring-[#B8860B]/50"
+                          : "text-[#C5C0B7] hover:bg-[var(--fude-surface-raised,#262523)] hover:text-[#EAE6DD]"
+                      }`}
+                    >
+                      {bab}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
 
       {hasCards ? (
         <>
@@ -773,11 +935,11 @@ useEffect(() => {
                 className="mt-1 -ml-0.5 inline-flex h-8 items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 pl-2.5 pr-2 text-xs font-semibold text-emerald-300 touch-manipulation transition-all active:scale-95 hover:bg-emerald-500/20"
               >
                 <BookOpen size={14} />
-                <span>{fmt(learnedInTrack)} hafal dari {fmt(sourceDeck.length)}</span>
+                <span>{fmt(learnedInTrack)} hafal dari {fmt(babDeck.length)}</span>
                 <ChevronRight size={14} className="opacity-70" />
               </button>
             ) : (
-              <p className="mt-0.5">0 hafal dari {fmt(sourceDeck.length)}</p>
+              <p className="mt-0.5">0 hafal dari {fmt(babDeck.length)}</p>
             )}
           </div>
           <button
@@ -1009,11 +1171,15 @@ useEffect(() => {
               ? "Belum ada kosakata yang terbuka."
               : sourceDeck.length === 0
                 ? "Belum ada kosakata yang terbuka untuk jalur ini. Coba pilih jalur lain atau buka materi terlebih dahulu."
-                : typeFilteredDeck.length === 0
-                  ? "Belum ada kartu untuk jenis kata ini di jalur ini."
-                  : selectedPracticalCategory
-                    ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
-                    : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
+                : babDeck.length === 0
+                  ? "Belum ada kartu untuk bab ini."
+                  : typeFilteredDeck.length === 0
+                    ? "Belum ada kartu untuk jenis kata ini di jalur ini."
+                    : babFilter !== null
+                      ? `Semua kartu di Bab ${babFilter} sudah kamu hafal. Hebat!`
+                      : selectedPracticalCategory
+                        ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
+                        : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-2">
             {wordTypeFilter !== "all" && (
@@ -1028,6 +1194,20 @@ useEffect(() => {
                 className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
               >
                 Tampilkan semua jenis kata
+              </button>
+            )}
+            {babFilter !== null && (
+              <button
+                type="button"
+                onClick={() => {
+                  setBabFilter(null);
+                  setCurrentIndex(0);
+                  setIsFlipped(false);
+                  setTimeLeft(TIMER_FRONT * 20);
+                }}
+                className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
+              >
+                Tampilkan semua bab
               </button>
             )}
             {categoryFilter && (
@@ -1159,7 +1339,7 @@ useEffect(() => {
                 items={memorizedDeck}
                 getKey={(v, i) => `${v.kanji}-${v.kana}-${i}`}
                 className="grid grid-cols-2 md:grid-cols-3 gap-3"
-                renderItem={(v, i) => {
+                renderItem={(v) => {
                   const modalImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
                   return (
                     <div className="relative bg-[#1E1D1B] border border-[#33312E] rounded-xl overflow-hidden p-4 flex flex-col items-center justify-center text-center shadow-lg group min-h-[120px]">

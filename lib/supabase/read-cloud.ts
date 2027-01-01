@@ -44,14 +44,15 @@ export async function readCloudFudeData(): Promise<CloudFudeData> {
   const supabase = createClient();
 
   const {
-    data: { user },
+    data: { session },
     error: authError,
-  } = await supabase.auth.getUser();
+  } = await supabase.auth.getSession();
 
   if (authError) {
     throw new Error(`Gagal memeriksa akun: ${authError.message}`);
   }
 
+  const user = session?.user;
   if (!user) {
     throw new Error("Belum login ke akun Fude.");
   }

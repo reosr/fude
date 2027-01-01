@@ -193,6 +193,120 @@
         "kana": "すみません",
         "romaji": "sumimasen",
         "meaning": "maaf / permisi"
+      },
+      {
+        "kanji": "～から来ました",
+        "kana": "～からきました",
+        "romaji": "~kara kimashita",
+        "meaning": "berasal dari ～"
+      },
+      {
+        "kanji": "よろしく",
+        "kana": "よろしく",
+        "romaji": "yoroshiku",
+        "meaning": "senang berkenalan (ungkapan saat memperkenalkan diri)"
+      },
+      {
+        "kanji": "失礼ですが",
+        "kana": "しつれいですが",
+        "romaji": "shitsureidesuga",
+        "meaning": "permisi, tapi... (dipakai saat menanyakan data pribadi)"
+      },
+      {
+        "kanji": "お名前は",
+        "kana": "おなまえは",
+        "romaji": "onamaewa",
+        "meaning": "siapa namamu?; nama Anda?"
+      },
+      {
+        "kanji": "こちらは～さんです",
+        "kana": "こちらは～さんです",
+        "romaji": "kochirawa ~san desu",
+        "meaning": "ini ～ (memperkenalkan orang lain)"
+      },
+      {
+        "kanji": "アメリカ",
+        "kana": "アメリカ",
+        "romaji": "amerika",
+        "meaning": "Amerika Serikat"
+      },
+      {
+        "kanji": "イギリス",
+        "kana": "イギリス",
+        "romaji": "igirisu",
+        "meaning": "Inggris (Britania Raya)"
+      },
+      {
+        "kanji": "インド",
+        "kana": "インド",
+        "romaji": "indo",
+        "meaning": "India"
+      },
+      {
+        "kanji": "インドネシア",
+        "kana": "インドネシア",
+        "romaji": "indoneshia",
+        "meaning": "Indonesia"
+      },
+      {
+        "kanji": "韓国",
+        "kana": "かんこく",
+        "romaji": "kankoku",
+        "meaning": "Korea Selatan"
+      },
+      {
+        "kanji": "タイ",
+        "kana": "タイ",
+        "romaji": "tai",
+        "meaning": "Thailand"
+      },
+      {
+        "kanji": "中国",
+        "kana": "ちゅうごく",
+        "romaji": "chugoku",
+        "meaning": "Tiongkok; Cina"
+      },
+      {
+        "kanji": "ドイツ",
+        "kana": "ドイツ",
+        "romaji": "doitsu",
+        "meaning": "Jerman"
+      },
+      {
+        "kanji": "日本",
+        "kana": "にほん",
+        "romaji": "nihon",
+        "meaning": "Jepang"
+      },
+      {
+        "kanji": "ブラジル",
+        "kana": "ブラジル",
+        "romaji": "burajiru",
+        "meaning": "Brasil"
+      },
+      {
+        "kanji": "わたしたち",
+        "kana": "わたしたち",
+        "romaji": "watashitachi",
+        "meaning": "kami; kita"
+      },
+      {
+        "kanji": "エンジニア",
+        "kana": "エンジニア",
+        "romaji": "enjinia",
+        "meaning": "insinyur; teknisi"
+      },
+      {
+        "kanji": "電気",
+        "kana": "でんき",
+        "romaji": "denki",
+        "meaning": "listrik; lampu"
+      },
+      {
+        "kanji": "フランス",
+        "kana": "フランス",
+        "romaji": "furansu",
+        "meaning": "Prancis"
       }
     ]
   },
@@ -450,6 +564,78 @@
         "kana": "どうも",
         "romaji": "doumo",
         "meaning": "terima kasih / maaf"
+      },
+      {
+        "kanji": "CD",
+        "kana": "CD",
+        "romaji": "cd",
+        "meaning": "CD; cakram padat"
+      },
+      {
+        "kanji": "車",
+        "kana": "くるま",
+        "romaji": "kuruma",
+        "meaning": "mobil; kendaraan"
+      },
+      {
+        "kanji": "土産",
+        "kana": "みやげ",
+        "romaji": "miyage",
+        "meaning": "oleh-oleh; suvenir; hadiah"
+      },
+      {
+        "kanji": "ありがとう",
+        "kana": "ありがとう",
+        "romaji": "arigato",
+        "meaning": "terima kasih"
+      },
+      {
+        "kanji": "そうですか",
+        "kana": "そうですか",
+        "romaji": "sodesuka",
+        "meaning": "begitu ya; oh begitu"
+      },
+      {
+        "kanji": "違います",
+        "kana": "ちがいます",
+        "romaji": "chigaimasu",
+        "meaning": "bukan; salah"
+      },
+      {
+        "kanji": "あ",
+        "kana": "あ",
+        "romaji": "a",
+        "meaning": "oh! (saat teringat sesuatu)"
+      },
+      {
+        "kanji": "これからお世話になります",
+        "kana": "これからおせわになります",
+        "romaji": "korekara osewani narimasu",
+        "meaning": "terima kasih atas bantuannya nanti (saat baru berkenalan)"
+      },
+      {
+        "kanji": "こちらこそよろしく",
+        "kana": "こちらこそよろしく",
+        "romaji": "kochirakoso yoroshiku",
+        "meaning": "sama-sama, senang berkenalan juga"
+      },
+      {
+        "kanji": "テレホンカード",
+        "kana": "テレホンカード",
+        "romaji": "terehonkado",
+        "meaning": "kartu telepon"
+      },
+      {
+        "kanji": "テープ",
+        "kana": "テープ",
+        "romaji": "tepu",
+        "meaning": "pita kaset"
+      },
+      {
+        "kanji": "ほんの気持ちです",
+        "kana": "ほんのきもちです",
+        "romaji": "honno kimochidesu",
+        "meaning": "sedikit sebagai tanda terima kasih"
       }
     ]
   },
@@ -648,6 +834,132 @@
         "kana": "まん",
         "romaji": "man",
         "meaning": "sepuluh ribu"
+      },
+      {
+        "kanji": "うち",
+        "kana": "うち",
+        "romaji": "uchi",
+        "meaning": "rumah; tempat tinggal"
+      },
+      {
+        "kanji": "靴",
+        "kana": "くつ",
+        "romaji": "kutsu",
+        "meaning": "sepatu"
+      },
+      {
+        "kanji": "ネクタイ",
+        "kana": "ネクタイ",
+        "romaji": "nekutai",
+        "meaning": "dasi"
+      },
+      {
+        "kanji": "ワイン",
+        "kana": "ワイン",
+        "romaji": "wain",
+        "meaning": "anggur"
+      },
+      {
+        "kanji": "売り場",
+        "kana": "うりば",
+        "romaji": "uriba",
+        "meaning": "bagian penjualan; konter (di toko)"
+      },
+      {
+        "kanji": "地下",
+        "kana": "ちか",
+        "romaji": "chika",
+        "meaning": "lantai bawah tanah; basement"
+      },
+      {
+        "kanji": "すみません",
+        "kana": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "permisi; maaf"
+      },
+      {
+        "kanji": "どうも",
+        "kana": "どうも",
+        "romaji": "domo",
+        "meaning": "terima kasih; ya"
+      },
+      {
+        "kanji": "いらっしゃいませ",
+        "kana": "いらっしゃいませ",
+        "romaji": "irasshaimase",
+        "meaning": "selamat datang (sapaan pegawai toko)"
+      },
+      {
+        "kanji": "見せてください",
+        "kana": "みせてください",
+        "romaji": "misete kudasai",
+        "meaning": "tolong tunjukkan ～"
+      },
+      {
+        "kanji": "じゃ",
+        "kana": "じゃ",
+        "romaji": "ja",
+        "meaning": "kalau begitu; jadi"
+      },
+      {
+        "kanji": "ください",
+        "kana": "ください",
+        "romaji": "kudasai",
+        "meaning": "tolong beri ～"
+      },
+      {
+        "kanji": "イタリア",
+        "kana": "イタリア",
+        "romaji": "itaria",
+        "meaning": "Italia"
+      },
+      {
+        "kanji": "スイス",
+        "kana": "スイス",
+        "romaji": "suisu",
+        "meaning": "Swiss"
+      },
+      {
+        "kanji": "フランス",
+        "kana": "フランス",
+        "romaji": "furansu",
+        "meaning": "Prancis"
+      },
+      {
+        "kanji": "ジャカルタ",
+        "kana": "ジャカルタ",
+        "romaji": "jakaruta",
+        "meaning": "Jakarta"
+      },
+      {
+        "kanji": "バンコク",
+        "kana": "バンコク",
+        "romaji": "bankoku",
+        "meaning": "Bangkok"
+      },
+      {
+        "kanji": "ベルリン",
+        "kana": "ベルリン",
+        "romaji": "berurin",
+        "meaning": "Berlin"
+      },
+      {
+        "kanji": "新大阪",
+        "kana": "しんおおさか",
+        "romaji": "shin osaka",
+        "meaning": "Shin-Osaka (nama stasiun di Osaka)"
+      },
+      {
+        "kanji": "たばこ",
+        "kana": "たばこ",
+        "romaji": "tabako",
+        "meaning": "tembakau; rokok"
+      },
+      {
+        "kanji": "～でございます",
+        "kana": "～でございます",
+        "romaji": "~de gozaimasu",
+        "meaning": "adalah (bentuk sopan dari です)"
       }
     ]
   },
@@ -1031,6 +1343,228 @@
         "kana": "つぎ",
         "romaji": "tsugi",
         "meaning": "berikutnya"
+      },
+      {
+        "kanji": "デパート",
+        "kana": "デパート",
+        "romaji": "depato",
+        "meaning": "toko serba ada; department store"
+      },
+      {
+        "kanji": "銀行",
+        "kana": "ぎんこう",
+        "romaji": "ginko",
+        "meaning": "bank"
+      },
+      {
+        "kanji": "郵便局",
+        "kana": "ゆうびんきょく",
+        "romaji": "yubinkyoku",
+        "meaning": "kantor pos"
+      },
+      {
+        "kanji": "図書館",
+        "kana": "としょかん",
+        "romaji": "toshokan",
+        "meaning": "perpustakaan"
+      },
+      {
+        "kanji": "美術館",
+        "kana": "びじゅつかん",
+        "romaji": "bijutsukan",
+        "meaning": "museum seni; galeri seni"
+      },
+      {
+        "kanji": "何時",
+        "kana": "なんじ",
+        "romaji": "nanji",
+        "meaning": "jam berapa"
+      },
+      {
+        "kanji": "何分",
+        "kana": "なんぷん",
+        "romaji": "nanpun",
+        "meaning": "menit ke berapa; berapa menit"
+      },
+      {
+        "kanji": "おととい",
+        "kana": "おととい",
+        "romaji": "ototoi",
+        "meaning": "kemarin lusa"
+      },
+      {
+        "kanji": "きのう",
+        "kana": "きのう",
+        "romaji": "kino",
+        "meaning": "kemarin"
+      },
+      {
+        "kanji": "きょう",
+        "kana": "きょう",
+        "romaji": "kyo",
+        "meaning": "hari ini"
+      },
+      {
+        "kanji": "あした",
+        "kana": "あした",
+        "romaji": "ashita",
+        "meaning": "besok"
+      },
+      {
+        "kanji": "あさって",
+        "kana": "あさって",
+        "romaji": "asatte",
+        "meaning": "lusa"
+      },
+      {
+        "kanji": "けさ",
+        "kana": "けさ",
+        "romaji": "kesa",
+        "meaning": "pagi ini"
+      },
+      {
+        "kanji": "今晩",
+        "kana": "こんばん",
+        "romaji": "konban",
+        "meaning": "malam ini"
+      },
+      {
+        "kanji": "休み",
+        "kana": "やすみ",
+        "romaji": "yasumi",
+        "meaning": "libur; hari libur; istirahat"
+      },
+      {
+        "kanji": "昼休み",
+        "kana": "ひるやすみ",
+        "romaji": "hiruyasumi",
+        "meaning": "istirahat makan siang"
+      },
+      {
+        "kanji": "試験",
+        "kana": "しけん",
+        "romaji": "shiken",
+        "meaning": "ujian"
+      },
+      {
+        "kanji": "会議",
+        "kana": "かいぎ",
+        "romaji": "kaigi",
+        "meaning": "rapat; konferensi"
+      },
+      {
+        "kanji": "映画",
+        "kana": "えいが",
+        "romaji": "eiga",
+        "meaning": "film"
+      },
+      {
+        "kanji": "～から",
+        "kana": "～から",
+        "romaji": "~kara",
+        "meaning": "dari ～"
+      },
+      {
+        "kanji": "～まで",
+        "kana": "～まで",
+        "romaji": "~made",
+        "meaning": "sampai ～"
+      },
+      {
+        "kanji": "～と～",
+        "kana": "～と～",
+        "romaji": "~to~",
+        "meaning": "dan (menghubungkan kata benda)"
+      },
+      {
+        "kanji": "大変ですね",
+        "kana": "たいへんですね",
+        "romaji": "taihendesune",
+        "meaning": "kasihan ya; berat juga ya"
+      },
+      {
+        "kanji": "番号",
+        "kana": "ばんごう",
+        "romaji": "bango",
+        "meaning": "nomor"
+      },
+      {
+        "kanji": "何番",
+        "kana": "なんばん",
+        "romaji": "nanban",
+        "meaning": "nomor berapa"
+      },
+      {
+        "kanji": "そちら",
+        "kana": "そちら",
+        "romaji": "sochira",
+        "meaning": "di sana; tempat Anda"
+      },
+      {
+        "kanji": "ニューヨーク",
+        "kana": "ニューヨーク",
+        "romaji": "nyuyoku",
+        "meaning": "New York"
+      },
+      {
+        "kanji": "ペキン",
+        "kana": "ペキン",
+        "romaji": "pekin",
+        "meaning": "Beijing"
+      },
+      {
+        "kanji": "ロサンゼルス",
+        "kana": "ロサンゼルス",
+        "romaji": "rosanzerusu",
+        "meaning": "Los Angeles"
+      },
+      {
+        "kanji": "ロンドン",
+        "kana": "ロンドン",
+        "romaji": "rondon",
+        "meaning": "London"
+      },
+      {
+        "kanji": "えーと",
+        "kana": "えーと",
+        "romaji": "eeto",
+        "meaning": "hmm; sebentar ya"
+      },
+      {
+        "kanji": "104",
+        "kana": "104",
+        "romaji": "ichimaru yon",
+        "meaning": "layanan informasi; nomor 104"
+      },
+      {
+        "kanji": "お願いします",
+        "kana": "おねがいします",
+        "romaji": "onegaishimasu",
+        "meaning": "tolong; mohon"
+      },
+      {
+        "kanji": "かしこまりました",
+        "kana": "かしこまりました",
+        "romaji": "kashikomarimashita",
+        "meaning": "baiklah; siap (sopan)"
+      },
+      {
+        "kanji": "お問い合わせの番号",
+        "kana": "おといあわせのばんごう",
+        "romaji": "otoiawasenobango",
+        "meaning": "nomor yang ditanyakan"
+      },
+      {
+        "kanji": "ありがとうございました",
+        "kana": "ありがとうございました",
+        "romaji": "arigato gozaimashita",
+        "meaning": "terima kasih banyak (lampau)"
+      },
+      {
+        "kanji": "バンコク",
+        "kana": "バンコク",
+        "romaji": "bankoku",
+        "meaning": "Bangkok"
       }
     ]
   },
@@ -1253,6 +1787,258 @@
         "kana": "だれ",
         "romaji": "dare",
         "meaning": "siapa"
+      },
+      {
+        "kanji": "スーパー",
+        "kana": "スーパー",
+        "romaji": "supa",
+        "meaning": "supermarket"
+      },
+      {
+        "kanji": "人",
+        "kana": "ひと",
+        "romaji": "hito",
+        "meaning": "orang"
+      },
+      {
+        "kanji": "彼",
+        "kana": "かれ",
+        "romaji": "kare",
+        "meaning": "dia (laki-laki); pacar laki-laki"
+      },
+      {
+        "kanji": "彼女",
+        "kana": "かのじょ",
+        "romaji": "kanojo",
+        "meaning": "dia (perempuan); pacar perempuan"
+      },
+      {
+        "kanji": "先週",
+        "kana": "せんしゅう",
+        "romaji": "senshu",
+        "meaning": "minggu lalu"
+      },
+      {
+        "kanji": "今週",
+        "kana": "こんしゅう",
+        "romaji": "konshu",
+        "meaning": "minggu ini"
+      },
+      {
+        "kanji": "先月",
+        "kana": "せんげつ",
+        "romaji": "sengetsu",
+        "meaning": "bulan lalu"
+      },
+      {
+        "kanji": "今月",
+        "kana": "こんげつ",
+        "romaji": "kongetsu",
+        "meaning": "bulan ini"
+      },
+      {
+        "kanji": "来月",
+        "kana": "らいげつ",
+        "romaji": "raigetsu",
+        "meaning": "bulan depan"
+      },
+      {
+        "kanji": "ことし",
+        "kana": "ことし",
+        "romaji": "kotoshi",
+        "meaning": "tahun ini"
+      },
+      {
+        "kanji": "来年",
+        "kana": "らいねん",
+        "romaji": "rainen",
+        "meaning": "tahun depan"
+      },
+      {
+        "kanji": "～年",
+        "kana": "～ねん",
+        "romaji": "~nen",
+        "meaning": "... tahun (akhiran tahun)"
+      },
+      {
+        "kanji": "何年",
+        "kana": "なんねん",
+        "romaji": "nannen",
+        "meaning": "tahun berapa"
+      },
+      {
+        "kanji": "1日",
+        "kana": "ついたち",
+        "romaji": "tsuitachi",
+        "meaning": "tanggal 1"
+      },
+      {
+        "kanji": "2日",
+        "kana": "ふつか",
+        "romaji": "futsuka",
+        "meaning": "tanggal 2; dua hari"
+      },
+      {
+        "kanji": "3日",
+        "kana": "みっか",
+        "romaji": "mikka",
+        "meaning": "tanggal 3; tiga hari"
+      },
+      {
+        "kanji": "4日",
+        "kana": "よっか",
+        "romaji": "yokka",
+        "meaning": "tanggal 4; empat hari"
+      },
+      {
+        "kanji": "5日",
+        "kana": "いつか",
+        "romaji": "itsuka",
+        "meaning": "tanggal 5; lima hari"
+      },
+      {
+        "kanji": "6日",
+        "kana": "むいか",
+        "romaji": "muika",
+        "meaning": "tanggal 6; enam hari"
+      },
+      {
+        "kanji": "7日",
+        "kana": "なのか",
+        "romaji": "nanoka",
+        "meaning": "tanggal 7; tujuh hari"
+      },
+      {
+        "kanji": "8日",
+        "kana": "ようか",
+        "romaji": "youka",
+        "meaning": "tanggal 8; delapan hari"
+      },
+      {
+        "kanji": "9日",
+        "kana": "ここのか",
+        "romaji": "kokonoka",
+        "meaning": "tanggal 9; sembilan hari"
+      },
+      {
+        "kanji": "10日",
+        "kana": "とおか",
+        "romaji": "tooka",
+        "meaning": "tanggal 10; sepuluh hari"
+      },
+      {
+        "kanji": "14日",
+        "kana": "じゅうよっか",
+        "romaji": "juuyokka",
+        "meaning": "tanggal 14; empat belas hari"
+      },
+      {
+        "kanji": "20日",
+        "kana": "はつか",
+        "romaji": "hatsuka",
+        "meaning": "tanggal 20; dua puluh hari"
+      },
+      {
+        "kanji": "24日",
+        "kana": "にじゅうよっか",
+        "romaji": "nijuuyokka",
+        "meaning": "tanggal 24; dua puluh empat hari"
+      },
+      {
+        "kanji": "～日",
+        "kana": "～にち",
+        "romaji": "~nichi",
+        "meaning": "tanggal ～; ～ hari"
+      },
+      {
+        "kanji": "何日",
+        "kana": "なんにち",
+        "romaji": "nannichi",
+        "meaning": "tanggal berapa; berapa hari"
+      },
+      {
+        "kanji": "いつ",
+        "kana": "いつ",
+        "romaji": "itsu",
+        "meaning": "kapan"
+      },
+      {
+        "kanji": "誕生日",
+        "kana": "たんじょうび",
+        "romaji": "tanjobi",
+        "meaning": "ulang tahun"
+      },
+      {
+        "kanji": "そうですね",
+        "kana": "そうですね",
+        "romaji": "sodesune",
+        "meaning": "ya, benar begitu"
+      },
+      {
+        "kanji": "ありがとうございました",
+        "kana": "ありがとうございました",
+        "romaji": "arigato gozaimashita",
+        "meaning": "terima kasih banyak"
+      },
+      {
+        "kanji": "どういたしまして",
+        "kana": "どういたしまして",
+        "romaji": "do itashimashite",
+        "meaning": "sama-sama"
+      },
+      {
+        "kanji": "～番線",
+        "kana": "～ばんせん",
+        "romaji": "~bansen",
+        "meaning": "jalur/peron nomor ～"
+      },
+      {
+        "kanji": "次の",
+        "kana": "つぎの",
+        "romaji": "tsugino",
+        "meaning": "berikutnya"
+      },
+      {
+        "kanji": "普通",
+        "kana": "ふつう",
+        "romaji": "futsu",
+        "meaning": "kereta lokal/biasa"
+      },
+      {
+        "kanji": "急行",
+        "kana": "きゅうこう",
+        "romaji": "kyuko",
+        "meaning": "kereta cepat; ekspres"
+      },
+      {
+        "kanji": "特急",
+        "kana": "とっきゅう",
+        "romaji": "tokkyu",
+        "meaning": "kereta ekspres tercepat; tokkyuu"
+      },
+      {
+        "kanji": "甲子園",
+        "kana": "こうしえん",
+        "romaji": "koshien",
+        "meaning": "Koshien (nama daerah dekat Osaka)"
+      },
+      {
+        "kanji": "大阪城",
+        "kana": "おおさかじょう",
+        "romaji": "osakajo",
+        "meaning": "Istana Osaka"
+      },
+      {
+        "kanji": "博多",
+        "kana": "はかた",
+        "romaji": "hakata",
+        "meaning": "Hakata (nama daerah di Kyushu)"
+      },
+      {
+        "kanji": "伏見",
+        "kana": "ふしみ",
+        "romaji": "fushimi",
+        "meaning": "Fushimi (nama daerah di Kyoto)"
       }
     ]
   },
@@ -1467,6 +2253,156 @@
         "romaji": "atode",
         "meaning": "nanti",
         "minnaAudioUrl": "/audio/vocab/%E3%81%82%E3%81%A8%E3%81%A7__%E5%BE%8C%E3%81%A7__1a80a7a9.mp3"
+      },
+      {
+        "kanji": "朝ごはん",
+        "kana": "あさごはん",
+        "romaji": "asagohan",
+        "meaning": "makan pagi; sarapan"
+      },
+      {
+        "kanji": "昼ごはん",
+        "kana": "ひるごはん",
+        "romaji": "hirugohan",
+        "meaning": "makan siang"
+      },
+      {
+        "kanji": "晩ごはん",
+        "kana": "ばんごはん",
+        "romaji": "bangohan",
+        "meaning": "makan malam"
+      },
+      {
+        "kanji": "紅茶",
+        "kana": "こうちゃ",
+        "romaji": "kocha",
+        "meaning": "teh hitam"
+      },
+      {
+        "kanji": "酒",
+        "kana": "さけ",
+        "romaji": "sake",
+        "meaning": "minuman beralkohol; sake"
+      },
+      {
+        "kanji": "ビデオ",
+        "kana": "ビデオ",
+        "romaji": "bideo",
+        "meaning": "video; VCR"
+      },
+      {
+        "kanji": "庭",
+        "kana": "にわ",
+        "romaji": "niwa",
+        "meaning": "taman"
+      },
+      {
+        "kanji": "宿題",
+        "kana": "しゅくだい",
+        "romaji": "shukudai",
+        "meaning": "pekerjaan rumah (PR)"
+      },
+      {
+        "kanji": "テニス",
+        "kana": "テニス",
+        "romaji": "tenisu",
+        "meaning": "tenis"
+      },
+      {
+        "kanji": "サッカー",
+        "kana": "サッカー",
+        "romaji": "sakka",
+        "meaning": "sepak bola"
+      },
+      {
+        "kanji": "花見",
+        "kana": "はなみ",
+        "romaji": "hanami",
+        "meaning": "melihat bunga sakura (hanami)"
+      },
+      {
+        "kanji": "何",
+        "kana": "なに",
+        "romaji": "nani",
+        "meaning": "apa"
+      },
+      {
+        "kanji": "ちょっと",
+        "kana": "ちょっと",
+        "romaji": "chotto",
+        "meaning": "sebentar; sedikit"
+      },
+      {
+        "kanji": "いつも",
+        "kana": "いつも",
+        "romaji": "itsumo",
+        "meaning": "selalu; biasanya"
+      },
+      {
+        "kanji": "時々",
+        "kana": "ときどき",
+        "romaji": "tokidoki",
+        "meaning": "kadang-kadang"
+      },
+      {
+        "kanji": "ええ",
+        "kana": "ええ",
+        "romaji": "ee",
+        "meaning": "ya"
+      },
+      {
+        "kanji": "いいですね",
+        "kana": "いいですね",
+        "romaji": "iidesune",
+        "meaning": "bagus ya; enak ya"
+      },
+      {
+        "kanji": "わかりました",
+        "kana": "わかりました",
+        "romaji": "wakarimashita",
+        "meaning": "mengerti; baiklah"
+      },
+      {
+        "kanji": "何ですか",
+        "kana": "なんですか",
+        "romaji": "nandesuka",
+        "meaning": "ada apa?; ya? (jawaban saat dipanggil)"
+      },
+      {
+        "kanji": "じゃ、また",
+        "kana": "じゃ、また",
+        "romaji": "ja mata",
+        "meaning": "sampai jumpa [besok]"
+      },
+      {
+        "kanji": "メキシコ",
+        "kana": "メキシコ",
+        "romaji": "mekishiko",
+        "meaning": "Meksiko"
+      },
+      {
+        "kanji": "映画",
+        "kana": "えいが",
+        "romaji": "eiga",
+        "meaning": "film"
+      },
+      {
+        "kanji": "CD",
+        "kana": "CD",
+        "romaji": "cd",
+        "meaning": "CD; cakram padat"
+      },
+      {
+        "kanji": "レストラン",
+        "kana": "レストラン",
+        "romaji": "resutoran",
+        "meaning": "restoran"
+      },
+      {
+        "kanji": "大阪城公園",
+        "kana": "おおさかじょうこうえん",
+        "romaji": "osakajokoen",
+        "meaning": "Taman Istana Osaka"
       }
     ]
   },
@@ -1685,6 +2621,180 @@
         "kana": "どうぞ",
         "romaji": "douzo",
         "meaning": "silakan"
+      },
+      {
+        "kanji": "手",
+        "kana": "て",
+        "romaji": "te",
+        "meaning": "tangan; lengan"
+      },
+      {
+        "kanji": "ケータイ",
+        "kana": "ケータイ",
+        "romaji": "ketai",
+        "meaning": "ponsel; telepon seluler"
+      },
+      {
+        "kanji": "メール",
+        "kana": "メール",
+        "romaji": "meru",
+        "meaning": "surel; email"
+      },
+      {
+        "kanji": "年賀状",
+        "kana": "ねんがじょう",
+        "romaji": "nengajo",
+        "meaning": "kartu ucapan Tahun Baru"
+      },
+      {
+        "kanji": "パンチ",
+        "kana": "パンチ",
+        "romaji": "panchi",
+        "meaning": "pembuat lubang kertas; pukulan"
+      },
+      {
+        "kanji": "ホッチキス",
+        "kana": "ホッチキス",
+        "romaji": "hotchikisu",
+        "meaning": "stepler; pengokot"
+      },
+      {
+        "kanji": "セロテープ",
+        "kana": "セロテープ",
+        "romaji": "serotepu",
+        "meaning": "selotip; isolasi kertas"
+      },
+      {
+        "kanji": "消しゴム",
+        "kana": "けしゴム",
+        "romaji": "keshigomu",
+        "meaning": "penghapus"
+      },
+      {
+        "kanji": "紙",
+        "kana": "かみ",
+        "romaji": "kami",
+        "meaning": "kertas"
+      },
+      {
+        "kanji": "シャツ",
+        "kana": "シャツ",
+        "romaji": "shatsu",
+        "meaning": "kemeja"
+      },
+      {
+        "kanji": "クリスマス",
+        "kana": "クリスマス",
+        "romaji": "kurisumasu",
+        "meaning": "Natal"
+      },
+      {
+        "kanji": "父",
+        "kana": "ちち",
+        "romaji": "chichi",
+        "meaning": "ayah (saya)"
+      },
+      {
+        "kanji": "母",
+        "kana": "はは",
+        "romaji": "haha",
+        "meaning": "ibu (saya)"
+      },
+      {
+        "kanji": "お父さん",
+        "kana": "おとうさん",
+        "romaji": "otosan",
+        "meaning": "ayah (orang lain); ayah (sapaan)"
+      },
+      {
+        "kanji": "お母さん",
+        "kana": "おかあさん",
+        "romaji": "okasan",
+        "meaning": "ibu (orang lain); ibu (sapaan)"
+      },
+      {
+        "kanji": "これから",
+        "kana": "これから",
+        "romaji": "korekara",
+        "meaning": "mulai sekarang; sebentar lagi"
+      },
+      {
+        "kanji": "すてきですね",
+        "kana": "すてきですね",
+        "romaji": "sutekidesune",
+        "meaning": "bagus sekali ya!; indah sekali ya!"
+      },
+      {
+        "kanji": "いらっしゃい",
+        "kana": "いらっしゃい",
+        "romaji": "irasshai",
+        "meaning": "selamat datang; silakan masuk"
+      },
+      {
+        "kanji": "どうぞお上がりください",
+        "kana": "どうぞおあがりください",
+        "romaji": "dozo oagari kudasai",
+        "meaning": "silakan masuk"
+      },
+      {
+        "kanji": "失礼します",
+        "kana": "しつれいします",
+        "romaji": "shitsureishimasu",
+        "meaning": "permisi; saya masuk (sopan)"
+      },
+      {
+        "kanji": "いかがですか",
+        "kana": "いかがですか",
+        "romaji": "ikagadesuka",
+        "meaning": "bagaimana?; mau mencoba ～? (menawarkan)"
+      },
+      {
+        "kanji": "いただきます",
+        "kana": "いただきます",
+        "romaji": "itadakimasu",
+        "meaning": "terima kasih; saya mulai makan (ucapan sebelum makan)"
+      },
+      {
+        "kanji": "ごちそうさま",
+        "kana": "ごちそうさま",
+        "romaji": "gochisosama",
+        "meaning": "terima kasih, sudah kenyang (ucapan setelah makan)"
+      },
+      {
+        "kanji": "スペイン",
+        "kana": "スペイン",
+        "romaji": "supein",
+        "meaning": "Spanyol"
+      },
+      {
+        "kanji": "ファクス",
+        "kana": "ファクス",
+        "romaji": "fakusu",
+        "meaning": "faks"
+      },
+      {
+        "kanji": "ワープロ",
+        "kana": "ワープロ",
+        "romaji": "wapuro",
+        "meaning": "pengolah kata"
+      },
+      {
+        "kanji": "ごめんください",
+        "kana": "ごめんください",
+        "romaji": "gomenkudasai",
+        "meaning": "permisi; ada orang? (saat bertamu)"
+      },
+      {
+        "kanji": "旅行",
+        "kana": "りょこう",
+        "romaji": "ryoko",
+        "meaning": "perjalanan; wisata"
+      },
+      {
+        "kanji": "ヨーロッパ",
+        "kana": "ヨーロッパ",
+        "romaji": "yoroppa",
+        "meaning": "Eropa"
       }
     ]
   },
@@ -1879,6 +2989,240 @@
         "kana": "そして",
         "romaji": "soshite",
         "meaning": "dan"
+      },
+      {
+        "kanji": "ハンサム",
+        "kana": "ハンサム",
+        "romaji": "hansamu",
+        "meaning": "tampan"
+      },
+      {
+        "kanji": "静か",
+        "kana": "しずか",
+        "romaji": "shizuka",
+        "meaning": "tenang; sepi"
+      },
+      {
+        "kanji": "にぎやか",
+        "kana": "にぎやか",
+        "romaji": "nigiyaka",
+        "meaning": "ramai; meriah"
+      },
+      {
+        "kanji": "有名",
+        "kana": "ゆうめい",
+        "romaji": "yumei",
+        "meaning": "terkenal"
+      },
+      {
+        "kanji": "親切",
+        "kana": "しんせつ",
+        "romaji": "shinsetsu",
+        "meaning": "baik hati; ramah; perhatian"
+      },
+      {
+        "kanji": "元気",
+        "kana": "げんき",
+        "romaji": "genki",
+        "meaning": "sehat; bersemangat"
+      },
+      {
+        "kanji": "便利",
+        "kana": "べんり",
+        "romaji": "benri",
+        "meaning": "praktis; nyaman"
+      },
+      {
+        "kanji": "すてき",
+        "kana": "すてき",
+        "romaji": "suteki",
+        "meaning": "bagus; indah; menyenangkan"
+      },
+      {
+        "kanji": "白い",
+        "kana": "しろい",
+        "romaji": "shiroi",
+        "meaning": "putih"
+      },
+      {
+        "kanji": "黒い",
+        "kana": "くろい",
+        "romaji": "kuroi",
+        "meaning": "hitam"
+      },
+      {
+        "kanji": "赤い",
+        "kana": "あかい",
+        "romaji": "akai",
+        "meaning": "merah"
+      },
+      {
+        "kanji": "青い",
+        "kana": "あおい",
+        "romaji": "aoi",
+        "meaning": "biru"
+      },
+      {
+        "kanji": "桜",
+        "kana": "さくら",
+        "romaji": "sakura",
+        "meaning": "bunga sakura"
+      },
+      {
+        "kanji": "山",
+        "kana": "やま",
+        "romaji": "yama",
+        "meaning": "gunung"
+      },
+      {
+        "kanji": "食べ物",
+        "kana": "たべもの",
+        "romaji": "tabemono",
+        "meaning": "makanan"
+      },
+      {
+        "kanji": "所",
+        "kana": "ところ",
+        "romaji": "tokoro",
+        "meaning": "tempat"
+      },
+      {
+        "kanji": "寮",
+        "kana": "りょう",
+        "romaji": "ryo",
+        "meaning": "asrama"
+      },
+      {
+        "kanji": "レストラン",
+        "kana": "レストラン",
+        "romaji": "resutoran",
+        "meaning": "restoran"
+      },
+      {
+        "kanji": "仕事",
+        "kana": "しごと",
+        "romaji": "shigoto",
+        "meaning": "pekerjaan; kerja"
+      },
+      {
+        "kanji": "どう",
+        "kana": "どう",
+        "romaji": "do",
+        "meaning": "bagaimana"
+      },
+      {
+        "kanji": "～が、～",
+        "kana": "～が、～",
+        "romaji": "~ga, ~",
+        "meaning": "～, tapi ～"
+      },
+      {
+        "kanji": "お元気ですか",
+        "kana": "おげんきですか",
+        "romaji": "ogenkidesuka",
+        "meaning": "apa kabar?"
+      },
+      {
+        "kanji": "そうですね",
+        "kana": "そうですね",
+        "romaji": "sodesune",
+        "meaning": "hmm, bagaimana ya... (saat berpikir)"
+      },
+      {
+        "kanji": "もう一杯いかがですか",
+        "kana": "もういっぱいいかがですか",
+        "romaji": "mo ippai ikagadesuka",
+        "meaning": "mau tambah satu gelas lagi?"
+      },
+      {
+        "kanji": "けっこうです",
+        "kana": "けっこうです",
+        "romaji": "kekkodesu",
+        "meaning": "tidak, terima kasih; cukup"
+      },
+      {
+        "kanji": "もう～です",
+        "kana": "もう～です",
+        "romaji": "mou ~ desu",
+        "meaning": "sudah ～[, kan?]"
+      },
+      {
+        "kanji": "そろそろ失礼します",
+        "kana": "そろそろしつれいします",
+        "romaji": "sorosoro shitsureishimasu",
+        "meaning": "permisi, saya harus pergi sekarang"
+      },
+      {
+        "kanji": "いいえ",
+        "kana": "いいえ",
+        "romaji": "iie",
+        "meaning": "tidak; sama-sama"
+      },
+      {
+        "kanji": "またいらっしゃってください",
+        "kana": "またいらっしゃってください",
+        "romaji": "mata irasshatte kudasai",
+        "meaning": "silakan datang lagi"
+      },
+      {
+        "kanji": "シャンハイ",
+        "kana": "シャンハイ",
+        "romaji": "shanhai",
+        "meaning": "Shanghai"
+      },
+      {
+        "kanji": "金閣寺",
+        "kana": "きんかくじ",
+        "romaji": "kinkakuji",
+        "meaning": "Kuil Kinkaku (Paviliun Emas)"
+      },
+      {
+        "kanji": "奈良公園",
+        "kana": "ならこうえん",
+        "romaji": "narakoen",
+        "meaning": "Taman Nara"
+      },
+      {
+        "kanji": "富士山",
+        "kana": "ふじさん",
+        "romaji": "fujisan",
+        "meaning": "Gunung Fuji"
+      },
+      {
+        "kanji": "「七人の侍」",
+        "kana": "「しちにんのさむらい」",
+        "romaji": "shichinin no samurai",
+        "meaning": "\"Tujuh Samurai\" (film klasik Akira Kurosawa)"
+      },
+      {
+        "kanji": "車",
+        "kana": "くるま",
+        "romaji": "kuruma",
+        "meaning": "mobil; kendaraan"
+      },
+      {
+        "kanji": "勉強",
+        "kana": "べんきょう",
+        "romaji": "benkyo",
+        "meaning": "belajar"
+      },
+      {
+        "kanji": "どれ",
+        "kana": "どれ",
+        "romaji": "dore",
+        "meaning": "yang mana (dari tiga atau lebih)"
+      },
+      {
+        "kanji": "日本の生活に慣れましたか",
+        "kana": "にほんのせいかつになれましたか",
+        "romaji": "nihonno seikatsuni naremashitaka",
+        "meaning": "sudah terbiasa dengan kehidupan di Jepang?"
+      },
+      {
+        "kanji": "琵琶湖",
+        "kana": "びわこ",
+        "romaji": "biwako",
+        "meaning": "Danau Biwa"
       }
     ]
   },
@@ -2034,6 +3378,210 @@
         "kana": "から",
         "romaji": "kara",
         "meaning": "karena"
+      },
+      {
+        "kanji": "飲み物",
+        "kana": "のみもの",
+        "romaji": "nomimono",
+        "meaning": "minuman"
+      },
+      {
+        "kanji": "野球",
+        "kana": "やきゅう",
+        "romaji": "yakyu",
+        "meaning": "bisbol"
+      },
+      {
+        "kanji": "クラシック",
+        "kana": "クラシック",
+        "romaji": "kurashikku",
+        "meaning": "musik klasik"
+      },
+      {
+        "kanji": "ジャズ",
+        "kana": "ジャズ",
+        "romaji": "jazu",
+        "meaning": "jazz"
+      },
+      {
+        "kanji": "コンサート",
+        "kana": "コンサート",
+        "romaji": "konsato",
+        "meaning": "konser"
+      },
+      {
+        "kanji": "カラオケ",
+        "kana": "カラオケ",
+        "romaji": "karaoke",
+        "meaning": "karaoke"
+      },
+      {
+        "kanji": "歌舞伎",
+        "kana": "かぶき",
+        "romaji": "kabuki",
+        "meaning": "Kabuki (drama musikal tradisional Jepang)"
+      },
+      {
+        "kanji": "絵",
+        "kana": "え",
+        "romaji": "e",
+        "meaning": "gambar; lukisan"
+      },
+      {
+        "kanji": "字",
+        "kana": "じ",
+        "romaji": "ji",
+        "meaning": "huruf; aksara"
+      },
+      {
+        "kanji": "漢字",
+        "kana": "かんじ",
+        "romaji": "kanji",
+        "meaning": "huruf kanji; aksara Tionghoa"
+      },
+      {
+        "kanji": "ひらがな",
+        "kana": "ひらがな",
+        "romaji": "hiragana",
+        "meaning": "huruf hiragana"
+      },
+      {
+        "kanji": "かたかな",
+        "kana": "かたかな",
+        "romaji": "katakana",
+        "meaning": "huruf katakana"
+      },
+      {
+        "kanji": "ローマ字",
+        "kana": "ローマじ",
+        "romaji": "romaji",
+        "meaning": "huruf Latin; huruf Romawi"
+      },
+      {
+        "kanji": "細かいお金",
+        "kana": "こまかいおかね",
+        "romaji": "komakai okane",
+        "meaning": "uang kecil; uang receh"
+      },
+      {
+        "kanji": "チケット",
+        "kana": "チケット",
+        "romaji": "chiketto",
+        "meaning": "tiket"
+      },
+      {
+        "kanji": "アルバイト",
+        "kana": "アルバイト",
+        "romaji": "arubaito",
+        "meaning": "pekerjaan paruh waktu; arubaito"
+      },
+      {
+        "kanji": "ご主人",
+        "kana": "ごしゅじん",
+        "romaji": "goshujin",
+        "meaning": "suami (orang lain)"
+      },
+      {
+        "kanji": "夫",
+        "kana": "おっと",
+        "romaji": "otto",
+        "meaning": "suami (saya)"
+      },
+      {
+        "kanji": "奥さん",
+        "kana": "おくさん",
+        "romaji": "okusan",
+        "meaning": "istri (orang lain)"
+      },
+      {
+        "kanji": "妻",
+        "kana": "つま",
+        "romaji": "tsuma",
+        "meaning": "istri (saya)"
+      },
+      {
+        "kanji": "子ども",
+        "kana": "こども",
+        "romaji": "kodomo",
+        "meaning": "anak"
+      },
+      {
+        "kanji": "たくさん",
+        "kana": "たくさん",
+        "romaji": "takusan",
+        "meaning": "banyak"
+      },
+      {
+        "kanji": "早く、速く",
+        "kana": "はやく",
+        "romaji": "hayaku",
+        "meaning": "cepat; pagi-pagi; lekas"
+      },
+      {
+        "kanji": "貸してください",
+        "kana": "かしてください",
+        "romaji": "kashite kudasai",
+        "meaning": "tolong pinjamkan"
+      },
+      {
+        "kanji": "いいですよ",
+        "kana": "いいですよ",
+        "romaji": "iidesuyo",
+        "meaning": "tentu; boleh"
+      },
+      {
+        "kanji": "残念です",
+        "kana": "ざんねんです",
+        "romaji": "zannendesu",
+        "meaning": "sayang sekali; maaf"
+      },
+      {
+        "kanji": "ああ",
+        "kana": "ああ",
+        "romaji": "a",
+        "meaning": "oh"
+      },
+      {
+        "kanji": "いっしょにいかがですか",
+        "kana": "いっしょにいかがですか",
+        "romaji": "isshoni ikagadesuka",
+        "meaning": "mau ikut bersama?"
+      },
+      {
+        "kanji": "ちょっと",
+        "kana": "ちょっと",
+        "romaji": "chotto",
+        "meaning": "agak sulit; tidak bisa (halus untuk menolak)"
+      },
+      {
+        "kanji": "だめですか",
+        "kana": "だめですか",
+        "romaji": "damedesuka",
+        "meaning": "tidak bisa ya?"
+      },
+      {
+        "kanji": "また今度お願いします",
+        "kana": "またこんどおねがいします",
+        "romaji": "mata kondo onegaishimasu",
+        "meaning": "lain kali ya, tolong tanyakan lagi"
+      },
+      {
+        "kanji": "すみません",
+        "kana": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "maaf"
+      },
+      {
+        "kanji": "もしもし",
+        "kana": "もしもし",
+        "romaji": "moshimoshi",
+        "meaning": "halo (telepon)"
+      },
+      {
+        "kanji": "小沢征爾",
+        "kana": "おざわせいじ",
+        "romaji": "ozawaseiji",
+        "meaning": "Ozawa Seiji (konduktor Jepang terkenal)"
       }
     ]
   },
@@ -2220,6 +3768,234 @@
         "kana": "おんな",
         "romaji": "onna",
         "meaning": "perempuan"
+      },
+      {
+        "kanji": "あります",
+        "kana": "あります",
+        "romaji": "arimasu",
+        "meaning": "ada (benda mati)"
+      },
+      {
+        "kanji": "います",
+        "kana": "います",
+        "romaji": "imasu",
+        "meaning": "ada (makhluk hidup)"
+      },
+      {
+        "kanji": "いろいろ",
+        "kana": "いろいろ",
+        "romaji": "iroiro",
+        "meaning": "bermacam-macam"
+      },
+      {
+        "kanji": "男の人",
+        "kana": "おとこのひと",
+        "romaji": "otokono hito",
+        "meaning": "laki-laki"
+      },
+      {
+        "kanji": "女の人",
+        "kana": "おんなのひと",
+        "romaji": "onnano hito",
+        "meaning": "perempuan"
+      },
+      {
+        "kanji": "男の子",
+        "kana": "おとこのこ",
+        "romaji": "otokono ko",
+        "meaning": "anak laki-laki"
+      },
+      {
+        "kanji": "女の子",
+        "kana": "おんなのこ",
+        "romaji": "onnano ko",
+        "meaning": "anak perempuan"
+      },
+      {
+        "kanji": "パンダ",
+        "kana": "パンダ",
+        "romaji": "panda",
+        "meaning": "panda"
+      },
+      {
+        "kanji": "象",
+        "kana": "ぞう",
+        "romaji": "zo",
+        "meaning": "gajah"
+      },
+      {
+        "kanji": "物",
+        "kana": "もの",
+        "romaji": "mono",
+        "meaning": "benda; barang"
+      },
+      {
+        "kanji": "電池",
+        "kana": "でんち",
+        "romaji": "denchi",
+        "meaning": "baterai"
+      },
+      {
+        "kanji": "箱",
+        "kana": "はこ",
+        "romaji": "hako",
+        "meaning": "kotak"
+      },
+      {
+        "kanji": "スイッチ",
+        "kana": "スイッチ",
+        "romaji": "suitchi",
+        "meaning": "sakelar"
+      },
+      {
+        "kanji": "冷蔵庫",
+        "kana": "れいぞうこ",
+        "romaji": "reizoko",
+        "meaning": "kulkas"
+      },
+      {
+        "kanji": "テーブル",
+        "kana": "テーブル",
+        "romaji": "teburu",
+        "meaning": "meja"
+      },
+      {
+        "kanji": "棚",
+        "kana": "たな",
+        "romaji": "tana",
+        "meaning": "rak"
+      },
+      {
+        "kanji": "ドア",
+        "kana": "ドア",
+        "romaji": "doa",
+        "meaning": "pintu"
+      },
+      {
+        "kanji": "窓",
+        "kana": "まど",
+        "romaji": "mado",
+        "meaning": "jendela"
+      },
+      {
+        "kanji": "ポスト",
+        "kana": "ポスト",
+        "romaji": "posuto",
+        "meaning": "kotak pos; pos"
+      },
+      {
+        "kanji": "ビル",
+        "kana": "ビル",
+        "romaji": "biru",
+        "meaning": "gedung"
+      },
+      {
+        "kanji": "ATM",
+        "kana": "ATM",
+        "romaji": "atm",
+        "meaning": "ATM; mesin tunai"
+      },
+      {
+        "kanji": "コンビニ",
+        "kana": "コンビニ",
+        "romaji": "konbini",
+        "meaning": "toko konbini; minimarket"
+      },
+      {
+        "kanji": "～屋",
+        "kana": "～や",
+        "romaji": "~ya",
+        "meaning": "toko ～; penjual ～"
+      },
+      {
+        "kanji": "乗り場",
+        "kana": "のりば",
+        "romaji": "noriba",
+        "meaning": "tempat naik (taksi, kereta, dll)"
+      },
+      {
+        "kanji": "県",
+        "kana": "けん",
+        "romaji": "ken",
+        "meaning": "prefektur"
+      },
+      {
+        "kanji": "～や～",
+        "kana": "～や～",
+        "romaji": "~ya~",
+        "meaning": "～, ～, dan sebagainya"
+      },
+      {
+        "kanji": "すみません",
+        "kana": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "maaf; permisi (memanggil)"
+      },
+      {
+        "kanji": "ナンプラー",
+        "kana": "ナンプラー",
+        "romaji": "nanpura",
+        "meaning": "nam pla (kecap ikan Thailand)"
+      },
+      {
+        "kanji": "コーナー",
+        "kana": "コーナー",
+        "romaji": "kona",
+        "meaning": "pojok; sudut; bagian"
+      },
+      {
+        "kanji": "いちばん下",
+        "kana": "いちばんした",
+        "romaji": "ichiban shita",
+        "meaning": "paling bawah"
+      },
+      {
+        "kanji": "東京ディズニーランド",
+        "kana": "とうきょうディズニーランド",
+        "romaji": "tokyo dizuniirando",
+        "meaning": "Tokyo Disneyland"
+      },
+      {
+        "kanji": "フィルム",
+        "kana": "フィルム",
+        "romaji": "firumu",
+        "meaning": "film (negatif)"
+      },
+      {
+        "kanji": "本屋",
+        "kana": "ほんや",
+        "romaji": "hon ya",
+        "meaning": "toko buku"
+      },
+      {
+        "kanji": "いちばん～",
+        "kana": "いちばん～",
+        "romaji": "ichiban~",
+        "meaning": "paling ～ (いちばんうえ: paling atas)"
+      },
+      {
+        "kanji": "～段目",
+        "kana": "～だんめ",
+        "romaji": "~danme",
+        "meaning": "rak ke-～ (だん = penghitung rak)"
+      },
+      {
+        "kanji": "チリソース",
+        "kana": "チリソース",
+        "romaji": "chirisosu",
+        "meaning": "saus sambal"
+      },
+      {
+        "kanji": "奥",
+        "kana": "おく",
+        "romaji": "oku",
+        "meaning": "belakang; bagian dalam"
+      },
+      {
+        "kanji": "スパイス・コーナー",
+        "kana": "スパイス・コーナー",
+        "romaji": "supaisu kona",
+        "meaning": "pojok bumbu"
       }
     ]
   },
@@ -2539,6 +4315,120 @@
         "kana": "よっつ",
         "romaji": "yottsu",
         "meaning": "empat buah"
+      },
+      {
+        "kanji": "5つ",
+        "kana": "いつつ",
+        "romaji": "itsutsu",
+        "meaning": "lima buah"
+      },
+      {
+        "kanji": "～人",
+        "kana": "～にん",
+        "romaji": "~nin",
+        "meaning": "～ orang (penghitung orang)"
+      },
+      {
+        "kanji": "～台",
+        "kana": "～だい",
+        "romaji": "~dai",
+        "meaning": "～ unit (penghitung mesin, mobil, dll)"
+      },
+      {
+        "kanji": "～枚",
+        "kana": "～まい",
+        "romaji": "~mai",
+        "meaning": "～ lembar (penghitung kertas, perangko, dll)"
+      },
+      {
+        "kanji": "～回",
+        "kana": "～かい",
+        "romaji": "~kai",
+        "meaning": "～ kali"
+      },
+      {
+        "kanji": "～時間",
+        "kana": "～じかん",
+        "romaji": "~jikan",
+        "meaning": "～ jam (durasi)"
+      },
+      {
+        "kanji": "かしこまりました",
+        "kana": "かしこまりました",
+        "romaji": "kashikomarimashita",
+        "meaning": "baik, siap (sangat sopan)"
+      },
+      {
+        "kanji": "いい天気ですね",
+        "kana": "いいてんきですね",
+        "romaji": "ii tenkidesune",
+        "meaning": "cuacanya bagus ya"
+      },
+      {
+        "kanji": "お出かけですか",
+        "kana": "おでかけですか",
+        "romaji": "odekakedesuka",
+        "meaning": "mau pergi keluar?"
+      },
+      {
+        "kanji": "ちょっと～まで",
+        "kana": "ちょっと～まで",
+        "romaji": "chotto ~ made",
+        "meaning": "sebentar ke ～"
+      },
+      {
+        "kanji": "行ってらっしゃい",
+        "kana": "いってらっしゃい",
+        "romaji": "itterasshai",
+        "meaning": "hati-hati jalan; sampai jumpa (ucapan ke orang yang pergi)"
+      },
+      {
+        "kanji": "行ってきます",
+        "kana": "いってきます",
+        "romaji": "itte kimasu",
+        "meaning": "saya pergi dulu; sampai jumpa (ucapan orang yang pergi)"
+      },
+      {
+        "kanji": "お願いします",
+        "kana": "おねがいします",
+        "romaji": "onegaishimasu",
+        "meaning": "tolong; mohon bantuannya"
+      },
+      {
+        "kanji": "オーストラリア",
+        "kana": "オーストラリア",
+        "romaji": "osutoraria",
+        "meaning": "Australia"
+      },
+      {
+        "kanji": "速達",
+        "kana": "そくたつ",
+        "romaji": "sokutatsu",
+        "meaning": "pos kilat; pengiriman cepat"
+      },
+      {
+        "kanji": "書留",
+        "kana": "かきとめ",
+        "romaji": "kakitome",
+        "meaning": "surat tercatat"
+      },
+      {
+        "kanji": "いらっしゃいませ",
+        "kana": "いらっしゃいませ",
+        "romaji": "irasshaimase",
+        "meaning": "selamat datang; ada yang bisa dibantu?"
+      },
+      {
+        "kanji": "行ってまいります",
+        "kana": "いってまいります",
+        "romaji": "itte mairimasu",
+        "meaning": "saya berangkat dulu (sopan); sampai jumpa"
+      },
+      {
+        "kanji": "それから",
+        "kana": "それから",
+        "romaji": "sorekara",
+        "meaning": "lalu; kemudian; dan"
       }
     ]
   },
@@ -2872,6 +4762,72 @@
         "kana": "はじめて",
         "romaji": "hajimete",
         "meaning": "pertama kali"
+      },
+      {
+        "kanji": "いい",
+        "kana": "いい",
+        "romaji": "ii",
+        "meaning": "lebih suka [kopi]; baik; bagus"
+      },
+      {
+        "kanji": "ただいま",
+        "kana": "ただいま",
+        "romaji": "tadaima",
+        "meaning": "saya pulang (ucapan saat sampai rumah)"
+      },
+      {
+        "kanji": "お帰りなさい",
+        "kana": "おかえりなさい",
+        "romaji": "okaerinasai",
+        "meaning": "selamat datang kembali; silakan masuk"
+      },
+      {
+        "kanji": "わあ、すごい人ですね",
+        "kana": "わあ、すごいひとですね",
+        "romaji": "wa sugoi hitodesune",
+        "meaning": "wah, ramai sekali orangnya ya"
+      },
+      {
+        "kanji": "疲れました",
+        "kana": "つかれました",
+        "romaji": "tsukaremashita",
+        "meaning": "saya lelah"
+      },
+      {
+        "kanji": "祇園祭",
+        "kana": "ぎおんまつり",
+        "romaji": "gionmatsuri",
+        "meaning": "Festival Gion (festival paling terkenal di Kyoto)"
+      },
+      {
+        "kanji": "香港",
+        "kana": "ホンコン",
+        "romaji": "honkon",
+        "meaning": "Hong Kong"
+      },
+      {
+        "kanji": "シンガポール",
+        "kana": "シンガポール",
+        "romaji": "shingaporu",
+        "meaning": "Singapura"
+      },
+      {
+        "kanji": "試験",
+        "kana": "しけん",
+        "romaji": "shiken",
+        "meaning": "ujian"
+      },
+      {
+        "kanji": "すごいですね",
+        "kana": "すごいですね",
+        "romaji": "sugoidesune",
+        "meaning": "hebat sekali ya"
+      },
+      {
+        "kanji": "でも",
+        "kana": "でも",
+        "romaji": "demo",
+        "meaning": "tapi; tetapi"
       }
     ]
   },
@@ -3136,6 +5092,150 @@
         "kana": "のどがかわきます",
         "romaji": "nodo ga kawakimasu",
         "meaning": "haus; tenggorokan terasa kering"
+      },
+      {
+        "kanji": "遊びます",
+        "kana": "あそびます",
+        "romaji": "asobimasu",
+        "meaning": "bermain; bersenang-senang"
+      },
+      {
+        "kanji": "泳ぎます",
+        "kana": "およぎます",
+        "romaji": "oyogimasu",
+        "meaning": "berenang"
+      },
+      {
+        "kanji": "迎えます",
+        "kana": "むかえます",
+        "romaji": "mukaemasu",
+        "meaning": "menjemput; menyambut"
+      },
+      {
+        "kanji": "疲れます",
+        "kana": "つかれます",
+        "romaji": "tsukaremasu",
+        "meaning": "lelah; menjadi lelah"
+      },
+      {
+        "kanji": "結婚します",
+        "kana": "けっこんします",
+        "romaji": "kekkonshimasu",
+        "meaning": "menikah"
+      },
+      {
+        "kanji": "買い物します",
+        "kana": "かいものします",
+        "romaji": "kaimonoshimasu",
+        "meaning": "berbelanja"
+      },
+      {
+        "kanji": "食事します",
+        "kana": "しょくじします",
+        "romaji": "shokujishimasu",
+        "meaning": "makan; bersantap"
+      },
+      {
+        "kanji": "散歩します",
+        "kana": "さんぽします",
+        "romaji": "sanposhimasu",
+        "meaning": "jalan-jalan; berjalan kaki"
+      },
+      {
+        "kanji": "おなかがすきます",
+        "kana": "おなかがすきます",
+        "romaji": "onakaga sukimasu",
+        "meaning": "lapar"
+      },
+      {
+        "kanji": "そうしましょう",
+        "kana": "そうしましょう",
+        "romaji": "so shimashou",
+        "meaning": "ayo begitu; setuju"
+      },
+      {
+        "kanji": "ご注文は",
+        "kana": "ごちゅうもんは",
+        "romaji": "gochumonwa",
+        "meaning": "pesanan Anda?"
+      },
+      {
+        "kanji": "お待ちください",
+        "kana": "おまちください",
+        "romaji": "omachi kudasai",
+        "meaning": "mohon tunggu"
+      },
+      {
+        "kanji": "～でございます",
+        "kana": "～でございます",
+        "romaji": "~de gozaimasu",
+        "meaning": "adalah (bentuk sopan dari です)"
+      },
+      {
+        "kanji": "別々に",
+        "kana": "べつべつに",
+        "romaji": "betsubetsuni",
+        "meaning": "terpisah; sendiri-sendiri"
+      },
+      {
+        "kanji": "出します",
+        "kana": "だします",
+        "romaji": "dashimasu",
+        "meaning": "mengirim [surat]"
+      },
+      {
+        "kanji": "入ります",
+        "kana": "はいります",
+        "romaji": "hairimasu",
+        "meaning": "masuk [kafe]"
+      },
+      {
+        "kanji": "出ます",
+        "kana": "でます",
+        "romaji": "demasu",
+        "meaning": "keluar [dari kafe]"
+      },
+      {
+        "kanji": "市役所",
+        "kana": "しやくしょ",
+        "romaji": "shiyakusho",
+        "meaning": "kantor walikota; balai kota"
+      },
+      {
+        "kanji": "経済",
+        "kana": "けいざい",
+        "romaji": "keizai",
+        "meaning": "ekonomi"
+      },
+      {
+        "kanji": "会議",
+        "kana": "かいぎ",
+        "romaji": "kaigi",
+        "meaning": "rapat; konferensi"
+      },
+      {
+        "kanji": "登録",
+        "kana": "とうろく",
+        "romaji": "toroku",
+        "meaning": "pendaftaran; registrasi"
+      },
+      {
+        "kanji": "おなかがいっぱいです",
+        "kana": "おなかがいっぱいです",
+        "romaji": "onakaga ippaidesu",
+        "meaning": "kenyang"
+      },
+      {
+        "kanji": "そうですね",
+        "kana": "そうですね",
+        "romaji": "sodesune",
+        "meaning": "saya setuju; ya, benar"
+      },
+      {
+        "kanji": "ロシア",
+        "kana": "ロシア",
+        "romaji": "roshia",
+        "meaning": "Rusia"
       }
     ]
   },
@@ -3479,6 +5579,180 @@
         "kana": "おつり",
         "romaji": "otsuri",
         "meaning": "uang kembalian"
+      },
+      {
+        "kanji": "つけます",
+        "kana": "つけます",
+        "romaji": "tsukemasu",
+        "meaning": "menyalakan"
+      },
+      {
+        "kanji": "消します",
+        "kana": "けします",
+        "romaji": "keshimasu",
+        "meaning": "mematikan"
+      },
+      {
+        "kanji": "開けます",
+        "kana": "あけます",
+        "romaji": "akemasu",
+        "meaning": "membuka"
+      },
+      {
+        "kanji": "閉めます",
+        "kana": "しめます",
+        "romaji": "shimemasu",
+        "meaning": "menutup"
+      },
+      {
+        "kanji": "急ぎます",
+        "kana": "いそぎます",
+        "romaji": "isogimasu",
+        "meaning": "bergegas; terburu-buru"
+      },
+      {
+        "kanji": "待ちます",
+        "kana": "まちます",
+        "romaji": "machimasu",
+        "meaning": "menunggu"
+      },
+      {
+        "kanji": "持ちます",
+        "kana": "もちます",
+        "romaji": "mochimasu",
+        "meaning": "memegang; membawa"
+      },
+      {
+        "kanji": "取ります",
+        "kana": "とります",
+        "romaji": "torimasu",
+        "meaning": "mengambil; meneruskan"
+      },
+      {
+        "kanji": "手伝います",
+        "kana": "てつだいます",
+        "romaji": "tetsudaimasu",
+        "meaning": "membantu (pekerjaan)"
+      },
+      {
+        "kanji": "呼びます",
+        "kana": "よびます",
+        "romaji": "yobimasu",
+        "meaning": "memanggil"
+      },
+      {
+        "kanji": "話します",
+        "kana": "はなします",
+        "romaji": "hanashimasu",
+        "meaning": "berbicara; bercerita"
+      },
+      {
+        "kanji": "使います",
+        "kana": "つかいます",
+        "romaji": "tsukaimasu",
+        "meaning": "menggunakan"
+      },
+      {
+        "kanji": "止めます",
+        "kana": "とめます",
+        "romaji": "tomemasu",
+        "meaning": "menghentikan; memarkir"
+      },
+      {
+        "kanji": "見せます",
+        "kana": "みせます",
+        "romaji": "misemasu",
+        "meaning": "menunjukkan; memperlihatkan"
+      },
+      {
+        "kanji": "教えます",
+        "kana": "おしえます",
+        "romaji": "oshiemasu",
+        "meaning": "memberi tahu; mengajarkan"
+      },
+      {
+        "kanji": "座ります",
+        "kana": "すわります",
+        "romaji": "suwarimasu",
+        "meaning": "duduk"
+      },
+      {
+        "kanji": "立ちます",
+        "kana": "たちます",
+        "romaji": "tachimasu",
+        "meaning": "berdiri"
+      },
+      {
+        "kanji": "入ります",
+        "kana": "はいります",
+        "romaji": "hairimasu",
+        "meaning": "masuk [kafe]"
+      },
+      {
+        "kanji": "出ます",
+        "kana": "でます",
+        "romaji": "demasu",
+        "meaning": "keluar [dari kafe]"
+      },
+      {
+        "kanji": "降ります",
+        "kana": "ふります",
+        "romaji": "furimasu",
+        "meaning": "turun (hujan)"
+      },
+      {
+        "kanji": "コピーします",
+        "kana": "コピーします",
+        "romaji": "kopiishimasu",
+        "meaning": "memfotokopi"
+      },
+      {
+        "kanji": "さあ",
+        "kana": "さあ",
+        "romaji": "sa",
+        "meaning": "ayo; nah (mendorong tindakan)"
+      },
+      {
+        "kanji": "あれ",
+        "kana": "あれ",
+        "romaji": "are",
+        "meaning": "lho?; eh? (heran)"
+      },
+      {
+        "kanji": "信号を右へ曲がってください",
+        "kana": "しんごうをみぎへまがってください",
+        "romaji": "shingowo migihe magatte kudasai",
+        "meaning": "belok kanan di lampu lalu lintas"
+      },
+      {
+        "kanji": "これでお願いします",
+        "kana": "これでおねがいします",
+        "romaji": "korede onegaishimasu",
+        "meaning": "saya bayar dengan ini"
+      },
+      {
+        "kanji": "曲がります",
+        "kana": "まがります",
+        "romaji": "magarimasu",
+        "meaning": "berbelok; membelok"
+      },
+      {
+        "kanji": "始めます",
+        "kana": "はじめます",
+        "romaji": "hajimemasu",
+        "meaning": "memulai"
+      },
+      {
+        "kanji": "いいですよ",
+        "kana": "いいですよ",
+        "romaji": "iidesuyo",
+        "meaning": "tentu; boleh"
+      },
+      {
+        "kanji": "梅田",
+        "kana": "うめだ",
+        "romaji": "umeda",
+        "meaning": "Umeda (nama daerah di Osaka)"
       }
     ]
   },
@@ -3702,6 +5976,126 @@
         "kana": "こうむいん",
         "romaji": "koumuin",
         "meaning": "pegawai negeri; pegawai sipil"
+      },
+      {
+        "kanji": "置きます",
+        "kana": "おきます",
+        "romaji": "okimasu",
+        "meaning": "menaruh; meletakkan"
+      },
+      {
+        "kanji": "作ります、造ります",
+        "kana": "つくります",
+        "romaji": "tsukurimasu",
+        "meaning": "membuat"
+      },
+      {
+        "kanji": "売ります",
+        "kana": "うります",
+        "romaji": "urimasu",
+        "meaning": "menjual"
+      },
+      {
+        "kanji": "知ります",
+        "kana": "しります",
+        "romaji": "shirimasu",
+        "meaning": "mengetahui; mengenal"
+      },
+      {
+        "kanji": "住みます",
+        "kana": "すみます",
+        "romaji": "sumimasu",
+        "meaning": "tinggal; menetap"
+      },
+      {
+        "kanji": "研究します",
+        "kana": "けんきゅうします",
+        "romaji": "kenkyushimasu",
+        "meaning": "meneliti"
+      },
+      {
+        "kanji": "すみません",
+        "kana": "すみません",
+        "romaji": "sumimasen",
+        "meaning": "maaf"
+      },
+      {
+        "kanji": "思い出します",
+        "kana": "おもいだします",
+        "romaji": "omoidashimasu",
+        "meaning": "mengingat"
+      },
+      {
+        "kanji": "いらっしゃいます",
+        "kana": "いらっしゃいます",
+        "romaji": "irasshaimasu",
+        "meaning": "ada/berada (bentuk hormat dari います)"
+      },
+      {
+        "kanji": "日本橋",
+        "kana": "にっぽんばし",
+        "romaji": "nipponbashi",
+        "meaning": "Nipponbashi (kawasan perbelanjaan di Osaka)"
+      },
+      {
+        "kanji": "立ちます",
+        "kana": "たちます",
+        "romaji": "tachimasu",
+        "meaning": "berdiri"
+      },
+      {
+        "kanji": "座ります",
+        "kana": "すわります",
+        "romaji": "suwarimasu",
+        "meaning": "duduk"
+      },
+      {
+        "kanji": "使います",
+        "kana": "つかいます",
+        "romaji": "tsukaimasu",
+        "meaning": "menggunakan"
+      },
+      {
+        "kanji": "知っています",
+        "kana": "しっています",
+        "romaji": "shitte imasu",
+        "meaning": "tahu; mengetahui"
+      },
+      {
+        "kanji": "住んでいます",
+        "kana": "すんでいます",
+        "romaji": "sunde imasu",
+        "meaning": "tinggal (di Osaka)"
+      },
+      {
+        "kanji": "専門",
+        "kana": "せんもん",
+        "romaji": "senmon",
+        "meaning": "keahlian; jurusan"
+      },
+      {
+        "kanji": "床屋",
+        "kana": "とこや",
+        "romaji": "tokoya",
+        "meaning": "tukang cukur; tempat cukur"
+      },
+      {
+        "kanji": "プレイガイド",
+        "kana": "プレイガイド",
+        "romaji": "pureigaido",
+        "meaning": "agen tiket (teater)"
+      },
+      {
+        "kanji": "特に",
+        "kana": "とくに",
+        "romaji": "tokuni",
+        "meaning": "terutama; khususnya"
+      },
+      {
+        "kanji": "ご家族",
+        "kana": "ごかぞく",
+        "romaji": "gokazoku",
+        "meaning": "keluarga Anda"
       }
     ]
   },
@@ -4161,6 +6555,222 @@
         "kana": "のむ",
         "romaji": "nomu",
         "meaning": "minum"
+      },
+      {
+        "kanji": "乗ります",
+        "kana": "のります",
+        "romaji": "norimasu",
+        "meaning": "naik [kereta]"
+      },
+      {
+        "kanji": "降ります",
+        "kana": "おります",
+        "romaji": "orimasu",
+        "meaning": "turun (dari kendaraan)"
+      },
+      {
+        "kanji": "乗り換えます",
+        "kana": "のりかえます",
+        "romaji": "norikaemasu",
+        "meaning": "transit; pindah kendaraan"
+      },
+      {
+        "kanji": "浴びます",
+        "kana": "あびます",
+        "romaji": "abimasu",
+        "meaning": "mandi; berendam"
+      },
+      {
+        "kanji": "入れます",
+        "kana": "いれます",
+        "romaji": "iremasu",
+        "meaning": "memasukkan"
+      },
+      {
+        "kanji": "出します",
+        "kana": "だします",
+        "romaji": "dashimasu",
+        "meaning": "mengeluarkan; menyerahkan; mengirim"
+      },
+      {
+        "kanji": "下ろします",
+        "kana": "おろします",
+        "romaji": "oroshimasu",
+        "meaning": "menarik uang; menarik turun"
+      },
+      {
+        "kanji": "入ります",
+        "kana": "はいります",
+        "romaji": "hairimasu",
+        "meaning": "masuk [universitas]"
+      },
+      {
+        "kanji": "出ます",
+        "kana": "でます",
+        "romaji": "demasu",
+        "meaning": "lulus [universitas]"
+      },
+      {
+        "kanji": "押します",
+        "kana": "おします",
+        "romaji": "oshimasu",
+        "meaning": "menekan; mendorong"
+      },
+      {
+        "kanji": "飲みます",
+        "kana": "のみます",
+        "romaji": "nomimasu",
+        "meaning": "minum (alkohol)"
+      },
+      {
+        "kanji": "始めます",
+        "kana": "はじめます",
+        "romaji": "hajimemasu",
+        "meaning": "memulai"
+      },
+      {
+        "kanji": "見学します",
+        "kana": "けんがくします",
+        "romaji": "kengakushimasu",
+        "meaning": "berkunjung untuk belajar; studi wisata"
+      },
+      {
+        "kanji": "電話します",
+        "kana": "でんわします",
+        "romaji": "denwashimasu",
+        "meaning": "menelepon"
+      },
+      {
+        "kanji": "～番",
+        "kana": "～ばん",
+        "romaji": "~ban",
+        "meaning": "nomor ～"
+      },
+      {
+        "kanji": "どうやって",
+        "kana": "どうやって",
+        "romaji": "doyatte",
+        "meaning": "bagaimana caranya"
+      },
+      {
+        "kanji": "どの～",
+        "kana": "どの～",
+        "romaji": "dono~",
+        "meaning": "～ yang mana (untuk tiga atau lebih)"
+      },
+      {
+        "kanji": "どれ",
+        "kana": "どれ",
+        "romaji": "dore",
+        "meaning": "yang mana (dari tiga atau lebih)"
+      },
+      {
+        "kanji": "すごいですね",
+        "kana": "すごいですね",
+        "romaji": "sugoidesune",
+        "meaning": "hebat sekali!"
+      },
+      {
+        "kanji": "まだまだです",
+        "kana": "まだまだです",
+        "romaji": "madamadadesu",
+        "meaning": "belum seberapa; masih jauh"
+      },
+      {
+        "kanji": "お引き出しですか",
+        "kana": "おひきだしですか",
+        "romaji": "ohikidashidesuka",
+        "meaning": "apakah mau menarik uang?"
+      },
+      {
+        "kanji": "まず",
+        "kana": "まず",
+        "romaji": "mazu",
+        "meaning": "pertama-tama"
+      },
+      {
+        "kanji": "次に",
+        "kana": "つぎに",
+        "romaji": "tsugini",
+        "meaning": "berikutnya; langkah selanjutnya"
+      },
+      {
+        "kanji": "JR",
+        "kana": "JR",
+        "romaji": "jr",
+        "meaning": "JR (Japan Railways)"
+      },
+      {
+        "kanji": "雪祭り",
+        "kana": "ゆきまつり",
+        "romaji": "yukimatsuri",
+        "meaning": "Festival Salju"
+      },
+      {
+        "kanji": "バンドン",
+        "kana": "バンドン",
+        "romaji": "bandon",
+        "meaning": "Bandung (di Indonesia)"
+      },
+      {
+        "kanji": "フランケン",
+        "kana": "フランケン",
+        "romaji": "furanken",
+        "meaning": "Franken (di Jerman)"
+      },
+      {
+        "kanji": "ベラクルス",
+        "kana": "ベラクルス",
+        "romaji": "berakurusu",
+        "meaning": "Veracruz (di Meksiko)"
+      },
+      {
+        "kanji": "梅田",
+        "kana": "うめだ",
+        "romaji": "umeda",
+        "meaning": "Umeda (kawasan di Osaka)"
+      },
+      {
+        "kanji": "やめます",
+        "kana": "やめます",
+        "romaji": "yamemasu",
+        "meaning": "berhenti; keluar dari [perusahaan]"
+      },
+      {
+        "kanji": "背が高い",
+        "kana": "せがたかい",
+        "romaji": "sega takai",
+        "meaning": "tinggi (badan)"
+      },
+      {
+        "kanji": "頭がいい",
+        "kana": "あたまがいい",
+        "romaji": "atamaga ii",
+        "meaning": "pintar; cerdas"
+      },
+      {
+        "kanji": "留学生",
+        "kana": "りゅうがくせい",
+        "romaji": "ryugakusei",
+        "meaning": "mahasiswa asing"
+      },
+      {
+        "kanji": "アジア",
+        "kana": "アジア",
+        "romaji": "ajia",
+        "meaning": "Asia"
+      },
+      {
+        "kanji": "ベトナム",
+        "kana": "ベトナム",
+        "romaji": "betonamu",
+        "meaning": "Vietnam"
+      },
+      {
+        "kanji": "フエ",
+        "kana": "フエ",
+        "romaji": "fue",
+        "meaning": "Hue (di Vietnam)"
       }
     ]
   },
@@ -4419,6 +7029,90 @@
         "kana": "おだいじに",
         "romaji": "odaiji ni",
         "meaning": "semoga lekas sembuh; jaga kesehatan"
+      },
+      {
+        "kanji": "飲みます",
+        "kana": "のみます",
+        "romaji": "nomimasu",
+        "meaning": "minum [obat]"
+      },
+      {
+        "kanji": "入ります",
+        "kana": "はいります",
+        "romaji": "hairimasu",
+        "meaning": "berendam; mandi [air panas]"
+      },
+      {
+        "kanji": "大切",
+        "kana": "たいせつ",
+        "romaji": "taisetsu",
+        "meaning": "penting; berharga"
+      },
+      {
+        "kanji": "大丈夫",
+        "kana": "だいじょうぶ",
+        "romaji": "daijobu",
+        "meaning": "tidak apa-apa; aman"
+      },
+      {
+        "kanji": "2、3日",
+        "kana": "2、3にち",
+        "romaji": "nichi",
+        "meaning": "dua atau tiga hari"
+      },
+      {
+        "kanji": "2、3～",
+        "kana": "2、3～",
+        "romaji": "ni san ~",
+        "meaning": "dua atau tiga ～ (～ = akhiran penghitung)"
+      },
+      {
+        "kanji": "ですから",
+        "kana": "ですから",
+        "romaji": "desukara",
+        "meaning": "karena itu; jadi"
+      },
+      {
+        "kanji": "どうしましたか",
+        "kana": "どうしましたか",
+        "romaji": "do shimashitaka",
+        "meaning": "ada apa?; kenapa?"
+      },
+      {
+        "kanji": "痛いです",
+        "kana": "いたいです",
+        "romaji": "itaidesu",
+        "meaning": "sakit [di ～]"
+      },
+      {
+        "kanji": "それから",
+        "kana": "それから",
+        "romaji": "sorekara",
+        "meaning": "lalu; selain itu"
+      },
+      {
+        "kanji": "出します",
+        "kana": "だします",
+        "romaji": "dashimasu",
+        "meaning": "menyerahkan [laporan]"
+      },
+      {
+        "kanji": "問題",
+        "kana": "もんだい",
+        "romaji": "mondai",
+        "meaning": "soal; masalah"
+      },
+      {
+        "kanji": "答え",
+        "kana": "こたえ",
+        "romaji": "kotae",
+        "meaning": "jawaban"
+      },
+      {
+        "kanji": "先生",
+        "kana": "せんせい",
+        "romaji": "sensei",
+        "meaning": "dokter (sapaan)"
       }
     ]
   },
@@ -4704,6 +7398,24 @@
         "kana": "あきはばら",
         "romaji": "akihabara",
         "meaning": "Akihabara (kawasan di Tokyo)"
+      },
+      {
+        "kanji": "運転します",
+        "kana": "うんてんします",
+        "romaji": "untenshimasu",
+        "meaning": "mengemudi"
+      },
+      {
+        "kanji": "予約します",
+        "kana": "よやくします",
+        "romaji": "yoyakushimasu",
+        "meaning": "memesan; memesan tempat"
+      },
+      {
+        "kanji": "見学します",
+        "kana": "けんがくします",
+        "romaji": "kengakushimasu",
+        "meaning": "berkunjung untuk belajar"
       }
     ]
   },
@@ -5031,6 +7743,36 @@
         "kana": "かつしかほくさい",
         "romaji": "katsushika Hokusai",
         "meaning": "Katsushika Hokusai (seniman ukiyo-e Jepang)"
+      },
+      {
+        "kanji": "掃除します",
+        "kana": "そうじします",
+        "romaji": "sojishimasu",
+        "meaning": "bersih-bersih; menyapu"
+      },
+      {
+        "kanji": "洗濯します",
+        "kana": "せんたくします",
+        "romaji": "sentakushimasu",
+        "meaning": "mencuci (pakaian)"
+      },
+      {
+        "kanji": "でも",
+        "kana": "でも",
+        "romaji": "demo",
+        "meaning": "tapi"
+      },
+      {
+        "kanji": "東京スカイツリー",
+        "kana": "とうきょうスカイツリー",
+        "romaji": "tokyosukaitsurii",
+        "meaning": "Tokyo Skytree"
+      },
+      {
+        "kanji": "パチンコ",
+        "kana": "パチンコ",
+        "romaji": "pachinko",
+        "meaning": "pachinko (permainan pinball)"
       }
     ]
   },
@@ -5357,6 +8099,54 @@
         "kana": "いろいろ",
         "romaji": "iroiro",
         "meaning": "bermacam-macam; berbagai"
+      },
+      {
+        "kanji": "要ります",
+        "kana": "いります",
+        "romaji": "irimasu",
+        "meaning": "memerlukan [visa]"
+      },
+      {
+        "kanji": "調べます",
+        "kana": "しらべます",
+        "romaji": "shirabemasu",
+        "meaning": "memeriksa; mencari tahu"
+      },
+      {
+        "kanji": "修理します",
+        "kana": "しゅうりします",
+        "romaji": "shurishimasu",
+        "meaning": "memperbaiki"
+      },
+      {
+        "kanji": "直します",
+        "kana": "なおします",
+        "romaji": "naoshimasu",
+        "meaning": "memperbaiki; mengoreksi"
+      },
+      {
+        "kanji": "電話します",
+        "kana": "でんわします",
+        "romaji": "denwashimasu",
+        "meaning": "menelepon"
+      },
+      {
+        "kanji": "国へ帰るの",
+        "kana": "くにへかえるの",
+        "romaji": "kunihe kaeruno",
+        "meaning": "mau pulang ke negara asal?"
+      },
+      {
+        "kanji": "どうするの",
+        "kana": "どうするの",
+        "romaji": "do suruno",
+        "meaning": "mau bagaimana?; mau apa?"
+      },
+      {
+        "kanji": "どうしようかな",
+        "kana": "どうしようかな",
+        "romaji": "do shiyoukana",
+        "meaning": "mau bagaimana ya?"
       }
     ]
   },
@@ -5669,6 +8459,186 @@
         "kana": "おまつり",
         "romaji": "omatsuri",
         "meaning": "festival; perayaan"
+      },
+      {
+        "kanji": "役に立ちます",
+        "kana": "やくにたちます",
+        "romaji": "yakuni tachimasu",
+        "meaning": "berguna; bermanfaat"
+      },
+      {
+        "kanji": "動きます",
+        "kana": "うごきます",
+        "romaji": "ugokimasu",
+        "meaning": "bergerak; bekerja"
+      },
+      {
+        "kanji": "やめます",
+        "kana": "やめます",
+        "romaji": "yamemasu",
+        "meaning": "berhenti; keluar dari [perusahaan]"
+      },
+      {
+        "kanji": "気をつけます",
+        "kana": "きをつけます",
+        "romaji": "kiwo tsukemasu",
+        "meaning": "berhati-hati; memperhatikan"
+      },
+      {
+        "kanji": "留学します",
+        "kana": "りゅうがくします",
+        "romaji": "ryugakushimasu",
+        "meaning": "belajar di luar negeri"
+      },
+      {
+        "kanji": "マンガ",
+        "kana": "マンガ",
+        "romaji": "manga",
+        "meaning": "komik; manga"
+      },
+      {
+        "kanji": "久しぶりですね",
+        "kana": "ひさしぶりですね",
+        "romaji": "hisashiburidesune",
+        "meaning": "sudah lama tidak bertemu ya"
+      },
+      {
+        "kanji": "～でも飲みませんか",
+        "kana": "～でものみませんか",
+        "romaji": "~demo nomimasen ka",
+        "meaning": "bagaimana kalau minum ～?"
+      },
+      {
+        "kanji": "もちろん",
+        "kana": "もちろん",
+        "romaji": "mochiron",
+        "meaning": "tentu saja"
+      },
+      {
+        "kanji": "もう帰らないと",
+        "kana": "もうかえらないと",
+        "romaji": "mo kaeranaito",
+        "meaning": "harus pulang sekarang..."
+      },
+      {
+        "kanji": "アインシュタイン",
+        "kana": "アインシュタイン",
+        "romaji": "ainshutain",
+        "meaning": "Albert Einstein"
+      },
+      {
+        "kanji": "ガガーリン",
+        "kana": "ガガーリン",
+        "romaji": "gagarin",
+        "meaning": "Yuri Gagarin"
+      },
+      {
+        "kanji": "ガリレオ",
+        "kana": "ガリレオ",
+        "romaji": "garireo",
+        "meaning": "Galileo Galilei"
+      },
+      {
+        "kanji": "キング牧師",
+        "kana": "キングぼくし",
+        "romaji": "kingubokushi",
+        "meaning": "Martin Luther King Jr."
+      },
+      {
+        "kanji": "フランクリン",
+        "kana": "フランクリン",
+        "romaji": "furankurin",
+        "meaning": "Benjamin Franklin"
+      },
+      {
+        "kanji": "かぐや姫",
+        "kana": "かぐやひめ",
+        "romaji": "kaguyahime",
+        "meaning": "Putri Kaguya"
+      },
+      {
+        "kanji": "天神祭",
+        "kana": "てんじんまつり",
+        "romaji": "tenjinmatsuri",
+        "meaning": "Festival Tenjin"
+      },
+      {
+        "kanji": "吉野山",
+        "kana": "よしのやま",
+        "romaji": "yoshinoyama",
+        "meaning": "Gunung Yoshino"
+      },
+      {
+        "kanji": "カンガルー",
+        "kana": "カンガルー",
+        "romaji": "kangaru",
+        "meaning": "kangguru"
+      },
+      {
+        "kanji": "キャプテン・クック",
+        "kana": "キャプテン・クック",
+        "romaji": "kyaputen kukku",
+        "meaning": "Kapten James Cook"
+      },
+      {
+        "kanji": "同じ",
+        "kana": "おなじ",
+        "romaji": "onaji",
+        "meaning": "sama"
+      },
+      {
+        "kanji": "首相",
+        "kana": "しゅしょう",
+        "romaji": "shusho",
+        "meaning": "perdana menteri"
+      },
+      {
+        "kanji": "大統領",
+        "kana": "だいとうりょう",
+        "romaji": "daitoryo",
+        "meaning": "presiden"
+      },
+      {
+        "kanji": "政治",
+        "kana": "せいじ",
+        "romaji": "seiji",
+        "meaning": "politik"
+      },
+      {
+        "kanji": "スピーチ",
+        "kana": "スピーチ",
+        "romaji": "supiichi",
+        "meaning": "pidato; ceramah"
+      },
+      {
+        "kanji": "ユーモア",
+        "kana": "ユーモア",
+        "romaji": "yumoa",
+        "meaning": "humor"
+      },
+      {
+        "kanji": "ラッシュ",
+        "kana": "ラッシュ",
+        "romaji": "rasshu",
+        "meaning": "jam sibuk; rush hour"
+      },
+      {
+        "kanji": "しかたがありません",
+        "kana": "しかたがありません",
+        "romaji": "shikataga arimasen",
+        "meaning": "tidak ada pilihan lain; mau tidak mau"
+      },
+      {
+        "kanji": "しばらくですね",
+        "kana": "しばらくですね",
+        "romaji": "shibarakudesune",
+        "meaning": "sudah lama ya; lama tak jumpa"
+      },
+      {
+        "kanji": "見ないと",
+        "kana": "みないと",
+        "romaji": "minaito",
+        "meaning": "harus nonton dulu"
       }
     ]
   },
@@ -5941,6 +8911,96 @@
         "kana": "めがねをかける",
         "romaji": "megane o kakeru",
         "meaning": "memakai kacamata"
+      },
+      {
+        "kanji": "はきます",
+        "kana": "はきます",
+        "romaji": "hakimasu",
+        "meaning": "memakai (sepatu, celana, dll)"
+      },
+      {
+        "kanji": "かぶります",
+        "kana": "かぶります",
+        "romaji": "kaburimasu",
+        "meaning": "memakai (topi, dll)"
+      },
+      {
+        "kanji": "します",
+        "kana": "します",
+        "romaji": "shimasu",
+        "meaning": "memakai [dasi]"
+      },
+      {
+        "kanji": "生まれます",
+        "kana": "うまれます",
+        "romaji": "umaremasu",
+        "meaning": "lahir"
+      },
+      {
+        "kanji": "よく",
+        "kana": "よく",
+        "romaji": "yoku",
+        "meaning": "sering"
+      },
+      {
+        "kanji": "えーと",
+        "kana": "えーと",
+        "romaji": "eeto",
+        "meaning": "hmm; sebentar"
+      },
+      {
+        "kanji": "おめでとう",
+        "kana": "おめでとう",
+        "romaji": "omedeto",
+        "meaning": "selamat! (ucapan selamat)"
+      },
+      {
+        "kanji": "お探しですか",
+        "kana": "おさがしですか",
+        "romaji": "osagashidesuka",
+        "meaning": "sedang mencari ～?"
+      },
+      {
+        "kanji": "では",
+        "kana": "では",
+        "romaji": "dewa",
+        "meaning": "kalau begitu; nah"
+      },
+      {
+        "kanji": "こちら",
+        "kana": "こちら",
+        "romaji": "kochira",
+        "meaning": "ini (sopan)"
+      },
+      {
+        "kanji": "パリ",
+        "kana": "パリ",
+        "romaji": "pari",
+        "meaning": "Paris"
+      },
+      {
+        "kanji": "万里の長城",
+        "kana": "ばんりのちょうじょう",
+        "romaji": "banrino chojo",
+        "meaning": "Tembok Besar Tiongkok"
+      },
+      {
+        "kanji": "うーん",
+        "kana": "うーん",
+        "romaji": "uun",
+        "meaning": "hmm..."
+      },
+      {
+        "kanji": "余暇開発センター",
+        "kana": "よかかいはつセンター",
+        "romaji": "yokakaihatsu senta",
+        "meaning": "Pusat Pengembangan Aktivitas Waktu Luang"
+      },
+      {
+        "kanji": "レジャー白書",
+        "kana": "レジャーはくしょ",
+        "romaji": "rejahakusho",
+        "meaning": "laporan putih tentang rekreasi"
       }
     ]
   },
@@ -6147,6 +9207,108 @@
         "kana": "なんかいも",
         "romaji": "nankai mo",
         "meaning": "berkali-kali"
+      },
+      {
+        "kanji": "引きます",
+        "kana": "ひきます",
+        "romaji": "hikimasu",
+        "meaning": "menarik"
+      },
+      {
+        "kanji": "変えます",
+        "kana": "かえます",
+        "romaji": "kaemasu",
+        "meaning": "mengganti; mengubah"
+      },
+      {
+        "kanji": "触ります",
+        "kana": "さわります",
+        "romaji": "sawarimasu",
+        "meaning": "menyentuh [pintu]"
+      },
+      {
+        "kanji": "出ます",
+        "kana": "でます",
+        "romaji": "demasu",
+        "meaning": "keluar; muncul"
+      },
+      {
+        "kanji": "歩きます",
+        "kana": "あるきます",
+        "romaji": "arukimasu",
+        "meaning": "berjalan"
+      },
+      {
+        "kanji": "聖徳太子",
+        "kana": "しょうとくたいし",
+        "romaji": "shotokutaishi",
+        "meaning": "Pangeran Shotoku"
+      },
+      {
+        "kanji": "法隆寺",
+        "kana": "ほうりゅうじ",
+        "romaji": "horyuji",
+        "meaning": "Kuil Horyuji"
+      },
+      {
+        "kanji": "動きます",
+        "kana": "うごきます",
+        "romaji": "ugokimasu",
+        "meaning": "bergerak; bekerja [jam]"
+      },
+      {
+        "kanji": "気をつけます",
+        "kana": "きをつけます",
+        "romaji": "kiwo tsukemasu",
+        "meaning": "berhati-hati [terhadap mobil]"
+      },
+      {
+        "kanji": "引っ越しします",
+        "kana": "ひっこしします",
+        "romaji": "hikkoshishimasu",
+        "meaning": "pindah rumah"
+      },
+      {
+        "kanji": "電気屋",
+        "kana": "でんきや",
+        "romaji": "denkiya",
+        "meaning": "toko listrik; tukang listrik"
+      },
+      {
+        "kanji": "～屋",
+        "kana": "～や",
+        "romaji": "~ya",
+        "meaning": "toko ～; penjual ～"
+      },
+      {
+        "kanji": "機械",
+        "kana": "きかい",
+        "romaji": "kikai",
+        "meaning": "mesin"
+      },
+      {
+        "kanji": "つまみ",
+        "kana": "つまみ",
+        "romaji": "tsumami",
+        "meaning": "tombol; kenop"
+      },
+      {
+        "kanji": "正月",
+        "kana": "しょうがつ",
+        "romaji": "shogatsu",
+        "meaning": "Tahun Baru"
+      },
+      {
+        "kanji": "ごちそうさま",
+        "kana": "ごちそうさま",
+        "romaji": "gochisosama",
+        "meaning": "terima kasih, sudah kenyang"
+      },
+      {
+        "kanji": "外国人登録証",
+        "kana": "がいこくじんとうろくしょう",
+        "romaji": "gaikokujintorokusho",
+        "meaning": "kartu izin tinggal orang asing"
       }
     ]
   },
@@ -6344,6 +9506,48 @@
         "kana": "ははのひ",
         "romaji": "haha no hi",
         "meaning": "Hari Ibu"
+      },
+      {
+        "kanji": "連れて行きます",
+        "kana": "つれていきます",
+        "romaji": "tsurete ikimasu",
+        "meaning": "membawa (orang) pergi"
+      },
+      {
+        "kanji": "連れて来ます",
+        "kana": "つれてきます",
+        "romaji": "tsurete kimasu",
+        "meaning": "membawa (orang) datang"
+      },
+      {
+        "kanji": "説明します",
+        "kana": "せつめいします",
+        "romaji": "setsumeishimasu",
+        "meaning": "menjelaskan"
+      },
+      {
+        "kanji": "いれます",
+        "kana": "いれます",
+        "romaji": "iremasu",
+        "meaning": "membuat [kopi]; memasukkan"
+      },
+      {
+        "kanji": "意味",
+        "kana": "いみ",
+        "romaji": "imi",
+        "meaning": "arti; makna"
+      },
+      {
+        "kanji": "ワゴン車",
+        "kana": "ワゴンしゃ",
+        "romaji": "wagonsha",
+        "meaning": "mobil station wagon"
+      },
+      {
+        "kanji": "弁当",
+        "kana": "べんとう",
+        "romaji": "bento",
+        "meaning": "bekal makan siang"
       }
     ]
   },
@@ -6536,11 +9740,76 @@
         "meaning": "bertambah tua; menua"
       },
       {
-        "kanji": "こと",
-        "kana": "こと",
-        "romaji": "koto",
-        "meaning": "hal; perkara; sesuatu (nomina abstrak)",
-        "minnaAudioUrl": "/audio/vocab/%E3%81%93%E3%81%A8__%E3%81%93%E3%81%A8__e8d82879.mp3"
+        "kanji": "取ります",
+        "kana": "とります",
+        "romaji": "torimasu",
+        "meaning": "menjadi tua"
+      },
+      {
+        "kanji": "足ります",
+        "kana": "たります",
+        "romaji": "tarimasu",
+        "meaning": "cukup; mencukupi"
+      },
+      {
+        "kanji": "もしもし",
+        "kana": "もしもし",
+        "romaji": "moshimoshi",
+        "meaning": "halo (telepon)"
+      },
+      {
+        "kanji": "お世話になりました",
+        "kana": "おせわになりました",
+        "romaji": "osewani narimashita",
+        "meaning": "terima kasih atas semuanya"
+      },
+      {
+        "kanji": "頑張ります",
+        "kana": "がんばります",
+        "romaji": "ganbarimasu",
+        "meaning": "berusaha; semangat"
+      },
+      {
+        "kanji": "どうぞお元気で",
+        "kana": "どうぞおげんきで",
+        "romaji": "dozo ogenkide",
+        "meaning": "semoga sehat selalu; hati-hati di jalan"
+      },
+      {
+        "kanji": "ベトナム",
+        "kana": "ベトナム",
+        "romaji": "betonamu",
+        "meaning": "Vietnam"
+      },
+      {
+        "kanji": "留学します",
+        "kana": "りゅうがくします",
+        "romaji": "ryugakushimasu",
+        "meaning": "belajar di luar negeri"
+      },
+      {
+        "kanji": "大使館",
+        "kana": "たいしかん",
+        "romaji": "taishikan",
+        "meaning": "kedutaan"
+      },
+      {
+        "kanji": "グループ",
+        "kana": "グループ",
+        "romaji": "gurupu",
+        "meaning": "kelompok; grup"
+      },
+      {
+        "kanji": "いくら",
+        "kana": "いくら",
+        "romaji": "ikura",
+        "meaning": "seberapa pun; betapa pun"
+      },
+      {
+        "kanji": "一杯飲みましょう",
+        "kana": "いっぱいのみましょう",
+        "romaji": "ippai nomimashou",
+        "meaning": "ayo minum bersama"
       }
     ]
   },
@@ -6730,6 +9999,180 @@
         "kana": "もえるごみ",
         "romaji": "moerugomi",
         "meaning": "sampah yang dapat dibakar"
+      },
+      {
+        "kanji": "遅れます",
+        "kana": "おくれます",
+        "romaji": "okuremasu",
+        "meaning": "terlambat [janji, dll]"
+      },
+      {
+        "kanji": "間に合います",
+        "kana": "まにあいます",
+        "romaji": "mani aimasu",
+        "meaning": "tepat waktu; keburu [janji]"
+      },
+      {
+        "kanji": "連絡します",
+        "kana": "れんらくします",
+        "romaji": "renrakushimasu",
+        "meaning": "menghubungi"
+      },
+      {
+        "kanji": "運動会",
+        "kana": "うんどうかい",
+        "romaji": "undokai",
+        "meaning": "hari olahraga; lomba olahraga"
+      },
+      {
+        "kanji": "盆踊り",
+        "kana": "ぼんおどり",
+        "romaji": "bon odori",
+        "meaning": "tari Bon Odori"
+      },
+      {
+        "kanji": "フリーマーケット",
+        "kana": "フリーマーケット",
+        "romaji": "furiimaketto",
+        "meaning": "pasar loak; bazar"
+      },
+      {
+        "kanji": "場所",
+        "kana": "ばしょ",
+        "romaji": "basho",
+        "meaning": "tempat"
+      },
+      {
+        "kanji": "ボランティア",
+        "kana": "ボランティア",
+        "romaji": "boranteia",
+        "meaning": "relawan; sukarelawan"
+      },
+      {
+        "kanji": "財布",
+        "kana": "さいふ",
+        "romaji": "saifu",
+        "meaning": "dompet"
+      },
+      {
+        "kanji": "国会議事堂",
+        "kana": "こっかいぎじどう",
+        "romaji": "kokkaigijido",
+        "meaning": "Gedung Parlemen (Diet)"
+      },
+      {
+        "kanji": "平日",
+        "kana": "へいじつ",
+        "romaji": "heijitsu",
+        "meaning": "hari kerja; hari biasa"
+      },
+      {
+        "kanji": "～弁",
+        "kana": "～べん",
+        "romaji": "~ben",
+        "meaning": "dialek ～"
+      },
+      {
+        "kanji": "宇宙",
+        "kana": "うちゅう",
+        "romaji": "uchu",
+        "meaning": "luar angkasa; alam semesta"
+      },
+      {
+        "kanji": "～様",
+        "kana": "～さま",
+        "romaji": "~sama",
+        "meaning": "Tuan/Nyonya ～ (lebih hormat dari さん)"
+      },
+      {
+        "kanji": "宇宙船",
+        "kana": "うちゅうせん",
+        "romaji": "uchusen",
+        "meaning": "pesawat luar angkasa"
+      },
+      {
+        "kanji": "怖い",
+        "kana": "こわい",
+        "romaji": "kowai",
+        "meaning": "takut"
+      },
+      {
+        "kanji": "宇宙ステーション",
+        "kana": "うちゅうステーション",
+        "romaji": "uchusuteshon",
+        "meaning": "stasiun luar angkasa"
+      },
+      {
+        "kanji": "違います",
+        "kana": "ちがいます",
+        "romaji": "chigaimasu",
+        "meaning": "berbeda; salah"
+      },
+      {
+        "kanji": "宇宙飛行士",
+        "kana": "うちゅうひこうし",
+        "romaji": "uchuhikoshi",
+        "meaning": "astronot"
+      },
+      {
+        "kanji": "参加します",
+        "kana": "さんかします",
+        "romaji": "sankashimasu",
+        "meaning": "berpartisipasi; ikut [pesta]"
+      },
+      {
+        "kanji": "申し込みます",
+        "kana": "もうしこみます",
+        "romaji": "moshikomimasu",
+        "meaning": "mendaftar; mengajukan"
+      },
+      {
+        "kanji": "新聞社",
+        "kana": "しんぶんしゃ",
+        "romaji": "shinbunsha",
+        "meaning": "perusahaan penerbitan surat kabar"
+      },
+      {
+        "kanji": "柔道",
+        "kana": "じゅうどう",
+        "romaji": "judo",
+        "meaning": "judo"
+      },
+      {
+        "kanji": "こどもの日",
+        "kana": "こどものひ",
+        "romaji": "kodomono hi",
+        "meaning": "Hari Anak"
+      },
+      {
+        "kanji": "燃えます",
+        "kana": "もえます",
+        "romaji": "moemasu",
+        "meaning": "terbakar (sampah)"
+      },
+      {
+        "kanji": "湯",
+        "kana": "ゆ",
+        "romaji": "yu",
+        "meaning": "air panas"
+      },
+      {
+        "kanji": "困ったなあ",
+        "kana": "こまったなあ",
+        "romaji": "komattana",
+        "meaning": "bagaimana ya; susah juga"
+      },
+      {
+        "kanji": "電子メール",
+        "kana": "でんしメール",
+        "romaji": "denshimeru",
+        "meaning": "surel; email"
+      },
+      {
+        "kanji": "別の",
+        "kana": "べつの",
+        "romaji": "betsuno",
+        "meaning": "lain; yang lain"
       }
     ]
   },
@@ -6916,6 +10359,186 @@
         "kana": "うんてん",
         "romaji": "unten",
         "meaning": "mengemudi; berkendara"
+      },
+      {
+        "kanji": "飼います",
+        "kana": "かいます",
+        "romaji": "kaimasu",
+        "meaning": "memelihara (hewan)"
+      },
+      {
+        "kanji": "できます",
+        "kana": "できます",
+        "romaji": "dekimasu",
+        "meaning": "terbentuk; selesai dibuat; ada"
+      },
+      {
+        "kanji": "道具",
+        "kana": "どうぐ",
+        "romaji": "dogu",
+        "meaning": "alat; perkakas"
+      },
+      {
+        "kanji": "家",
+        "kana": "いえ",
+        "romaji": "ie",
+        "meaning": "rumah"
+      },
+      {
+        "kanji": "方",
+        "kana": "かた",
+        "romaji": "kata",
+        "meaning": "orang (sopan)"
+      },
+      {
+        "kanji": "本棚",
+        "kana": "ほんだな",
+        "romaji": "hondana",
+        "meaning": "rak buku"
+      },
+      {
+        "kanji": "子どもたち",
+        "kana": "こどもたち",
+        "romaji": "kodomotachi",
+        "meaning": "anak-anak"
+      },
+      {
+        "kanji": "大好き",
+        "kana": "だいすき",
+        "romaji": "daisuki",
+        "meaning": "sangat suka"
+      },
+      {
+        "kanji": "主人公",
+        "kana": "しゅじんこう",
+        "romaji": "shujinko",
+        "meaning": "tokoh utama; pemeran utama"
+      },
+      {
+        "kanji": "形",
+        "kana": "かたち",
+        "romaji": "katachi",
+        "meaning": "bentuk"
+      },
+      {
+        "kanji": "不思議",
+        "kana": "ふしぎ",
+        "romaji": "fushigi",
+        "meaning": "ajaib; misterius; menakjubkan"
+      },
+      {
+        "kanji": "ポケット",
+        "kana": "ポケット",
+        "romaji": "poketto",
+        "meaning": "kantong"
+      },
+      {
+        "kanji": "例えば",
+        "kana": "たとえば",
+        "romaji": "tatoeba",
+        "meaning": "misalnya"
+      },
+      {
+        "kanji": "付けます",
+        "kana": "つけます",
+        "romaji": "tsukemasu",
+        "meaning": "memasang; menempelkan"
+      },
+      {
+        "kanji": "空",
+        "kana": "そら",
+        "romaji": "sora",
+        "meaning": "langit"
+      },
+      {
+        "kanji": "飛びます",
+        "kana": "とびます",
+        "romaji": "tobimasu",
+        "meaning": "terbang"
+      },
+      {
+        "kanji": "昔",
+        "kana": "むかし",
+        "romaji": "mukashi",
+        "meaning": "zaman dahulu; dulu"
+      },
+      {
+        "kanji": "自分",
+        "kana": "じぶん",
+        "romaji": "jibun",
+        "meaning": "diri sendiri"
+      },
+      {
+        "kanji": "将来",
+        "kana": "しょうらい",
+        "romaji": "shorai",
+        "meaning": "masa depan"
+      },
+      {
+        "kanji": "ドラえもん",
+        "kana": "ドラえもん",
+        "romaji": "doraemon",
+        "meaning": "Doraemon (tokoh kartun)"
+      },
+      {
+        "kanji": "取ります",
+        "kana": "とります",
+        "romaji": "torimasu",
+        "meaning": "mengambil [libur]"
+      },
+      {
+        "kanji": "自動販売機",
+        "kana": "じどうはんばいき",
+        "romaji": "jidohanbaiki",
+        "meaning": "mesin penjual otomatis"
+      },
+      {
+        "kanji": "台所",
+        "kana": "だいどころ",
+        "romaji": "daidokoro",
+        "meaning": "dapur"
+      },
+      {
+        "kanji": "ほとんど",
+        "kana": "ほとんど",
+        "romaji": "hotondo",
+        "meaning": "hampir semua (kalimat positif); hampir tidak (negatif)"
+      },
+      {
+        "kanji": "関西空港",
+        "kana": "かんさいくうこう",
+        "romaji": "kansaikuko",
+        "meaning": "Bandara Internasional Kansai"
+      },
+      {
+        "kanji": "秋葉原",
+        "kana": "あきはばら",
+        "romaji": "akihabara",
+        "meaning": "Akihabara (kawasan toko elektronik di Tokyo)"
+      },
+      {
+        "kanji": "伊豆",
+        "kana": "いず",
+        "romaji": "izu",
+        "meaning": "Semenanjung Izu"
+      },
+      {
+        "kanji": "夢",
+        "kana": "ゆめ",
+        "romaji": "yume",
+        "meaning": "mimpi"
+      },
+      {
+        "kanji": "漫画",
+        "kana": "まんが",
+        "romaji": "manga",
+        "meaning": "komik; kartun"
+      },
+      {
+        "kanji": "ロボット",
+        "kana": "ロボット",
+        "romaji": "robotto",
+        "meaning": "robot"
       }
     ]
   },
@@ -7102,6 +10725,246 @@
         "kana": "おしゃべりします",
         "romaji": "oshaberishimasu",
         "meaning": "mengobrol; bercakap-cakap"
+      },
+      {
+        "kanji": "選びます",
+        "kana": "えらびます",
+        "romaji": "erabimasu",
+        "meaning": "memilih"
+      },
+      {
+        "kanji": "まじめ",
+        "kana": "まじめ",
+        "romaji": "majime",
+        "meaning": "serius; rajin"
+      },
+      {
+        "kanji": "熱心",
+        "kana": "ねっしん",
+        "romaji": "nesshin",
+        "meaning": "tekun; bersemangat"
+      },
+      {
+        "kanji": "景色",
+        "kana": "けしき",
+        "romaji": "keshiki",
+        "meaning": "pemandangan"
+      },
+      {
+        "kanji": "美容院",
+        "kana": "びよういん",
+        "romaji": "biyoin",
+        "meaning": "salon rambut"
+      },
+      {
+        "kanji": "経験",
+        "kana": "けいけん",
+        "romaji": "keiken",
+        "meaning": "pengalaman"
+      },
+      {
+        "kanji": "ガム",
+        "kana": "ガム",
+        "romaji": "gamu",
+        "meaning": "permen karet"
+      },
+      {
+        "kanji": "ボーナス",
+        "kana": "ボーナス",
+        "romaji": "bonasu",
+        "meaning": "bonus"
+      },
+      {
+        "kanji": "ゲーム",
+        "kana": "ゲーム",
+        "romaji": "gemu",
+        "meaning": "permainan (komputer)"
+      },
+      {
+        "kanji": "ドラマ",
+        "kana": "ドラマ",
+        "romaji": "dorama",
+        "meaning": "drama"
+      },
+      {
+        "kanji": "歌手",
+        "kana": "かしゅ",
+        "romaji": "kashu",
+        "meaning": "penyanyi"
+      },
+      {
+        "kanji": "小説家",
+        "kana": "しょうせつか",
+        "romaji": "shosetsuka",
+        "meaning": "novelis"
+      },
+      {
+        "kanji": "～家",
+        "kana": "～か",
+        "romaji": "~ka",
+        "meaning": "ahli ～; pekerja seni ～"
+      },
+      {
+        "kanji": "～機",
+        "kana": "～き",
+        "romaji": "~ki",
+        "meaning": "mesin ～"
+      },
+      {
+        "kanji": "息子",
+        "kana": "むすこ",
+        "romaji": "musuko",
+        "meaning": "putra (saya)"
+      },
+      {
+        "kanji": "息子さん",
+        "kana": "むすこさん",
+        "romaji": "musukosan",
+        "meaning": "putra (orang lain)"
+      },
+      {
+        "kanji": "娘",
+        "kana": "むすめ",
+        "romaji": "musume",
+        "meaning": "putri (saya)"
+      },
+      {
+        "kanji": "娘さん",
+        "kana": "むすめさん",
+        "romaji": "musumesan",
+        "meaning": "putri (orang lain)"
+      },
+      {
+        "kanji": "自分",
+        "kana": "じぶん",
+        "romaji": "jibun",
+        "meaning": "diri sendiri"
+      },
+      {
+        "kanji": "将来",
+        "kana": "しょうらい",
+        "romaji": "shorai",
+        "meaning": "masa depan"
+      },
+      {
+        "kanji": "しばらく",
+        "kana": "しばらく",
+        "romaji": "shibaraku",
+        "meaning": "sementara; sebentar"
+      },
+      {
+        "kanji": "たいてい",
+        "kana": "たいてい",
+        "romaji": "taitei",
+        "meaning": "biasanya; sebagian besar"
+      },
+      {
+        "kanji": "それに",
+        "kana": "それに",
+        "romaji": "soreni",
+        "meaning": "selain itu"
+      },
+      {
+        "kanji": "それで",
+        "kana": "それで",
+        "romaji": "sorede",
+        "meaning": "karena itu; maka"
+      },
+      {
+        "kanji": "お願いがあるんですが",
+        "kana": "おねがいがあるんですが",
+        "romaji": "onegaiga arundesuga",
+        "meaning": "ada permintaan [kecil] nih"
+      },
+      {
+        "kanji": "実は",
+        "kana": "じつは",
+        "romaji": "jitsuwa",
+        "meaning": "sebenarnya"
+      },
+      {
+        "kanji": "会話",
+        "kana": "かいわ",
+        "romaji": "kaiwa",
+        "meaning": "percakapan"
+      },
+      {
+        "kanji": "うーん",
+        "kana": "うーん",
+        "romaji": "uun",
+        "meaning": "hmm...; bagaimana ya"
+      },
+      {
+        "kanji": "お知らせ",
+        "kana": "おしらせ",
+        "romaji": "oshirase",
+        "meaning": "pemberitahuan"
+      },
+      {
+        "kanji": "参加します",
+        "kana": "さんかします",
+        "romaji": "sankashimasu",
+        "meaning": "ikut; berpartisipasi"
+      },
+      {
+        "kanji": "日にち",
+        "kana": "ひにち",
+        "romaji": "hinichi",
+        "meaning": "tanggal"
+      },
+      {
+        "kanji": "土",
+        "kana": "ど",
+        "romaji": "do",
+        "meaning": "Sabtu"
+      },
+      {
+        "kanji": "体育館",
+        "kana": "たいいくかん",
+        "romaji": "taiikukan",
+        "meaning": "gedung olahraga; gimnasium"
+      },
+      {
+        "kanji": "無料",
+        "kana": "むりょう",
+        "romaji": "muryo",
+        "meaning": "gratis"
+      },
+      {
+        "kanji": "誘います",
+        "kana": "さそいます",
+        "romaji": "sasoimasu",
+        "meaning": "mengundang"
+      },
+      {
+        "kanji": "イベント",
+        "kana": "イベント",
+        "romaji": "ibento",
+        "meaning": "acara"
+      },
+      {
+        "kanji": "違います",
+        "kana": "ちがいます",
+        "romaji": "chigaimasu",
+        "meaning": "berbeda"
+      },
+      {
+        "kanji": "優しい",
+        "kana": "やさしい",
+        "romaji": "yasashii",
+        "meaning": "lembut; baik hati"
+      },
+      {
+        "kanji": "管理人",
+        "kana": "かんりにん",
+        "romaji": "kanrinin",
+        "meaning": "pengelola; penjaga gedung"
+      },
+      {
+        "kanji": "ホームステイ",
+        "kana": "ホームステイ",
+        "romaji": "homusutei",
+        "meaning": "homestay"
       }
     ]
   },
@@ -7292,6 +11155,198 @@
         "kana": "えだ",
         "romaji": "eda",
         "meaning": "ranting; cabang pohon"
+      },
+      {
+        "kanji": "開きます",
+        "kana": "あきます",
+        "romaji": "akimasu",
+        "meaning": "terbuka (pintu)"
+      },
+      {
+        "kanji": "閉まります",
+        "kana": "しまります",
+        "romaji": "shimarimasu",
+        "meaning": "tertutup (pintu)"
+      },
+      {
+        "kanji": "落とします",
+        "kana": "おとします",
+        "romaji": "otoshimasu",
+        "meaning": "menjatuhkan; menghilangkan"
+      },
+      {
+        "kanji": "皿",
+        "kana": "さら",
+        "romaji": "sara",
+        "meaning": "piring"
+      },
+      {
+        "kanji": "ちゃわん",
+        "kana": "ちゃわん",
+        "romaji": "chawan",
+        "meaning": "mangkuk (nasi)"
+      },
+      {
+        "kanji": "書類",
+        "kana": "しょるい",
+        "romaji": "shorui",
+        "meaning": "dokumen; berkas"
+      },
+      {
+        "kanji": "源氏物語",
+        "kana": "げんじものがたり",
+        "romaji": "genjimonogatari",
+        "meaning": "Kisah Genji"
+      },
+      {
+        "kanji": "今の電車",
+        "kana": "いまのでんしゃ",
+        "romaji": "imano densha",
+        "meaning": "kereta yang baru lewat"
+      },
+      {
+        "kanji": "このくらい",
+        "kana": "このくらい",
+        "romaji": "konokurai",
+        "meaning": "kira-kira sebesar ini"
+      },
+      {
+        "kanji": "～側",
+        "kana": "～がわ",
+        "romaji": "~gawa",
+        "meaning": "sisi ～; arah ～"
+      },
+      {
+        "kanji": "～辺",
+        "kana": "～へん",
+        "romaji": "~hen",
+        "meaning": "sekitar ～; dekat ～"
+      },
+      {
+        "kanji": "覚えていません",
+        "kana": "おぼえていません",
+        "romaji": "oboete imasen",
+        "meaning": "tidak ingat"
+      },
+      {
+        "kanji": "確か",
+        "kana": "たしか",
+        "romaji": "tashika",
+        "meaning": "kalau tidak salah; seingat saya"
+      },
+      {
+        "kanji": "よかった",
+        "kana": "よかった",
+        "romaji": "yokatta",
+        "meaning": "syukurlah; baguslah"
+      },
+      {
+        "kanji": "新宿",
+        "kana": "しんじゅく",
+        "romaji": "shinjuku",
+        "meaning": "Shinjuku (stasiun/kawasan di Tokyo)"
+      },
+      {
+        "kanji": "地震",
+        "kana": "じしん",
+        "romaji": "jishin",
+        "meaning": "gempa bumi"
+      },
+      {
+        "kanji": "壁",
+        "kana": "かべ",
+        "romaji": "kabe",
+        "meaning": "dinding"
+      },
+      {
+        "kanji": "針",
+        "kana": "はり",
+        "romaji": "hari",
+        "meaning": "jarum (jam)"
+      },
+      {
+        "kanji": "指します",
+        "kana": "さします",
+        "romaji": "sashimasu",
+        "meaning": "menunjuk"
+      },
+      {
+        "kanji": "駅前",
+        "kana": "えきまえ",
+        "romaji": "ekimae",
+        "meaning": "depan stasiun"
+      },
+      {
+        "kanji": "倒れます",
+        "kana": "たおれます",
+        "romaji": "taoremasu",
+        "meaning": "jatuh; roboh"
+      },
+      {
+        "kanji": "西",
+        "kana": "にし",
+        "romaji": "nishi",
+        "meaning": "barat"
+      },
+      {
+        "kanji": "～の方",
+        "kana": "～のほう",
+        "romaji": "~no hou",
+        "meaning": "arah ～"
+      },
+      {
+        "kanji": "燃えます",
+        "kana": "もえます",
+        "romaji": "moemasu",
+        "meaning": "terbakar"
+      },
+      {
+        "kanji": "レポーター",
+        "kana": "レポーター",
+        "romaji": "repota",
+        "meaning": "reporter"
+      },
+      {
+        "kanji": "込みます",
+        "kana": "こみます",
+        "romaji": "komimasu",
+        "meaning": "ramai; padat (jalan)"
+      },
+      {
+        "kanji": "すきます",
+        "kana": "すきます",
+        "romaji": "sukimasu",
+        "meaning": "sepi; kosong (jalan)"
+      },
+      {
+        "kanji": "財布",
+        "kana": "さいふ",
+        "romaji": "saifu",
+        "meaning": "dompet"
+      },
+      {
+        "kanji": "この辺",
+        "kana": "このへん",
+        "romaji": "kono hen",
+        "meaning": "sekitar sini"
+      },
+      {
+        "kanji": "四ツ谷",
+        "kana": "よつや",
+        "romaji": "yotsuya",
+        "meaning": "Yotsuya (stasiun di Tokyo)"
+      },
+      {
+        "kanji": "方",
+        "kana": "ほう",
+        "romaji": "ho",
+        "meaning": "arah"
+      },
+      {
+        "kanji": "三宮",
+        "kana": "さんのみや",
+        "romaji": "sannomiya",
+        "meaning": "Sannomiya (nama tempat di Kobe)"
       }
     ]
   },
@@ -7479,6 +11534,240 @@
         "kana": "～とか、～とか",
         "romaji": "~ toka, ~ toka.",
         "meaning": "~ dan ~, misalnya"
+      },
+      {
+        "kanji": "飾ります",
+        "kana": "かざります",
+        "romaji": "kazarimasu",
+        "meaning": "menghias; memajang"
+      },
+      {
+        "kanji": "決めます",
+        "kana": "きめます",
+        "romaji": "kimemasu",
+        "meaning": "memutuskan; menentukan"
+      },
+      {
+        "kanji": "予定",
+        "kana": "よてい",
+        "romaji": "yotei",
+        "meaning": "rencana; jadwal"
+      },
+      {
+        "kanji": "ガイドブック",
+        "kana": "ガイドブック",
+        "romaji": "gaidobukku",
+        "meaning": "buku panduan"
+      },
+      {
+        "kanji": "カレンダー",
+        "kana": "カレンダー",
+        "romaji": "karenda",
+        "meaning": "kalender"
+      },
+      {
+        "kanji": "ポスター",
+        "kana": "ポスター",
+        "romaji": "posuta",
+        "meaning": "poster"
+      },
+      {
+        "kanji": "予定表",
+        "kana": "よていひょう",
+        "romaji": "yoteihyo",
+        "meaning": "tabel jadwal"
+      },
+      {
+        "kanji": "人形",
+        "kana": "にんぎょう",
+        "romaji": "ningyo",
+        "meaning": "boneka"
+      },
+      {
+        "kanji": "花瓶",
+        "kana": "かびん",
+        "romaji": "kabin",
+        "meaning": "vas bunga"
+      },
+      {
+        "kanji": "池",
+        "kana": "いけ",
+        "romaji": "ike",
+        "meaning": "kolam"
+      },
+      {
+        "kanji": "元の所",
+        "kana": "もとのところ",
+        "romaji": "motono tokoro",
+        "meaning": "tempat semula"
+      },
+      {
+        "kanji": "周り",
+        "kana": "まわり",
+        "romaji": "mawari",
+        "meaning": "sekitar; sekeliling"
+      },
+      {
+        "kanji": "真ん中",
+        "kana": "まんなか",
+        "romaji": "mannaka",
+        "meaning": "tengah"
+      },
+      {
+        "kanji": "隅",
+        "kana": "すみ",
+        "romaji": "sumi",
+        "meaning": "pojok; sudut"
+      },
+      {
+        "kanji": "まだ",
+        "kana": "まだ",
+        "romaji": "mada",
+        "meaning": "masih"
+      },
+      {
+        "kanji": "リュック",
+        "kana": "リュック",
+        "romaji": "ryukku",
+        "meaning": "ransel; ruk"
+      },
+      {
+        "kanji": "非常袋",
+        "kana": "ひじょうぶくろ",
+        "romaji": "hijobukuro",
+        "meaning": "tas darurat"
+      },
+      {
+        "kanji": "非常時",
+        "kana": "ひじょうじ",
+        "romaji": "hijoji",
+        "meaning": "keadaan darurat"
+      },
+      {
+        "kanji": "生活します",
+        "kana": "せいかつします",
+        "romaji": "seikatsushimasu",
+        "meaning": "hidup; menjalani hidup"
+      },
+      {
+        "kanji": "懐中電灯",
+        "kana": "かいちゅうでんとう",
+        "romaji": "kaichudento",
+        "meaning": "lampu senter"
+      },
+      {
+        "kanji": "丸い",
+        "kana": "まるい",
+        "romaji": "marui",
+        "meaning": "bulat"
+      },
+      {
+        "kanji": "ある～",
+        "kana": "ある～",
+        "romaji": "aru~",
+        "meaning": "suatu ～; sebuah ～"
+      },
+      {
+        "kanji": "夢を見ます",
+        "kana": "ゆめをみます",
+        "romaji": "yumewo mimasu",
+        "meaning": "bermimpi"
+      },
+      {
+        "kanji": "うれしい",
+        "kana": "うれしい",
+        "romaji": "ureshii",
+        "meaning": "senang; gembira"
+      },
+      {
+        "kanji": "嫌",
+        "kana": "いや",
+        "romaji": "iya",
+        "meaning": "tidak suka; benci"
+      },
+      {
+        "kanji": "すると",
+        "kana": "すると",
+        "romaji": "suruto",
+        "meaning": "lalu; kemudian"
+      },
+      {
+        "kanji": "目が覚めます",
+        "kana": "めがさめます",
+        "romaji": "mega samemasu",
+        "meaning": "terbangun; bangun tidur"
+      },
+      {
+        "kanji": "片付けます",
+        "kana": "かたづけます",
+        "romaji": "katazukemasu",
+        "meaning": "merapikan; membereskan"
+      },
+      {
+        "kanji": "案内書",
+        "kana": "あんないしょ",
+        "romaji": "annaisho",
+        "meaning": "buku panduan"
+      },
+      {
+        "kanji": "交番",
+        "kana": "こうばん",
+        "romaji": "koban",
+        "meaning": "pos polisi"
+      },
+      {
+        "kanji": "～ほど",
+        "kana": "～ほど",
+        "romaji": "~hodo",
+        "meaning": "sekitar ～"
+      },
+      {
+        "kanji": "ご苦労さま",
+        "kana": "ごくろうさま",
+        "romaji": "gokurosama",
+        "meaning": "terima kasih atas kerja kerasnya"
+      },
+      {
+        "kanji": "希望",
+        "kana": "きぼう",
+        "romaji": "kibo",
+        "meaning": "harapan; permintaan"
+      },
+      {
+        "kanji": "何かご希望がありますか",
+        "kana": "なにかごきぼうがありますか",
+        "romaji": "nanika gokiboga arimasuka",
+        "meaning": "ada permintaan apa?"
+      },
+      {
+        "kanji": "ミュージカル",
+        "kana": "ミュージカル",
+        "romaji": "myujikaru",
+        "meaning": "musikal"
+      },
+      {
+        "kanji": "それはいいですね",
+        "kana": "それはいいですね",
+        "romaji": "sorewa iidesune",
+        "meaning": "itu ide bagus; kedengarannya bagus"
+      },
+      {
+        "kanji": "ブロードウェイ",
+        "kana": "ブロードウェイ",
+        "romaji": "burodouei",
+        "meaning": "Broadway"
+      },
+      {
+        "kanji": "月",
+        "kana": "つき",
+        "romaji": "tsuki",
+        "meaning": "bulan"
+      },
+      {
+        "kanji": "地球",
+        "kana": "ちきゅう",
+        "romaji": "chikyu",
+        "meaning": "bumi"
       }
     ]
   },
@@ -7665,6 +11954,180 @@
         "romaji": "kodomotachi",
         "meaning": "anak-anak",
         "minnaAudioUrl": "/audio/vocab/%E3%81%93%E3%81%A9%E3%82%82%E3%81%9F%E3%81%A1__%E5%AD%90%E4%BE%9B%E3%81%9F%E3%81%A1__b0d0ba16.mp3"
+      },
+      {
+        "kanji": "続けます",
+        "kana": "つづけます",
+        "romaji": "tsuzukemasu",
+        "meaning": "melanjutkan"
+      },
+      {
+        "kanji": "取ります",
+        "kana": "とります",
+        "romaji": "torimasu",
+        "meaning": "mengambil [libur]"
+      },
+      {
+        "kanji": "葬式",
+        "kana": "そうしき",
+        "romaji": "soshiki",
+        "meaning": "pemakaman"
+      },
+      {
+        "kanji": "動物園",
+        "kana": "どうぶつえん",
+        "romaji": "dobutsuen",
+        "meaning": "kebun binatang"
+      },
+      {
+        "kanji": "温泉",
+        "kana": "おんせん",
+        "romaji": "onsen",
+        "meaning": "pemandian air panas; onsen"
+      },
+      {
+        "kanji": "お子さん",
+        "kana": "おこさん",
+        "romaji": "okosan",
+        "meaning": "anak (orang lain)"
+      },
+      {
+        "kanji": "ずっと",
+        "kana": "ずっと",
+        "romaji": "zutto",
+        "meaning": "terus-menerus; sepanjang waktu"
+      },
+      {
+        "kanji": "バリ",
+        "kana": "バリ",
+        "romaji": "bari",
+        "meaning": "Bali"
+      },
+      {
+        "kanji": "ピカソ",
+        "kana": "ピカソ",
+        "romaji": "pikaso",
+        "meaning": "Pablo Picasso"
+      },
+      {
+        "kanji": "のぞみ",
+        "kana": "のぞみ",
+        "romaji": "nozomi",
+        "meaning": "Nozomi (nama kereta Shinkansen)"
+      },
+      {
+        "kanji": "新神戸",
+        "kana": "しんこうべ",
+        "romaji": "shinkobe",
+        "meaning": "Shin-Kobe (stasiun di Hyogo)"
+      },
+      {
+        "kanji": "村",
+        "kana": "むら",
+        "romaji": "mura",
+        "meaning": "desa"
+      },
+      {
+        "kanji": "嫌",
+        "kana": "いや",
+        "romaji": "iya",
+        "meaning": "tidak suka; benci"
+      },
+      {
+        "kanji": "都会",
+        "kana": "とかい",
+        "romaji": "tokai",
+        "meaning": "kota besar"
+      },
+      {
+        "kanji": "自由に",
+        "kana": "じゆうに",
+        "romaji": "jiyuni",
+        "meaning": "dengan bebas"
+      },
+      {
+        "kanji": "始まります",
+        "kana": "はじまります",
+        "romaji": "hajimarimasu",
+        "meaning": "dimulai (upacara)"
+      },
+      {
+        "kanji": "入学します",
+        "kana": "にゅうがくします",
+        "romaji": "nyugakushimasu",
+        "meaning": "masuk [universitas]"
+      },
+      {
+        "kanji": "出席します",
+        "kana": "しゅっせきします",
+        "romaji": "shussekishimasu",
+        "meaning": "menghadiri [rapat]"
+      },
+      {
+        "kanji": "お客",
+        "kana": "おきゃく",
+        "romaji": "okyaku",
+        "meaning": "tamu; pelanggan"
+      },
+      {
+        "kanji": "誰か",
+        "kana": "だれか",
+        "romaji": "dareka",
+        "meaning": "seseorang"
+      },
+      {
+        "kanji": "上野公園",
+        "kana": "うえのこうえん",
+        "romaji": "uenokoen",
+        "meaning": "Taman Ueno"
+      },
+      {
+        "kanji": "普通の",
+        "kana": "ふつうの",
+        "romaji": "futsuno",
+        "meaning": "biasa; umum"
+      },
+      {
+        "kanji": "インターネット",
+        "kana": "インターネット",
+        "romaji": "intanetto",
+        "meaning": "internet"
+      },
+      {
+        "kanji": "世界中",
+        "kana": "せかいじゅう",
+        "romaji": "sekaiju",
+        "meaning": "di seluruh dunia"
+      },
+      {
+        "kanji": "集まります",
+        "kana": "あつまります",
+        "romaji": "atsumarimasu",
+        "meaning": "berkumpul"
+      },
+      {
+        "kanji": "美しい",
+        "kana": "うつくしい",
+        "romaji": "utsukushii",
+        "meaning": "cantik; indah"
+      },
+      {
+        "kanji": "自然",
+        "kana": "しぜん",
+        "romaji": "shizen",
+        "meaning": "alam"
+      },
+      {
+        "kanji": "すばらしさ",
+        "kana": "すばらしさ",
+        "romaji": "subarashisa",
+        "meaning": "keindahan; keunggulan"
+      },
+      {
+        "kanji": "気がつきます",
+        "kana": "きがつきます",
+        "romaji": "kiga tsukimasu",
+        "meaning": "menyadari; memperhatikan"
       }
     ]
   },
@@ -7852,6 +12315,234 @@
         "kana": "こんや",
         "romaji": "kon'ya",
         "meaning": "malam ini"
+      },
+      {
+        "kanji": "十分",
+        "kana": "じゅうぶん",
+        "romaji": "jubun",
+        "meaning": "cukup"
+      },
+      {
+        "kanji": "おかしい",
+        "kana": "おかしい",
+        "romaji": "okashii",
+        "meaning": "aneh; lucu"
+      },
+      {
+        "kanji": "うるさい",
+        "kana": "うるさい",
+        "romaji": "urusai",
+        "meaning": "berisik; ramai"
+      },
+      {
+        "kanji": "先生",
+        "kana": "せんせい",
+        "romaji": "sensei",
+        "meaning": "dokter"
+      },
+      {
+        "kanji": "空",
+        "kana": "そら",
+        "romaji": "sora",
+        "meaning": "langit"
+      },
+      {
+        "kanji": "風",
+        "kana": "かぜ",
+        "romaji": "kaze",
+        "meaning": "angin"
+      },
+      {
+        "kanji": "国際～",
+        "kana": "こくさい～",
+        "romaji": "kokusai~",
+        "meaning": "internasional ～"
+      },
+      {
+        "kanji": "水道",
+        "kana": "すいどう",
+        "romaji": "suido",
+        "meaning": "keran air; air ledeng"
+      },
+      {
+        "kanji": "エンジン",
+        "kana": "エンジン",
+        "romaji": "enjin",
+        "meaning": "mesin"
+      },
+      {
+        "kanji": "チーム",
+        "kana": "チーム",
+        "romaji": "chiimu",
+        "meaning": "tim"
+      },
+      {
+        "kanji": "夕方",
+        "kana": "ゆうがた",
+        "romaji": "yugata",
+        "meaning": "sore menjelang malam"
+      },
+      {
+        "kanji": "まえ",
+        "kana": "まえ",
+        "romaji": "mae",
+        "meaning": "dulu; sebelumnya"
+      },
+      {
+        "kanji": "遅く",
+        "kana": "おそく",
+        "romaji": "osoku",
+        "meaning": "terlambat; malam (waktu)"
+      },
+      {
+        "kanji": "こんなに",
+        "kana": "こんなに",
+        "romaji": "konnani",
+        "meaning": "begini; sebesar ini"
+      },
+      {
+        "kanji": "そんなに",
+        "kana": "そんなに",
+        "romaji": "sonnani",
+        "meaning": "begitu; sebesar itu (dekat lawan bicara)"
+      },
+      {
+        "kanji": "あんなに",
+        "kana": "あんなに",
+        "romaji": "annani",
+        "meaning": "begitu; sebesar itu (jauh dari keduanya)"
+      },
+      {
+        "kanji": "ヨーロッパ",
+        "kana": "ヨーロッパ",
+        "romaji": "yoroppa",
+        "meaning": "Eropa"
+      },
+      {
+        "kanji": "それはいけませんね",
+        "kana": "それはいけませんね",
+        "romaji": "sorewa ikemasenne",
+        "meaning": "kasihan ya; itu tidak baik"
+      },
+      {
+        "kanji": "星占い",
+        "kana": "ほしうらない",
+        "romaji": "hoshiuranai",
+        "meaning": "ramalan bintang"
+      },
+      {
+        "kanji": "牡牛座",
+        "kana": "おうしざ",
+        "romaji": "oushiza",
+        "meaning": "Taurus"
+      },
+      {
+        "kanji": "困ります",
+        "kana": "こまります",
+        "romaji": "komarimasu",
+        "meaning": "kerepotan; bermasalah"
+      },
+      {
+        "kanji": "宝くじ",
+        "kana": "たからくじ",
+        "romaji": "takarakuji",
+        "meaning": "lotre; undian"
+      },
+      {
+        "kanji": "当たります",
+        "kana": "あたります",
+        "romaji": "atarimasu",
+        "meaning": "menang [lotre]"
+      },
+      {
+        "kanji": "健康",
+        "kana": "けんこう",
+        "romaji": "kenko",
+        "meaning": "kesehatan"
+      },
+      {
+        "kanji": "恋愛",
+        "kana": "れんあい",
+        "romaji": "ren ai",
+        "meaning": "cinta; asmara"
+      },
+      {
+        "kanji": "恋人",
+        "kana": "こいびと",
+        "romaji": "koibito",
+        "meaning": "kekasih; pacar"
+      },
+      {
+        "kanji": "ラッキーアイテム",
+        "kana": "ラッキーアイテム",
+        "romaji": "rakkiiaitemu",
+        "meaning": "benda keberuntungan"
+      },
+      {
+        "kanji": "石",
+        "kana": "いし",
+        "romaji": "ishi",
+        "meaning": "batu"
+      },
+      {
+        "kanji": "戻ります",
+        "kana": "もどります",
+        "romaji": "modorimasu",
+        "meaning": "kembali"
+      },
+      {
+        "kanji": "吹きます",
+        "kana": "ふきます",
+        "romaji": "fukimasu",
+        "meaning": "bertiup (angin)"
+      },
+      {
+        "kanji": "治ります",
+        "kana": "なおります",
+        "romaji": "naorimasu",
+        "meaning": "sembuh (dari sakit)"
+      },
+      {
+        "kanji": "直ります",
+        "kana": "なおります",
+        "romaji": "naorimasu",
+        "meaning": "diperbaiki; pulih"
+      },
+      {
+        "kanji": "心配",
+        "kana": "しんぱい",
+        "romaji": "shinpai",
+        "meaning": "khawatir; cemas"
+      },
+      {
+        "kanji": "月",
+        "kana": "つき",
+        "romaji": "tsuki",
+        "meaning": "bulan"
+      },
+      {
+        "kanji": "もしかしたら",
+        "kana": "もしかしたら",
+        "romaji": "moshikashitara",
+        "meaning": "mungkin; barangkali"
+      },
+      {
+        "kanji": "オリンピック",
+        "kana": "オリンピック",
+        "romaji": "orinpikku",
+        "meaning": "Olimpiade"
+      },
+      {
+        "kanji": "ゆっくりします",
+        "kana": "ゆっくりします",
+        "romaji": "yukkuri shimasu",
+        "meaning": "bersantai; meluangkan waktu"
+      },
+      {
+        "kanji": "金持ち",
+        "kana": "かねもち",
+        "romaji": "kanemochi",
+        "meaning": "orang kaya"
       }
     ]
   },
@@ -8037,6 +12728,294 @@
         "kana": "ばっきん",
         "romaji": "bakkin",
         "meaning": "denda"
+      },
+      {
+        "kanji": "始まります",
+        "kana": "はじまります",
+        "romaji": "hajimarimasu",
+        "meaning": "dimulai (upacara)"
+      },
+      {
+        "kanji": "あります",
+        "kana": "あります",
+        "romaji": "arimasu",
+        "meaning": "ada [panggilan telepon]"
+      },
+      {
+        "kanji": "だめ",
+        "kana": "だめ",
+        "romaji": "dame",
+        "meaning": "tidak boleh; tidak bisa; tidak bagus"
+      },
+      {
+        "kanji": "席",
+        "kana": "せき",
+        "romaji": "seki",
+        "meaning": "kursi; tempat duduk"
+      },
+      {
+        "kanji": "規則",
+        "kana": "きそく",
+        "romaji": "kisoku",
+        "meaning": "peraturan"
+      },
+      {
+        "kanji": "入口",
+        "kana": "いりぐち",
+        "romaji": "iriguchi",
+        "meaning": "pintu masuk"
+      },
+      {
+        "kanji": "出口",
+        "kana": "でぐち",
+        "romaji": "deguchi",
+        "meaning": "pintu keluar"
+      },
+      {
+        "kanji": "飲み放題",
+        "kana": "のみほうだい",
+        "romaji": "nomihodai",
+        "meaning": "minum sepuasnya (all you can drink)"
+      },
+      {
+        "kanji": "どういう～",
+        "kana": "どういう～",
+        "romaji": "dou iu ~",
+        "meaning": "～ yang bagaimana; ～ macam apa"
+      },
+      {
+        "kanji": "いくら",
+        "kana": "いくら",
+        "romaji": "ikura",
+        "meaning": "seberapa pun; betapa pun"
+      },
+      {
+        "kanji": "もう",
+        "kana": "もう",
+        "romaji": "mo",
+        "meaning": "tidak lagi (dengan negatif)"
+      },
+      {
+        "kanji": "あと～",
+        "kana": "あと～",
+        "romaji": "ato~",
+        "meaning": "tersisa ～"
+      },
+      {
+        "kanji": "～ほど",
+        "kana": "～ほど",
+        "romaji": "~hodo",
+        "meaning": "sekitar ～"
+      },
+      {
+        "kanji": "地震",
+        "kana": "じしん",
+        "romaji": "jishin",
+        "meaning": "gempa bumi"
+      },
+      {
+        "kanji": "置きます",
+        "kana": "おきます",
+        "romaji": "okimasu",
+        "meaning": "terjadi; menaruh"
+      },
+      {
+        "kanji": "助け合います",
+        "kana": "たすけあいます",
+        "romaji": "tasukeaimasu",
+        "meaning": "saling membantu"
+      },
+      {
+        "kanji": "もともと",
+        "kana": "もともと",
+        "romaji": "motomoto",
+        "meaning": "aslinya; semula"
+      },
+      {
+        "kanji": "悲しい",
+        "kana": "かなしい",
+        "romaji": "kanashii",
+        "meaning": "sedih"
+      },
+      {
+        "kanji": "もっと",
+        "kana": "もっと",
+        "romaji": "motto",
+        "meaning": "lebih"
+      },
+      {
+        "kanji": "あいさつ",
+        "kana": "あいさつ",
+        "romaji": "aisatsu",
+        "meaning": "salam; sambutan"
+      },
+      {
+        "kanji": "相手",
+        "kana": "あいて",
+        "romaji": "aite",
+        "meaning": "lawan bicara; orang lain"
+      },
+      {
+        "kanji": "気持ち",
+        "kana": "きもち",
+        "romaji": "kimochi",
+        "meaning": "perasaan"
+      },
+      {
+        "kanji": "上げます",
+        "kana": "あげます",
+        "romaji": "agemasu",
+        "meaning": "mengangkat; menaikkan"
+      },
+      {
+        "kanji": "下げます",
+        "kana": "さげます",
+        "romaji": "sagemasu",
+        "meaning": "menurunkan; menarik turun"
+      },
+      {
+        "kanji": "ファイト",
+        "kana": "ファイト",
+        "romaji": "faito",
+        "meaning": "semangat!; fight!"
+      },
+      {
+        "kanji": "洗濯機",
+        "kana": "せんたくき",
+        "romaji": "sentakuki",
+        "meaning": "mesin cuci"
+      },
+      {
+        "kanji": "～機",
+        "kana": "～き",
+        "romaji": "~ki",
+        "meaning": "mesin ～"
+      },
+      {
+        "kanji": "本日休業",
+        "kana": "ほんじつきゅうぎょう",
+        "romaji": "honjitsukyugyo",
+        "meaning": "tutup hari ini"
+      },
+      {
+        "kanji": "営業中",
+        "kana": "えいぎょうちゅう",
+        "romaji": "eigyochu",
+        "meaning": "sedang buka"
+      },
+      {
+        "kanji": "そりゃあ",
+        "kana": "そりゃあ",
+        "romaji": "sorya",
+        "meaning": "ah, itu sih"
+      },
+      {
+        "kanji": "電報",
+        "kana": "でんぽう",
+        "romaji": "denpo",
+        "meaning": "telegram"
+      },
+      {
+        "kanji": "人々",
+        "kana": "ひとびと",
+        "romaji": "hitobito",
+        "meaning": "orang-orang"
+      },
+      {
+        "kanji": "急用",
+        "kana": "きゅうよう",
+        "romaji": "kyuyo",
+        "meaning": "keperluan mendesak"
+      },
+      {
+        "kanji": "打ちます",
+        "kana": "うちます",
+        "romaji": "uchimasu",
+        "meaning": "mengirim [telegram]"
+      },
+      {
+        "kanji": "電報代",
+        "kana": "でんぽうだい",
+        "romaji": "denpodai",
+        "meaning": "biaya telegram"
+      },
+      {
+        "kanji": "できるだけ",
+        "kana": "できるだけ",
+        "romaji": "dekirudake",
+        "meaning": "sebisa mungkin"
+      },
+      {
+        "kanji": "短く",
+        "kana": "みじかく",
+        "romaji": "mijikaku",
+        "meaning": "singkat"
+      },
+      {
+        "kanji": "また",
+        "kana": "また",
+        "romaji": "mata",
+        "meaning": "dan; lagi"
+      },
+      {
+        "kanji": "例えば",
+        "kana": "たとえば",
+        "romaji": "tatoeba",
+        "meaning": "misalnya"
+      },
+      {
+        "kanji": "危篤",
+        "kana": "キトク",
+        "romaji": "kitoku",
+        "meaning": "kritis; gawat"
+      },
+      {
+        "kanji": "重い病気",
+        "kana": "おもいびょうき",
+        "romaji": "omoi byoki",
+        "meaning": "penyakit berat"
+      },
+      {
+        "kanji": "明日",
+        "kana": "あす",
+        "romaji": "asu",
+        "meaning": "besok"
+      },
+      {
+        "kanji": "留守",
+        "kana": "るす",
+        "romaji": "rusu",
+        "meaning": "tidak di rumah; pergi"
+      },
+      {
+        "kanji": "留守番",
+        "kana": "るすばん",
+        "romaji": "rusuban",
+        "meaning": "menjaga rumah saat ditinggal"
+      },
+      {
+        "kanji": "祝い",
+        "kana": "いわい",
+        "romaji": "iwai",
+        "meaning": "perayaan; ucapan selamat"
+      },
+      {
+        "kanji": "亡くなります",
+        "kana": "なくなります",
+        "romaji": "nakunarimasu",
+        "meaning": "meninggal dunia"
+      },
+      {
+        "kanji": "悲しみ",
+        "kana": "かなしみ",
+        "romaji": "kanashimi",
+        "meaning": "kesedihan"
+      },
+      {
+        "kanji": "利用します",
+        "kana": "りようします",
+        "romaji": "riyoshimasu",
+        "meaning": "menggunakan; memanfaatkan"
       }
     ]
   },
@@ -8225,6 +13204,180 @@
         "kana": "ふとい",
         "romaji": "futoi",
         "meaning": "tebal; besar (diameter)"
+      },
+      {
+        "kanji": "磨きます",
+        "kana": "みがきます",
+        "romaji": "migakimasu",
+        "meaning": "menyikat [gigi]; menggosok"
+      },
+      {
+        "kanji": "見つかります",
+        "kana": "みつかります",
+        "romaji": "mitsukarimasu",
+        "meaning": "ditemukan [kunci]"
+      },
+      {
+        "kanji": "城",
+        "kana": "しろ",
+        "romaji": "shiro",
+        "meaning": "istana; benteng"
+      },
+      {
+        "kanji": "説明書",
+        "kana": "せつめいしょ",
+        "romaji": "setsumeisho",
+        "meaning": "buku petunjuk; buku manual"
+      },
+      {
+        "kanji": "お客",
+        "kana": "おきゃく",
+        "romaji": "okyaku",
+        "meaning": "tamu; pelanggan"
+      },
+      {
+        "kanji": "～か～",
+        "kana": "～か～",
+        "romaji": "~ka~",
+        "meaning": "～ atau ～"
+      },
+      {
+        "kanji": "ゆうべ",
+        "kana": "ゆうべ",
+        "romaji": "yube",
+        "meaning": "tadi malam"
+      },
+      {
+        "kanji": "さっき",
+        "kana": "さっき",
+        "romaji": "sakki",
+        "meaning": "tadi; beberapa saat lalu"
+      },
+      {
+        "kanji": "これでいいですか",
+        "kana": "これでいいですか",
+        "romaji": "korede iidesuka",
+        "meaning": "seperti ini cukup?; sudah benar begini?"
+      },
+      {
+        "kanji": "親子どんぶり",
+        "kana": "おやこどんぶり",
+        "romaji": "oyakodonburi",
+        "meaning": "oyakodon (nasi dengan ayam dan telur)"
+      },
+      {
+        "kanji": "材料",
+        "kana": "ざいりょう",
+        "romaji": "zairyo",
+        "meaning": "bahan; material"
+      },
+      {
+        "kanji": "～分",
+        "kana": "～ぶん",
+        "romaji": "~bun",
+        "meaning": "porsi untuk ～; ～ bagian"
+      },
+      {
+        "kanji": "～グラム",
+        "kana": "～グラム",
+        "romaji": "~guramu",
+        "meaning": "～ gram"
+      },
+      {
+        "kanji": "ー個",
+        "kana": "ーこ",
+        "romaji": "ko",
+        "meaning": "～ buah (penghitung benda kecil)"
+      },
+      {
+        "kanji": "たまねぎ",
+        "kana": "たまねぎ",
+        "romaji": "tamanegi",
+        "meaning": "bawang bombai"
+      },
+      {
+        "kanji": "4分の1",
+        "kana": "よんぶんのいち",
+        "romaji": "yonbunnoichi",
+        "meaning": "seperempat"
+      },
+      {
+        "kanji": "調味料",
+        "kana": "ちょうみりょう",
+        "romaji": "chomiryo",
+        "meaning": "bumbu; penyedap"
+      },
+      {
+        "kanji": "適当な大きさに",
+        "kana": "てきとうなおおきさに",
+        "romaji": "tekitona okisani",
+        "meaning": "ukuran yang pas"
+      },
+      {
+        "kanji": "なべ",
+        "kana": "なべ",
+        "romaji": "nabe",
+        "meaning": "panci; wajan"
+      },
+      {
+        "kanji": "火",
+        "kana": "ひ",
+        "romaji": "hi",
+        "meaning": "api; panas (kompor)"
+      },
+      {
+        "kanji": "火にかけます",
+        "kana": "ひにかけます",
+        "romaji": "hini kakemasu",
+        "meaning": "menaruh di atas api; memasak"
+      },
+      {
+        "kanji": "煮ます",
+        "kana": "にます",
+        "romaji": "nimasu",
+        "meaning": "merebus; memasak"
+      },
+      {
+        "kanji": "煮えます",
+        "kana": "にえます",
+        "romaji": "niemasu",
+        "meaning": "matang; terrebus"
+      },
+      {
+        "kanji": "どんぶり",
+        "kana": "どんぶり",
+        "romaji": "donburi",
+        "meaning": "mangkuk besar"
+      },
+      {
+        "kanji": "たちます",
+        "kana": "たちます",
+        "romaji": "tachimasu",
+        "meaning": "berlalu (waktu)"
+      },
+      {
+        "kanji": "します",
+        "kana": "します",
+        "romaji": "shimasu",
+        "meaning": "memakai [dasi]"
+      },
+      {
+        "kanji": "盆踊り",
+        "kana": "ぼんおどり",
+        "romaji": "bon odori",
+        "meaning": "tari Bon Odori"
+      },
+      {
+        "kanji": "家具",
+        "kana": "かぐ",
+        "romaji": "kagu",
+        "meaning": "perabot rumah tangga; furnitur"
+      },
+      {
+        "kanji": "鳥肉",
+        "kana": "とりにく",
+        "romaji": "toriniku",
+        "meaning": "daging ayam"
       }
     ]
   },
@@ -8415,6 +13568,216 @@
         "kana": "れきし",
         "romaji": "rekishi",
         "meaning": "sejarah"
+      },
+      {
+        "kanji": "変わります",
+        "kana": "かわります",
+        "romaji": "kawarimasu",
+        "meaning": "berubah [warna]"
+      },
+      {
+        "kanji": "クリックします",
+        "kana": "クリックします",
+        "romaji": "kurikkushimasu",
+        "meaning": "mengeklik"
+      },
+      {
+        "kanji": "レバー",
+        "kana": "レバー",
+        "romaji": "reba",
+        "meaning": "tuas; pengungkit"
+      },
+      {
+        "kanji": "キー",
+        "kana": "キー",
+        "romaji": "kii",
+        "meaning": "kunci; tombol"
+      },
+      {
+        "kanji": "昔",
+        "kana": "むかし",
+        "romaji": "mukashi",
+        "meaning": "zaman dahulu"
+      },
+      {
+        "kanji": "もっと",
+        "kana": "もっと",
+        "romaji": "motto",
+        "meaning": "lebih"
+      },
+      {
+        "kanji": "これで終わりましょう",
+        "kana": "これでおわりましょう",
+        "romaji": "korede owarimashou",
+        "meaning": "mari kita akhiri di sini"
+      },
+      {
+        "kanji": "箱根",
+        "kana": "はこね",
+        "romaji": "hakone",
+        "meaning": "Hakone (tempat wisata di Kanagawa)"
+      },
+      {
+        "kanji": "日光",
+        "kana": "にっこう",
+        "romaji": "nikko",
+        "meaning": "Nikko (tempat wisata di Tochigi)"
+      },
+      {
+        "kanji": "アフリカ",
+        "kana": "アフリカ",
+        "romaji": "afurika",
+        "meaning": "Afrika"
+      },
+      {
+        "kanji": "マンガミュージアム",
+        "kana": "マンガミュージアム",
+        "romaji": "mangamyujiamu",
+        "meaning": "Museum Manga Internasional Kyoto"
+      },
+      {
+        "kanji": "みんなの学校",
+        "kana": "みんなのがっこう",
+        "romaji": "minnano gakko",
+        "meaning": "sekolah bahasa Jepang fiktif (Minna no Gakkou)"
+      },
+      {
+        "kanji": "それなら",
+        "kana": "それなら",
+        "romaji": "sorenara",
+        "meaning": "kalau begitu"
+      },
+      {
+        "kanji": "さあ",
+        "kana": "さあ",
+        "romaji": "sa",
+        "meaning": "nah; bagaimana ya (ragu)"
+      },
+      {
+        "kanji": "草津",
+        "kana": "くさつ",
+        "romaji": "kusatsu",
+        "meaning": "Kusatsu (resor di Gunma)"
+      },
+      {
+        "kanji": "志賀高原",
+        "kana": "しがこうげん",
+        "romaji": "shigakogen",
+        "meaning": "Dataran Tinggi Shiga (taman nasional di Nagano)"
+      },
+      {
+        "kanji": "朱",
+        "kana": "しゅ",
+        "romaji": "shu",
+        "meaning": "merah menyala; vermilion"
+      },
+      {
+        "kanji": "交わります",
+        "kana": "まじわります",
+        "romaji": "majiwarimasu",
+        "meaning": "bergaul; berhubungan"
+      },
+      {
+        "kanji": "ことわざ",
+        "kana": "ことわざ",
+        "romaji": "kotowaza",
+        "meaning": "peribahasa"
+      },
+      {
+        "kanji": "関係",
+        "kana": "かんけい",
+        "romaji": "kankei",
+        "meaning": "hubungan"
+      },
+      {
+        "kanji": "仲よくします",
+        "kana": "なかよくします",
+        "romaji": "nakayoku shimasu",
+        "meaning": "akrab; rukun"
+      },
+      {
+        "kanji": "必要",
+        "kana": "ひつよう",
+        "romaji": "hitsuyo",
+        "meaning": "perlu; penting"
+      },
+      {
+        "kanji": "拾います",
+        "kana": "ひろいます",
+        "romaji": "hiroimasu",
+        "meaning": "memungut; mengambil"
+      },
+      {
+        "kanji": "かかります",
+        "kana": "かかります",
+        "romaji": "kakarimasu",
+        "meaning": "tersambung [telepon]"
+      },
+      {
+        "kanji": "楽",
+        "kana": "らく",
+        "romaji": "raku",
+        "meaning": "nyaman; mudah"
+      },
+      {
+        "kanji": "珍しい",
+        "kana": "めずらしい",
+        "romaji": "mezurashii",
+        "meaning": "langka; jarang"
+      },
+      {
+        "kanji": "村",
+        "kana": "むら",
+        "romaji": "mura",
+        "meaning": "desa"
+      },
+      {
+        "kanji": "ハイキング",
+        "kana": "ハイキング",
+        "romaji": "haikingu",
+        "meaning": "hiking; mendaki"
+      },
+      {
+        "kanji": "操作",
+        "kana": "そうさ",
+        "romaji": "sosa",
+        "meaning": "operasi; pengoperasian"
+      },
+      {
+        "kanji": "方法",
+        "kana": "ほうほう",
+        "romaji": "hoho",
+        "meaning": "cara; metode"
+      },
+      {
+        "kanji": "ふた",
+        "kana": "ふた",
+        "romaji": "futa",
+        "meaning": "tutup; penutup"
+      },
+      {
+        "kanji": "曲",
+        "kana": "きょく",
+        "romaji": "kyoku",
+        "meaning": "lagu; musik"
+      },
+      {
+        "kanji": "初めに",
+        "kana": "はじめに",
+        "romaji": "hajimeni",
+        "meaning": "pertama; mula-mula"
+      },
+      {
+        "kanji": "これで終わります",
+        "kana": "これでおわります",
+        "romaji": "korede owarimasu",
+        "meaning": "selesai sampai di sini"
+      },
+      {
+        "kanji": "白馬",
+        "kana": "はくば",
+        "romaji": "hakuba",
+        "meaning": "Hakuba (resor di Nagano)"
       }
     ]
   },
@@ -8602,6 +13965,216 @@
         "kana": "ラッシュ",
         "romaji": "rasshu",
         "meaning": "jam sibuk; keadaan sangat padat, terutama saat berangkat atau pulang kerja"
+      },
+      {
+        "kanji": "慣れます",
+        "kana": "なれます",
+        "romaji": "naremasu",
+        "meaning": "terbiasa [dengan pekerjaan]"
+      },
+      {
+        "kanji": "宇宙",
+        "kana": "うちゅう",
+        "romaji": "uchu",
+        "meaning": "luar angkasa"
+      },
+      {
+        "kanji": "毎週",
+        "kana": "まいしゅう",
+        "romaji": "maishu",
+        "meaning": "setiap minggu"
+      },
+      {
+        "kanji": "毎月",
+        "kana": "まいつき",
+        "romaji": "maitsuki",
+        "meaning": "setiap bulan"
+      },
+      {
+        "kanji": "毎年",
+        "kana": "まいとし",
+        "romaji": "maitoshi",
+        "meaning": "setiap tahun"
+      },
+      {
+        "kanji": "必ず",
+        "kana": "かならず",
+        "romaji": "kanarazu",
+        "meaning": "pasti; dengan segala cara"
+      },
+      {
+        "kanji": "上手に",
+        "kana": "じょうずに",
+        "romaji": "jozuni",
+        "meaning": "dengan mahir; dengan baik"
+      },
+      {
+        "kanji": "ショパン",
+        "kana": "ショパン",
+        "romaji": "shopan",
+        "meaning": "Chopin"
+      },
+      {
+        "kanji": "特別",
+        "kana": "とくべつ",
+        "romaji": "tokubetsu",
+        "meaning": "istimewa; khusus"
+      },
+      {
+        "kanji": "使っていらっしゃるんですね",
+        "kana": "つかっていらっしゃるんですね",
+        "romaji": "tsukatte irassharundesune",
+        "meaning": "Anda memakai, ya (bentuk hormat)"
+      },
+      {
+        "kanji": "チャレンジします",
+        "kana": "チャレンジします",
+        "romaji": "charenjishimasu",
+        "meaning": "menantang; mencoba"
+      },
+      {
+        "kanji": "乗り物",
+        "kana": "のりもの",
+        "romaji": "norimono",
+        "meaning": "kendaraan; alat transportasi"
+      },
+      {
+        "kanji": "ー世紀",
+        "kana": "ーせいき",
+        "romaji": "seiki",
+        "meaning": "abad ke-～"
+      },
+      {
+        "kanji": "遠く",
+        "kana": "とおく",
+        "romaji": "toku",
+        "meaning": "jauh; tempat jauh"
+      },
+      {
+        "kanji": "珍しい",
+        "kana": "めずらしい",
+        "romaji": "mezurashii",
+        "meaning": "langka; jarang"
+      },
+      {
+        "kanji": "汽車",
+        "kana": "きしゃ",
+        "romaji": "kisha",
+        "meaning": "kereta api (uap)"
+      },
+      {
+        "kanji": "汽船",
+        "kana": "きせん",
+        "romaji": "kisen",
+        "meaning": "kapal uap"
+      },
+      {
+        "kanji": "大勢の～",
+        "kana": "おおぜいの～",
+        "romaji": "oozei no ~",
+        "meaning": "banyak (orang)"
+      },
+      {
+        "kanji": "運びます",
+        "kana": "はこびます",
+        "romaji": "hakobimasu",
+        "meaning": "membawa; mengangkut"
+      },
+      {
+        "kanji": "利用します",
+        "kana": "りようします",
+        "romaji": "riyoshimasu",
+        "meaning": "memanfaatkan; menggunakan"
+      },
+      {
+        "kanji": "自由に",
+        "kana": "じゆうに",
+        "romaji": "jiyuni",
+        "meaning": "dengan bebas"
+      },
+      {
+        "kanji": "届きます",
+        "kana": "とどきます",
+        "romaji": "todokimasu",
+        "meaning": "terkirim; sampai (paket)"
+      },
+      {
+        "kanji": "出ます",
+        "kana": "でます",
+        "romaji": "demasu",
+        "meaning": "ikut serta [dalam pertandingan]"
+      },
+      {
+        "kanji": "太ります",
+        "kana": "ふとります",
+        "romaji": "futorimasu",
+        "meaning": "gemuk; bertambah berat"
+      },
+      {
+        "kanji": "やせます",
+        "kana": "やせます",
+        "romaji": "yasemasu",
+        "meaning": "kurus; turun berat"
+      },
+      {
+        "kanji": "硬い",
+        "kana": "かたい",
+        "romaji": "katai",
+        "meaning": "keras; padat"
+      },
+      {
+        "kanji": "軟らかい",
+        "kana": "やわらかい",
+        "romaji": "yawarakai",
+        "meaning": "lembut; lunak"
+      },
+      {
+        "kanji": "工場",
+        "kana": "こうじょう",
+        "romaji": "kojo",
+        "meaning": "pabrik"
+      },
+      {
+        "kanji": "～ずつ",
+        "kana": "～ずつ",
+        "romaji": "~zutsu",
+        "meaning": "～ per; masing-masing ～"
+      },
+      {
+        "kanji": "～とか、～とか",
+        "kana": "～とか、～とか",
+        "romaji": "~toka, ~toka",
+        "meaning": "～, ～, dan sebagainya"
+      },
+      {
+        "kanji": "歴史",
+        "kana": "れきし",
+        "romaji": "rekishi",
+        "meaning": "sejarah"
+      },
+      {
+        "kanji": "飛びます",
+        "kana": "とびます",
+        "romaji": "tobimasu",
+        "meaning": "terbang"
+      },
+      {
+        "kanji": "安全",
+        "kana": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "aman"
+      },
+      {
+        "kanji": "地球",
+        "kana": "ちきゅう",
+        "romaji": "chikyu",
+        "meaning": "bumi"
+      },
+      {
+        "kanji": "ライト兄弟",
+        "kana": "ライトきょうだい",
+        "romaji": "raitokyodai",
+        "meaning": "Wright bersaudara"
       }
     ]
   },
@@ -8788,6 +14361,300 @@
         "kana": "うつくしい",
         "romaji": "utsukushii",
         "meaning": "indah; elok; cantik"
+      },
+      {
+        "kanji": "注意します",
+        "kana": "ちゅういします",
+        "romaji": "chuishimasu",
+        "meaning": "memperingatkan; menasihati"
+      },
+      {
+        "kanji": "デート",
+        "kana": "デート",
+        "romaji": "deto",
+        "meaning": "kencan; date"
+      },
+      {
+        "kanji": "よかったですね",
+        "kana": "よかったですね",
+        "romaji": "yokattadesune",
+        "meaning": "bagus ya; menyenangkan"
+      },
+      {
+        "kanji": "オリンピック",
+        "kana": "オリンピック",
+        "romaji": "orinpikku",
+        "meaning": "Olimpiade"
+      },
+      {
+        "kanji": "ワールドカップ",
+        "kana": "ワールドカップ",
+        "romaji": "warudokappu",
+        "meaning": "Piala Dunia"
+      },
+      {
+        "kanji": "東大寺",
+        "kana": "とうだいじ",
+        "romaji": "todaiji",
+        "meaning": "Kuil Todaiji"
+      },
+      {
+        "kanji": "大仏",
+        "kana": "だいぶつ",
+        "romaji": "daibutsu",
+        "meaning": "Buddha Agung (Daibutsu)"
+      },
+      {
+        "kanji": "江戸時代",
+        "kana": "えどじだい",
+        "romaji": "edojidai",
+        "meaning": "Zaman Edo (1603–1868)"
+      },
+      {
+        "kanji": "ポルトガル",
+        "kana": "ポルトガル",
+        "romaji": "porutogaru",
+        "meaning": "Portugal"
+      },
+      {
+        "kanji": "サウジアラビア",
+        "kana": "サウジアラビア",
+        "romaji": "saujiarabia",
+        "meaning": "Arab Saudi"
+      },
+      {
+        "kanji": "ロシア",
+        "kana": "ロシア",
+        "romaji": "roshia",
+        "meaning": "Rusia"
+      },
+      {
+        "kanji": "皆様",
+        "kana": "みなさま",
+        "romaji": "minasama",
+        "meaning": "Bapak/Ibu sekalian; semuanya (sopan)"
+      },
+      {
+        "kanji": "その後",
+        "kana": "そのご",
+        "romaji": "sonogo",
+        "meaning": "setelah itu; kemudian"
+      },
+      {
+        "kanji": "～の一つ",
+        "kana": "～のひとつ",
+        "romaji": "~no hitotsu",
+        "meaning": "salah satu ～"
+      },
+      {
+        "kanji": "金色",
+        "kana": "きんいろ",
+        "romaji": "kin iro",
+        "meaning": "warna emas"
+      },
+      {
+        "kanji": "本物",
+        "kana": "ほんもの",
+        "romaji": "honmono",
+        "meaning": "asli; barang asli"
+      },
+      {
+        "kanji": "金",
+        "kana": "きん",
+        "romaji": "kin",
+        "meaning": "emas"
+      },
+      {
+        "kanji": "～キロ",
+        "kana": "～キロ",
+        "romaji": "~kiro",
+        "meaning": "～ kilo; ～ kilometer"
+      },
+      {
+        "kanji": "豪華",
+        "kana": "ごうか",
+        "romaji": "goka",
+        "meaning": "mewah; megah"
+      },
+      {
+        "kanji": "彫刻",
+        "kana": "ちょうこく",
+        "romaji": "chokoku",
+        "meaning": "ukiran; pahatan"
+      },
+      {
+        "kanji": "言い伝え",
+        "kana": "いいつたえ",
+        "romaji": "iitsutae",
+        "meaning": "legenda; cerita turun-temurun"
+      },
+      {
+        "kanji": "眠ります",
+        "kana": "ねむります",
+        "romaji": "nemurimasu",
+        "meaning": "tidur"
+      },
+      {
+        "kanji": "彫ります",
+        "kana": "ほります",
+        "romaji": "horimasu",
+        "meaning": "mengukir; memahat"
+      },
+      {
+        "kanji": "仲間",
+        "kana": "なかま",
+        "romaji": "nakama",
+        "meaning": "teman; rekan"
+      },
+      {
+        "kanji": "しかし",
+        "kana": "しかし",
+        "romaji": "shikashi",
+        "meaning": "namun; tetapi"
+      },
+      {
+        "kanji": "そのあと",
+        "kana": "そのあと",
+        "romaji": "sono ato",
+        "meaning": "setelah itu"
+      },
+      {
+        "kanji": "一生懸命",
+        "kana": "いっしょうけんめい",
+        "romaji": "isshokenmei",
+        "meaning": "dengan sekuat tenaga; sungguh-sungguh"
+      },
+      {
+        "kanji": "ねずみ",
+        "kana": "ねずみ",
+        "romaji": "nezumi",
+        "meaning": "tikus"
+      },
+      {
+        "kanji": "一匹もいません",
+        "kana": "いっぴきもいません",
+        "romaji": "ippiki moimasen",
+        "meaning": "tidak ada seekor (tikus) pun"
+      },
+      {
+        "kanji": "東照宮",
+        "kana": "とうしょうぐう",
+        "romaji": "toshogu",
+        "meaning": "Kuil Toshogu"
+      },
+      {
+        "kanji": "眠り猫",
+        "kana": "ねむりねこ",
+        "romaji": "nemurineko",
+        "meaning": "Kucing Tidur"
+      },
+      {
+        "kanji": "左甚五郎",
+        "kana": "ひだりじんごろう",
+        "romaji": "hidarijingoro",
+        "meaning": "Hidari Jingoro (pemahat terkenal zaman Edo)"
+      },
+      {
+        "kanji": "起こします",
+        "kana": "おこします",
+        "romaji": "okoshimasu",
+        "meaning": "membangunkan (seseorang)"
+      },
+      {
+        "kanji": "設計します",
+        "kana": "せっけいします",
+        "romaji": "sekkeishimasu",
+        "meaning": "merancang; mendesain"
+      },
+      {
+        "kanji": "建築家",
+        "kana": "けんちくか",
+        "romaji": "kenchikuka",
+        "meaning": "arsitek"
+      },
+      {
+        "kanji": "科学者",
+        "kana": "かがくしゃ",
+        "romaji": "kagakusha",
+        "meaning": "ilmuwan"
+      },
+      {
+        "kanji": "漫画",
+        "kana": "まんが",
+        "romaji": "manga",
+        "meaning": "komik; kartun"
+      },
+      {
+        "kanji": "～によって",
+        "kana": "～によって",
+        "romaji": "~ni yotte",
+        "meaning": "oleh ～"
+      },
+      {
+        "kanji": "ドミニカ",
+        "kana": "ドミニカ",
+        "romaji": "dominika",
+        "meaning": "Dominika"
+      },
+      {
+        "kanji": "ライト兄弟",
+        "kana": "ライトきょうだい",
+        "romaji": "raitokyodai",
+        "meaning": "Wright bersaudara"
+      },
+      {
+        "kanji": "源氏物語",
+        "kana": "げんじものがたり",
+        "romaji": "genjimonogatari",
+        "meaning": "Kisah Genji"
+      },
+      {
+        "kanji": "紫式部",
+        "kana": "むらさきしきぶ",
+        "romaji": "murasakishikibu",
+        "meaning": "Murasaki Shikibu"
+      },
+      {
+        "kanji": "グラハム・ベル",
+        "kana": "グラハム・ベル",
+        "romaji": "gurahamuberu",
+        "meaning": "Alexander Graham Bell"
+      },
+      {
+        "kanji": "埋め立てます",
+        "kana": "うめたてます",
+        "romaji": "umetatemasu",
+        "meaning": "menguruk; mereklamasi"
+      },
+      {
+        "kanji": "技術",
+        "kana": "ぎじゅつ",
+        "romaji": "gijutsu",
+        "meaning": "teknologi; teknik"
+      },
+      {
+        "kanji": "土地",
+        "kana": "とち",
+        "romaji": "tochi",
+        "meaning": "tanah"
+      },
+      {
+        "kanji": "騒音",
+        "kana": "そうおん",
+        "romaji": "soon",
+        "meaning": "kebisingan"
+      },
+      {
+        "kanji": "利用します",
+        "kana": "りようします",
+        "romaji": "riyoshimasu",
+        "meaning": "memanfaatkan"
+      },
+      {
+        "kanji": "アクセス",
+        "kana": "アクセス",
+        "romaji": "akusesu",
+        "meaning": "akses"
       }
     ]
   },
@@ -8974,6 +14841,228 @@
         "kana": "うそをつきます",
         "romaji": "uso o tsukimasu",
         "meaning": "berbohong; mengatakan sesuatu yang tidak benar"
+      },
+      {
+        "kanji": "参加します",
+        "kana": "さんかします",
+        "romaji": "sankashimasu",
+        "meaning": "ikut [tur]; berpartisipasi"
+      },
+      {
+        "kanji": "切ります",
+        "kana": "きります",
+        "romaji": "kirimasu",
+        "meaning": "mematikan [sakelar]"
+      },
+      {
+        "kanji": "掛けます",
+        "kana": "かけます",
+        "romaji": "kakemasu",
+        "meaning": "mengunci"
+      },
+      {
+        "kanji": "つきます",
+        "kana": "つきます",
+        "romaji": "tsukimasu",
+        "meaning": "berbohong"
+      },
+      {
+        "kanji": "大きな～",
+        "kana": "おおきな～",
+        "romaji": "ookina~",
+        "meaning": "～ yang besar"
+      },
+      {
+        "kanji": "小さな～",
+        "kana": "ちいさな～",
+        "romaji": "chiisana~",
+        "meaning": "～ yang kecil"
+      },
+      {
+        "kanji": "赤ちゃん",
+        "kana": "あかちゃん",
+        "romaji": "akachan",
+        "meaning": "bayi"
+      },
+      {
+        "kanji": "かな",
+        "kana": "かな",
+        "romaji": "kana",
+        "meaning": "hiragana dan katakana"
+      },
+      {
+        "kanji": "習慣",
+        "kana": "しゅうかん",
+        "romaji": "shukan",
+        "meaning": "kebiasaan"
+      },
+      {
+        "kanji": "健康",
+        "kana": "けんこう",
+        "romaji": "kenko",
+        "meaning": "kesehatan"
+      },
+      {
+        "kanji": "いけない",
+        "kana": "いけない",
+        "romaji": "ikenai",
+        "meaning": "aduh!; oh tidak! (saat membuat kesalahan)"
+      },
+      {
+        "kanji": "お先に",
+        "kana": "おさきに",
+        "romaji": "osakini",
+        "meaning": "duluan; permisi (pergi lebih dulu)"
+      },
+      {
+        "kanji": "原爆ドーム",
+        "kana": "げんばくドーム",
+        "romaji": "genbakudomu",
+        "meaning": "Kubah Bom Atom (Genbaku Dome)"
+      },
+      {
+        "kanji": "出雲大社",
+        "kana": "いずもたいしゃ",
+        "romaji": "izumotaisha",
+        "meaning": "Kuil Izumo Taisha"
+      },
+      {
+        "kanji": "チェンマイ",
+        "kana": "チェンマイ",
+        "romaji": "chenmai",
+        "meaning": "Chiang Mai"
+      },
+      {
+        "kanji": "～という",
+        "kana": "～という",
+        "romaji": "~to iu",
+        "meaning": "bernama ～; disebut ～"
+      },
+      {
+        "kanji": "押します",
+        "kana": "おします",
+        "romaji": "oshimasu",
+        "meaning": "membubuhkan [cap]; menekan"
+      },
+      {
+        "kanji": "双子",
+        "kana": "ふたご",
+        "romaji": "futago",
+        "meaning": "kembar"
+      },
+      {
+        "kanji": "姉妹",
+        "kana": "しまい",
+        "romaji": "shimai",
+        "meaning": "saudara perempuan"
+      },
+      {
+        "kanji": "5年生",
+        "kana": "5ねんせい",
+        "romaji": "nensei",
+        "meaning": "murid kelas 5"
+      },
+      {
+        "kanji": "似ています",
+        "kana": "にています",
+        "romaji": "nite imasu",
+        "meaning": "mirip; menyerupai"
+      },
+      {
+        "kanji": "性格",
+        "kana": "せいかく",
+        "romaji": "seikaku",
+        "meaning": "sifat; watak"
+      },
+      {
+        "kanji": "おとなしい",
+        "kana": "おとなしい",
+        "romaji": "otonashii",
+        "meaning": "pendiam; kalem"
+      },
+      {
+        "kanji": "優しい",
+        "kana": "やさしい",
+        "romaji": "yasashii",
+        "meaning": "baik hati; lembut"
+      },
+      {
+        "kanji": "世話をします",
+        "kana": "せわをします",
+        "romaji": "sewawo shimasu",
+        "meaning": "merawat; mengasuh"
+      },
+      {
+        "kanji": "時間がたちます",
+        "kana": "じかんがたちます",
+        "romaji": "jikanga tachimasu",
+        "meaning": "waktu berlalu"
+      },
+      {
+        "kanji": "大好き",
+        "kana": "だいすき",
+        "romaji": "daisuki",
+        "meaning": "sangat suka"
+      },
+      {
+        "kanji": "～点",
+        "kana": "～てん",
+        "romaji": "~ten",
+        "meaning": "～ poin; ～ nilai"
+      },
+      {
+        "kanji": "気が強い",
+        "kana": "きがつよい",
+        "romaji": "kiga tsuyoi",
+        "meaning": "keras kepala; berjiwa kuat"
+      },
+      {
+        "kanji": "けんかします",
+        "kana": "けんかします",
+        "romaji": "kenkashimasu",
+        "meaning": "bertengkar"
+      },
+      {
+        "kanji": "不思議",
+        "kana": "ふしぎ",
+        "romaji": "fushigi",
+        "meaning": "ajaib; aneh"
+      },
+      {
+        "kanji": "年齢",
+        "kana": "ねんれい",
+        "romaji": "nenrei",
+        "meaning": "usia"
+      },
+      {
+        "kanji": "しかた",
+        "kana": "しかた",
+        "romaji": "shikata",
+        "meaning": "cara; cara melakukan"
+      },
+      {
+        "kanji": "亡くなります",
+        "kana": "なくなります",
+        "romaji": "nakunarimasu",
+        "meaning": "meninggal dunia"
+      },
+      {
+        "kanji": "うそ",
+        "kana": "うそ",
+        "romaji": "uso",
+        "meaning": "bohong; dusta"
+      },
+      {
+        "kanji": "書類",
+        "kana": "しょるい",
+        "romaji": "shorui",
+        "meaning": "dokumen; berkas"
+      },
+      {
+        "kanji": "クラス",
+        "kana": "クラス",
+        "romaji": "kurasu",
+        "meaning": "kelas"
       }
     ]
   },
@@ -9160,6 +15249,192 @@
         "kana": "おみあい",
         "romaji": "omiai",
         "meaning": "pertemuan perkenalan yang diatur untuk mempertimbangkan pernikahan"
+      },
+      {
+        "kanji": "死にます",
+        "kana": "しにます",
+        "romaji": "shinimasu",
+        "meaning": "meninggal"
+      },
+      {
+        "kanji": "太ります",
+        "kana": "ふとります",
+        "romaji": "futorimasu",
+        "meaning": "gemuk; bertambah berat"
+      },
+      {
+        "kanji": "やせます",
+        "kana": "やせます",
+        "romaji": "yasemasu",
+        "meaning": "kurus; turun berat"
+      },
+      {
+        "kanji": "複雑",
+        "kana": "ふくざつ",
+        "romaji": "fukuzatsu",
+        "meaning": "rumit; kompleks"
+      },
+      {
+        "kanji": "邪魔",
+        "kana": "じゃま",
+        "romaji": "jama",
+        "meaning": "mengganggu; menghalangi"
+      },
+      {
+        "kanji": "首相",
+        "kana": "しゅしょう",
+        "romaji": "shusho",
+        "meaning": "perdana menteri"
+      },
+      {
+        "kanji": "津波",
+        "kana": "つなみ",
+        "romaji": "tsunami",
+        "meaning": "tsunami; gelombang pasang"
+      },
+      {
+        "kanji": "台風",
+        "kana": "たいふう",
+        "romaji": "taifu",
+        "meaning": "topan; taifun"
+      },
+      {
+        "kanji": "雷",
+        "kana": "かみなり",
+        "romaji": "kaminari",
+        "meaning": "guntur; petir"
+      },
+      {
+        "kanji": "見合い",
+        "kana": "みあい",
+        "romaji": "miai",
+        "meaning": "perjodohan (miai)"
+      },
+      {
+        "kanji": "会場",
+        "kana": "かいじょう",
+        "romaji": "kaijo",
+        "meaning": "tempat acara; lokasi"
+      },
+      {
+        "kanji": "～代",
+        "kana": "～だい",
+        "romaji": "~dai",
+        "meaning": "biaya; tarif"
+      },
+      {
+        "kanji": "～屋",
+        "kana": "～や",
+        "romaji": "~ya",
+        "meaning": "penjual ～; tukang ～"
+      },
+      {
+        "kanji": "フロント",
+        "kana": "フロント",
+        "romaji": "furonto",
+        "meaning": "resepsionis; meja depan"
+      },
+      {
+        "kanji": "～号室",
+        "kana": "～ごうしつ",
+        "romaji": "~goushitsu",
+        "meaning": "kamar nomor ～"
+      },
+      {
+        "kanji": "お疲れ様でした",
+        "kana": "おつかれさまでした",
+        "romaji": "otsukaresamadeshita",
+        "meaning": "terima kasih atas kerja kerasnya"
+      },
+      {
+        "kanji": "伺います",
+        "kana": "うかがいます",
+        "romaji": "ukagaimasu",
+        "meaning": "saya datang (bentuk rendah hati)"
+      },
+      {
+        "kanji": "トラック",
+        "kana": "トラック",
+        "romaji": "torakku",
+        "meaning": "truk"
+      },
+      {
+        "kanji": "ぶつかります",
+        "kana": "ぶつかります",
+        "romaji": "butsukarimasu",
+        "meaning": "menabrak; bertabrakan"
+      },
+      {
+        "kanji": "大人",
+        "kana": "おとな",
+        "romaji": "otona",
+        "meaning": "orang dewasa"
+      },
+      {
+        "kanji": "しかし",
+        "kana": "しかし",
+        "romaji": "shikashi",
+        "meaning": "namun; tetapi"
+      },
+      {
+        "kanji": "また",
+        "kana": "また",
+        "romaji": "mata",
+        "meaning": "dan; lagi"
+      },
+      {
+        "kanji": "洋服",
+        "kana": "ようふく",
+        "romaji": "yofuku",
+        "meaning": "pakaian Barat"
+      },
+      {
+        "kanji": "西洋化します",
+        "kana": "せいようかします",
+        "romaji": "seiyokashimasu",
+        "meaning": "membarat-kan; menjadi kebarat-baratan"
+      },
+      {
+        "kanji": "合います",
+        "kana": "あいます",
+        "romaji": "aimasu",
+        "meaning": "cocok; pas"
+      },
+      {
+        "kanji": "今では",
+        "kana": "いまでは",
+        "romaji": "imadewa",
+        "meaning": "sekarang; pada masa kini"
+      },
+      {
+        "kanji": "成人式",
+        "kana": "せいじんしき",
+        "romaji": "seijinshiki",
+        "meaning": "upacara kedewasaan"
+      },
+      {
+        "kanji": "伝統的",
+        "kana": "でんとうてき",
+        "romaji": "dentoteki",
+        "meaning": "tradisional"
+      },
+      {
+        "kanji": "焼けます",
+        "kana": "やけます",
+        "romaji": "yakemasu",
+        "meaning": "terbakar (rumah)"
+      },
+      {
+        "kanji": "電話代",
+        "kana": "でんわだい",
+        "romaji": "denwadai",
+        "meaning": "biaya telepon"
+      },
+      {
+        "kanji": "並びます",
+        "kana": "ならびます",
+        "romaji": "narabimasu",
+        "meaning": "berbaris; mengantre"
       }
     ]
   },
@@ -9497,6 +15772,210 @@
         "kana": "はっぴょうかい",
         "romaji": "happyoukai",
         "meaning": "acara presentasi; pertunjukan"
+      },
+      {
+        "kanji": "必要",
+        "kana": "ひつよう",
+        "romaji": "hitsuyo",
+        "meaning": "perlu; penting"
+      },
+      {
+        "kanji": "年寄り",
+        "kana": "としより",
+        "romaji": "toshiyori",
+        "meaning": "orang tua; lansia"
+      },
+      {
+        "kanji": "長崎",
+        "kana": "ながさき",
+        "romaji": "nagasaki",
+        "meaning": "Nagasaki (ibu kota prefektur Nagasaki)"
+      },
+      {
+        "kanji": "仙台",
+        "kana": "せんだい",
+        "romaji": "sendai",
+        "meaning": "Sendai (ibu kota prefektur Miyagi)"
+      },
+      {
+        "kanji": "JL",
+        "kana": "JL",
+        "romaji": "jl",
+        "meaning": "JL (Japan Airlines)"
+      },
+      {
+        "kanji": "七夕祭り",
+        "kana": "たなばたまつり",
+        "romaji": "tanabatamatsuri",
+        "meaning": "Festival Tanabata"
+      },
+      {
+        "kanji": "東照宮",
+        "kana": "とうしょうぐう",
+        "romaji": "toshogu",
+        "meaning": "Kuil Toshogu"
+      },
+      {
+        "kanji": "事件",
+        "kana": "じけん",
+        "romaji": "jiken",
+        "meaning": "kejadian; kasus"
+      },
+      {
+        "kanji": "オートバイ",
+        "kana": "オートバイ",
+        "romaji": "otobai",
+        "meaning": "sepeda motor"
+      },
+      {
+        "kanji": "爆弾",
+        "kana": "ばくだん",
+        "romaji": "bakudan",
+        "meaning": "bom"
+      },
+      {
+        "kanji": "積みます",
+        "kana": "つみます",
+        "romaji": "tsumimasu",
+        "meaning": "memuat; menumpuk"
+      },
+      {
+        "kanji": "運転手",
+        "kana": "うんてんしゅ",
+        "romaji": "untenshu",
+        "meaning": "sopir; pengemudi"
+      },
+      {
+        "kanji": "離れた",
+        "kana": "はなれた",
+        "romaji": "hanareta",
+        "meaning": "terpencil; jauh"
+      },
+      {
+        "kanji": "急に",
+        "kana": "きゅうに",
+        "romaji": "kyuni",
+        "meaning": "tiba-tiba"
+      },
+      {
+        "kanji": "動かします",
+        "kana": "うごかします",
+        "romaji": "ugokashimasu",
+        "meaning": "menggerakkan; mengoperasikan"
+      },
+      {
+        "kanji": "一生懸命",
+        "kana": "いっしょうけんめい",
+        "romaji": "isshokenmei",
+        "meaning": "dengan sekuat tenaga"
+      },
+      {
+        "kanji": "犯人",
+        "kana": "はんにん",
+        "romaji": "hannin",
+        "meaning": "pelaku; penjahat"
+      },
+      {
+        "kanji": "男",
+        "kana": "おとこ",
+        "romaji": "otoko",
+        "meaning": "laki-laki"
+      },
+      {
+        "kanji": "手に入れます",
+        "kana": "てにいれます",
+        "romaji": "teni iremasu",
+        "meaning": "mendapatkan; memperoleh"
+      },
+      {
+        "kanji": "今でも",
+        "kana": "いまでも",
+        "romaji": "imademo",
+        "meaning": "sampai sekarang pun"
+      },
+      {
+        "kanji": "危険",
+        "kana": "きけん",
+        "romaji": "kiken",
+        "meaning": "berbahaya"
+      },
+      {
+        "kanji": "宇宙",
+        "kana": "うちゅう",
+        "romaji": "uchu",
+        "meaning": "luar angkasa"
+      },
+      {
+        "kanji": "地球",
+        "kana": "ちきゅう",
+        "romaji": "chikyu",
+        "meaning": "bumi"
+      },
+      {
+        "kanji": "返事",
+        "kana": "へんじ",
+        "romaji": "henji",
+        "meaning": "balasan; jawaban"
+      },
+      {
+        "kanji": "ほんとう",
+        "kana": "ほんとう",
+        "romaji": "honto",
+        "meaning": "benar; kebenaran"
+      },
+      {
+        "kanji": "～号",
+        "kana": "～ごう",
+        "romaji": "~gou",
+        "meaning": "nomor ～ (kereta, topan, dll)"
+      },
+      {
+        "kanji": "～キロ",
+        "kana": "～キロ",
+        "romaji": "~kiro",
+        "meaning": "～ kilo; ～ kilometer"
+      },
+      {
+        "kanji": "さあ",
+        "kana": "さあ",
+        "romaji": "sa",
+        "meaning": "nah; bagaimana ya"
+      },
+      {
+        "kanji": "ゴッホ",
+        "kana": "ゴッホ",
+        "romaji": "gohho",
+        "meaning": "Vincent van Gogh"
+      },
+      {
+        "kanji": "雪祭り",
+        "kana": "ゆきまつり",
+        "romaji": "yukimatsuri",
+        "meaning": "Festival Salju Sapporo"
+      },
+      {
+        "kanji": "のぞみ",
+        "kana": "のぞみ",
+        "romaji": "nozomi",
+        "meaning": "Nozomi (kereta Shinkansen)"
+      },
+      {
+        "kanji": "クラス",
+        "kana": "クラス",
+        "romaji": "kurasu",
+        "meaning": "kelas"
+      },
+      {
+        "kanji": "が",
+        "kana": "が",
+        "romaji": "ga",
+        "meaning": "tetapi"
+      },
+      {
+        "kanji": "うわさします",
+        "kana": "うわさします",
+        "romaji": "uwasashimasu",
+        "meaning": "bergosip; membicarakan"
       }
     ]
   },
@@ -9833,6 +16312,156 @@
         "kana": "このあいだ",
         "romaji": "konoaida",
         "meaning": "beberapa waktu lalu"
+      },
+      {
+        "kanji": "見舞い",
+        "kana": "みまい",
+        "romaji": "mimai",
+        "meaning": "menjenguk; bingkisan untuk orang sakit"
+      },
+      {
+        "kanji": "～さん",
+        "kana": "～さん",
+        "romaji": "~san",
+        "meaning": "～ (sapaan sopan setelah nama/jabatan)"
+      },
+      {
+        "kanji": "どうぞお幸せに",
+        "kana": "どうぞおしあわせに",
+        "romaji": "dozo oshiawaseni",
+        "meaning": "semoga bahagia"
+      },
+      {
+        "kanji": "昔話",
+        "kana": "むかしばなし",
+        "romaji": "mukashibanashi",
+        "meaning": "cerita rakyat; dongeng"
+      },
+      {
+        "kanji": "ある～",
+        "kana": "ある～",
+        "romaji": "aru~",
+        "meaning": "suatu ～; sebuah ～"
+      },
+      {
+        "kanji": "男",
+        "kana": "おとこ",
+        "romaji": "otoko",
+        "meaning": "laki-laki"
+      },
+      {
+        "kanji": "子どもたち",
+        "kana": "こどもたち",
+        "romaji": "kodomotachi",
+        "meaning": "anak-anak"
+      },
+      {
+        "kanji": "いじめます",
+        "kana": "いじめます",
+        "romaji": "ijimemasu",
+        "meaning": "mengganggu; menindas; mengerjai"
+      },
+      {
+        "kanji": "かめ",
+        "kana": "かめ",
+        "romaji": "kame",
+        "meaning": "kura-kura"
+      },
+      {
+        "kanji": "助けます",
+        "kana": "たすけます",
+        "romaji": "tasukemasu",
+        "meaning": "menolong; menyelamatkan"
+      },
+      {
+        "kanji": "優しい",
+        "kana": "やさしい",
+        "romaji": "yasashii",
+        "meaning": "baik hati; lembut"
+      },
+      {
+        "kanji": "お姫様",
+        "kana": "おひめさま",
+        "romaji": "ohimesama",
+        "meaning": "putri"
+      },
+      {
+        "kanji": "暮らします",
+        "kana": "くらします",
+        "romaji": "kurashimasu",
+        "meaning": "hidup; menjalani hidup"
+      },
+      {
+        "kanji": "陸",
+        "kana": "りく",
+        "romaji": "riku",
+        "meaning": "daratan; pantai"
+      },
+      {
+        "kanji": "すると",
+        "kana": "すると",
+        "romaji": "suruto",
+        "meaning": "lalu; kemudian"
+      },
+      {
+        "kanji": "煙",
+        "kana": "けむり",
+        "romaji": "kemuri",
+        "meaning": "asap"
+      },
+      {
+        "kanji": "真っ白",
+        "kana": "まっしろ",
+        "romaji": "masshiro",
+        "meaning": "putih bersih"
+      },
+      {
+        "kanji": "中身",
+        "kana": "なかみ",
+        "romaji": "nakami",
+        "meaning": "isi; bagian dalam"
+      },
+      {
+        "kanji": "浦島太郎",
+        "kana": "うらしまたろう",
+        "romaji": "urashimataro",
+        "meaning": "Urashima Taro (tokoh dongeng)"
+      },
+      {
+        "kanji": "取り替えます",
+        "kana": "とりかえます",
+        "romaji": "torikaemasu",
+        "meaning": "menukar; mengganti"
+      },
+      {
+        "kanji": "指輪",
+        "kana": "ゆびわ",
+        "romaji": "yubiwa",
+        "meaning": "cincin"
+      },
+      {
+        "kanji": "おととし",
+        "kana": "おととし",
+        "romaji": "ototoshi",
+        "meaning": "dua tahun lalu"
+      },
+      {
+        "kanji": "申し訳ありません",
+        "kana": "もうしわけありません",
+        "romaji": "moshiwake arimasen",
+        "meaning": "maaf; mohon maaf"
+      },
+      {
+        "kanji": "城",
+        "kana": "しろ",
+        "romaji": "shiro",
+        "meaning": "istana; benteng"
+      },
+      {
+        "kanji": "楽しく",
+        "kana": "たのしく",
+        "romaji": "tanoshiku",
+        "meaning": "dengan senang hati"
       }
     ]
   },
@@ -10177,6 +16806,210 @@
         "kana": "アパート",
         "romaji": "apaato",
         "meaning": "apartemen"
+      },
+      {
+        "kanji": "丈夫",
+        "kana": "じょうぶ",
+        "romaji": "jobu",
+        "meaning": "kuat; sehat"
+      },
+      {
+        "kanji": "どのくらい",
+        "kana": "どのくらい",
+        "romaji": "donokurai",
+        "meaning": "berapa; seberapa"
+      },
+      {
+        "kanji": "国連",
+        "kana": "こくれん",
+        "romaji": "kokuren",
+        "meaning": "PBB"
+      },
+      {
+        "kanji": "エリーゼのために",
+        "kana": "エリーゼのために",
+        "romaji": "eriizeno tameni",
+        "meaning": "Für Elise"
+      },
+      {
+        "kanji": "ベートーベン",
+        "kana": "ベートーベン",
+        "romaji": "betoben",
+        "meaning": "Beethoven"
+      },
+      {
+        "kanji": "カップめん",
+        "kana": "カップめん",
+        "romaji": "kappumen",
+        "meaning": "mi instan cup"
+      },
+      {
+        "kanji": "世界初",
+        "kana": "せかいはつ",
+        "romaji": "sekaihatsu",
+        "meaning": "pertama di dunia"
+      },
+      {
+        "kanji": "～によって",
+        "kana": "～によって",
+        "romaji": "~ni yotte",
+        "meaning": "oleh ～"
+      },
+      {
+        "kanji": "どんぶり",
+        "kana": "どんぶり",
+        "romaji": "donburi",
+        "meaning": "mangkuk"
+      },
+      {
+        "kanji": "めん",
+        "kana": "めん",
+        "romaji": "men",
+        "meaning": "mi"
+      },
+      {
+        "kanji": "広めます",
+        "kana": "ひろめます",
+        "romaji": "hiromemasu",
+        "meaning": "menyebarkan; memperluas"
+      },
+      {
+        "kanji": "市場調査",
+        "kana": "しじょうちょうさ",
+        "romaji": "shijochosa",
+        "meaning": "riset pasar"
+      },
+      {
+        "kanji": "割ります",
+        "kana": "わります",
+        "romaji": "warimasu",
+        "meaning": "memecah; membagi"
+      },
+      {
+        "kanji": "注ぎます",
+        "kana": "そそぎます",
+        "romaji": "sosogimasu",
+        "meaning": "menuangkan"
+      },
+      {
+        "kanji": "チキンラーメン",
+        "kana": "チキンラーメン",
+        "romaji": "chikinramen",
+        "meaning": "Chicken Ramen (merek mi instan)"
+      },
+      {
+        "kanji": "安藤百福",
+        "kana": "あんどうももふく",
+        "romaji": "andomomofuku",
+        "meaning": "Ando Momofuku"
+      },
+      {
+        "kanji": "厚い",
+        "kana": "あつい",
+        "romaji": "atsui",
+        "meaning": "tebal"
+      },
+      {
+        "kanji": "薄い",
+        "kana": "うすい",
+        "romaji": "usui",
+        "meaning": "tipis"
+      },
+      {
+        "kanji": "二人",
+        "kana": "ふたり",
+        "romaji": "futari",
+        "meaning": "sepasang; dua orang"
+      },
+      {
+        "kanji": "歴史",
+        "kana": "れきし",
+        "romaji": "rekishi",
+        "meaning": "sejarah"
+      },
+      {
+        "kanji": "安全",
+        "kana": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "keamanan"
+      },
+      {
+        "kanji": "データ",
+        "kana": "データ",
+        "romaji": "deta",
+        "meaning": "data"
+      },
+      {
+        "kanji": "ファイル",
+        "kana": "ファイル",
+        "romaji": "fairu",
+        "meaning": "file; berkas"
+      },
+      {
+        "kanji": "ポーランド",
+        "kana": "ポーランド",
+        "romaji": "porando",
+        "meaning": "Polandia"
+      },
+      {
+        "kanji": "カップラーメン",
+        "kana": "カップラーメン",
+        "romaji": "kappuramen",
+        "meaning": "mi cup instan"
+      },
+      {
+        "kanji": "インスタントラーメン",
+        "kana": "インスタントラーメン",
+        "romaji": "insutantoramen",
+        "meaning": "mi instan"
+      },
+      {
+        "kanji": "なべ",
+        "kana": "なべ",
+        "romaji": "nabe",
+        "meaning": "panci; wajan"
+      },
+      {
+        "kanji": "食品",
+        "kana": "しょくひん",
+        "romaji": "shokuhin",
+        "meaning": "bahan makanan; pangan"
+      },
+      {
+        "kanji": "調査",
+        "kana": "ちょうさ",
+        "romaji": "chosa",
+        "meaning": "penyelidikan; survei"
+      },
+      {
+        "kanji": "カップ",
+        "kana": "カップ",
+        "romaji": "kappu",
+        "meaning": "cangkir; cup"
+      },
+      {
+        "kanji": "また",
+        "kana": "また",
+        "romaji": "mata",
+        "meaning": "dan; lagi"
+      },
+      {
+        "kanji": "～の代わりに",
+        "kana": "～のかわりに",
+        "romaji": "~no kawari ni",
+        "meaning": "sebagai pengganti ～"
+      },
+      {
+        "kanji": "どこででも",
+        "kana": "どこででも",
+        "romaji": "dokodedemo",
+        "meaning": "di mana pun"
+      },
+      {
+        "kanji": "今では",
+        "kana": "いまでは",
+        "romaji": "imadewa",
+        "meaning": "sekarang; pada masa kini"
       }
     ]
   },
@@ -10425,6 +17258,84 @@
         "kana": "へんな",
         "romaji": "henna",
         "meaning": "aneh"
+      },
+      {
+        "kanji": "変",
+        "kana": "へん",
+        "romaji": "hen",
+        "meaning": "aneh; ganjil"
+      },
+      {
+        "kanji": "幸せ",
+        "kana": "しあわせ",
+        "romaji": "shiawase",
+        "meaning": "bahagia; senang"
+      },
+      {
+        "kanji": "楽",
+        "kana": "らく",
+        "romaji": "raku",
+        "meaning": "mudah; ringan"
+      },
+      {
+        "kanji": "パンフレット",
+        "kana": "パンフレット",
+        "romaji": "panfuretto",
+        "meaning": "pamflet; brosur"
+      },
+      {
+        "kanji": "ばら",
+        "kana": "ばら",
+        "romaji": "bara",
+        "meaning": "mawar"
+      },
+      {
+        "kanji": "ドライブ",
+        "kana": "ドライブ",
+        "romaji": "doraibu",
+        "meaning": "berkendara; jalan-jalan naik mobil"
+      },
+      {
+        "kanji": "理由",
+        "kana": "りゆう",
+        "romaji": "riyu",
+        "meaning": "alasan"
+      },
+      {
+        "kanji": "謝ります",
+        "kana": "あやまります",
+        "romaji": "ayamarimasu",
+        "meaning": "meminta maaf"
+      },
+      {
+        "kanji": "知り合います",
+        "kana": "しりあいます",
+        "romaji": "shiriaimasu",
+        "meaning": "berkenalan"
+      },
+      {
+        "kanji": "丈夫",
+        "kana": "じょうぶ",
+        "romaji": "jobu",
+        "meaning": "kuat; sehat"
+      },
+      {
+        "kanji": "暖房",
+        "kana": "だんぼう",
+        "romaji": "danbo",
+        "meaning": "pemanas ruangan"
+      },
+      {
+        "kanji": "冷房",
+        "kana": "れいぼう",
+        "romaji": "reibo",
+        "meaning": "pendingin ruangan"
+      },
+      {
+        "kanji": "適当",
+        "kana": "てきとう",
+        "romaji": "tekito",
+        "meaning": "cocok; pantas"
       }
     ]
   },
@@ -10722,6 +17633,96 @@
         "kana": "ねむります",
         "romaji": "nemurimasu",
         "meaning": "tidur"
+      },
+      {
+        "kanji": "安全",
+        "kana": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "aman"
+      },
+      {
+        "kanji": "危険",
+        "kana": "きけん",
+        "romaji": "kiken",
+        "meaning": "berbahaya"
+      },
+      {
+        "kanji": "お疲れさまでした",
+        "kana": "おつかれさまでした",
+        "romaji": "otsukaresamadeshita",
+        "meaning": "terima kasih sudah menunggu"
+      },
+      {
+        "kanji": "嫌がります",
+        "kana": "いやがります",
+        "romaji": "iyagarimasu",
+        "meaning": "tidak suka; membenci"
+      },
+      {
+        "kanji": "また",
+        "kana": "また",
+        "romaji": "mata",
+        "meaning": "dan; lagi"
+      },
+      {
+        "kanji": "うまく",
+        "kana": "うまく",
+        "romaji": "umaku",
+        "meaning": "dengan baik; lancar"
+      },
+      {
+        "kanji": "順序",
+        "kana": "じゅんじょ",
+        "romaji": "junjo",
+        "meaning": "urutan"
+      },
+      {
+        "kanji": "安心",
+        "kana": "あんしん",
+        "romaji": "anshin",
+        "meaning": "lega; tenang"
+      },
+      {
+        "kanji": "表現",
+        "kana": "ひょうげん",
+        "romaji": "hyogen",
+        "meaning": "ungkapan; ekspresi"
+      },
+      {
+        "kanji": "例えば",
+        "kana": "たとえば",
+        "romaji": "tatoeba",
+        "meaning": "misalnya"
+      },
+      {
+        "kanji": "別れます",
+        "kana": "わかれます",
+        "romaji": "wakaremasu",
+        "meaning": "berpisah"
+      },
+      {
+        "kanji": "これら",
+        "kana": "これら",
+        "romaji": "korera",
+        "meaning": "ini semua; mereka"
+      },
+      {
+        "kanji": "縁起が悪い",
+        "kana": "えんぎがわるい",
+        "romaji": "engiga warui",
+        "meaning": "sial; pertanda buruk"
+      },
+      {
+        "kanji": "丁寧",
+        "kana": "ていねい",
+        "romaji": "teinei",
+        "meaning": "sopan; teliti"
+      },
+      {
+        "kanji": "半分",
+        "kana": "はんぶん",
+        "romaji": "hanbun",
+        "meaning": "setengah"
       }
     ]
   },
@@ -10937,6 +17938,90 @@
         "kana": "ひゃくじゅうきゅうばん",
         "romaji": "hyakujuukyuuban",
         "meaning": "nomor darurat pemadam kebakaran dan ambulans di Jepang"
+      },
+      {
+        "kanji": "無理に",
+        "kana": "むりに",
+        "romaji": "murini",
+        "meaning": "dengan paksa; tidak masuk akal"
+      },
+      {
+        "kanji": "悩み",
+        "kana": "なやみ",
+        "romaji": "nayami",
+        "meaning": "masalah; kekhawatiran"
+      },
+      {
+        "kanji": "目覚まし",
+        "kana": "めざまし",
+        "romaji": "mezamashi",
+        "meaning": "jam weker"
+      },
+      {
+        "kanji": "目が覚めます",
+        "kana": "めがさめます",
+        "romaji": "mega samemasu",
+        "meaning": "terbangun"
+      },
+      {
+        "kanji": "大学生",
+        "kana": "だいがくせい",
+        "romaji": "daigakusei",
+        "meaning": "mahasiswa"
+      },
+      {
+        "kanji": "回答",
+        "kana": "かいとう",
+        "romaji": "kaito",
+        "meaning": "jawaban; balasan"
+      },
+      {
+        "kanji": "鳴ります",
+        "kana": "なります",
+        "romaji": "narimasu",
+        "meaning": "berbunyi; berdering"
+      },
+      {
+        "kanji": "セットします",
+        "kana": "セットします",
+        "romaji": "settoshimasu",
+        "meaning": "menyetel; mengatur"
+      },
+      {
+        "kanji": "それでも",
+        "kana": "それでも",
+        "romaji": "soredemo",
+        "meaning": "meskipun begitu"
+      },
+      {
+        "kanji": "あいます",
+        "kana": "あいます",
+        "romaji": "aimasu",
+        "meaning": "mengalami [kecelakaan]; bertemu"
+      },
+      {
+        "kanji": "用意します",
+        "kana": "よういします",
+        "romaji": "yoishimasu",
+        "meaning": "menyiapkan; bersiap"
+      },
+      {
+        "kanji": "うまくいきます",
+        "kana": "うまくいきます",
+        "romaji": "umaku ikimasu",
+        "meaning": "berjalan lancar"
+      },
+      {
+        "kanji": "レバー",
+        "kana": "レバー",
+        "romaji": "reba",
+        "meaning": "tuas; pengungkit"
+      },
+      {
+        "kanji": "眠ります",
+        "kana": "ねむります",
+        "romaji": "nemurimasu",
+        "meaning": "tidur"
       }
     ]
   },
@@ -11176,6 +18261,114 @@
         "kana": "～のところ",
         "romaji": "～notokoro",
         "meaning": "tempat di sekitar ~"
+      },
+      {
+        "kanji": "今いいですか",
+        "kana": "いまいいですか",
+        "romaji": "ima iidesuka",
+        "meaning": "sekarang boleh?; ada waktu?"
+      },
+      {
+        "kanji": "ついています",
+        "kana": "ついています",
+        "romaji": "tsuite imasu",
+        "meaning": "beruntung; hoki"
+      },
+      {
+        "kanji": "床",
+        "kana": "ゆか",
+        "romaji": "yuka",
+        "meaning": "lantai"
+      },
+      {
+        "kanji": "転びます",
+        "kana": "ころびます",
+        "romaji": "korobimasu",
+        "meaning": "terjatuh; tersandung"
+      },
+      {
+        "kanji": "ベル",
+        "kana": "ベル",
+        "romaji": "beru",
+        "meaning": "bel"
+      },
+      {
+        "kanji": "鳴ります",
+        "kana": "なります",
+        "romaji": "narimasu",
+        "meaning": "berbunyi; berdering"
+      },
+      {
+        "kanji": "慌てて",
+        "kana": "あわてて",
+        "romaji": "awatete",
+        "meaning": "dengan tergesa-gesa"
+      },
+      {
+        "kanji": "順番に",
+        "kana": "じゅんばんに",
+        "romaji": "junbanni",
+        "meaning": "berurutan; bergiliran"
+      },
+      {
+        "kanji": "出来事",
+        "kana": "できごと",
+        "romaji": "dekigoto",
+        "meaning": "peristiwa; kejadian"
+      },
+      {
+        "kanji": "知識",
+        "kana": "ちしき",
+        "romaji": "chishiki",
+        "meaning": "pengetahuan"
+      },
+      {
+        "kanji": "宝庫",
+        "kana": "ほうこ",
+        "romaji": "hoko",
+        "meaning": "harta karun; gudang (pengetahuan)"
+      },
+      {
+        "kanji": "手に入ります",
+        "kana": "てにはいります",
+        "romaji": "tenihairimasu",
+        "meaning": "masuk; diterima (informasi)"
+      },
+      {
+        "kanji": "システム",
+        "kana": "システム",
+        "romaji": "shisutemu",
+        "meaning": "sistem"
+      },
+      {
+        "kanji": "例えば",
+        "kana": "たとえば",
+        "romaji": "tatoeba",
+        "meaning": "misalnya"
+      },
+      {
+        "kanji": "キーワード",
+        "kana": "キーワード",
+        "romaji": "kiiwado",
+        "meaning": "kata kunci"
+      },
+      {
+        "kanji": "一部分",
+        "kana": "いちぶぶん",
+        "romaji": "ichibubun",
+        "meaning": "sebagian"
+      },
+      {
+        "kanji": "入力します",
+        "kana": "にゅうりょくします",
+        "romaji": "nyuryokushimasu",
+        "meaning": "memasukkan (input)"
+      },
+      {
+        "kanji": "秒",
+        "kana": "びょう",
+        "romaji": "byo",
+        "meaning": "detik"
       }
     ]
   },
@@ -11453,6 +18646,126 @@
         "kana": "だいとうりょう",
         "romaji": "daitouryou",
         "meaning": "presiden"
+      },
+      {
+        "kanji": "します",
+        "kana": "します",
+        "romaji": "shimasu",
+        "meaning": "terdengar (bunyi/suara)"
+      },
+      {
+        "kanji": "化粧",
+        "kana": "けしょう",
+        "romaji": "kesho",
+        "meaning": "berdandan; memakai kosmetik"
+      },
+      {
+        "kanji": "世話をします",
+        "kana": "せわをします",
+        "romaji": "sewawo shimasu",
+        "meaning": "merawat; mengasuh"
+      },
+      {
+        "kanji": "長生き",
+        "kana": "ながいき",
+        "romaji": "nagaiki",
+        "meaning": "panjang umur"
+      },
+      {
+        "kanji": "理由",
+        "kana": "りゆう",
+        "romaji": "riyu",
+        "meaning": "alasan"
+      },
+      {
+        "kanji": "関係",
+        "kana": "かんけい",
+        "romaji": "kankei",
+        "meaning": "hubungan"
+      },
+      {
+        "kanji": "さします",
+        "kana": "さします",
+        "romaji": "sashimasu",
+        "meaning": "memasang [payung]"
+      },
+      {
+        "kanji": "天気予報",
+        "kana": "てんきよほう",
+        "romaji": "tenkiyoho",
+        "meaning": "ramalan cuaca"
+      },
+      {
+        "kanji": "発表",
+        "kana": "はっぴょう",
+        "romaji": "happyo",
+        "meaning": "pengumuman; presentasi"
+      },
+      {
+        "kanji": "バリ",
+        "kana": "バリ",
+        "romaji": "bari",
+        "meaning": "Bali (pulau di Indonesia)"
+      },
+      {
+        "kanji": "イラン",
+        "kana": "イラン",
+        "romaji": "iran",
+        "meaning": "Iran"
+      },
+      {
+        "kanji": "カリフォルニア",
+        "kana": "カリフォルニア",
+        "romaji": "kariforunia",
+        "meaning": "California"
+      },
+      {
+        "kanji": "グアム",
+        "kana": "グアム",
+        "romaji": "guamu",
+        "meaning": "Guam"
+      },
+      {
+        "kanji": "平均寿命",
+        "kana": "へいきんじゅみょう",
+        "romaji": "heikinjumyo",
+        "meaning": "harapan hidup rata-rata"
+      },
+      {
+        "kanji": "比べます",
+        "kana": "くらべます",
+        "romaji": "kurabemasu",
+        "meaning": "membandingkan [dengan laki-laki]"
+      },
+      {
+        "kanji": "博士",
+        "kana": "はかせ",
+        "romaji": "hakase",
+        "meaning": "doktor (gelar); profesor"
+      },
+      {
+        "kanji": "脳",
+        "kana": "のう",
+        "romaji": "no",
+        "meaning": "otak"
+      },
+      {
+        "kanji": "ホルモン",
+        "kana": "ホルモン",
+        "romaji": "horumon",
+        "meaning": "hormon"
+      },
+      {
+        "kanji": "化粧品",
+        "kana": "けしょうひん",
+        "romaji": "keshohin",
+        "meaning": "kosmetik"
+      },
+      {
+        "kanji": "調べ",
+        "kana": "しらべ",
+        "romaji": "shirabe",
+        "meaning": "penelitian; riset"
       }
     ]
   },
@@ -11620,6 +18933,144 @@
         "kana": "おいそがしいですか。",
         "romaji": "oisogashii desu ka.",
         "meaning": "apakah Anda sedang sibuk?"
+      },
+      {
+        "kanji": "録音します",
+        "kana": "ろくおんします",
+        "romaji": "rokuonshimasu",
+        "meaning": "merekam (suara)"
+      },
+      {
+        "kanji": "嫌",
+        "kana": "いや",
+        "romaji": "iya",
+        "meaning": "tidak mau; enggan"
+      },
+      {
+        "kanji": "親",
+        "kana": "おや",
+        "romaji": "oya",
+        "meaning": "orang tua"
+      },
+      {
+        "kanji": "小学生",
+        "kana": "しょうがくせい",
+        "romaji": "shogakusei",
+        "meaning": "murid SD"
+      },
+      {
+        "kanji": "～パーセント",
+        "kana": "～パーセント",
+        "romaji": "~paasento",
+        "meaning": "～ persen"
+      },
+      {
+        "kanji": "その次",
+        "kana": "そのつぎ",
+        "romaji": "sono tsugi",
+        "meaning": "berikutnya"
+      },
+      {
+        "kanji": "習字",
+        "kana": "しゅうじ",
+        "romaji": "shuji",
+        "meaning": "kaligrafi"
+      },
+      {
+        "kanji": "普通の",
+        "kana": "ふつうの",
+        "romaji": "futsuno",
+        "meaning": "biasa; normal"
+      },
+      {
+        "kanji": "厳しい",
+        "kana": "きびしい",
+        "romaji": "kibishii",
+        "meaning": "ketat; keras"
+      },
+      {
+        "kanji": "スケジュール",
+        "kana": "スケジュール",
+        "romaji": "sukejuru",
+        "meaning": "jadwal"
+      },
+      {
+        "kanji": "久しぶり",
+        "kana": "ひさしぶり",
+        "romaji": "hisashiburi",
+        "meaning": "setelah lama"
+      },
+      {
+        "kanji": "もともと",
+        "kana": "もともと",
+        "romaji": "motomoto",
+        "meaning": "aslinya; semula"
+      },
+      {
+        "kanji": "～世紀",
+        "kana": "～せいき",
+        "romaji": "~seiki",
+        "meaning": "abad ke-～"
+      },
+      {
+        "kanji": "代わりをします",
+        "kana": "かわりをします",
+        "romaji": "kawariwo shimasu",
+        "meaning": "menjadi pengganti"
+      },
+      {
+        "kanji": "スピード",
+        "kana": "スピード",
+        "romaji": "supiido",
+        "meaning": "kecepatan"
+      },
+      {
+        "kanji": "競走します",
+        "kana": "きょうそうします",
+        "romaji": "kyososhimasu",
+        "meaning": "berlomba; balapan"
+      },
+      {
+        "kanji": "サーカス",
+        "kana": "サーカス",
+        "romaji": "sakasu",
+        "meaning": "sirkus"
+      },
+      {
+        "kanji": "芸",
+        "kana": "げい",
+        "romaji": "gei",
+        "meaning": "pertunjukan; akrobat"
+      },
+      {
+        "kanji": "美しい",
+        "kana": "うつくしい",
+        "romaji": "utsukushii",
+        "meaning": "cantik; indah"
+      },
+      {
+        "kanji": "姿",
+        "kana": "すがた",
+        "romaji": "sugata",
+        "meaning": "sosok; penampilan"
+      },
+      {
+        "kanji": "心",
+        "kana": "こころ",
+        "romaji": "kokoro",
+        "meaning": "hati; pikiran"
+      },
+      {
+        "kanji": "とらえます",
+        "kana": "とらえます",
+        "romaji": "toraemasu",
+        "meaning": "menangkap"
+      },
+      {
+        "kanji": "～によって",
+        "kana": "～によって",
+        "romaji": "~ni yotte",
+        "meaning": "menurut ～; oleh ～"
       }
     ]
   },
@@ -11800,6 +19251,192 @@
         "kana": "だします",
         "romaji": "dashimasu",
         "meaning": "mengalami; mengeluarkan (demam)"
+      },
+      {
+        "kanji": "どなたでも",
+        "kana": "どなたでも",
+        "romaji": "donatademo",
+        "meaning": "siapa pun (sopan)"
+      },
+      {
+        "kanji": "～といいます",
+        "kana": "～といいます",
+        "romaji": "~to iimasu",
+        "meaning": "bernama ～"
+      },
+      {
+        "kanji": "経歴",
+        "kana": "けいれき",
+        "romaji": "keireki",
+        "meaning": "riwayat hidup; latar belakang"
+      },
+      {
+        "kanji": "医学部",
+        "kana": "いがくぶ",
+        "romaji": "igakubu",
+        "meaning": "fakultas kedokteran"
+      },
+      {
+        "kanji": "目指します",
+        "kana": "めざします",
+        "romaji": "mezashimasu",
+        "meaning": "menargetkan; bertujuan"
+      },
+      {
+        "kanji": "進みます",
+        "kana": "すすみます",
+        "romaji": "susumimasu",
+        "meaning": "melanjutkan; maju"
+      },
+      {
+        "kanji": "iPS細胞",
+        "kana": "iPSさいぼう",
+        "romaji": "ipssaibo",
+        "meaning": "sel punca iPS"
+      },
+      {
+        "kanji": "開発します",
+        "kana": "かいはつします",
+        "romaji": "kaihatsushimasu",
+        "meaning": "mengembangkan; menciptakan"
+      },
+      {
+        "kanji": "マウス",
+        "kana": "マウス",
+        "romaji": "mausu",
+        "meaning": "tikus (mouse)"
+      },
+      {
+        "kanji": "ヒト",
+        "kana": "ヒト",
+        "romaji": "hito",
+        "meaning": "manusia"
+      },
+      {
+        "kanji": "授賞します",
+        "kana": "じゅしょうします",
+        "romaji": "jushoshimasu",
+        "meaning": "menerima penghargaan"
+      },
+      {
+        "kanji": "講演会",
+        "kana": "こうえんかい",
+        "romaji": "koenkai",
+        "meaning": "ceramah; kuliah umum"
+      },
+      {
+        "kanji": "山中伸弥",
+        "kana": "やまなかしんや",
+        "romaji": "yamanakashin ya",
+        "meaning": "Yamanaka Shinya"
+      },
+      {
+        "kanji": "ノーベル賞",
+        "kana": "ノーベルしょう",
+        "romaji": "noberusho",
+        "meaning": "Hadiah Nobel"
+      },
+      {
+        "kanji": "会場",
+        "kana": "かいじょう",
+        "romaji": "kaijo",
+        "meaning": "tempat acara; aula"
+      },
+      {
+        "kanji": "では",
+        "kana": "では",
+        "romaji": "dewa",
+        "meaning": "kalau begitu; baiklah (sopan)"
+      },
+      {
+        "kanji": "講師",
+        "kana": "こうし",
+        "romaji": "koshi",
+        "meaning": "dosen; pembicara"
+      },
+      {
+        "kanji": "多くの～",
+        "kana": "おおくの～",
+        "romaji": "ooku no ~",
+        "meaning": "banyak ～"
+      },
+      {
+        "kanji": "作品",
+        "kana": "さくひん",
+        "romaji": "sakuhin",
+        "meaning": "karya (seni, dll)"
+      },
+      {
+        "kanji": "世界的に",
+        "kana": "せかいてきに",
+        "romaji": "sekaitekini",
+        "meaning": "secara mendunia"
+      },
+      {
+        "kanji": "作家",
+        "kana": "さっか",
+        "romaji": "sakka",
+        "meaning": "penulis; novelis"
+      },
+      {
+        "kanji": "～でいらっしゃいます",
+        "kana": "～でいらっしゃいます",
+        "romaji": "~de irasshaimasu",
+        "meaning": "adalah (bentuk sangat hormat)"
+      },
+      {
+        "kanji": "長男",
+        "kana": "ちょうなん",
+        "romaji": "chonan",
+        "meaning": "anak laki-laki tertua"
+      },
+      {
+        "kanji": "障害",
+        "kana": "しょうがい",
+        "romaji": "shogai",
+        "meaning": "cacat; disabilitas; gangguan"
+      },
+      {
+        "kanji": "お持ちです",
+        "kana": "おもちです",
+        "romaji": "omochidesu",
+        "meaning": "memiliki (bentuk hormat)"
+      },
+      {
+        "kanji": "作曲",
+        "kana": "さっきょく",
+        "romaji": "sakkyoku",
+        "meaning": "komposisi (musik); mengarang lagu"
+      },
+      {
+        "kanji": "活動",
+        "kana": "かつどう",
+        "romaji": "katsudo",
+        "meaning": "aktivitas; kegiatan"
+      },
+      {
+        "kanji": "それでは",
+        "kana": "それでは",
+        "romaji": "soredewa",
+        "meaning": "kalau begitu; baiklah"
+      },
+      {
+        "kanji": "大江健三郎",
+        "kana": "おおえけんざぶろう",
+        "romaji": "oe kenzaburo",
+        "meaning": "Oe Kenzaburo"
+      },
+      {
+        "kanji": "東京大学",
+        "kana": "とうきょうだいがく",
+        "romaji": "tokyodaigaku",
+        "meaning": "Universitas Tokyo"
+      },
+      {
+        "kanji": "ノーベル文学賞",
+        "kana": "ノーベルぶんがくしょう",
+        "romaji": "noberu bungakusho",
+        "meaning": "Hadiah Nobel Sastra"
       }
     ]
   },
@@ -12049,6 +19686,108 @@
         "kana": "きょうりょく",
         "romaji": "kyouryoku",
         "meaning": "kerja sama"
+      },
+      {
+        "kanji": "江戸東京博物館",
+        "kana": "えどとうきょうはくぶつかん",
+        "romaji": "edotokyohakubutsukan",
+        "meaning": "Museum Edo-Tokyo"
+      },
+      {
+        "kanji": "応援します",
+        "kana": "おうえんします",
+        "romaji": "oenshimasu",
+        "meaning": "mendukung; menyemangati"
+      },
+      {
+        "kanji": "お礼",
+        "kana": "おれい",
+        "romaji": "orei",
+        "meaning": "ucapan terima kasih"
+      },
+      {
+        "kanji": "お元気でいらっしゃいますか",
+        "kana": "おげんきでいらっしゃいますか",
+        "romaji": "ogenkide irasshaimasuka",
+        "meaning": "apa kabar? (sangat hormat)"
+      },
+      {
+        "kanji": "迷惑をかけます",
+        "kana": "めいわくをかけます",
+        "romaji": "meiwakuwo kakemasu",
+        "meaning": "merepotkan; mengganggu; menyusahkan"
+      },
+      {
+        "kanji": "生かします",
+        "kana": "いかします",
+        "romaji": "ikashimasu",
+        "meaning": "memanfaatkan; menghidupkan"
+      },
+      {
+        "kanji": "ミュンヘン",
+        "kana": "ミュンヘン",
+        "romaji": "myunhen",
+        "meaning": "Munich (di Jerman)"
+      },
+      {
+        "kanji": "お宅",
+        "kana": "おたく",
+        "romaji": "otaku",
+        "meaning": "rumah (orang lain)"
+      },
+      {
+        "kanji": "半年",
+        "kana": "はんとし",
+        "romaji": "hantoshi",
+        "meaning": "setengah tahun"
+      },
+      {
+        "kanji": "放送します",
+        "kana": "ほうそうします",
+        "romaji": "hososhimasu",
+        "meaning": "menyiarkan"
+      },
+      {
+        "kanji": "自然",
+        "kana": "しぜん",
+        "romaji": "shizen",
+        "meaning": "alam"
+      },
+      {
+        "kanji": "象",
+        "kana": "ぞう",
+        "romaji": "zo",
+        "meaning": "gajah"
+      },
+      {
+        "kanji": "協力します",
+        "kana": "きょうりょくします",
+        "romaji": "kyoryokushimasu",
+        "meaning": "bekerja sama"
+      },
+      {
+        "kanji": "拝啓",
+        "kana": "はいけい",
+        "romaji": "haikei",
+        "meaning": "Dengan hormat (pembuka surat)"
+      },
+      {
+        "kanji": "美しい",
+        "kana": "うつくしい",
+        "romaji": "utsukushii",
+        "meaning": "cantik; indah"
+      },
+      {
+        "kanji": "城",
+        "kana": "しろ",
+        "romaji": "shiro",
+        "meaning": "istana; benteng"
+      },
+      {
+        "kanji": "敬具",
+        "kana": "けいぐ",
+        "romaji": "keigu",
+        "meaning": "Hormat saya (penutup surat)"
       }
     ]
   }

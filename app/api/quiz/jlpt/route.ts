@@ -1,13 +1,12 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import {
   enforceApiRateLimit,
   jsonError,
   MAX_AI_BODY_BYTES,
   readJsonBody,
 } from "@/lib/api-security";
+import { readCachedDataJson } from "@/lib/server/cached-json";
 import { buildListeningTranscripts, type JLPTTranscript } from "@/lib/jlpt-transcripts";
 
 const SECTIONS = ["vocab", "grammar", "reading", "listening"] as const;
@@ -67,11 +66,9 @@ export async function POST(request: Request) {
   }
 
   try {
-    const raw = await readFile(
-      path.join(process.cwd(), "data", "jlpt-sets", `${setId}.json`),
-      "utf8"
+    const testSet = await readCachedDataJson<JlptSet>(
+      `jlpt-sets/${setId}.json`
     );
-    const testSet = JSON.parse(raw) as JlptSet;
 
     if (
       testSet.id !== setId ||

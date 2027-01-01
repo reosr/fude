@@ -1,13 +1,12 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import {
   enforceApiRateLimit,
   jsonError,
   MAX_AI_BODY_BYTES,
   readJsonBody,
 } from "@/lib/api-security";
+import { readCachedDataJson } from "@/lib/server/cached-json";
 import {
   grantReward,
   getSessionUserId,
@@ -45,14 +44,27 @@ const ACTIVITY_RULES = {
 
 type ActivityKind = keyof typeof ACTIVITY_RULES;
 
-async function readJson<T>(file: string): Promise<T> {
-  const raw = await readFile(path.join(process.cwd(), "data", file), "utf8");
-  return JSON.parse(raw) as T;
+function readJson<T>(file: string): Promise<T> {
+  return readCachedDataJson<T>(file);
 }
+
+const allowedIdsCache = new Map<ActivityKind, Promise<Set<string>>>();
 
 // Daftar ID sah dari data materi, supaya ID karangan tidak bisa dipakai
 // untuk mencetak XP berulang kali.
-async function loadAllowedIds(kind: ActivityKind): Promise<Set<string>> {
+function loadAllowedIds(kind: ActivityKind): Promise<Set<string>> {
+  const cached = allowedIdsCache.get(kind);
+  if (cached) return cached;
+
+  const pending = buildAllowedIds(kind);
+  allowedIdsCache.set(kind, pending);
+  pending.catch(() => {
+    if (allowedIdsCache.get(kind) === pending) allowedIdsCache.delete(kind);
+  });
+  return pending;
+}
+
+async function buildAllowedIds(kind: ActivityKind): Promise<Set<string>> {
   const allowed = new Set<string>();
 
   if (kind === "story") {

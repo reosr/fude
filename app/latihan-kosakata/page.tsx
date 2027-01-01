@@ -857,27 +857,29 @@ export default function LatihanKosakataPage() {
                   <h2 className="lvk-kanji font-mincho text-5xl font-black leading-none md:text-6xl">
                     {current.vocab.kanji || current.vocab.kana}
                   </h2>
-                  <button
-                    type="button"
-                    onClick={() => playAudio(current.vocab)}
-                    aria-label={playing ? "Hentikan pengucapan" : "Dengar pengucapan"}
-                    className={`lvk-audio flex h-12 w-12 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.45)] ${
-                      playing
-                        ? "bg-[rgb(var(--fp-gold-bright))] text-[rgb(var(--fp-bg))]"
-                        : "bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-gold-bright))]"
-                    }`}
-                  >
-                    {playing ? (
-                      <span className="lvk-eq" aria-hidden="true">
-                        <span />
-                        <span />
-                        <span />
-                        <span />
-                      </span>
-                    ) : (
-                      <Volume2 size={20} />
-                    )}
-                  </button>
+                  {mode === "normal" && (
+                    <button
+                      type="button"
+                      onClick={() => playAudio(current.vocab)}
+                      aria-label={playing ? "Hentikan pengucapan" : "Dengar pengucapan"}
+                      className={`lvk-audio flex h-12 w-12 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.45)] ${
+                        playing
+                          ? "bg-[rgb(var(--fp-gold-bright))] text-[rgb(var(--fp-bg))]"
+                          : "bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-gold-bright))]"
+                      }`}
+                    >
+                      {playing ? (
+                        <span className="lvk-eq" aria-hidden="true">
+                          <span />
+                          <span />
+                          <span />
+                          <span />
+                        </span>
+                      ) : (
+                        <Volume2 size={20} />
+                      )}
+                    </button>
+                  )}
                 </div>
                 {mode === "normal" && (showReading || current.vocab.romaji) && (
                   <p className="mt-3 text-sm text-[rgb(var(--fp-dim))]">

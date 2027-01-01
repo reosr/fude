@@ -1,13 +1,12 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import {
   enforceApiRateLimit,
   jsonError,
   MAX_AI_BODY_BYTES,
   readJsonBody,
 } from "@/lib/api-security";
+import { readCachedDataJson } from "@/lib/server/cached-json";
 import {
   getSessionUserId,
   grantReward,
@@ -43,7 +42,6 @@ function validBankQuestions(group: QuizGroup): Map<string, string> {
     const sentence = item.sentence?.trim();
     const answer = item.answer?.trim();
     if (!sentence || !answer) return;
-    if (!sentence.includes("___")) return;
     if (!Array.isArray(item.options)) return;
 
     const uniqueOptions = Array.from(
@@ -61,11 +59,7 @@ function validBankQuestions(group: QuizGroup): Map<string, string> {
 async function loadQuizGroups(bab: number): Promise<QuizGroup[]> {
   const file =
     bab >= 51 ? "n3-grammar-quiz.json" : "grammar-quiz.json";
-  const raw = await readFile(
-    path.join(process.cwd(), "data", file),
-    "utf8"
-  );
-  return JSON.parse(raw) as QuizGroup[];
+  return readCachedDataJson<QuizGroup[]>(file);
 }
 
 export async function POST(request: Request) {

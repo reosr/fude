@@ -3879,18 +3879,18 @@ const MINNA_DICTIONARY_FORM_TABLE = formulaTable(
 
 const MINNA_TA_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk た",
-  ["Kelompok / bunyi akhir bentuk kamus", "Cara mengubah", "Contoh"],
+  ["Kelompok / bunyi akhir pangkal bentuk ます", "Cara mengubah", "Contoh bertahap"],
   [
-    ["Kelompok I: う・つ・る", "Ganti menjadi った", "買う → 買った\n待つ → 待った\n帰る → 帰った\n会う → 会った"],
-    ["Kelompok I: む・ぶ・ぬ", "Ganti menjadi んだ", "飲む → 飲んだ\n遊ぶ → 遊んだ\n死ぬ → 死んだ\n読む → 読んだ"],
-    ["Kelompok I: く", "Ganti menjadi いた", "書く → 書いた\n聞く → 聞いた\n働く → 働いた"],
-    ["Pengecualian: 行く", "Berubah menjadi 行った, bukan 行いた.", "行く → 行った"],
-    ["Kelompok I: ぐ", "Ganti menjadi いだ", "泳ぐ → 泳いだ\n急ぐ → 急いだ\n脱ぐ → 脱いだ"],
-    ["Kelompok I: す", "Ganti menjadi した", "話す → 話した\n貸す → 貸した\n消す → 消した"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan た", "食べる → 食べた\n見る → 見た\n起きる → 起きた"],
-    ["Kelompok III", "Gunakan bentuk khusus", "する → した\n来る（くる）→ 来た（きた）\n勉強する → 勉強した"],
+    ["Kelompok I: い・ち・り", "Jika pangkal bentuk ます berakhiran い・ち・り, ubah akhiran tersebut menjadi った.", "買います → 買い → 買った\n待ちます → 待ち → 待った\n帰ります → 帰り → 帰った"],
+    ["Kelompok I: み・び・に", "Jika pangkal berakhiran み・び・に, ubah akhiran tersebut menjadi んだ.", "飲みます → 飲み → 飲んだ\n遊びます → 遊び → 遊んだ\n死にます → 死に → 死んだ"],
+    ["Kelompok I: き", "Jika pangkal berakhiran き, ubah menjadi いた.", "書きます → 書き → 書いた\n聞きます → 聞き → 聞いた"],
+    ["Pengecualian Kelompok I: 行きます", "行きます merupakan pengecualian: き tidak berubah menjadi いた, tetapi menjadi った.", "行きます → 行き → 行った"],
+    ["Kelompok I: ぎ", "Jika pangkal berakhiran ぎ, ubah menjadi いだ.", "泳ぎます → 泳ぎ → 泳いだ\n急ぎます → 急ぎ → 急いだ"],
+    ["Kelompok I: し", "Jika pangkal berakhiran し, ubah menjadi した.", "話します → 話し → 話した\n貸します → 貸し → 貸した"],
+    ["Kelompok II: Ichidan", "Hilangkan ます untuk mendapatkan pangkal kata kerja, lalu tambahkan た.", "食べます → 食べ → 食べた\n見ます → 見 → 見た\n<ruby>起<rt>お</rt></ruby>きます → <ruby>起<rt>お</rt></ruby>き → <ruby>起<rt>お</rt></ruby>きた"],
+    ["Kelompok III: tidak beraturan", "Gunakan perubahan khusus untuk します dan 来ます.", "します → し → した\n勉強します → 勉強し → 勉強した\n<ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby> → <ruby>来<rt>き</rt></ruby>た"],
   ],
-  "Perhatikan pasangan bentuk て dan た: akhiran って／んで／いて／いで／して pada bentuk て menjadi った／んだ／いた／いだ／した.",
+  "Urutannya selalu: kenali kelompok kata kerja → hilangkan ます untuk mendapatkan pangkal → ubah bagian akhir sesuai aturan kelompoknya. Perhatikan bunyi terakhir pangkal bentuk ます, bukan bentuk kamus. Kelompok I memiliki lima pola akhiran dan satu pengecualian; Kelompok II cukup menambahkan た pada pangkal; Kelompok III perlu mengingat dua perubahan khusus.",
 );
 
 const MINNA_VOLITIONAL_FORM_TABLE = formulaTable(
@@ -3906,55 +3906,55 @@ const MINNA_VOLITIONAL_FORM_TABLE = formulaTable(
 
 const MINNA_BA_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk syarat ば",
-  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
   [
-    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris え, lalu tambahkan ば.", "書く → 書けば\n飲む → 飲めば\n話す → 話せば\n待つ → 待てば\n買う → 買えば"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan れば.", "食べる → 食べれば\n見る → 見れば\n起きる → 起きれば\n寝る → 寝れば"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → すれば\n来る（くる）→ 来れば（くれば）\n勉強する → 勉強すれば\n運転する → 運転すれば"],
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris え, lalu tambahkan ば.", "書きます → 書き → 書けば\n飲みます → 飲み → 飲めば\n話します → 話し → 話せば\n待ちます → 待ち → 待てば\n買います → 買い → 買えば"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan れば.", "食べます → 食べ → 食べれば\n見ます → 見 → 見れば\n起きます → 起き → 起きれば\n寝ます → 寝 → 寝れば"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → すれば\n来ます（きます）→ 来れば（くれば）\n勉強します → 勉強すれば\n運転します → 運転すれば"],
   ],
-  "Bentuk ば dibuat dari bentuk kamus, bukan dengan mengganti ます langsung menjadi ば. Setelah klausa syarat, tambahkan klausa yang menyatakan hasilnya.",
+  "Bentuk ば dibuat dari pangkal bentuk ます, bukan dengan mengganti ます langsung menjadi ば pada semua kelompok. Setelah klausa syarat, tambahkan klausa yang menyatakan hasilnya.",
 );
 
 const MINNA_POTENTIAL_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk potensial（bisa / dapat）",
-  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
   [
-    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris え, lalu tambahkan る.", "書く → 書ける\n泳ぐ → 泳げる\n話す → 話せる\n待つ → 待てる\n飲む → 飲める\n遊ぶ → 遊べる\n買う → 買える"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる\n起きる → 起きられる\n寝る → 寝られる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → できる\n来る（くる）→ 来られる（こられる）\n勉強する → 勉強できる\n運転する → 運転できる"],
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris え, lalu tambahkan る.", "書きます → 書き → 書ける\n泳ぎます → 泳ぎ → 泳げる\n話します → 話し → 話せる\n待ちます → 待ち → 待てる\n飲みます → 飲み → 飲める\n遊びます → 遊び → 遊べる\n買います → 買い → 買える"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan られる.", "食べます → 食べ → 食べられる\n見ます → 見 → 見られる\n起きます → 起き → 起きられる\n寝ます → 寝 → 寝られる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → できる\n来ます（きます）→ 来られる（こられる）\n勉強します → 勉強できる\n運転します → 運転できる"],
   ],
   "Pada bentuk potensial, kata yang dapat dilakukan biasanya ditandai が. Contoh: 日本語が話せます (bisa berbicara bahasa Jepang).",
 );
 
 const MINNA_PASSIVE_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk pasif（受身形）",
-  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
   [
-    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan れる. Khusus う berubah menjadi われる.", "書く → 書かれる\n読む → 読まれる\n話す → 話される\n買う → 買われる\n待つ → 待たれる"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる\n起きる → 起きられる\n寝る → 寝られる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → される\n来る（くる）→ 来られる（こられる）\n勉強する → 勉強される\n運転する → 運転される"],
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris あ, lalu tambahkan れる. Pangkal berakhiran い berubah menjadi わ.", "書きます → 書き → 書かれる\n読みます → 読み → 読まれる\n話します → 話し → 話される\n買います → 買い → 買われる\n待ちます → 待ち → 待たれる"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan られる.", "食べます → 食べ → 食べられる\n見ます → 見 → 見られる\n起きます → 起き → 起きられる\n寝ます → 寝 → 寝られる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → される\n来ます（きます）→ 来られる（こられる）\n勉強します → 勉強される\n運転します → 運転される"],
   ],
   "Bentuk pasif menempatkan pihak yang menerima tindakan sebagai fokus kalimat. Bentuk Vれる／られる juga dapat dipakai sebagai sonkeigo; maknanya ditentukan oleh subjek dan konteks.",
 );
 
 const MINNA_CAUSATIVE_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk kausatif（使役形）",
-  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
   [
-    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan せる. Khusus う berubah menjadi わせる.", "書く → 書かせる\n読む → 読ませる\n話す → 話させる\n買う → 買わせる\n待つ → 待たせる"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan させる.", "食べる → 食べさせる\n見る → 見させる\n起きる → 起きさせる\n寝る → 寝させる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → させる\n来る（くる）→ 来させる（こさせる）\n勉強する → 勉強させる\n運転する → 運転させる"],
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris あ, lalu tambahkan せる. Pangkal berakhiran い berubah menjadi わ.", "書きます → 書き → 書かせる\n読みます → 読み → 読ませる\n話します → 話し → 話させる\n買います → 買い → 買わせる\n待ちます → 待ち → 待たせる"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan させる.", "食べます → 食べ → 食べさせる\n見ます → 見 → 見させる\n起きます → 起き → 起きさせる\n寝ます → 寝 → 寝させる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → させる\n来ます（きます）→ 来させる（こさせる）\n勉強します → 勉強させる\n運転します → 運転させる"],
   ],
   "Bentuk kausatif dapat berarti menyuruh seseorang melakukan sesuatu atau memberi izin kepada seseorang untuk melakukannya. Makna ditentukan oleh konteks.",
 );
 
 const MINNA_CAUSATIVE_PASSIVE_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk kausatif-pasif（使役受身形）",
-  ["Kelompok", "Cara mengubah", "Contoh"],
+  ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
   [
-    ["Kelompok I", "Ubah akhiran ke baris あ, lalu tambahkan せられる. Banyak kata kerja juga memakai bentuk singkat される.", "書く → 書かせられる／書かされる\n読む → 読ませられる／読まされる\n買う → 買わせられる／買わされる"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan させられる.", "食べる → 食べさせられる\n見る → 見させられる\n起きる → 起きさせられる\n寝る → 寝させられる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → させられる\n来る（くる）→ 来させられる（こさせられる）\n勉強する → 勉強させられる\n運転する → 運転させられる"],
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal ke baris あ, lalu tambahkan せられる. Banyak kata kerja juga memakai bentuk singkat dari baris あ + される.", "書きます → 書き → 書かせられる／書かされる\n読みます → 読み → 読ませられる／読まされる\n買います → 買い → 買わせられる／買わされる\n話します → 話し → 話させられる／話される"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan させられる.", "食べます → 食べ → 食べさせられる\n見ます → 見 → 見させられる\n起きます → 起き → 起きさせられる\n寝ます → 寝 → 寝させられる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → させられる\n来ます（きます）→ 来させられる（こさせられる）\n勉強します → 勉強させられる\n運転します → 運転させられる"],
   ],
   "Bentuk ini berarti subjek terpaksa melakukan tindakan karena pihak lain menyuruh atau memaksanya. Pelajari bentuk kausatif biasa terlebih dahulu.",
 );
@@ -4124,11 +4124,11 @@ const MINNA_HONORIFIC_REQUEST_TABLE = formulaTable(
 
 const MINNA_CAUSATIVE_REQUEST_TABLE = formulaTable(
   "Cara menyusun permintaan izin dengan bentuk kausatif",
-  ["Kelompok", "Cara membentuk", "Contoh sampai bentuk て"],
+  ["Kelompok", "Cara membentuk dari bentuk ます", "Contoh sampai bentuk て"],
   [
-    ["Kelompok I", "Bentuk kamus: ubah bunyi akhir ke baris あ + せる. Lalu buat bentuk て.", "休む → 休ませる → 休ませて\n読む → 読ませる → 読ませて\n待つ → 待たせる → 待たせて"],
-    ["Kelompok II", "Hilangkan る + させる, lalu buat bentuk て.", "食べる → 食べさせる → 食べさせて\n見る → 見させる → 見させて"],
-    ["Kelompok III", "Gunakan bentuk khusus, lalu buat bentuk て.", "する → させる → させて\n来る → 来させる → 来させて"],
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal ke baris あ + せる, lalu buat bentuk て.", "休みます → 休み → 休ませる → 休ませて\n読みます → 読み → 読ませる → 読ませて\n待ちます → 待ち → 待たせる → 待たせて"],
+    ["Kelompok II", "Hilangkan ます + させる, lalu buat bentuk て.", "食べます → 食べ → 食べさせる → 食べさせて\n見ます → 見 → 見させる → 見させて"],
+    ["Kelompok III", "Gunakan bentuk khusus, lalu buat bentuk て.", "します → させる → させて\n来ます → 来させる → 来させて"],
     ["Pilih ungkapan permintaan", "Tambahkan salah satu penutup setelah bentuk て.", "休ませていただけませんか。\n休ませてください。\n読ませていただけませんか。"],
   ],
   "Urutannya harus dua tahap: bentuk kausatif dahulu, baru bentuk て. Setelah itu tambahkan いただけませんか (lebih halus) atau ください (lebih langsung).",
@@ -4422,17 +4422,17 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("Larangan dalam bentuk permintaan sopan", [s("V bentuk ない", "action"), s(" + でください", "polite")]),
-      formulaRow("Contoh pembentukan: 行く", [
-        s("行く", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かないでください。", "predicate"),
+      formulaRow("Contoh pembentukan: 行きます", [
+        s("行きます", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かないでください。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 食べる", [
-        s("食べる", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べないでください。", "predicate"),
+      formulaRow("Contoh pembentukan: 食べます", [
+        s("食べます", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べないでください。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 来る", [
-        s("来る", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来ないでください。", "predicate"),
+      formulaRow("Contoh pembentukan: 来ます", [
+        s("来ます", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来ないでください。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 寝る", [
-        s("寝る", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝ないでください。", "predicate"),
+      formulaRow("Contoh pembentukan: 寝ます", [
+        s("寝ます", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝ないでください。", "predicate"),
       ]),
     ],
     formulaTables: [MINNA_NAI_FORM_TABLE],
@@ -4441,23 +4441,23 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("Menyatakan kewajiban", [s("V bentuk ない", "action"), s(" → hilangkan い + ければなりません", "predicate")]),
-      formulaRow("Contoh pembentukan: 行く", [
-        s("行く", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かなければなりません。", "predicate"),
+      formulaRow("Contoh pembentukan: 行きます", [
+        s("行きます", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かなければなりません。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 飲む", [
-        s("飲む", "action"), s(" → "), s("飲まない", "action"), s(" → "), s("飲まなければなりません。", "predicate"),
+      formulaRow("Contoh pembentukan: 飲みます", [
+        s("飲みます", "action"), s(" → "), s("飲まない", "action"), s(" → "), s("飲まなければなりません。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 食べる", [
-        s("食べる", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べなければなりません。", "predicate"),
+      formulaRow("Contoh pembentukan: 食べます", [
+        s("食べます", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べなければなりません。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 来る", [
-        s("来る", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来なければなりません。", "predicate"),
+      formulaRow("Contoh pembentukan: 来ます", [
+        s("来ます", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来なければなりません。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 寝る", [
-        s("寝る", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝なければなりません。", "predicate"),
+      formulaRow("Contoh pembentukan: 寝ます", [
+        s("寝ます", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝なければなりません。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: する", [
-        s("する", "action"), s(" → "), s("しない", "action"), s(" → "), s("しなければなりません。", "predicate"),
+      formulaRow("Contoh pembentukan: します", [
+        s("します", "action"), s(" → "), s("しない", "action"), s(" → "), s("しなければなりません。", "predicate"),
       ]),
       formulaRow("Bentuk alternatif", [s("Vなければいけません", "predicate")]),
     ],
@@ -4466,17 +4466,17 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("Menyatakan tidak wajib", [s("V bentuk ない", "action"), s(" → hilangkan い + くてもいいです", "predicate")]),
-      formulaRow("Contoh pembentukan: 行く", [
-        s("行く", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かなくてもいいです。", "predicate"),
+      formulaRow("Contoh pembentukan: 行きます", [
+        s("行きます", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かなくてもいいです。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 食べる", [
-        s("食べる", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べなくてもいいです。", "predicate"),
+      formulaRow("Contoh pembentukan: 食べます", [
+        s("食べます", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べなくてもいいです。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 来る", [
-        s("来る", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来なくてもいいです。", "predicate"),
+      formulaRow("Contoh pembentukan: 来ます", [
+        s("来ます", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来なくてもいいです。", "predicate"),
       ]),
-      formulaRow("Contoh pembentukan: 寝る", [
-        s("寝る", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝なくてもいいです。", "predicate"),
+      formulaRow("Contoh pembentukan: 寝ます", [
+        s("寝ます", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝なくてもいいです。", "predicate"),
       ]),
     ],
   },
@@ -4598,15 +4598,15 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "19:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 買う", [s("買う", "action"), s(" → "), s("買った。", "predicate")]),
-      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲んだ。", "predicate")]),
-      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書いた。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べた。", "predicate")]),
-      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来た。", "predicate")]),
-      formulaRow("Kelompok I", [s("う・つ・る → った", "action"), s("／ む・ぶ・ぬ → んだ", "action")]),
-      formulaRow("Kelompok I", [s("く → いた (行く → 行った)", "action"), s("／ ぐ → いだ ／ す → した", "action")]),
-      formulaRow("Kelompok II", [s("る → た", "action")]),
-      formulaRow("Kelompok III", [s("する → した ／ 来る → 来た", "action")]),
+      formulaRow("Contoh pembentukan: 買います", [s("買います", "action"), s(" → "), s("買い", "action"), s(" → "), s("買った。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲みます", [s("飲みます", "action"), s(" → "), s("飲み", "action"), s(" → "), s("飲んだ。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書きます", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("書いた。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べます", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べた。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来ます", [s("来ます", "action"), s(" → "), s("来", "action"), s(" → "), s("来た。", "predicate")]),
+      formulaRow("Kelompok I", [s("pangkal い・ち・り → った", "action"), s("／ み・び・に → んだ", "action")]),
+      formulaRow("Kelompok I", [s("pangkal き → いた (行きます → 行った)", "action"), s("／ ぎ → いだ ／ し → した", "action")]),
+      formulaRow("Kelompok II", [s("pangkal ます + た", "action")]),
+      formulaRow("Kelompok III", [s("します → した ／ 来ます → 来た", "action")]),
     ],
     formulaTables: [MINNA_TA_FORM_TABLE],
   },
@@ -4994,14 +4994,14 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "27:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書ける。", "predicate")]),
-      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読める。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べられる。", "predicate")]),
-      formulaRow("Contoh pembentukan: する", [s("する", "action"), s(" → "), s("できる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来られる。", "predicate")]),
-      formulaRow("Kelompok I", [s("bunyi akhir baris う → baris え + る", "action")]),
-      formulaRow("Kelompok II", [s("hilangkan る + られる", "action")]),
-      formulaRow("Kelompok III", [s("する → できる ／ 来る → 来られる", "action")]),
+      formulaRow("Contoh pembentukan: 書きます", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("書ける。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読みます", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("読める。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べます", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: します", [s("します", "action"), s(" → "), s("できる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来ます", [s("来ます", "action"), s(" → "), s("来られる。", "predicate")]),
+      formulaRow("Kelompok I", [s("pangkal baris い → baris え + る", "action")]),
+      formulaRow("Kelompok II", [s("pangkal ます + られる", "action")]),
+      formulaRow("Kelompok III", [s("します → できる ／ 来ます → 来られる", "action")]),
       formulaRow("Bentuk sopan", [s("bentuk potensial + ます", "predicate")]),
     ],
     formulaTables: [MINNA_POTENTIAL_FORM_TABLE],
@@ -5154,14 +5154,14 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "31:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書こう。", "predicate")]),
-      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲もう。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べよう。", "predicate")]),
-      formulaRow("Contoh pembentukan: する", [s("する", "action"), s(" → "), s("しよう。", "predicate")]),
-      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来よう。", "predicate")]),
-      formulaRow("Kelompok I", [s("bunyi baris い → baris お + う", "action")]),
+      formulaRow("Contoh pembentukan: 書きます", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("書こう。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲みます", [s("飲みます", "action"), s(" → "), s("飲み", "action"), s(" → "), s("飲もう。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べます", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べよう。", "predicate")]),
+      formulaRow("Contoh pembentukan: します", [s("します", "action"), s(" → "), s("しよう。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来ます", [s("来ます", "action"), s(" → "), s("来よう。", "predicate")]),
+      formulaRow("Kelompok I", [s("pangkal baris い → baris お + う", "action")]),
       formulaRow("Kelompok II", [s("pangkal bentuk ます + よう", "action")]),
-      formulaRow("Kelompok III", [s("する → しよう ／ 来る → 来よう", "action")]),
+      formulaRow("Kelompok III", [s("します → しよう ／ 来ます → 来よう", "action")]),
       formulaRow("Penggunaan", [s("ajakan／keputusan spontan", "predicate")]),
     ],
     formulaTables: [MINNA_VOLITIONAL_FORM_TABLE],
@@ -5251,9 +5251,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "33:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Kelompok I", [s("bunyi akhir baris う → baris え", "action")]),
-      formulaRow("Kelompok II", [s("hilangkan る + ろ", "action")]),
-      formulaRow("Kelompok III", [s("する → しろ ／ 来る → 来い", "action")]),
+      formulaRow("Kelompok I", [s("pangkal baris い → baris え", "action")]),
+      formulaRow("Kelompok II", [s("pangkal ます + ろ", "action")]),
+      formulaRow("Kelompok III", [s("します → しろ ／ 来ます → 来い", "action")]),
     ],
   },
   "33:1": {
@@ -5343,9 +5343,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "35:0": {
     exampleRole: "reason",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 行く", [s("行く", "action"), s(" → "), s("行けば。", "predicate")]),
-      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲めば。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べれば。", "predicate")]),
+      formulaRow("Contoh pembentukan: 行きます", [s("行きます", "action"), s(" → "), s("行き", "action"), s(" → "), s("行けば。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲みます", [s("飲みます", "action"), s(" → "), s("飲み", "action"), s(" → "), s("飲めば。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べます", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べれば。", "predicate")]),
       formulaRow("Contoh pembentukan: 高い", [s("高い", "modifier"), s(" → "), s("高ければ。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KK bentuk ば", "reason"),
@@ -5420,10 +5420,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "37:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書かれる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読まれる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べられる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来られる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書きます", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("書かれる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読みます", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("読まれる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べます", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来ます", [s("来ます", "action"), s(" → "), s("来られる。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KB1 は", "topic"),
         s(" + KB2 に", "subject"),
@@ -5988,13 +5988,13 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "48:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書かせる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読ませる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べさせる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来させる。", "predicate")]),
-      formulaRow("Kelompok I", [s("bunyi akhir baris う → あ + せる", "action")]),
-      formulaRow("Kelompok II", [s("hilangkan る + させる", "action")]),
-      formulaRow("Kelompok III", [s("する → させる ／ 来る → 来させる", "action")]),
+      formulaRow("Contoh pembentukan: 書きます", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("書かせる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読みます", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("読ませる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べます", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べさせる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来ます", [s("来ます", "action"), s(" → "), s("来させる。", "predicate")]),
+      formulaRow("Kelompok I", [s("pangkal baris い → baris あ + せる", "action")]),
+      formulaRow("Kelompok II", [s("pangkal ます + させる", "action")]),
+      formulaRow("Kelompok III", [s("します → させる ／ 来ます → 来させる", "action")]),
       formulaRow("Makna", [s("menyuruh／mengizinkan", "relation")]),
     ],
     formulaTables: [MINNA_CAUSATIVE_FORM_TABLE],
@@ -6013,10 +6013,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "48:2": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書かせられる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読まされる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べさせられる。", "predicate")]),
-      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来させられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書きます", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("書かせられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読みます", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("読まされる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べます", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べさせられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来ます", [s("来ます", "action"), s(" → "), s("来させられる。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KB1 は", "topic"),
         s(" + KB2 に", "subject"),

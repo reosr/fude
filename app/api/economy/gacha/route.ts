@@ -64,32 +64,33 @@ async function commitAdminGacha({
     (economyRow as { gacha_xp?: number | string } | null)?.gacha_xp ?? 0
   );
 
-  const { error: updateError } = await service
-    .from("fude_economy")
-    .update({
-      gacha_xp: currentGachaXp + rollXp,
-      updated_at: new Date().toISOString(),
-    })
-    .eq("user_id", userId);
-  if (updateError) throw new Error("ADMIN_GACHA_ECONOMY_FAILED");
-
-  if (frameIds.length > 0) {
-    const { error: framesError } = await service
-      .from("fude_owned_frames")
-      .upsert(
-        frameIds.map((frameId) => ({ user_id: userId, frame_id: frameId })),
-        { onConflict: "user_id,frame_id", ignoreDuplicates: true }
-      );
-    if (framesError) throw new Error("ADMIN_GACHA_FRAMES_FAILED");
-  }
-
-  const { error: rollError } = await service.from("fude_gacha_rolls").insert({
-    user_id: userId,
-    transaction_id: transactionId,
-    cost: count,
-    rewards,
-  });
-  if (rollError) throw new Error("ADMIN_GACHA_ROLL_FAILED");
+  // Update XP, frame, dan catatan roll saling independen; jalankan paralel.
+  const [updateResult, framesResult, rollResult] = await Promise.all([
+    service
+      .from("fude_economy")
+      .update({
+        gacha_xp: currentGachaXp + rollXp,
+        updated_at: new Date().toISOString(),
+      })
+      .eq("user_id", userId),
+    frameIds.length > 0
+      ? service
+          .from("fude_owned_frames")
+          .upsert(
+            frameIds.map((frameId) => ({ user_id: userId, frame_id: frameId })),
+            { onConflict: "user_id,frame_id", ignoreDuplicates: true }
+          )
+      : Promise.resolve({ error: null }),
+    service.from("fude_gacha_rolls").insert({
+      user_id: userId,
+      transaction_id: transactionId,
+      cost: count,
+      rewards,
+    }),
+  ]);
+  if (updateResult.error) throw new Error("ADMIN_GACHA_ECONOMY_FAILED");
+  if (framesResult.error) throw new Error("ADMIN_GACHA_FRAMES_FAILED");
+  if (rollResult.error) throw new Error("ADMIN_GACHA_ROLL_FAILED");
 
   const { data: state, error: stateError } = await service.rpc(
     "fude_economy_state",
@@ -100,6 +101,16 @@ async function commitAdminGacha({
   }
 
   return state as unknown as EconomyState;
+}
+
+// Pemanasan ringan: klien memanggil ini saat kartu gacha tampil supaya function
+// dan verifikasi sesi sudah hangat sebelum pemain menekan tombol panggil.
+export async function GET() {
+  await getSessionUserId();
+  return Response.json(
+    { ok: true },
+    { headers: { "Cache-Control": "private, no-store" } }
+  );
 }
 
 export async function POST(request: Request) {

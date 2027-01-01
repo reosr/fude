@@ -29,6 +29,40 @@ type AdminCheck = {
   isAdmin: boolean;
 };
 
+const ADMIN_CACHE_KEY = "fude_admin_access_v1";
+
+type CachedAdminAccess = {
+  userId: string;
+  isAdmin: boolean;
+};
+
+function readCachedAdminAccess(): CachedAdminAccess | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.sessionStorage.getItem(ADMIN_CACHE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<CachedAdminAccess>;
+    if (
+      typeof parsed.userId !== "string" ||
+      typeof parsed.isAdmin !== "boolean"
+    ) {
+      return null;
+    }
+    return { userId: parsed.userId, isAdmin: parsed.isAdmin };
+  } catch {
+    return null;
+  }
+}
+
+function writeCachedAdminAccess(entry: CachedAdminAccess): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.sessionStorage.setItem(ADMIN_CACHE_KEY, JSON.stringify(entry));
+  } catch {
+    // Cache hanya optimasi tampilan; kegagalan penyimpanan tidak fatal.
+  }
+}
+
 const AdminAccessContext = createContext<AdminAccessContextValue>({
   isAdmin: false,
   isLoading: true,
@@ -43,12 +77,25 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
     revision: 0,
   });
   const [adminCheck, setAdminCheck] = useState<AdminCheck | null>(null);
+  const [cachedAdmin, setCachedAdmin] = useState<CachedAdminAccess | null>(null);
 
   useEffect(() => {
     let active = true;
 
     const applyUserId = (userId: string | null) => {
       if (!active) return;
+      const cache = readCachedAdminAccess();
+      setCachedAdmin((current) => {
+        if (!cache || cache.userId !== userId) return null;
+        if (
+          current &&
+          current.userId === cache.userId &&
+          current.isAdmin === cache.isAdmin
+        ) {
+          return current;
+        }
+        return cache;
+      });
       setAuthState((current) => {
         if (current.ready && current.userId === userId) return current;
         return {
@@ -61,8 +108,10 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
 
     const resync = async () => {
       try {
-        const { data, error } = await supabase.auth.getUser();
-        applyUserId(error ? null : data.user?.id ?? null);
+        // Baca sesi lokal dulu agar UI tidak menunggu round-trip auth;
+        // pengecekan admin di bawah tetap memakai query ber-RLS ke server.
+        const { data } = await supabase.auth.getSession();
+        applyUserId(data.session?.user?.id ?? null);
       } catch {
         if (!active) return;
         setAuthState((current) =>
@@ -119,10 +168,13 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
         ({ data, error }) => {
           if (!active) return;
 
+          const isAdmin = !error && Boolean(data);
+          if (!error) writeCachedAdminAccess({ userId, isAdmin });
+
           setAdminCheck({
             userId,
             revision,
-            isAdmin: !error && Boolean(data),
+            isAdmin,
           });
         },
         () => {
@@ -146,9 +198,19 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
     adminCheck?.userId === authState.userId &&
     adminCheck.revision === authState.revision;
 
-  const isAdmin = Boolean(checkMatchesCurrentUser && adminCheck?.isAdmin);
+  const cachedCheckMatches =
+    authState.userId !== null && cachedAdmin?.userId === authState.userId;
+
+  const isAdmin = checkMatchesCurrentUser
+    ? Boolean(adminCheck?.isAdmin)
+    : Boolean(cachedCheckMatches && cachedAdmin?.isAdmin);
   const isLoading =
-    !authState.ready || Boolean(authState.userId && !checkMatchesCurrentUser);
+    !authState.ready ||
+    Boolean(
+      authState.userId &&
+      !checkMatchesCurrentUser &&
+      !cachedCheckMatches
+    );
   const isAuthenticated = authState.ready && authState.userId !== null;
 
   const value = useMemo(

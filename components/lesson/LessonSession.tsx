@@ -6,6 +6,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -558,7 +559,8 @@ function hasDictionaryLexiconPrefixAt(lexicon: Map<string, string[]>, text: stri
   const maxLen = Math.min(10, text.length - pos);
   for (let len = maxLen; len >= minLen; len--) {
     const part = text.slice(pos, pos + len);
-    if (jpDictionaryForms(part).some((form) => form !== part && lexicon.has(form))) return true;
+    // Bentuk spekulatif (のせい → のせる) tidak boleh menelan partikel + kata tata bahasa.
+    if (jpMainDictionaryForms(part).some((form) => form !== part && lexicon.has(form))) return true;
   }
   return false;
 }
@@ -748,9 +750,15 @@ function smartTokenizeRaw(raw: string): string[] {
         const maxLex = Math.min(jpMaxKeyLen(), run.length - p);
         for (let len = maxLex; len >= 2; len--) {
           const sub = run.slice(p, p + len);
+          const exactKnown = lexicon.has(sub);
+          const copulaSuffix = functionalSuffixOf(sub);
+          const copulaBlock =
+            !!copulaSuffix &&
+            // 読んだ/飲んだ tetap cocok lewat bentuk kamus; だ tunggal di sini milik kopula.
+            (copulaSuffix !== "だ" || !/んだ$/u.test(sub));
           const known =
-            lexicon.has(sub) ||
-            (len >= 3 && jpDictionaryForms(sub).some((form) => lexicon.has(form)));
+            exactKnown ||
+            (len >= 3 && !copulaBlock && jpDictionaryForms(sub).some((form) => lexicon.has(form)));
           if (!known) continue;
           // ないで + す (ないです) bukan kata utuh.
           if (sub.endsWith("で") && run[p + len] === "す") continue;
@@ -983,12 +991,113 @@ function smartTokenizeRaw(raw: string): string[] {
       }
     }
   }
-  // いた + だけ + ませんか → いただけ + ません + か (bentuk hormat ～ていただけませんか).
+  // 送っ + てくれました → 送って + くれました; 見 + ていた → 見て + いた.
+  // Tokenizer memotong auxiliar て/で dari batang kata kerja setelah ruby.
+  for (let k = 1; k < tokens.length; k++) {
+    const base = splitPunct(tokens[k]).base;
+    if (base.length <= 1) continue;
+    if (!/^[てで](?:くれ|いた|い(?:る|た|ます|ました|ない|なかった|れば)|しま|お|み|くだ|あ|もら|あげ|ほし)/u.test(base)) continue;
+    // Progresif murni (ている/ています/…) biarkan utuh agar romanizer memberi spasi.
+    if (/^[てで]い(?:る|ます|た|ました|ない|なかった|れば|ません|ませんでした|ますか|ましたか)$/u.test(base)) continue;
+    const prevBase = splitPunct(tokens[k - 1]).base;
+    if (!KANJI_RE.test(prevBase)) continue;
+    const stemOk =
+      prevBase.length === 1 ||
+      /[いきぎしじちぢにひびぴみりえけげせぜてでねへべぺめれんっ]$/u.test(prevBase);
+    if (!stemOk) continue;
+    const { punct } = splitPunct(tokens[k]);
+    tokens[k - 1] += base.slice(0, 1);
+    tokens[k] = base.slice(1) + (punct || "");
+  }
+  // 書いていた + だけ + ません → 書いて + いた + だけ + ません.
+  for (let k = 0; k < tokens.length - 2; k++) {
+    const { base, punct } = splitPunct(tokens[k]);
+    if (!KANJI_RE.test(base) || !/ていた$/u.test(base)) continue;
+    if (splitPunct(tokens[k + 1]).base !== "だけ") continue;
+    if (!/^(?:ません|ます|ました|ませんでした|ない|なかった|る|れば|ますか|ませんか)$/u.test(splitPunct(tokens[k + 2]).base)) continue;
+    tokens[k] = base.slice(0, -2) + (punct || "");
+    tokens.splice(k + 1, 0, "いた");
+    k += 1;
+  }
+  // 一 + か + 月かけて → 一 + か + 月 + かけて (月 membaca げつ).
+  for (let k = 2; k < tokens.length; k++) {
+    if (tokens[k - 2] !== "一" || tokens[k - 1] !== "か") continue;
+    const { base, punct } = splitPunct(tokens[k]);
+    if (!base.startsWith("月") || base.length <= 1) continue;
+    tokens.splice(k, 1, "月", base.slice(1) + (punct || ""));
+    k += 1;
+  }
+  // は + いません (partikel topik + いる negatif) terbelah rapi.
+  for (let k = 0; k < tokens.length; k++) {
+    const { base, punct } = splitPunct(tokens[k]);
+    if (base !== "はいません") continue;
+    tokens.splice(k, 1, "は", "いません" + (punct || ""));
+    k++;
+  }
+  // に + くい (〜にくい) yang terpotong: 覚えに + くいです → 覚えにくい + です.
+  for (let k = 0; k < tokens.length - 1; k++) {
+    const { base, punct } = splitPunct(tokens[k]);
+    const next = splitPunct(tokens[k + 1]);
+    if (!KANJI_RE.test(base) || !/に$/u.test(base)) continue;
+    if (!/^くい/u.test(next.base)) continue;
+    tokens[k] = base + "くい" + (punct || "");
+    const rest = next.base.slice(2);
+    if (rest) tokens[k + 1] = rest + (next.punct || "");
+    else tokens.splice(k + 1, 1);
+    k++;
+  }
+  // Akhiran kopula です/でした/でしょう yang menempel pada token hiragana.
+  for (let k = 0; k < tokens.length; k++) {
+    const { base, punct } = splitPunct(tokens[k]);
+    if (base.length <= 2 || !/^[ぁ-ゟ]+$/u.test(base)) continue;
+    const match = base.match(/^(.+)(です|でした|でしょう)$/u);
+    if (!match || match[1].length < 2 || match[1].endsWith("ん")) continue;
+    tokens.splice(k, 1, match[1], match[2] + (punct || ""));
+    k++;
+  }
+  // Partikel の/な + せい (＋ akhiran) yang menempel: 私のせいです → 私|の|せい|です.
+  for (let k = 0; k < tokens.length; k++) {
+    const { base, punct } = splitPunct(tokens[k]);
+    const match = base.match(/^(の|な)(せい)(だった|でした|です|だ|で|か)?$/u);
+    if (!match) continue;
+    const parts = [match[1], match[2]];
+    if (match[3]) parts.push(match[3]);
+    parts[parts.length - 1] += punct || "";
+    tokens.splice(k, 1, ...parts);
+    k += parts.length - 1;
+  }
+  // せい + akhiran yang masih menempel setelah の/な: なせいか → な|せい|か.
+  for (let k = 1; k < tokens.length; k++) {
+    const prev = splitPunct(tokens[k - 1]).base;
+    if (prev !== "の" && prev !== "な") continue;
+    const { base, punct } = splitPunct(tokens[k]);
+    const match = base.match(/^(せい)(だった|でした|です|だ|で|か)?$/u);
+    if (!match || !match[2]) continue;
+    tokens.splice(k, 1, match[1], match[2] + (punct || ""));
+    k++;
+  }
+  // Potongan hiragana/kanji yang sebenarnya satu kata (うっかり, おめでとう,
+  // かなう, やみそう, やり遂げ, 一か月, あっという間に) disatukan.
+  const EXTRA_SMART_MERGES = new Set([
+    "うっかり", "おめでとう", "かなう", "やみそう", "やり遂げ",
+    "一か月", "あっという間", "あっという間に", "あいさつ",
+  ]);
+  for (let k = 0; k < tokens.length; k++) {
+    for (let n = 2; n <= 4 && k + n <= tokens.length; n++) {
+      const combined = tokens.slice(k, k + n).join("");
+      const { base } = splitPunct(combined);
+      if (!EXTRA_SMART_MERGES.has(base)) continue;
+      tokens.splice(k, n, combined);
+      break;
+    }
+  }
+  // いた + だけ + ませんか → いただけません + か (bentuk hormat ～ていただけませんか).
   for (let k = 0; k < tokens.length - 2; k++) {
     if (tokens[k] !== "いた" || tokens[k + 1] !== "だけ") continue;
-    if (!/^(?:ません|ます|ました|ませんでした|ない|なかった|る|れば|ますか|ませんか)$/u.test(splitPunct(tokens[k + 2]).base)) continue;
-    tokens[k] = "いただけ";
-    tokens.splice(k + 1, 1);
+    const suffix = splitPunct(tokens[k + 2]).base;
+    if (!/^(?:ません|ます|ました|ませんでした|ない|なかった|る|れば|ますか|ませんか)$/u.test(suffix)) continue;
+    tokens[k] = "いただけ" + tokens[k + 2];
+    tokens.splice(k + 1, 2);
   }
   return tokens;
 }
@@ -1229,7 +1338,7 @@ const PARTICLE_MEANING: Record<string, string> = {
   も: "juga (partikel)",
   の: "partikel penghubung 'dari / milik'",
   か: "partikel tanya",
-  です: "sopan (adalah)",
+  です: "penutup kalimat sopan",
   じゃありません: "bukan (sopan)",
   ではありません: "bukan (lebih formal)",
 };
@@ -1283,24 +1392,6 @@ function buildGlossary(
     }
   }
   return entries;
-}
-
-type KanjiNote = { word: string; kana?: string; meaning: string };
-
-/** Daftar kanji (kata ber-kanji) yang muncul di contoh/soal, lengkap dengan bacaan & arti. */
-function buildKanjiNotes(tokens: Token[], vocab: LearningBabData["vocab"]): KanjiNote[] {
-  const dict = buildMeaningDict(vocab);
-  const notes: KanjiNote[] = [];
-  const seen = new Set<string>();
-  for (const token of tokens) {
-    const { base } = splitPunct(token.plain);
-    if (!base || seen.has(base) || !KANJI_RE.test(base)) continue;
-    const meaning = resolveWordMeaning(dict, base);
-    if (!meaning) continue;
-    seen.add(base);
-    notes.push({ word: base, kana: token.kana ?? KANA_READINGS[base], meaning });
-  }
-  return notes;
 }
 
 /* ------------------------------------------------------------------ */
@@ -1618,17 +1709,31 @@ function fallbackRomaji(tokens: Token[]): string {
   return out.join(" ");
 }
 
+/** Kata majemuk yang tetap satu token di kartu kata, tetapi romajinya dipisah per kata. */
+const ROMAJI_SPLIT_COMPOUNDS: Record<string, RubyPart[]> = {
+  東京大学: [
+    { text: "東京", reading: "とうきょう" },
+    { text: "大学", reading: "だいがく" },
+  ],
+};
+
 /** Romaji satu kalimat dari token: utamakan Segmenter + bacaan ruby (partikel は→wa, へ→e, を→o). */
 function sentenceRomaji(tokens: Token[]): string {
   if (!tokens.length) return "";
+  const lexicon = getLessonIdKeywords();
   let surface = "";
   const rubySpans: RomajiRubySpan[] = [];
   let prevBase = "";
   for (const token of tokens) {
     const { base, punct } = splitPunct(token.plain);
     // 働き + たい, 食べ + たい: auxiliar keinginan menempel pada batang verba.
+    const progressiveAux = PROGRESSIVE_JOIN_RE.test(base);
+    const progressiveJoin =
+      progressiveAux &&
+      // 二人 います / 何人 います: kata benda + います tidak disatukan.
+      (/^(?:て|で)/u.test(base) || /[てで]$/u.test(prevBase));
     const joinAux =
-      (DESIRE_AUX_RE.test(base) || PROGRESSIVE_JOIN_RE.test(base) || POLITE_JOIN_RE.test(base)) &&
+      (DESIRE_AUX_RE.test(base) || progressiveJoin || POLITE_JOIN_RE.test(base)) &&
       prevBase !== "" &&
       !SMART_PARTICLES.has(prevBase) &&
       !SMART_FUNCTION.has(prevBase) &&
@@ -1638,23 +1743,85 @@ function sentenceRomaji(tokens: Token[]): string {
       /^(?:やすい|にくい|やすかった|にくかった|やすく|にくく|やすくて|にくくて)$/u.test(base) ||
       (base === "ない" && /(?:やすく|にくく|よく|わるく)$/u.test(prevBase)) ||
       (prevBase === "つい" && base.startsWith("てい"));
-    if (surface && !joinAux && !joinAfterPlease && !joinAdjSuffix) surface += " ";
+    // Lanjutan okurigana/aux setelah kata berkanji (行か + なければ, 近づけ + る,
+    // 覚えに + くい, 来 + なくて) disatukan di surface; Segmenter yang memisahkan
+    // kata dengan benar. Kata benda kanji (日曜日 + なのに) tetap diberi spasi.
+    const kanaContinuation =
+      /^[\u3040-\u309f]+$/u.test(base) &&
+      KANJI_RE.test(prevBase) &&
+      (/[\u3040-\u309f]$/u.test(prevBase) || prevBase.length === 1) &&
+      !(/だ$/u.test(prevBase) && /^し/u.test(base)) &&
+      (base.length === 1 ||
+        /^(?:っ|なく|ない|なかった|なければ|くい|にく|やす|すぎ|ざる|せる|れる|られる|させる)/u.test(base));
+    const joinKanaRun =
+      kanaContinuation ||
+      (prevBase === "おい" && /^しそう/u.test(base)) ||
+      (prevBase === "や" && /^んだら/u.test(base)) ||
+      (prevBase === "な" && /^(?:あ+|のに|ので|のだ|んだ|んです)/u.test(base));
+    if (surface && !joinAux && !joinAfterPlease && !joinAdjSuffix && !joinKanaRun) surface += " ";
     if (token.kana && KANJI_RE.test(base)) {
-      const parts = splitRubyParts(base, token.kana) ?? [{ text: base, reading: token.kana }];
-      for (const part of parts) {
+      // Kata berkanji berakhiran okurigana (忙しかった, 明るくて, 食べたく) dibaca
+      // utuh dari bacaan token; tanpa ini Segmenter memotong "isoga shikatta".
+      // Pengecualian: verba する (benkyou shimasu), progresif (sunde imasu),
+      // honorifik (tanaka san), kopula だ (shizuka da), dan sambungan kana.
+      const kanaTail = token.kana;
+      const suruVerb =
+        (base.length > 2 && base.endsWith("する")) ||
+        (base.length > 1 && base.endsWith("し") && lexicon.has(base.slice(0, -1) + "する")) ||
+        jpDictionaryForms(base).some(
+          (form) => form !== base && form.endsWith("する") && lexicon.has(form),
+        );
+      const progressiveTail =
+        /(?:て|で)(?:います|いる|いた|いました|いません|いなかった|いて|おく|おいた|しまう|しまった|しまいました|みる|みた|ください|くださいませ|ほしい)$/u.test(base);
+      const honorificTail = /(?:さん|ちゃん|くん|様|さま)$/u.test(base);
+      const copulaTail = /(?<!ん)だ$/u.test(base);
+      const fullWordSpan =
+        !joinKanaRun &&
+        /[\u3040-\u309f]$/u.test(base) &&
+        !suruVerb &&
+        !progressiveTail &&
+        !honorificTail &&
+        !copulaTail;
+      const parts =
+        ROMAJI_SPLIT_COMPOUNDS[base] ??
+        (fullWordSpan || /せざ$/u.test(base) ? [{ text: base, reading: kanaTail }] : null) ??
+        splitRubyParts(base, kanaTail) ??
+        [{ text: base, reading: kanaTail }];
+      parts.forEach((part) => {
+        // Okurigana (育てられている → 育(そだ) + てられている) menyatu dengan kanji;
+        // spasi di sini bikin romaji terpotong ("soda terarete", "chiga i").
         const start = surface.length;
         surface += part.text;
         if (part.reading) rubySpans.push({ start, end: surface.length, reading: part.reading });
-      }
+      });
       surface += punct;
     } else if (/^[\u3040-\u309f\u30a0-\u30ffー]+$/u.test(base)) {
       const hiragana = /[\u3040-\u309f]/u.test(base);
       const katakana = /[\u30a0-\u30ff]/u.test(base);
+      const grammarPattern = /^(?:かどうか|かしら|でしょうか|ので|のに)/u.test(base);
+      const contentWord =
+        !ATTACHED_WORDS.has(base) &&
+        !SMART_PARTICLES.has(base) &&
+        !grammarPattern &&
+        base.length >= 3 &&
+        (!lexicon.has(base) ||
+          /^(?:やすい|やすく|やすかった|やすくて|にくい|にくく|にくかった|にくくて)$/u.test(base)) &&
+        !/(?:て|で)(?:います|いる|いた|いました|いません|いなかった|いて|いますか|いましたか|いましょう|いれば|いるか)$/u.test(base) &&
+        base !== "わけではない" &&
+        base !== "おきに" &&
+        jpDictionaryForms(base).some(
+          (form) =>
+            form !== base &&
+            lexicon.has(form) &&
+            !/(?:ます|です|でした|ません|ました)$/u.test(form),
+        );
       const grammarWord =
-        base.length < 3 ||
-        SMART_WORDS.includes(base) ||
-        ATTACHED_WORDS.has(base) ||
-        SMART_FUNCTION.has(base);
+        !contentWord &&
+        (base.length < 3 ||
+          SMART_WORDS.includes(base) ||
+          ATTACHED_WORDS.has(base) ||
+          SMART_FUNCTION.has(base) ||
+          grammarPattern);
       if (hiragana && katakana) {
         // Kata campur katakana + hiragana (メモします) dipecah per jenis aksara
         // supaya terbaca memo shimasu, bukan memoshimasu.
@@ -1678,9 +1845,10 @@ function sentenceRomaji(tokens: Token[]): string {
           rubySpans.push({ start, end: surface.length, reading: run });
         });
         surface += punct;
-      } else if (hiragana && !grammarWord) {
-        // Token hiragana utuh (ひかない, かかります) dibaca sebagai satu kata,
-        // bukan dipecah Segmenter jadi hi ka nai.
+      } else if (hiragana && !grammarWord && !joinKanaRun) {
+        // Token hiragana utuh (ひかない, かぶります) dibaca sebagai satu kata,
+        // bukan dipecah Segmenter jadi hi ka nai. Lanjutan okurigana yang
+        // menyatu dengan token sebelumnya dibiarkan polos agar tidak terpotong.
         const start = surface.length;
         surface += base;
         rubySpans.push({ start, end: surface.length, reading: base });
@@ -1963,7 +2131,13 @@ function jpFormsEntry(text: string): JpFormsEntry {
       const before = t.slice(-2, -1);
       if (t.endsWith("しよう")) add(t.slice(0, -3) + "する");
       else if (VOLITIONAL_ROW[before]) add(t.slice(0, -2) + VOLITIONAL_ROW[before]);
-      if (t.endsWith("よう")) add(t.slice(0, -2) + "る");
+      if (t.endsWith("よう")) {
+        const volitionalStem = t.slice(0, -2);
+        // のよう (seperti) bukan bentuk volisional dari のる.
+        if (volitionalStem && !(volitionalStem.length === 1 && SMART_PARTICLES.has(volitionalStem))) {
+          add(volitionalStem + "る");
+        }
+      }
     }
     // bentuk pengandaian: あれば → ある, 行けば → 行く, 押せば → 押す, すれば → する.
     if (t.length > 2 && t.endsWith("ば")) {
@@ -2069,11 +2243,6 @@ function scanJpKeywords(text: string): JpKeywordHit[] {
 
 /* Partikel, penutup sopan, dan bentuk tata bahasa: kata Indonesia yang menjadi pasangannya. */
 const ID_GLUE_KEYWORDS: Record<string, string[]> = {
-  です: ["adalah"],
-  だ: ["adalah"],
-  である: ["adalah"],
-  でした: ["adalah"],
-  だった: ["adalah"],
   じゃありません: ["bukan", "tidak"],
   ではありません: ["bukan", "tidak"],
   じゃない: ["bukan", "tidak"],
@@ -2203,7 +2372,7 @@ const ID_GLUE_KEYWORDS: Record<string, string[]> = {
   そうな: ["sepertinya", "tampak"],
   そうに: ["sepertinya", "tampak"],
   よう: ["ayo", "mari"],
-  のは: ["itu", "adalah"],
+  のは: ["itu"],
   てあります: ["sudah", "telah"],
   てある: ["sudah", "telah"],
   すぎて: ["sehingga", "sampai"],
@@ -2297,7 +2466,7 @@ const FOLLOW_GLUE_WORDS = new Set([
 
 /* Kata fungsi Indonesia yang tidak dihitung sebagai kata isi saat mengisi grup yang belum punya pasangan. */
 const ID_STOP = new Set([
-  "yang", "dan", "di", "ke", "dari", "untuk", "dengan", "adalah", "ini", "itu", "sebuah", "seorang", "para", "atau",
+  "yang", "dan", "di", "ke", "dari", "untuk", "dengan", "adalah", "ialah", "ini", "itu", "sebuah", "seorang", "para", "atau",
   "tidak", "bukan", "ada", "akan", "sudah", "belum", "juga", "sangat", "lebih", "paling", "bisa", "dapat", "harus",
   "mau", "ingin", "sedang", "telah", "oleh", "karena", "jika", "kalau", "ketika", "saat", "pada", "dalam", "atas",
   "bawah", "lagi", "pun", "ya", "apa", "apakah", "sana", "sini", "situ", "sebagai", "secara", "agar", "supaya",
@@ -2387,7 +2556,10 @@ function groupTokenIndices(tokens: Token[]): number[][] {
   const groups: number[][] = [];
   tokens.forEach((token, index) => {
     const { base } = splitPunct(token.plain);
-    if (ATTACHED_WORDS.has(base) && groups.length) {
+    // Tanda baca yang berdiri sebagai token sendiri ikut grup sebelumnya,
+    // supaya tidak membentuk grup pasangan palsu yang merebut kata Indonesia.
+    const attached = ATTACHED_WORDS.has(base) || !base.trim();
+    if (attached && groups.length) {
       groups[groups.length - 1].push(index);
     } else {
       groups.push([index]);
@@ -2629,15 +2801,20 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
   const usableAnchors = anchors.filter((index) => !interjections.has(result[index].group as number));
   const anchorPool = usableAnchors.length ? usableAnchors : anchors;
   const groupOrder = groups.map((g) => g.index);
+  // Grup yang isinya hanya tanda baca tidak boleh menjadi pasangan kata Indonesia.
+  const contentGroupOrder = groups
+    .filter((g) => g.tokens.some((token) => splitPunct(token.plain).base))
+    .map((g) => g.index);
+  const alignableGroups = contentGroupOrder.length ? contentGroupOrder : groupOrder;
   const groupFirstToken = new Map<number, number>();
   for (const g of groups) groupFirstToken.set(g.index, g.tokenIndices[0]);
-  const fallbackGroup = groupOrder[0];
+  const fallbackGroup = alignableGroups[0];
 
   if (anchorPool.length) {
     // Kata isi yang belum punya pasangan mengisi grup yang belum terpakai secara berurutan.
     const usedGroups = new Set<number>();
     for (const value of result) if (value.group != null) usedGroups.add(value.group);
-    const unusedGroups = groupOrder.filter((group) => !usedGroups.has(group));
+    const unusedGroups = alignableGroups.filter((group) => !usedGroups.has(group));
     for (let i = 0; i < words.length; i++) {
       if (result[i].group != null || !norms[i] || ID_STOP.has(norms[i])) continue;
       const group = unusedGroups.shift();
@@ -2702,7 +2879,7 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
     // Tidak ada satu pun kata yang cocok: bagi kata isi merata ke semua grup.
     const contentIdx = words.map((_, index) => (norms[index] && !ID_STOP.has(norms[index]) ? index : -1)).filter((index) => index >= 0);
     contentIdx.forEach((wordIndex, k) => {
-      const group = groupOrder[Math.min(groupOrder.length - 1, Math.floor((k * groupOrder.length) / contentIdx.length))];
+      const group = alignableGroups[Math.min(alignableGroups.length - 1, Math.floor((k * alignableGroups.length) / contentIdx.length))];
       result[wordIndex] = { group, token: groupFirstToken.get(group) ?? null };
     });
   }
@@ -2714,6 +2891,11 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
     const next = result.slice(i + 1).find((value) => value.group != null) ?? null;
     if (prev && prev.group != null) result[i] = { ...prev };
     else if (next) result[i] = { ...next };
+  }
+  // "adalah"/"ialah" adalah kata bantu terjemahan, bukan padanan です (atau kata Jepang lain).
+  // Biarkan sebagai teks polos tanpa garis & warna pasangan.
+  for (let i = 0; i < words.length; i++) {
+    if (norms[i] === "adalah" || norms[i] === "ialah") result[i] = { group: null, token: null };
   }
   return result;
 }
@@ -2878,7 +3060,7 @@ function TranslationText({
           return (
             <Fragment key={`${index}-${word.raw}`}>
               {space}
-              <span>{word.raw}</span>
+              <span className="ls-tr-plain">{word.raw}</span>
             </Fragment>
           );
         }
@@ -3058,6 +3240,7 @@ function VocabPanel({
 }) {
   const showRomaji = useContext(RomajiContext);
   if (!entries.length) return null;
+  const sorted = [...entries].sort((a, b) => (a.kana || a.word).localeCompare(b.kana || b.word, "ja"));
   const play = (item: GlossaryEntry) => {
     if (!onPlay) return;
     const match =
@@ -3080,7 +3263,7 @@ function VocabPanel({
         <span>{entries.length} kata</span>
       </div>
       <ul className="ls-vocab__list">
-        {entries.map((item) => {
+        {sorted.map((item) => {
           const romaji = showRomaji ? wordRomaji(item.word, item.kana) : "";
           return (
             <li
@@ -3271,6 +3454,7 @@ function RefCard({
 
 function IntroCard({
   meta,
+  grammar,
   sentence,
   examples,
   patternLabel,
@@ -3287,6 +3471,7 @@ function IntroCard({
   backLabel,
 }: {
   meta: PatternMeta;
+  grammar?: LearningGrammarEntry;
   sentence: PracticeSentence;
   examples: PracticeSentence[];
   patternLabel: string;
@@ -3310,6 +3495,31 @@ function IntroCard({
     () => [sentence, ...examples].map((item) => ({ id: item.translation, sentence: item, tokens: buildDisplayTokens(item) })),
     [sentence, examples],
   );
+  const teachingSteps = useMemo(
+    () =>
+      (grammar?.teachingSections ?? []).map((section) => ({
+        section,
+        examples: (section.examples ?? [])
+          .map((example) => {
+            const exampleSentence = sentenceFromExample(example);
+            return exampleSentence
+              ? {
+                  tokens: buildDisplayTokens(exampleSentence),
+                  translation: exampleSentence.translation,
+                }
+              : null;
+          })
+          .filter((item): item is { tokens: Token[]; translation: string } => item !== null),
+      })),
+    [grammar],
+  );
+  const teachingExampleIds = useMemo(() => {
+    const ids = new Set<string>();
+    for (const step of teachingSteps) {
+      for (const example of step.examples) ids.add(example.translation);
+    }
+    return ids;
+  }, [teachingSteps]);
   const vocabPatterns = useMemo(() => {
     const lessonExamples = vocabLesson?.examples ?? [];
     const used = new Set<number>();
@@ -3354,9 +3564,11 @@ function IntroCard({
     return ids;
   }, [isVocabLesson, isExtraPatterns, vocabPatterns, extraPatternItems]);
   const exampleList = useMemo(() => {
-    if (!patternExampleIds?.size) return rawExampleList;
-    return rawExampleList.filter((item) => !patternExampleIds.has(item.id));
-  }, [patternExampleIds, rawExampleList]);
+    let list = rawExampleList;
+    if (patternExampleIds?.size) list = list.filter((item) => !patternExampleIds.has(item.id));
+    if (teachingExampleIds.size) list = list.filter((item) => !teachingExampleIds.has(item.id));
+    return list;
+  }, [patternExampleIds, rawExampleList, teachingExampleIds]);
   return (
     <div className="ls-intro">
       {onBack && (
@@ -3366,6 +3578,51 @@ function IntroCard({
       )}
       <p className="ls-kicker">{kicker} · MATERI {patternNumber}/{totalPatterns}</p>
       <h2 className="ls-goal">{meta.goal}</h2>
+      {!isVocabLesson && !isExtraPatterns && grammar && (grammar.explanation || (grammar.teachingSections?.length ?? 0) > 0) && (
+        <div className="ls-teaching">
+          {grammar.explanation && (
+            <GrammarInlineText value={grammar.explanation} className="ls-teaching__lead" />
+          )}
+          {teachingSteps.map(({ section, examples: stepExamples }, index) => (
+            <section key={index} className="ls-teaching__section">
+              <p className="ls-insight__title">
+                <GrammarInlineText value={section.heading} className="ls-insight__titleText" />
+              </p>
+              {(section.paragraphs ?? []).map((paragraph, paragraphIndex) => (
+                <GrammarInlineText
+                  key={paragraphIndex}
+                  value={paragraph}
+                  className="ls-teaching__text"
+                />
+              ))}
+              {section.points && section.points.length > 0 && (
+                <ul className="ls-teaching__points">
+                  {section.points.map((point, pointIndex) => (
+                    <li key={pointIndex}>
+                      <GrammarInlineText value={point} className="ls-teaching__text" />
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {stepExamples.length > 0 && (
+                <div className="ls-teaching__examples">
+                  {stepExamples.map((example, exampleIndex) => (
+                    <div key={exampleIndex} className="ls-teaching__example">
+                      <SentencePair
+                        tokens={example.tokens}
+                        stage={stage}
+                        translation={example.translation}
+                        jpClassName="ls-teaching__exjp jp"
+                        idClassName="ls-teaching__exid"
+                      />
+                    </div>
+                  ))}
+                </div>
+              )}
+            </section>
+          ))}
+        </div>
+      )}
       {vocabLesson && (
         <div className="ls-lesson">
           <GrammarInlineText value={vocabLesson.explanation} className="ls-vocab-note" />
@@ -3543,7 +3800,54 @@ type DragInfo = {
   moved: boolean;
   over: "board" | "tray" | null;
   overIndex: number | null;
+  tilt: number;
 };
+
+const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* FLIP: kartu meluncur dari posisi lama ke posisi baru (termasuk baki <-> papan).
+   Posisi disimpan relatif ke root supaya tidak terpengaruh scroll. */
+function useFlip(skipId: number | undefined, deps: unknown[]) {
+  const rootRef = useRef<HTMLDivElement>(null);
+  const positions = useRef(new Map<string, { x: number; y: number }>());
+  const running = useRef(new WeakMap<Element, Animation>());
+  const mounted = useRef(false);
+  useLayoutEffect(() => {
+    const root = rootRef.current;
+    if (!root) return;
+    if (mounted.current) root.dataset.moved = "1";
+    mounted.current = true;
+    const base = root.getBoundingClientRect();
+    root.querySelectorAll<HTMLElement>("[data-flip]").forEach((el) => {
+      const key = el.dataset.flip as string;
+      if (key === String(skipId)) return;
+      const active = running.current.get(el);
+      const visual = active?.playState === "running" ? el.getBoundingClientRect() : null;
+      active?.cancel();
+      const rect = el.getBoundingClientRect();
+      const next = { x: rect.left - base.left, y: rect.top - base.top };
+      const prev = visual ? { x: visual.left - base.left, y: visual.top - base.top } : positions.current.get(key);
+      positions.current.set(key, next);
+      if (!prev || reducedMotion()) return;
+      const dx = prev.x - next.x;
+      const dy = prev.y - next.y;
+      if (Math.abs(dx) + Math.abs(dy) < 2) return;
+      running.current.set(
+        el,
+        el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: "none" }], {
+          duration: 320,
+          easing: "cubic-bezier(0.2, 1.25, 0.4, 1)",
+        }),
+      );
+    });
+  }, deps);
+  /** Catat titik lepas, supaya kartu mendarat dari posisi jari/kursor. */
+  const dropFrom = useCallback((id: number, left: number, top: number) => {
+    const base = rootRef.current?.getBoundingClientRect();
+    if (base) positions.current.set(String(id), { x: left - base.left, y: top - base.top });
+  }, []);
+  return { rootRef, dropFrom };
+}
 
 function ArrangeExercise({
   item,
@@ -3649,17 +3953,18 @@ function ArrangeExercise({
     const inside = (rect: DOMRect) => x >= rect.left && x <= rect.right && y >= rect.top && y <= rect.bottom;
     const boardEl = boardRef.current;
     if (boardEl && inside(boardEl.getBoundingClientRect())) {
-      const chips = Array.from(boardEl.querySelectorAll<HTMLElement>("[data-ans-index]"));
+      const box = boardEl.getBoundingClientRect();
+      const px = x - box.left - boardEl.clientLeft;
+      const py = y - box.top - boardEl.clientTop;
+      const chips = Array.from(boardEl.querySelectorAll<HTMLElement>("[data-ans-index]")).filter(
+        (chip) => chip.dataset.flip !== String(dragRef.current?.id),
+      );
       let overIndex = chips.length;
-      for (const chip of chips) {
-        const rect = chip.getBoundingClientRect();
-        const index = Number(chip.dataset.ansIndex);
-        if (y < rect.top) {
-          overIndex = index;
-          break;
-        }
-        if (y <= rect.bottom && x < rect.left + rect.width / 2) {
-          overIndex = index;
+      for (let k = 0; k < chips.length; k++) {
+        const chip = chips[k];
+        const bottom = chip.offsetTop + chip.offsetHeight;
+        if (py < chip.offsetTop || (py <= bottom && px < chip.offsetLeft + chip.offsetWidth / 2)) {
+          overIndex = k;
           break;
         }
       }
@@ -3689,10 +3994,15 @@ function ArrangeExercise({
       moved: false,
       over: from === "board" ? "board" : null,
       overIndex: null,
+      tilt: 0,
     };
   };
 
+  const draggedId = drag?.moved ? drag.id : undefined;
+  const { rootRef, dropFrom } = useFlip(draggedId, [tray, answer, draggedId, drag?.over, drag?.overIndex, status]);
+
   useEffect(() => {
+    let settle = 0;
     const handleMove = (event: PointerEvent) => {
       const current = dragRef.current;
       if (!current || event.pointerId !== current.pointerId) return;
@@ -3702,7 +4012,11 @@ function ArrangeExercise({
         if (Math.hypot(dx, dy) < 7) return;
         current.moved = true;
         suppressClickRef.current = true;
+        navigator.vibrate?.(8);
       }
+      current.tilt = reducedMotion() ? 0 : Math.max(-10, Math.min(10, (event.clientX - current.x) * 0.9));
+      window.clearTimeout(settle);
+      settle = window.setTimeout(() => setDrag((value) => (value ? { ...value, tilt: 0 } : value)), 90);
       const { over, overIndex } = hitTest(event.clientX, event.clientY);
       current.x = event.clientX;
       current.y = event.clientY;
@@ -3715,8 +4029,10 @@ function ArrangeExercise({
       const current = dragRef.current;
       if (!current || event.pointerId !== current.pointerId) return;
       dragRef.current = null;
+      window.clearTimeout(settle);
       setDrag(null);
       if (!current.moved) return;
+      dropFrom(current.id, event.clientX - current.offsetX, event.clientY - current.offsetY);
       window.setTimeout(() => {
         suppressClickRef.current = false;
       }, 80);
@@ -3738,10 +4054,8 @@ function ArrangeExercise({
         setAnswer((list) => {
           const from = list.indexOf(current.id);
           if (from < 0) return list;
-          let to = overIndex ?? list.length;
           const next = list.filter((value) => value !== current.id);
-          if (from < to) to -= 1;
-          to = Math.max(0, Math.min(to, next.length));
+          const to = Math.max(0, Math.min(overIndex ?? next.length, next.length));
           next.splice(to, 0, current.id);
           return next;
         });
@@ -3769,8 +4083,9 @@ function ArrangeExercise({
       window.removeEventListener("pointermove", handleMove);
       window.removeEventListener("pointerup", finish);
       window.removeEventListener("pointercancel", cancel);
+      window.clearTimeout(settle);
     };
-  }, [hitTest, resetStatus]);
+  }, [hitTest, resetStatus, dropFrom]);
 
   const hintFirstToken = () => {
     if (status === "correct") return;
@@ -3859,7 +4174,7 @@ function ArrangeExercise({
   const trayDragging = !!drag?.moved && drag.over === "tray" && drag.from === "board";
 
   return (
-    <div className={`ls-item ls-item--arrange${drag?.moved ? " is-dragging" : ""}`}>
+    <div ref={rootRef} className={`ls-item ls-item--arrange${drag?.moved ? " is-dragging" : ""}`}>
       <div className="ls-prompt">
         <div className="ls-prompt__nav">
           {onBack ? (
@@ -3895,13 +4210,13 @@ function ArrangeExercise({
       <div className="ls-board-wrap">
         <div className="ls-board-head">
           <span>Kalimatmu</span>
-          <span>{answer.length}/{total}</span>
+          <span className={`ls-board__count${answer.length === total ? " is-full" : ""}`}>{answer.length}/{total}</span>
         </div>
         <div
           ref={boardRef}
           className={`ls-board${status === "wrong" ? " is-wrong" : ""}${status === "correct" ? " is-correct" : ""}${boardDragging ? " is-dragover" : ""}`}
         >
-          {answer.length === 0 && (
+          {answer.length === 0 && !boardDragging && (
             <span className="ls-board__empty">Ketuk kartu di bawah, atau seret ke sini untuk menyusun kalimat</span>
           )}
           {answer.map((id, index) => {
@@ -3909,13 +4224,16 @@ function ArrangeExercise({
             if (!tile) return null;
             const mark = markOf(id, index);
             const isDragging = !!drag?.moved && drag.id === id;
-            const showLine = boardDragging && drag?.overIndex === index && !isDragging;
+            const draggedAt = drag?.moved ? answer.indexOf(drag.id) : -1;
+            const slotIndex = index - (draggedAt >= 0 && draggedAt < index ? 1 : 0);
+            const showSlot = boardDragging && drag?.overIndex === slotIndex && !isDragging;
             return (
               <Fragment key={id}>
-                {showLine && <span className="ls-drop-line" aria-hidden="true" />}
+                {showSlot && <span className="ls-drop-slot" style={{ width: drag?.width, height: drag?.height }} aria-hidden="true" />}
                 <button
                   type="button"
                   data-ans-index={index}
+                  data-flip={id}
                   data-token={tile.plain}
                   className={`ls-chip ls-chip--answer${mark ? ` is-${mark}` : ""}${status === "correct" ? " is-pop" : ""}${isDragging ? " is-dragging" : ""}`}
                   style={{ ["--role" as string]: wordColor(tile.colorIndex) ?? NEUTRAL_TONE, ["--i" as string]: index }}
@@ -3938,8 +4256,8 @@ function ArrangeExercise({
               </Fragment>
             );
           })}
-          {boardDragging && drag?.overIndex === answer.length && (
-            <span className="ls-drop-line" aria-hidden="true" />
+          {boardDragging && drag?.overIndex === answer.filter((id) => id !== drag.id).length && (
+            <span className="ls-drop-slot" style={{ width: drag.width, height: drag.height }} aria-hidden="true" />
           )}
           {status === "correct" && (
             <span className="ls-stamp" aria-hidden="true">
@@ -3959,7 +4277,7 @@ function ArrangeExercise({
           className={`ls-tray${trayDragging ? " is-dragover" : ""}`}
           aria-label="Kartu kata"
         >
-          {tray.map((id) => {
+          {tray.map((id, index) => {
             const tile = tileById.get(id);
             if (!tile) return null;
             return (
@@ -3967,8 +4285,9 @@ function ArrangeExercise({
                 key={id}
                 type="button"
                 data-token={tile.plain}
+                data-flip={id}
                 className={`ls-chip ls-chip--tray${drag?.moved && drag.id === id ? " is-dragging" : ""}`}
-                style={{ ["--role" as string]: wordColor(tile.colorIndex) ?? NEUTRAL_TONE }}
+                style={{ ["--role" as string]: wordColor(tile.colorIndex) ?? NEUTRAL_TONE, ["--i" as string]: index }}
                 onPointerDown={(event) => startDrag(event, id, "tray")}
                 onClick={() => place(id)}
                 disabled={status === "correct"}
@@ -4034,7 +4353,7 @@ function ArrangeExercise({
       {drag?.moved && dragTile && typeof document !== "undefined"
         ? createPortal(
             <div
-              className="ls-drag-ghost"
+              className="ls ls-drag-ghost"
               style={{
                 width: drag.width,
                 height: drag.height,
@@ -4043,7 +4362,9 @@ function ArrangeExercise({
               }}
               aria-hidden="true"
             >
-              <TokenText token={dragTile} kanaFirst={stage.kanaFirst} stage={stage} />
+              <span className="ls-drag-ghost__card" style={{ rotate: `${drag.tilt}deg` }}>
+                <TokenText token={dragTile} kanaFirst={stage.kanaFirst} stage={stage} />
+              </span>
             </div>,
             document.body,
           )
@@ -4202,6 +4523,22 @@ function ChoiceExercise({
 
 /* ---------------------------- Hasil ---------------------------- */
 
+function CountUp({ value }: { value: number }) {
+  const [shown, setShown] = useState(0);
+  useEffect(() => {
+    let frame = 0;
+    const start = performance.now();
+    const tick = (now: number) => {
+      const t = reducedMotion() ? 1 : Math.min(1, (now - start) / 900);
+      setShown(Math.round(value * (1 - (1 - t) ** 3)));
+      if (t < 1) frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [value]);
+  return <span>{shown}</span>;
+}
+
 function DoneCard({
   goal,
   score,
@@ -4249,7 +4586,7 @@ function DoneCard({
       <p className="ls-kicker">SESI SELESAI</p>
       <h2 className="ls-done__title">{goal}</h2>
       <div className="ls-done__score">
-        <span>{score}</span>
+        <CountUp value={score} />
         <small>/100</small>
       </div>
       <p className="ls-done__praise">{praise}</p>
@@ -4734,42 +5071,36 @@ function PatternSession({
     currentItem.kind !== "conj" &&
     currentItem.kind !== "ref";
 
-  // Daftar kanji seluruh bab: hanya kata ber-kanji yang dipakai di materi ini
-  // (kosakata, contoh grammar, dan bank soal), lengkap dengan bacaan & arti.
-  const sideNotes = useMemo(() => {
-    const tokens: Token[] = [];
-    for (const item of babData.vocab ?? []) {
-      const word = item.kanji.replace(/^～|～$/g, "");
-      if (!word || !KANJI_RE.test(word)) continue;
-      tokens.push({ plain: word, kana: item.kana || KANA_READINGS[word] });
+  // Daftar kosakata bab ini untuk panel samping.
+  const sideVocab = useMemo(() => {
+    const seen = new Set<string>();
+    const list: LearningVocabEntry[] = [];
+    for (const entry of babData.vocab ?? []) {
+      const word = (entry.kanji || entry.kana || "").trim();
+      if (!word) continue;
+      const key = `${entry.kanji}\u0000${entry.kana}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      list.push(entry);
     }
-    for (const grammar of babData.grammar ?? []) {
-      for (const example of grammar.examples ?? []) {
-        if (example.kanji) tokens.push(...rawToKanaTokens(example.kanji));
-      }
-    }
-    if (practiceBank) {
-      const prefix = `${bab}:`;
-      for (const [key, list] of Object.entries(practiceBank)) {
-        if (!key.startsWith(prefix) || !Array.isArray(list)) continue;
-        for (const sentence of list) tokens.push(...buildTarget(sentence));
-      }
-    }
-    return buildKanjiNotes(tokens, babData.vocab ?? []);
-  }, [bab, babData, practiceBank]);
-  const showKanjiPanel = !sessionDone && !quizOpen && sideNotes.length > 0;
+    return list;
+  }, [babData]);
+  const showVocabPanel = !sessionDone && !quizOpen && sideVocab.length > 0;
   // Tooltip kanji hanya aktif di materi, bukan saat mengerjakan soal/kuis.
   const kanjiTipEnabled = !inExercise && !quizOpen;
 
   // Petunjuk "Coba!" hanya tampil sampai tombol romaji pertama kali diklik.
   useEffect(() => {
-    try {
-      if (window.localStorage.getItem(ROMAJI_HINT_KEY) === "1") return;
-      if (window.localStorage.getItem(ROMAJI_STORAGE_KEY) === "1") return;
-    } catch {
-      return;
-    }
-    setRomajiHint(true);
+    const timer = window.setTimeout(() => {
+      try {
+        if (window.localStorage.getItem(ROMAJI_HINT_KEY) === "1") return;
+        if (window.localStorage.getItem(ROMAJI_STORAGE_KEY) === "1") return;
+      } catch {
+        return;
+      }
+      setRomajiHint(true);
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, []);
 
   // Preferensi romaji disimpan di browser supaya tidak perlu dinyalakan ulang tiap sesi.
@@ -4924,33 +5255,28 @@ function PatternSession({
         />
       )}
 
-      {showKanjiPanel && (
+      {showVocabPanel && (
         <details className="ls-kanji" data-kanji-tip={kanjiTipEnabled ? "on" : undefined}>
           <summary>
-            <span>Tampilkan kanji yang digunakan</span>
-            <span className="ls-kanji__count">{sideNotes.length} kata</span>
+            <span>Tampilkan kosakata bab ini</span>
+            <span className="ls-kanji__count">{sideVocab.length} kata</span>
           </summary>
           <ul className="ls-kanji__list">
-            {sideNotes.map((note) => (
-              <li key={note.word} className="ls-kanji__item">
+            {sideVocab.map((entry, index) => (
+              <li key={`${entry.kanji}-${index}`} className="ls-kanji__item">
                 <span className="ls-kanji__text">
-                  <span className="ls-kanji__word jp">{note.word}</span>
-                  <span className="ls-kanji__kana jp">{note.kana}</span>
-                  <span className="ls-kanji__meaning">{note.meaning}</span>
+                  <span className="ls-kanji__word jp">{entry.kanji}</span>
+                  {entry.kana && entry.kana !== entry.kanji && (
+                    <span className="ls-kanji__kana jp">{entry.kana}</span>
+                  )}
+                  <span className="ls-kanji__meaning">{entry.meaning}</span>
                 </span>
                 {onPlayVocab && (
                   <button
                     type="button"
                     className="ls-kanji__play"
-                    aria-label={`Putar suara ${note.kana || note.word}`}
-                    onClick={() =>
-                      onPlayVocab({
-                        kanji: note.word,
-                        kana: note.kana || note.word,
-                        romaji: "",
-                        meaning: note.meaning,
-                      })
-                    }
+                    aria-label={`Putar suara ${entry.kana || entry.kanji}`}
+                    onClick={() => onPlayVocab(entry)}
                   >
                     <Volume2 size={12} aria-hidden="true" />
                   </button>
@@ -5026,6 +5352,7 @@ function PatternSession({
             ) : currentItem.kind === "intro" ? (
               <IntroCard
                 meta={meta}
+                grammar={babData.grammar?.[patternIndex]}
                 sentence={currentItem.sentence}
                 examples={currentItem.examples}
                 patternLabel={meta.patternLabel}
@@ -5087,37 +5414,32 @@ function PatternSession({
         ) : null}
       </main>
 
-      {showKanjiPanel && (
+      {showVocabPanel && (
         <aside
           className="ls-side"
-          aria-label="Daftar kanji yang digunakan di bab ini"
+          aria-label="Daftar kosakata bab ini"
           data-kanji-tip={kanjiTipEnabled ? "on" : undefined}
         >
           <div className="ls-side__head">
-            <span>Kanji</span>
-            <span>{sideNotes.length}</span>
+            <span>Kosakata</span>
+            <span>{sideVocab.length}</span>
           </div>
           <ul className="ls-side__list">
-            {sideNotes.map((note) => (
-              <li key={note.word} className="ls-side__item">
+            {sideVocab.map((entry, index) => (
+              <li key={`${entry.kanji}-${index}`} className="ls-side__item">
                 <span className="ls-side__text">
-                  <span className="ls-side__word jp">{note.word}</span>
-                  <span className="ls-side__kana jp">{note.kana}</span>
-                  <span className="ls-side__meaning">{note.meaning}</span>
+                  <span className="ls-side__word jp">{entry.kanji}</span>
+                  {entry.kana && entry.kana !== entry.kanji && (
+                    <span className="ls-side__kana jp">{entry.kana}</span>
+                  )}
+                  <span className="ls-side__meaning">{entry.meaning}</span>
                 </span>
                 {onPlayVocab && (
                   <button
                     type="button"
                     className="ls-side__play"
-                    aria-label={`Putar suara ${note.kana || note.word}`}
-                    onClick={() =>
-                      onPlayVocab({
-                        kanji: note.word,
-                        kana: note.kana || note.word,
-                        romaji: "",
-                        meaning: note.meaning,
-                      })
-                    }
+                    aria-label={`Putar suara ${entry.kana || entry.kanji}`}
+                    onClick={() => onPlayVocab(entry)}
                   >
                     <Volume2 size={12} aria-hidden="true" />
                   </button>

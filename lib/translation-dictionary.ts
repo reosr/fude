@@ -18,7 +18,26 @@ type VocabularyGroup = {
   vocab?: VocabularyItem[];
 };
 
-let dictionaryPromise: Promise<FudeTranslationEntry[]> | null = null;
+type TranslationIndex = {
+  ja: Map<string, FudeTranslationEntry[]>;
+  id: Map<string, FudeTranslationEntry[]>;
+};
+
+let indexPromise: Promise<TranslationIndex> | null = null;
+
+function addToIndex(
+  map: Map<string, FudeTranslationEntry[]>,
+  key: string,
+  entry: FudeTranslationEntry
+) {
+  if (!key) return;
+  const list = map.get(key);
+  if (list) {
+    if (!list.includes(entry)) list.push(entry);
+  } else {
+    map.set(key, [entry]);
+  }
+}
 
 function normalizeLookup(value: string): string {
   return value
@@ -44,15 +63,16 @@ function meaningVariants(value: string): string[] {
     .filter(Boolean);
 }
 
-async function loadFudeDictionary(): Promise<FudeTranslationEntry[]> {
-  if (!dictionaryPromise) {
-    dictionaryPromise = Promise.all([
+async function loadFudeDictionaryIndex(): Promise<TranslationIndex> {
+  if (!indexPromise) {
+    indexPromise = Promise.all([
       import("@/data/kosakata.json"),
       import("@/data/irodori-vocab.json"),
       import("@/data/practical-vocab.json"),
     ])
       .then(([minnaModule, irodoriModule, practicalModule]) => {
         const entries = new Map<string, FudeTranslationEntry>();
+        const index: TranslationIndex = { ja: new Map(), id: new Map() };
         const add = (entry: VocabularyItem) => {
           const word = stripMarkup(entry.kanji ?? entry.word ?? "");
           const reading = stripMarkup(entry.kana ?? entry.reading ?? "");
@@ -61,12 +81,17 @@ async function loadFudeDictionary(): Promise<FudeTranslationEntry[]> {
           if (!word || !reading || !romaji || !meaning) return;
 
           const normalized = { word, reading, romaji, meaning };
-          const key = [
-            normalizeLookup(word),
-            normalizeLookup(reading),
-            normalizeLookup(meaning),
-          ].join("|");
-          if (!entries.has(key)) entries.set(key, normalized);
+          const wordKey = normalizeLookup(word);
+          const readingKey = normalizeLookup(reading);
+          const key = [wordKey, readingKey, normalizeLookup(meaning)].join("|");
+          if (entries.has(key)) return;
+          entries.set(key, normalized);
+
+          addToIndex(index.ja, wordKey, normalized);
+          if (readingKey !== wordKey) addToIndex(index.ja, readingKey, normalized);
+          for (const variant of meaningVariants(meaning)) {
+            addToIndex(index.id, variant, normalized);
+          }
         };
 
         const addGroups = (groups: VocabularyGroup[]) => {
@@ -79,15 +104,20 @@ async function loadFudeDictionary(): Promise<FudeTranslationEntry[]> {
         addGroups(irodoriModule.default as VocabularyGroup[]);
         addGroups(practicalModule.default as VocabularyGroup[]);
 
-        return [...entries.values()];
+        return index;
       })
       .catch((error) => {
-        dictionaryPromise = null;
+        indexPromise = null;
         throw error;
       });
   }
 
-  return dictionaryPromise;
+  return indexPromise;
+}
+
+/** Mulai memuat kamus lebih awal supaya pencarian pertama tidak menunggu chunk. */
+export function preloadFudeDictionary(): void {
+  void loadFudeDictionaryIndex().catch(() => undefined);
 }
 
 /**
@@ -101,17 +131,9 @@ export async function findFudeTranslationEntries(
   const normalizedInput = normalizeLookup(input);
   if (!normalizedInput) return [];
 
-  const entries = await loadFudeDictionary();
-  const matches = entries.filter((entry) => {
-    if (direction === "ja-id") {
-      return (
-        normalizedInput === normalizeLookup(entry.word) ||
-        normalizedInput === normalizeLookup(entry.reading)
-      );
-    }
-
-    return meaningVariants(entry.meaning).includes(normalizedInput);
-  });
-
-  return matches.slice(0, 6);
+  const index = await loadFudeDictionaryIndex();
+  const matches = (direction === "ja-id" ? index.ja : index.id).get(
+    normalizedInput
+  );
+  return matches ? matches.slice(0, 6) : [];
 }

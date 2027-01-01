@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
 /** True saat elemen terlihat di layar. once=true: berhenti mengamati setelah muncul pertama kali. */
@@ -197,7 +197,7 @@ type TargetForm = Exclude<ConjFormId, "dict" | "masu" | "te-iru" | "prohibitive"
 type Verb = { masu: string; dict: string; meaning: string; group: 1 | 2 | 3 };
 
 const VERBS: Verb[] = [
-  // Kelompok 1: akhiran う・く・ぐ・す・つ・ぬ・ぶ・む・る
+  // Kelompok 1: pangkal bentuk ます berakhiran き・ぎ・し・ち・に・び・み・り・い
   { masu: "書きます", dict: "書く", meaning: "menulis", group: 1 },
   { masu: "行きます", dict: "行く", meaning: "pergi", group: 1 },
   { masu: "飲みます", dict: "飲む", meaning: "minum", group: 1 },
@@ -208,21 +208,70 @@ const VERBS: Verb[] = [
   { masu: "遊びます", dict: "遊ぶ", meaning: "bermain", group: 1 },
   { masu: "泳ぎます", dict: "泳ぐ", meaning: "berenang", group: 1 },
   { masu: "死にます", dict: "死ぬ", meaning: "meninggal", group: 1 },
-  // Kelompok 2: kata kerja -る dengan bunyi sebelum る di baris い／え
+  // Kelompok 2: pangkal bentuk ます langsung dipakai (食べ, 見, 教え, 起き)
   { masu: "食べます", dict: "食べる", meaning: "makan", group: 2 },
   { masu: "見ます", dict: "見る", meaning: "melihat", group: 2 },
   { masu: "教えます", dict: "教える", meaning: "mengajar", group: 2 },
   { masu: "起きます", dict: "起きる", meaning: "bangun", group: 2 },
-  // Kelompok 3: する dan 来る
+  // Kelompok 3: します dan 来ます
   { masu: "します", dict: "する", meaning: "melakukan", group: 3 },
   { masu: "勉強します", dict: "勉強する", meaning: "belajar", group: 3 },
   { masu: "来ます", dict: "来る", meaning: "datang", group: 3 },
 ];
 
 const GROUP_META: Record<1 | 2 | 3, { label: string; hint: string }> = {
-  1: { label: "Kelompok 1", hint: "Akhiran う・く・ぐ・す・つ・ぬ・ぶ・む・る" },
-  2: { label: "Kelompok 2", hint: "Kata kerja -る dengan bunyi sebelum る di baris い／え" },
-  3: { label: "Kelompok 3", hint: "する dan 来る" },
+  1: { label: "Kelompok 1", hint: "Pangkal ます berakhiran き・ぎ・し・ち・に・び・み・り・い" },
+  2: { label: "Kelompok 2", hint: "Pangkal ます langsung dipakai untuk membentuk kata (食べ, 見, 教え, 起き)" },
+  3: { label: "Kelompok 3", hint: "します dan 来ます memakai aturan khusus" },
+};
+
+type Group1Pattern = {
+  label: string;
+  hint: string;
+  endings?: string[];
+  masu?: string[];
+  excludeMasu?: string[];
+};
+
+const KELOMPOK1_PATTERNS: Record<ConjFormId, Group1Pattern[]> = {
+  dict: [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris う (き → く, い → う)" }],
+  masu: [{ label: "Kelompok 1", hint: "Akhiran kamus う・く・ぐ・す・つ・ぬ・ぶ・む・る" }],
+  te: [
+    { label: "Kelompok 1 · い・ち・り", hint: "Akhiran pangkal い・ち・り → って", endings: ["い", "ち", "り"] },
+    { label: "Kelompok 1 · み・び・に", hint: "Akhiran pangkal み・び・に → んで", endings: ["み", "び", "に"] },
+    { label: "Kelompok 1 · き", hint: "Akhiran pangkal き → いて", endings: ["き"], excludeMasu: ["行きます"] },
+    { label: "Kelompok 1 · ぎ", hint: "Akhiran pangkal ぎ → いで", endings: ["ぎ"] },
+    { label: "Kelompok 1 · し", hint: "Akhiran pangkal し → して", endings: ["し"] },
+    { label: "Kelompok 1 · 行きます", hint: "Pengecualian: 行き → 行って", masu: ["行きます"] },
+  ],
+  "te-iru": [
+    { label: "Kelompok 1 · い・ち・り", hint: "Akhiran pangkal い・ち・り → って, lalu tambahkan いる", endings: ["い", "ち", "り"] },
+    { label: "Kelompok 1 · み・び・に", hint: "Akhiran pangkal み・び・に → んで, lalu tambahkan いる", endings: ["み", "び", "に"] },
+    { label: "Kelompok 1 · き", hint: "Akhiran pangkal き → いて, lalu tambahkan いる", endings: ["き"], excludeMasu: ["行きます"] },
+    { label: "Kelompok 1 · ぎ", hint: "Akhiran pangkal ぎ → いで, lalu tambahkan いる", endings: ["ぎ"] },
+    { label: "Kelompok 1 · し", hint: "Akhiran pangkal し → して, lalu tambahkan いる", endings: ["し"] },
+    { label: "Kelompok 1 · 行きます", hint: "Pengecualian: 行き → 行って, lalu tambahkan いる", masu: ["行きます"] },
+  ],
+  nai: [
+    { label: "Kelompok 1 · き・ぎ・し・ち・に・び・み・り", hint: "Akhiran pangkal baris い → baris あ, lalu tambahkan ない", endings: ["き", "ぎ", "し", "ち", "に", "び", "み", "り"] },
+    { label: "Kelompok 1 · い", hint: "Pangkal い → わ, lalu tambahkan ない", endings: ["い"] },
+  ],
+  ta: [
+    { label: "Kelompok 1 · い・ち・り", hint: "Akhiran pangkal い・ち・り → った", endings: ["い", "ち", "り"] },
+    { label: "Kelompok 1 · み・び・に", hint: "Akhiran pangkal み・び・に → んだ", endings: ["み", "び", "に"] },
+    { label: "Kelompok 1 · き", hint: "Akhiran pangkal き → いた", endings: ["き"], excludeMasu: ["行きます"] },
+    { label: "Kelompok 1 · ぎ", hint: "Akhiran pangkal ぎ → いだ", endings: ["ぎ"] },
+    { label: "Kelompok 1 · し", hint: "Akhiran pangkal し → した", endings: ["し"] },
+    { label: "Kelompok 1 · 行きます", hint: "Pengecualian: 行き → 行った", masu: ["行きます"] },
+  ],
+  potential: [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris え, lalu tambahkan る" }],
+  volitional: [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris お, lalu tambahkan う" }],
+  conditional: [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris え, lalu tambahkan ば" }],
+  imperative: [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris え" }],
+  prohibitive: [{ label: "Kelompok 1", hint: "Ubah pangkal ke bentuk kamus, lalu tambahkan な" }],
+  passive: [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris あ, lalu tambahkan れる (い → わ + れる)" }],
+  causative: [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris あ, lalu tambahkan せる (い → わ + せる)" }],
+  "causative-passive": [{ label: "Kelompok 1", hint: "Akhiran pangkal baris い → baris あ, lalu tambahkan される (し → させられる, い → わ + される)" }],
 };
 
 export const CONJ_FORMS: Record<ConjFormId, { label: string; tab: string; hint: string }> = {
@@ -323,7 +372,7 @@ function conjugate(v: Verb, form: TargetForm): ConjStage {
     if (form === "imperative") return { text: base + rule.eRow, note: `Akhiran ${ending} pindah ke ${rule.eRow} → ${base + rule.eRow}.` };
     if (form === "passive") return { text: base + rule.passive, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan れる.` };
     if (form === "causative-passive") {
-      if (ending === "し") return { text: base + "させられる", note: "Akhiran す pada kelompok I: ubah menjadi させられる." };
+      if (ending === "し") return { text: base + "させられる", note: "Akhiran し pada kelompok I: ubah menjadi させられる." };
       return { text: base + rule.aRow + "される", note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan される.` };
     }
     return { text: base + rule.causative, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan せる.` };
@@ -407,14 +456,28 @@ function buildStages(v: Verb, form: ConjFormId): ConjStage[] {
 
 function buildSet(form: ConjFormId): ConjSet {
   const meta = CONJ_FORMS[form];
-  const groups: ConjGroup[] = ([1, 2, 3] as const).map((group) => ({
+  const toWord = (v: Verb): ConjWord => ({
+    id: `${v.masu}-${v.meaning}`,
+    word: v.masu,
+    meaning: v.meaning,
+    stages: buildStages(v, form),
+  });
+  const group1: ConjGroup[] = KELOMPOK1_PATTERNS[form].map((pattern) => ({
+    label: pattern.label,
+    hint: pattern.hint,
+    words: VERBS.filter((v) => {
+      if (v.group !== 1) return false;
+      if (pattern.masu) return pattern.masu.includes(v.masu);
+      if (pattern.excludeMasu?.includes(v.masu)) return false;
+      if (!pattern.endings) return true;
+      return pattern.endings.includes(masuStem(v).slice(-1));
+    }).map(toWord),
+  })).filter((group) => group.words.length > 0);
+  const rest: ConjGroup[] = ([2, 3] as const).map((group) => ({
     ...GROUP_META[group],
-    words: VERBS.filter((v) => v.group === group).map((v) => {
-      const stages = buildStages(v, form);
-      return { id: `${v.masu}-${v.meaning}`, word: v.masu, meaning: v.meaning, stages };
-    }),
+    words: VERBS.filter((v) => v.group === group).map(toWord),
   }));
-  return { formLabel: meta.label, formHint: meta.hint, groups };
+  return { formLabel: meta.label, formHint: meta.hint, groups: [...group1, ...rest] };
 }
 
 export const CONJ_SETS: Record<ConjFormId, ConjSet> = {
@@ -715,6 +778,29 @@ export function SentenceChangeDemo({ form }: { form: ConjFormId }) {
 
 const STAGE_MS = 1800;
 
+function usePageVisible() {
+  return useSyncExternalStore(
+    (onChange) => {
+      document.addEventListener("visibilitychange", onChange);
+      return () => document.removeEventListener("visibilitychange", onChange);
+    },
+    () => !document.hidden,
+    () => true,
+  );
+}
+
+function useReducedMotion() {
+  return useSyncExternalStore(
+    (onChange) => {
+      const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+      query.addEventListener("change", onChange);
+      return () => query.removeEventListener("change", onChange);
+    },
+    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+    () => false,
+  );
+}
+
 /** Konjugasi: pilih bentuk → kelompok → kata → tahap perubahan naik satu per satu, berulang saat terlihat. */
 export function ConjugationLab({
   initialForm = "te",
@@ -727,68 +813,53 @@ export function ConjugationLab({
 }) {
   const allowed: readonly ConjFormId[] = forms && forms.length > 0 ? forms : CONJ_FORM_ORDER;
   const [ref, inView] = useInView<HTMLDivElement>(0.3, false);
-  const [pageVisible, setPageVisible] = useState(true);
+  const pageVisible = usePageVisible();
+  const reducedMotion = useReducedMotion();
   const [formId, setFormId] = useState<ConjFormId>(() =>
     allowed.includes(initialForm) ? initialForm : allowed[0],
   );
+  const [prevInitial, setPrevInitial] = useState(initialForm);
+  if (prevInitial !== initialForm) {
+    setPrevInitial(initialForm);
+    if (allowed.includes(initialForm)) setFormId(initialForm);
+  }
   const [groupIdx, setGroupIdx] = useState(0);
   const [wordIdx, setWordIdx] = useState(0);
-  const [stage, setStage] = useState(0);
   const [replay, setReplay] = useState(0);
-  const [ghost, setGhost] = useState<{ key: number; text: string } | null>(null);
+  const [anim, setAnim] = useState<{
+    key: string;
+    stage: number;
+    ghost: { key: number; text: string } | null;
+  }>({ key: "", stage: 0, ghost: null });
   const ghostKey = useRef(0);
 
   const set = CONJ_SETS[formId];
   const group = set.groups[Math.min(groupIdx, set.groups.length - 1)];
   const word = group.words[Math.min(wordIdx, group.words.length - 1)];
   const lastStage = word.stages.length - 1;
-  const shownStage = Math.min(stage, lastStage);
   const active = inView && pageVisible;
+  const animKey = `${formId}-${group.label}-${word.id}-${replay}-${active ? "v" : "h"}`;
+  const sameAnim = anim.key === animKey;
+  const shownStage = sameAnim ? Math.min(anim.stage, lastStage) : reducedMotion ? lastStage : 0;
+  const ghost = sameAnim ? anim.ghost : null;
 
   useEffect(() => {
-    const onVisibility = () => setPageVisible(!document.hidden);
-    onVisibility();
-    document.addEventListener("visibilitychange", onVisibility);
-    return () => document.removeEventListener("visibilitychange", onVisibility);
-  }, []);
-
-  const prevInitial = useRef(initialForm);
-  useEffect(() => {
-    if (prevInitial.current === initialForm) return;
-    prevInitial.current = initialForm;
-    if (!allowed.includes(initialForm)) return;
-    setFormId(initialForm);
-    setGhost(null);
-    setStage(0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [initialForm]);
-
-  useEffect(() => {
-    setGhost(null);
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setStage(lastStage);
-      return;
-    }
-    if (!active) return;
+    if (!active || reducedMotion) return;
     let step = 0;
-    setStage(0);
     let timer = 0;
     const schedule = () => {
       timer = window.setTimeout(() => {
         const prev = word.stages[step];
         step = (step + 1) % word.stages.length;
-        setGhost({ key: ++ghostKey.current, text: prev.text });
-        setStage(step);
+        setAnim({ key: animKey, stage: step, ghost: { key: ++ghostKey.current, text: prev.text } });
         schedule();
       }, STAGE_MS);
     };
     schedule();
     return () => window.clearTimeout(timer);
-  }, [word, active, replay, lastStage]);
+  }, [animKey, active, reducedMotion, word]);
 
   const restart = () => {
-    setGhost(null);
-    setStage(0);
     setReplay((r) => r + 1);
   };
   const pickForm = (id: ConjFormId) => {
@@ -798,22 +869,15 @@ export function ConjugationLab({
     }
     setFormId(id);
     onFormChange?.(id);
-    setGhost(null);
-    setStage(0);
   };
   const pickGroup = (i: number) => {
     setGroupIdx(i);
     setWordIdx(0);
-    setGhost(null);
-    setStage(0);
+    setReplay((r) => r + 1);
   };
   const pickWord = (i: number) => {
     if (i === wordIdx) restart();
-    else {
-      setWordIdx(i);
-      setGhost(null);
-      setStage(0);
-    }
+    else setWordIdx(i);
   };
   const current = word.stages[shownStage];
 
@@ -854,7 +918,14 @@ export function ConjugationLab({
         <p className="lv2-lab-cap">Tahap {shownStage + 1} dari {word.stages.length} · {word.meaning}</p>
         <div className="lv2-lab-view">
           {ghost && (
-            <span key={ghost.key} className="lv2-lab-word ghost jp" aria-hidden="true" onAnimationEnd={() => setGhost(null)}>
+            <span
+              key={ghost.key}
+              className="lv2-lab-word ghost jp"
+              aria-hidden="true"
+              onAnimationEnd={() =>
+                setAnim((current) => (current.key === animKey ? { ...current, ghost: null } : current))
+              }
+            >
               {ghost.text}
             </span>
           )}

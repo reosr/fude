@@ -141,6 +141,32 @@ function getRateLimitBucketHash(
 // In-memory rate limiter (fallback when Supabase is unavailable).
 const rateLimitStore = new Map<string, number[]>();
 
+// Klien service role untuk rate limit dipakai ulang agar tidak dibuat per request.
+function makeRateLimitClient(supabaseUrl: string, secretKey: string) {
+  return createSupabaseClient(supabaseUrl, secretKey, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+  });
+}
+
+let rateLimitClientCache: {
+  url: string;
+  key: string;
+  client: ReturnType<typeof makeRateLimitClient>;
+} | null = null;
+
+function getRateLimitClient(supabaseUrl: string, secretKey: string) {
+  if (
+    rateLimitClientCache &&
+    rateLimitClientCache.url === supabaseUrl &&
+    rateLimitClientCache.key === secretKey
+  ) {
+    return rateLimitClientCache.client;
+  }
+  const client = makeRateLimitClient(supabaseUrl, secretKey);
+  rateLimitClientCache = { url: supabaseUrl, key: secretKey, client };
+  return client;
+}
+
 function checkInMemoryLimit(key: string, limit: number, windowSeconds: number): boolean {
   const now = Date.now();
   const windowMs = windowSeconds * 1000;
@@ -175,9 +201,7 @@ async function trySupabaseLimit(
   if (!supabaseUrl || !secretKey) return null;
 
   try {
-    const client = createSupabaseClient(supabaseUrl, secretKey, {
-      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
-    });
+    const client = getRateLimitClient(supabaseUrl, secretKey);
 
     const buckets = [
       {

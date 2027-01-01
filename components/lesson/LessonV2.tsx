@@ -249,6 +249,23 @@ function Explain({ g }: { g: LearningGrammarEntry }) {
         {s.points && s.points.length > 0 && (
           <ul>{s.points.map((p, i) => <li key={i}><GrammarInlineText value={p} className="inline" /></li>)}</ul>
         )}
+        {s.examples && s.examples.length > 0 && (
+          <div className="lv2-pane-ex">
+            {s.examples.map((example, i) => (
+              <div key={i} className="lv2-pane-ex-item">
+                {example.kanji && (
+                  <div
+                    className="lv2-pane-ex-jp furigana-inline"
+                    dangerouslySetInnerHTML={{ __html: example.kanji }}
+                  />
+                )}
+                {(example.id ?? example.translation) && (
+                  <p className="lv2-pane-ex-id">{example.id ?? example.translation}</p>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

@@ -32,9 +32,10 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
 
   const available = isJlptLevelAvailable(level);
   const prerequisite = getJlptPrerequisiteLevel(level);
+  // Level yang belum punya materi selalu terkunci, termasuk untuk admin.
   const unlocked =
-    isAdmin ||
-    (available && isJlptLevelUnlockedBySets(level, completedSetIds));
+    available &&
+    (isAdmin || isJlptLevelUnlockedBySets(level, completedSetIds));
   const locked = !unlocked;
 
   const cardClassName = `fude-home-jlpt-card fude-akari-photo-card fude-rise group relative flex h-36 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all ${

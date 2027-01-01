@@ -1,8 +1,7 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { NextResponse } from "next/server";
 import { enforceApiRateLimit } from "@/lib/api-security";
 import { stripListeningSecrets } from "@/lib/jlpt-transcripts";
+import { readCachedDataJson } from "@/lib/server/cached-json";
 
 export async function GET(
   request: Request,
@@ -29,24 +28,19 @@ export async function GET(
     );
   }
 
-  const filePath = path.join(
-    process.cwd(),
-    "data",
-    "jlpt-sets",
-    `${normalizedSetId}.json`
-  );
-
   try {
-    const rawData = await readFile(filePath, "utf8");
-    const setData = JSON.parse(rawData) as {
+    // Data statis di-cache per instance; salinan dangkal dibuat sebelum
+    // memodifikasi sections agar data cache tidak ikut berubah.
+    const cachedSet = await readCachedDataJson<{
       id?: string;
       level?: string;
+      sections?: Record<string, unknown>;
       [key: string]: unknown;
-    };
+    }>(`jlpt-sets/${normalizedSetId}.json`);
 
     if (
-      setData.id !== normalizedSetId ||
-      String(setData.level || "").toUpperCase() !== normalizedLevel
+      cachedSet.id !== normalizedSetId ||
+      String(cachedSet.level || "").toUpperCase() !== normalizedLevel
     ) {
       return NextResponse.json(
         { error: "Set JLPT tidak ditemukan." },
@@ -54,12 +48,12 @@ export async function GET(
       );
     }
 
+    let setData = cachedSet;
+
     // Kunci jawaban dan pembahasan tidak boleh sampai ke browser sebelum ujian dikirim.
-    if (setData.sections && typeof setData.sections === "object") {
+    if (cachedSet.sections && typeof cachedSet.sections === "object") {
       const cleanSections: Record<string, unknown[]> = {};
-      for (const [sectionId, questions] of Object.entries(
-        setData.sections as Record<string, unknown>
-      )) {
+      for (const [sectionId, questions] of Object.entries(cachedSet.sections)) {
         if (!Array.isArray(questions)) continue;
         cleanSections[sectionId] = questions.map((question) => {
           if (!question || typeof question !== "object") return question;
@@ -79,7 +73,7 @@ export async function GET(
             : rest;
         });
       }
-      setData.sections = cleanSections;
+      setData = { ...cachedSet, sections: cleanSections };
     }
 
     const cacheControl =

@@ -3,6 +3,7 @@ import "server-only";
 import { NextResponse } from "next/server";
 import {
   enforceAiRateLimit,
+  getAuthenticatedUserId,
   jsonError,
   requireAuthenticatedUser,
   MAX_AI_BODY_BYTES,
@@ -64,7 +65,7 @@ async function callGroq(text: string, direction: Direction): Promise<{ translati
         temperature: 0.2,
         max_tokens: 512,
       }),
-      signal: AbortSignal.timeout(8000),
+      signal: AbortSignal.timeout(6000),
     });
 
     if (!res.ok) return null;
@@ -106,7 +107,7 @@ async function callGemini(text: string, direction: Direction): Promise<{ transla
             maxOutputTokens: 512,
           },
         }),
-        signal: AbortSignal.timeout(8000),
+        signal: AbortSignal.timeout(6000),
       }
     );
 
@@ -126,8 +127,80 @@ async function callGemini(text: string, direction: Direction): Promise<{ transla
   }
 }
 
+type TranslationResult = {
+  translation: string;
+  romaji?: string;
+  source: string;
+};
+
+// Groq jadi jalur utama. Bila belum menjawab dalam 2,5 detik, Gemini ikut
+// dijalankan paralel supaya respons tidak tertahan menunggu satu penyedia.
+async function translateWithFallback(
+  text: string,
+  direction: Direction
+): Promise<TranslationResult | null> {
+  const groqPromise = callGroq(text, direction).then((result) =>
+    result ? { ...result, source: "ai-groq" } : null
+  );
+
+  let hedgeTimer: ReturnType<typeof setTimeout> | undefined;
+  const hedge = new Promise<"hedge">((resolve) => {
+    hedgeTimer = setTimeout(() => resolve("hedge"), 2500);
+  });
+  const first = await Promise.race([groqPromise, hedge]);
+  if (hedgeTimer) clearTimeout(hedgeTimer);
+
+  if (first === "hedge") {
+    const geminiPromise = callGemini(text, direction).then((result) =>
+      result ? { ...result, source: "ai-gemini" } : null
+    );
+    return await new Promise<TranslationResult | null>((resolve) => {
+      let settled = false;
+      let remaining = 2;
+      const settle = (value: TranslationResult | null) => {
+        if (settled) return;
+        if (value) {
+          settled = true;
+          resolve(value);
+        } else if (--remaining === 0) {
+          settled = true;
+          resolve(null);
+        }
+      };
+      groqPromise.then(settle);
+      geminiPromise.then(settle);
+    });
+  }
+
+  if (first) return first;
+
+  const gemini = await callGemini(text, direction);
+  return gemini ? { ...gemini, source: "ai-gemini" } : null;
+}
+
+// Pemanasan ringan saat fitur terjemahan dibuka.
+export async function GET() {
+  await getAuthenticatedUserId();
+  return NextResponse.json(
+    { ok: true },
+    { headers: { "Cache-Control": "private, no-store" } }
+  );
+}
+
 export async function POST(request: Request) {
-  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
+  // Baca body, cek login, dan rate limit berjalan paralel supaya tidak saling tunggu.
+  const parsedPromise = readJsonBody(request, MAX_AI_BODY_BYTES);
+  const authPromise = requireAuthenticatedUser();
+  const limitPromise = enforceAiRateLimit(request, "translate", {
+    perMinute: 20,
+    perHour: 300,
+  });
+
+  const [parsed, authError, limitResponse] = await Promise.all([
+    parsedPromise,
+    authPromise,
+    limitPromise,
+  ]);
   if (!parsed.ok) return parsed.response;
   const body = parsed.body;
 
@@ -143,13 +216,7 @@ export async function POST(request: Request) {
     return jsonError(400, "INVALID_DIRECTION");
   }
 
-  const authError = await requireAuthenticatedUser();
   if (authError) return authError;
-
-  const limitResponse = await enforceAiRateLimit(request, "translate", {
-    perMinute: 20,
-    perHour: 300,
-  });
   if (limitResponse) return limitResponse;
 
   const key = cacheKey(text, direction);
@@ -161,22 +228,21 @@ export async function POST(request: Request) {
     );
   }
 
-  let result = await callGroq(text, direction);
-  let source = "ai-groq";
-  if (!result) {
-    result = await callGemini(text, direction);
-    source = "ai-gemini";
-  }
-
+  const result = await translateWithFallback(text, direction);
   if (!result) {
     return jsonError(503, "AI_UNAVAILABLE");
   }
 
-  cache.set(key, { translation: result.translation, romaji: result.romaji, source, savedAt: Date.now() });
+  cache.set(key, {
+    translation: result.translation,
+    romaji: result.romaji,
+    source: result.source,
+    savedAt: Date.now(),
+  });
   pruneCache();
 
   return NextResponse.json(
-    { translation: result.translation, romaji: result.romaji, source },
+    { translation: result.translation, romaji: result.romaji, source: result.source },
     { headers: { "Cache-Control": "private, no-store" } }
   );
 }

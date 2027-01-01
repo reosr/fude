@@ -25,6 +25,22 @@ export type EconomyState = {
   owned_frames: string[];
 };
 
+function makeEconomyServiceClient(supabaseUrl: string, secretKey: string) {
+  return createServiceSupabase(supabaseUrl, secretKey, {
+    auth: {
+      persistSession: false,
+      autoRefreshToken: false,
+      detectSessionInUrl: false,
+    },
+  });
+}
+
+let cachedEconomyClient: {
+  url: string;
+  key: string;
+  client: ReturnType<typeof makeEconomyServiceClient>;
+} | null = null;
+
 export function createEconomyServiceClient() {
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const secretKey = process.env.SUPABASE_SECRET_KEY;
@@ -33,13 +49,17 @@ export function createEconomyServiceClient() {
     throw new Error("ECONOMY_SERVER_CONFIG_MISSING");
   }
 
-  return createServiceSupabase(supabaseUrl, secretKey, {
-    auth: {
-      persistSession: false,
-      autoRefreshToken: false,
-      detectSessionInUrl: false,
-    },
-  });
+  if (
+    cachedEconomyClient &&
+    cachedEconomyClient.url === supabaseUrl &&
+    cachedEconomyClient.key === secretKey
+  ) {
+    return cachedEconomyClient.client;
+  }
+
+  const client = makeEconomyServiceClient(supabaseUrl, secretKey);
+  cachedEconomyClient = { url: supabaseUrl, key: secretKey, client };
+  return client;
 }
 
 export async function isEconomyAdmin(userId: string): Promise<boolean> {

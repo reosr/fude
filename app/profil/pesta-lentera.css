@@ -1064,7 +1064,8 @@
   animation: pl-flow 2.4s linear infinite;
 }
 @keyframes pl-flow { to { stroke-dashoffset: -22; } }
-.plmap__lamp { cursor: pointer; }
+.plmap__lamp { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.plmap__lamp:focus,
 .plmap__lamp:focus-visible { outline: none; }
 .plmap__halo { fill: rgb(255 180 90 / 0); transition: fill .3s; pointer-events: none; }
 .plmap__body {

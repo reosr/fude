@@ -10,6 +10,7 @@ import { extractKanaFromRubyHtml } from "@/lib/japanese-text";
 import { assetUrl } from "@/lib/asset-url";
 import {
   findFudeTranslationEntries,
+  preloadFudeDictionary,
   type FudeTranslationEntry,
 } from "@/lib/translation-dictionary";
 
@@ -280,6 +281,19 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
   const [retryTick, setRetryTick] = useState(0);
 
+  // Mulai muat kamus lokal sedini mungkin supaya pencarian pertama tidak menunggu.
+  useEffect(() => {
+    preloadFudeDictionary();
+  }, []);
+
+  // Hangatkan endpoint terjemahan saat pengguna login membuka fitur ini.
+  useEffect(() => {
+    if (guestLoginRequired !== false) return;
+    void fetch("/api/translate", { method: "GET", cache: "no-store" }).catch(
+      () => undefined
+    );
+  }, [guestLoginRequired]);
+
   useEffect(() => {
     let active = true;
 
@@ -472,7 +486,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       } finally {
         if (active) setIsLoading(false);
       }
-    }, 450);
+    }, 300);
 
     return () => {
       active = false;

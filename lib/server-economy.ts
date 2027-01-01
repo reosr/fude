@@ -281,6 +281,10 @@ export async function claimServerActivity(
   });
 }
 
+export async function claimServerKuas(kanji: string) {
+  return postJson<{ granted: boolean }>("/api/economy/kuas", { kanji });
+}
+
 export async function claimServerDailyGoal(date: string) {
   return postJson<{ granted: boolean }>("/api/economy/daily", {
     kind: "daily-goal",

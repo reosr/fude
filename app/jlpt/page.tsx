@@ -183,9 +183,10 @@ export default function JLPTPage() {
             const details = LEVEL_DETAILS[summary.level];
             const available = isJlptLevelAvailable(summary.level);
             const prerequisite = getJlptPrerequisiteLevel(summary.level);
+            // Level yang belum punya materi selalu terkunci, termasuk untuk admin.
             const unlocked =
-              isAdmin ||
-              (available &&
+              available &&
+              (isAdmin ||
                 isJlptLevelUnlockedBySets(summary.level, completedSetIds));
             const percent = unlocked && summary.totalSets > 0
               ? Math.round((summary.completedSets / summary.totalSets) * 100)

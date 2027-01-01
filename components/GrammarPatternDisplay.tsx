@@ -134,6 +134,7 @@ type GrammarTeachingSection = {
   heading: string;
   paragraphs?: string[];
   points?: string[];
+  examples?: Array<{ kanji?: string; id?: string; translation?: string }>;
 };
 
 type GrammarPatternDisplayProps = {
@@ -2973,6 +2974,29 @@ export default function GrammarPatternDisplay({
                     </li>
                   ))}
                 </ul>
+              )}
+              {section.examples && section.examples.length > 0 && (
+                <div className="space-y-2 pt-1">
+                  {section.examples.map((example, exampleIndex) => {
+                    const meaning = example.id ?? example.translation ?? "";
+                    return (
+                      <div
+                        key={exampleIndex}
+                        className="rounded-lg border-l-2 border-[#D6AD4F] bg-[#15171B] px-3 py-2"
+                      >
+                        {example.kanji && (
+                          <div
+                            className="furigana-inline font-mincho text-base leading-[2] text-[#F1EBDD] md:text-lg"
+                            dangerouslySetInnerHTML={{ __html: example.kanji }}
+                          />
+                        )}
+                        {meaning && (
+                          <p className="mt-0.5 text-sm leading-6 text-[#A3A099]">{meaning}</p>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
               )}
             </div>
           ))}

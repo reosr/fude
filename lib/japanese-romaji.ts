@@ -308,8 +308,10 @@ const ROMAJI_FORCED_COMPOUND_SURFACES = [
   // 分かる harus diperlakukan sebagai satu akar verba sebelum akhiran ません／ます.
   "分かり",
   "分かりやすい",
+  "分かりやすく",
   "分かりやすくない",
   "分かりにくい",
+  "分かりにくく",
   "分かりにくかった",
   "開きます",
   "市場",
@@ -1663,6 +1665,20 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       ["すい", "すくない", "すかった", "すくなかった"].includes(token.surface) &&
       /(?:分かりや|わかりや)$/u.test(previous.surface) &&
       !previousIsParticle
+    ) {
+      mergeIntoPrevious(previous, token);
+      previous.fromRuby = false;
+      continue;
+    }
+
+    // Sufiks ～やすい／～にくい menempel pada batang verba: 勉強し + やすい
+    // → benkyou shiyasui, 飲み + やすく → nomiyasuku.
+    if (
+      adjacent &&
+      previous &&
+      !previousIsParticle &&
+      /^(?:やすい|やすく|やすかった|やすくて|やすくない|やすければ|にくい|にくく|にくかった|にくくて|にくくない|にくければ)$/u.test(token.surface) &&
+      (previous.fromRuby || /^[\u3040-\u309f]+$/u.test(previous.surface))
     ) {
       mergeIntoPrevious(previous, token);
       previous.fromRuby = false;

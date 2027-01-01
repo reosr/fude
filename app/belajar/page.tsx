@@ -126,7 +126,10 @@ const LESSON_V2_BABS: number[] = Array.from({ length: 91 }, (_, index) => index 
 const LESSON_SESSION_BABS: number[] = Array.from({ length: 91 }, (_, index) => index + 1);
 
 // PEMUAT MATERI SESUAI NOMOR BAB (diambil dari server, tidak dibundel ke client)
-async function loadBab(babNumber: number): Promise<LearningBab> {
+const babDataCache = new Map<number, Promise<LearningBab>>();
+const BAB_DATA_CACHE_LIMIT = 12;
+
+async function fetchBab(babNumber: number): Promise<LearningBab> {
   const response = await fetch(`/api/material/bab?bab=${babNumber}`, {
     cache: "no-store",
   });
@@ -138,6 +141,25 @@ async function loadBab(babNumber: number): Promise<LearningBab> {
     throw new Error(`Materi Bab ${babNumber} tidak ditemukan.`);
   }
   return payload.bab;
+}
+
+async function loadBab(babNumber: number): Promise<LearningBab> {
+  // Materi N3 bergantung pada status akses akun, jadi tidak di-cache di klien.
+  if (babNumber >= 51) return fetchBab(babNumber);
+
+  const cached = babDataCache.get(babNumber);
+  if (cached) return cached;
+
+  const pending = fetchBab(babNumber);
+  babDataCache.set(babNumber, pending);
+  pending.catch(() => {
+    if (babDataCache.get(babNumber) === pending) babDataCache.delete(babNumber);
+  });
+  if (babDataCache.size > BAB_DATA_CACHE_LIMIT) {
+    const oldest = babDataCache.keys().next().value;
+    if (oldest !== undefined) babDataCache.delete(oldest);
+  }
+  return pending;
 }
 
 
@@ -281,6 +303,8 @@ const levelGroups = [
   { id: "n1", title: "Advanced II (N1)", subtitle: "Materi Tingkat Lanjut II", levels: ["N1"] }
 ];
 
+const groupIdForBabNumber = (bab: number) => (bab > 50 ? "n3" : "n5-n4");
+
 export default function Home() {
   const { speed } = useAudioSpeed();
   const { isAdmin, isLoading: adminLoading } = useAdminAccess();
@@ -383,6 +407,12 @@ export default function Home() {
     setSelectedBab(babNumber);
   };
 
+  const returnToGrid = () => {
+    setSelectedGroupId((prev) => prev ?? groupIdForBabNumber(Number(selectedBab)));
+    setViewMode("grid");
+    window.scrollTo(0, 0);
+  };
+
   useEffect(() => {
     const timeoutId = window.setTimeout(() => {
       const progress = getProgress();
@@ -398,7 +428,7 @@ export default function Home() {
         || (progress > 50 && directSession - 50 <= n3Progress);
       if (Number.isInteger(directSession) && LESSON_SESSION_BABS.includes(directSession) && directAllowed) {
         setSelectedBab(directSession);
-        if (directSession > 50) setSelectedGroupId("n3");
+        setSelectedGroupId(groupIdForBabNumber(directSession));
         setViewMode("detail");
       }
       setIsLoaded(true);
@@ -831,10 +861,11 @@ const playAudio = () => {
   }
 
   if (viewMode === "grid") {
-    const currentGroup = levelGroups.find(g => g.id === selectedGroupId);
+    const gridGroupId = selectedGroupId ?? groupIdForBabNumber(Number(selectedBab));
+    const currentGroup = levelGroups.find(g => g.id === gridGroupId);
     const babsToShow = allBabs.filter((b) => currentGroup?.levels.includes(b.level));
-    const isN3Group = selectedGroupId === "n3";
-    const isKanaGroup = selectedGroupId === "kana";
+    const isN3Group = gridGroupId === "n3";
+    const isKanaGroup = gridGroupId === "kana";
     const n3Locked = isN3Group && !isAdmin && !n3Unlocked;
     const firstPendingKanaBab = babsToShow.find((b) => !kanaCompleted.includes(Number(b.bab)))?.bab;
     const completedInGroup = n3Locked
@@ -856,7 +887,7 @@ const playAudio = () => {
             <p className="bmap-kicker">DAFTAR BAB</p>
             <h2 className="bmap-title">{currentGroup?.title}</h2>
             <p className="bmap-sub">
-              {selectedGroupId === "n3"
+              {gridGroupId === "n3"
                 ? n3Locked
                   ? "Terkunci. Selesaikan semua bab Minna no Nihongo dulu untuk membuka N3."
                   : `${babsToShow.length} bab tersedia. Selesaikan satu bab untuk membuka bab berikutnya.`
@@ -985,7 +1016,7 @@ const playAudio = () => {
     {!useLessonSession && (
       <BackButton
         label="Kembali"
-        onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
+        onClick={returnToGrid}
       />
     )}
     <div className={`max-w-5xl mx-auto space-y-8 ${useLessonSession ? "pb-0" : "pb-10"}`}>
@@ -1005,7 +1036,7 @@ const playAudio = () => {
               babData={babData}
               practiceBank={practiceBank}
               onQuiz={() => setShowQuiz(true)}
-              onExit={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
+              onExit={returnToGrid}
               badge={`Bab ${babData.chapterNumber ?? babData.bab} / ${babData.level}`}
               quizOpen={showQuiz}
               onPlayVocab={playMinnaVocabAudio}
