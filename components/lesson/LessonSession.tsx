@@ -3801,6 +3801,9 @@ type DragInfo = {
   over: "board" | "tray" | null;
   overIndex: number | null;
   tilt: number;
+  /** Titik terakhir celah berpindah (peredam supaya tidak bolak-balik). */
+  lockX?: number;
+  lockY?: number;
 };
 
 const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -4020,8 +4023,24 @@ function ArrangeExercise({
       const { over, overIndex } = hitTest(event.clientX, event.clientY);
       current.x = event.clientX;
       current.y = event.clientY;
+      let nextIndex = overIndex;
+      if (over === "board" && current.over === "board" && current.overIndex != null && overIndex !== current.overIndex) {
+        const slot = boardRef.current?.querySelector(".ls-drop-slot")?.getBoundingClientRect();
+        const inSlot =
+          !!slot &&
+          event.clientX >= slot.left && event.clientX <= slot.right &&
+          event.clientY >= slot.top && event.clientY <= slot.bottom;
+        const barelyMoved =
+          Math.hypot(event.clientX - (current.lockX ?? -999), event.clientY - (current.lockY ?? -999)) < 14;
+        // Tahan celah di tempatnya kalau jari masih di atasnya atau baru saja pindah.
+        if (inSlot || barelyMoved) nextIndex = current.overIndex;
+        else {
+          current.lockX = event.clientX;
+          current.lockY = event.clientY;
+        }
+      }
       current.over = over;
-      current.overIndex = overIndex;
+      current.overIndex = nextIndex;
       setDrag({ ...current });
     };
 

@@ -2379,9 +2379,7 @@ body:has(.ls-drag-ghost) { cursor: grabbing; }
   border: 1.5px dashed var(--ls-gold);
   border-radius: 8px;
   background: color-mix(in srgb, var(--ls-gold) 16%, transparent);
-  animation: ls-slot-in 0.18s ease-out;
 }
-@keyframes ls-slot-in { from { opacity: 0; transform: scale(0.8); } }
 
 .ls-drag-ghost { margin: 0; padding: 0; border: 0; background: none; box-shadow: none; scale: none; rotate: none; }
 .ls-drag-ghost__card {
