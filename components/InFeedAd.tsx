@@ -144,7 +144,7 @@ export default function InFeedAd({
       if (data.type === "fude:native-resize") {
         const height = Number(data.height);
         if (Number.isFinite(height) && height > 0) {
-          setNativeHeight(Math.min(620, Math.max(40, Math.ceil(height))));
+          setNativeHeight(Math.min(320, Math.max(40, Math.ceil(height))));
         }
       }
     };
@@ -192,6 +192,7 @@ export default function InFeedAd({
         <iframe
           ref={frameRef}
           title="Iklan"
+          loading="lazy"
           scrolling="no"
           srcDoc={srcDoc}
           className="fude-infeed-ad__frame"
