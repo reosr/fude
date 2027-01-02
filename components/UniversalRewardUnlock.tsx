@@ -166,12 +166,13 @@ export default function UniversalRewardUnlock() {
   // HP low: pakai bingkai aura versi ringkas (kompak) di modal unlock.
   const liteFrame = usePerfTier() === "low";
   const [queue, setQueue] = useState<RewardUnlockNotice[]>([]);
-  const [ready, setReady] = useState(false);
+  const [readyForId, setReadyForId] = useState<string | null>(null);
   const [profile, setProfile] = useState(getFudeProfile);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const active = queue[0] ?? null;
   useBodyScrollLock(Boolean(active));
   const activeId = active?.id ?? null;
+  const ready = activeId !== null && readyForId === activeId;
   // Level adalah sumber kebenaran; abaikan metadata name/tier lama di antrean.
   const activeRank = active?.type === "aura-frame" ? getRankForLevel(active.level) : null;
   const activeTier = activeRank ? getRankTier(activeRank.from) : 0;
@@ -186,10 +187,11 @@ export default function UniversalRewardUnlock() {
   }, []);
 
   useEffect(() => {
+    const initialTimer = window.setTimeout(syncQueue, 0);
     window.addEventListener(REWARD_UNLOCK_EVENT, syncQueue);
     window.addEventListener(RANK_UNLOCK_EVENT, syncQueue);
-    syncQueue();
     return () => {
+      window.clearTimeout(initialTimer);
       window.removeEventListener(REWARD_UNLOCK_EVENT, syncQueue);
       window.removeEventListener(RANK_UNLOCK_EVENT, syncQueue);
     };
@@ -241,17 +243,12 @@ export default function UniversalRewardUnlock() {
   }, []);
 
   useEffect(() => {
-    if (!activeId) {
-      setReady(false);
-      return;
-    }
-    setReady(false);
-    const timeout = window.setTimeout(() => setReady(true), 2550);
+    if (!activeId) return;
+    const timeout = window.setTimeout(() => setReadyForId(activeId), 2550);
     return () => window.clearTimeout(timeout);
   }, [activeId]);
 
   const close = useCallback(() => {
-    setReady(false);
     setQueue((current) => current.slice(1));
   }, []);
 
@@ -274,7 +271,7 @@ export default function UniversalRewardUnlock() {
       role="dialog"
       onClick={() => {
         if (!ready) {
-          setReady(true);
+          setReadyForId(activeId);
           return;
         }
         close();

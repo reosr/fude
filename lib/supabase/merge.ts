@@ -257,7 +257,8 @@ function mergeProfile(
         : (local.audioSpeed ?? 1),
     activeVocabularyTrack:
       cloud.activeVocabularyTrack === "minna" ||
-      cloud.activeVocabularyTrack === "irodori"
+      cloud.activeVocabularyTrack === "irodori" ||
+      cloud.activeVocabularyTrack === "n3"
         ? cloud.activeVocabularyTrack
         : (local.activeVocabularyTrack ?? "minna"),
     activeIrodoriCourseId:

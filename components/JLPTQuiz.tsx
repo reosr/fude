@@ -200,6 +200,10 @@ function getExamBlockId(sectionId: SectionId): ExamBlockId {
   return sectionId;
 }
 
+function createExamDeadline(minutes: number): number {
+  return Date.now() + minutes * 60_000;
+}
+
 function formatExamTime(totalSeconds: number): string {
   const minutes = Math.floor(totalSeconds / 60);
   const seconds = totalSeconds % 60;
@@ -473,16 +477,18 @@ export default function JLPTQuiz({
     completedOnce,
     hasMigrations: Boolean(setOptionIndexMigrations),
   });
-  progressSnapshotRef.current = {
-    isFinished,
-    activeSection,
-    currentIndex,
-    userAnswers,
-    sectionPositions,
-    storageKey,
-    completedOnce,
-    hasMigrations: Boolean(setOptionIndexMigrations),
-  };
+  useEffect(() => {
+    progressSnapshotRef.current = {
+      isFinished,
+      activeSection,
+      currentIndex,
+      userAnswers,
+      sectionPositions,
+      storageKey,
+      completedOnce,
+      hasMigrations: Boolean(setOptionIndexMigrations),
+    };
+  });
   useEffect(() => {
     return () => {
       const snap = progressSnapshotRef.current;
@@ -814,8 +820,8 @@ export default function JLPTQuiz({
 
     // Timer baru berjalan setelah jawaban pertama pada sesi ini dikirim.
     if (!deadline) {
-      setRemainingSeconds(null);
-      return;
+      const clearTimer = window.setTimeout(() => setRemainingSeconds(null), 0);
+      return () => window.clearTimeout(clearTimer);
     }
 
     if (expiredExamBlocks.includes(activeExamBlock)) return;
@@ -998,7 +1004,7 @@ export default function JLPTQuiz({
     !isActiveBlockExpired &&
     !examDeadlines[activeExamBlock]
   ) {
-    const deadline = Date.now() + activeExamMinutes * 60_000;
+    const deadline = createExamDeadline(activeExamMinutes);
     const updatedDeadlines = {
       ...examDeadlines,
       [activeExamBlock]: deadline,

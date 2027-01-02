@@ -515,7 +515,10 @@ function ArrangeOne({
   const [mounted, setMounted] = useState(false);
   const solvedReportedRef = useRef(false);
 
-  useEffect(() => setMounted(true), []);
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => setMounted(true));
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   const sensors = useSensors(
     useSensor(MouseSensor, { activationConstraint: { distance: 6 } }),

@@ -25,6 +25,7 @@ import practicalVocabData from "@/data/practical-vocab-index.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
+import { resolveVocabAudioUrl } from "@/lib/vocab-audio";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
 import InFeedAd from "@/components/InFeedAd";
@@ -312,7 +313,7 @@ function KosakataSkeleton() {
 
 export default function Kosakata() {
   const { speed } = useAudioSpeed();
-  const { isAdmin } = useAdminAccess();
+  const { isAdmin, isLoading: isAdminLoading } = useAdminAccess();
   const [allVocab, setAllVocab] = useState<VocabItem[]>([]);
   const [currentBab, setCurrentBab] = useState<number>(1);
   const [currentN3Bab, setCurrentN3Bab] = useState<number>(1);
@@ -347,21 +348,28 @@ export default function Kosakata() {
   const progressBarRef = useRef<HTMLDivElement | null>(null);
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
 
+  const initialTrackInitializedRef = useRef(false);
+
   useEffect(() => {
+    // Tunggu status admin diketahui supaya jalur N3 milik admin tidak
+    // diturunkan ke Minna saat halaman pertama kali dimuat.
+    if (isAdminLoading || initialTrackInitializedRef.current) return;
     const frame = window.requestAnimationFrame(() => {
+      if (initialTrackInitializedRef.current) return;
+      initialTrackInitializedRef.current = true;
       const requestedCategory = new URLSearchParams(window.location.search).get("category");
       const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
       if (practicalCategory) {
         setCategoryFilter(practicalCategory.id);
         setSourceFilter("practical");
       } else {
-        setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
+        setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack(), isAdmin));
       }
       setTrackReady(true);
     });
 
     return () => window.cancelAnimationFrame(frame);
-  }, []);
+  }, [isAdmin, isAdminLoading]);
 
   // Tombol "/" memfokuskan kolom pencarian dari mana saja.
   useEffect(() => {
@@ -451,7 +459,7 @@ export default function Kosakata() {
       ).get("category");
 
       if (!requestedCategory) {
-        setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
+        setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack(), isAdmin));
       }
       setReloadKey((value) => value + 1);
     };
@@ -460,7 +468,7 @@ export default function Kosakata() {
     return () => {
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshVocabularyTrack);
     };
-  }, []);
+  }, [isAdmin]);
 
   useEffect(() => {
     return () => {
@@ -554,6 +562,10 @@ export default function Kosakata() {
     let src = audioUrl;
     if (!src && sourceFilter === "irodori" && kanji) {
       src = await resolveIrodoriAudioUrl(kanji, kana);
+      if (!isCurrent()) return;
+    }
+    if (!src && sourceFilter !== "irodori") {
+      src = await resolveVocabAudioUrl({ kanji, kana });
       if (!isCurrent()) return;
     }
     if (!src) src = `/audio/vocab/${encodeURIComponent(kana)}.mp3`;
@@ -892,7 +904,7 @@ export default function Kosakata() {
                 type="button"
                 onClick={() => {
                   setCategoryFilter(null);
-                  setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
+                  setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack(), isAdmin));
                   window.history.replaceState(null, "", "/kosakata");
                 }}
                 className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-gold)/0.12)] px-3 py-1.5 text-xs font-semibold text-[rgb(var(--fp-gold-bright))] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[rgb(var(--fp-gold)/0.2)] hover:text-[rgb(var(--fp-gold-pale))]"

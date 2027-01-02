@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
 
 type RailItem = { id: string; label: string };
@@ -18,14 +18,12 @@ export default function IrodoriMaterialEnhancer() {
   const [progress, setProgress] = useState(0);
   const [rail, setRail] = useState<RailItem[]>([]);
   const [activeSec, setActiveSec] = useState("");
-  const railRef = useRef<RailItem[]>([]);
-  railRef.current = rail;
 
   // Tandai bagian materi lalu munculkan dengan animasi saat masuk layar.
   useEffect(() => {
     if (!isLesson) {
-      setRail([]);
-      return;
+      const clearTimer = window.setTimeout(() => setRail([]), 0);
+      return () => window.clearTimeout(clearTimer);
     }
     const root = document.querySelector<HTMLElement>(".irodori-learning");
     if (!root) return;
@@ -118,10 +116,10 @@ export default function IrodoriMaterialEnhancer() {
       const max = doc.scrollHeight - window.innerHeight;
       setProgress(max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0);
 
-      if (railRef.current.length) {
+      if (rail.length) {
         const anchor = window.innerHeight * 0.38;
-        let current = railRef.current[0]?.id ?? "";
-        for (const item of railRef.current) {
+        let current = rail[0]?.id ?? "";
+        for (const item of rail) {
           const el = document.getElementById(item.id);
           if (el && el.getBoundingClientRect().top <= anchor) current = item.id;
         }

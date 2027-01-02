@@ -21,6 +21,7 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import InFeedGrid from "@/components/InFeedGrid";
 import BackButton from "@/components/BackButton";
 import { assetUrl } from "@/lib/asset-url";
+import { resolveVocabAudioUrl } from "@/lib/vocab-audio";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -207,7 +208,7 @@ function SlidingTabs<T extends string>({
 const TAB_ANIMATION_MS = 300;
 
 export default function Flashcard() {
-  const { isAdmin } = useAdminAccess();
+  const { isAdmin, isLoading: isAdminLoading } = useAdminAccess();
   const { speed } = useAudioSpeed();
   const [deck, setDeck] = useState<(VocabItem & { uid: string })[]>([]);
   const [n3Count, setN3Count] = useState(0);
@@ -281,20 +282,31 @@ export default function Flashcard() {
   const [timeLeft, setTimeLeft] = useState(TIMER_FRONT * 20); 
 
   
+const initialTrackInitializedRef = useRef(false);
+
 useEffect(() => {
+  // Tunggu status admin diketahui supaya jalur N3 milik admin tidak
+  // diturunkan ke Minna saat halaman pertama kali dimuat.
+  if (isAdminLoading || initialTrackInitializedRef.current) return;
+  let cancelled = false;
   const timer = window.setTimeout(() => {
+    if (cancelled || initialTrackInitializedRef.current) return;
+    initialTrackInitializedRef.current = true;
     const requestedCategory = new URLSearchParams(window.location.search).get("category");
     const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
     if (practicalCategory) {
       setCategoryFilter(practicalCategory.id);
       setSourceFilter("practical");
     } else {
-      setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
+      setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack(), unlockAll));
     }
     setTrackReady(true);
   }, 0);
-  return () => window.clearTimeout(timer);
-}, []);
+  return () => {
+    cancelled = true;
+    window.clearTimeout(timer);
+  };
+}, [isAdminLoading, unlockAll]);
 
 useEffect(() => {
   if (!trackReady) return;
@@ -388,13 +400,20 @@ useEffect(() => {
   // Audio hasil generate (sama seperti halaman daftar kosakata). Kalau file
   // audio gagal dimuat, jatuh ke suara bahasa Jepang bawaan perangkat.
   const playCard = useCallback(
-    (card: VocabItem) => {
+    async (card: VocabItem) => {
       if (typeof window === "undefined") return;
       const token = ++speakTokenRef.current;
       audioRef.current?.pause();
       window.speechSynthesis?.cancel();
 
-      const audioUrl = deckKey.source === "irodori" ? card.audioUrl : card.minnaAudioUrl;
+      const isIrodori = deckKey.source === "irodori";
+      const audioUrl = await resolveVocabAudioUrl({
+        kanji: card.kanji,
+        kana: card.kana,
+        preferredUrl: isIrodori ? card.audioUrl : card.minnaAudioUrl,
+        useIndex: !isIrodori,
+      });
+      if (token !== speakTokenRef.current || typeof window === "undefined") return;
       const audio = new Audio(assetUrl(audioUrl || `/audio/vocab/${encodeURIComponent(card.kana)}.mp3`));
       audio.playbackRate = speed;
       audio.preservesPitch = true;
@@ -603,7 +622,7 @@ useEffect(() => {
 
   const handleBackToAllCards = () => {
     setCategoryFilter(null);
-    setSourceFilter(getActiveVocabularyTrack());
+    setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack(), unlockAll));
     setBabFilter(null);
     setIsFlipped(false);
     setTimeLeft(TIMER_FRONT * 20);

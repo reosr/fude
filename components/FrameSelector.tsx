@@ -292,12 +292,15 @@ export default function FrameSelector({ level }: { level: number }) {
   const dockDetail = useRankDockDetail();
   const choice = useRankTierChoice();
   // Tab tema hanya untuk melihat daftar; bingkai terpasang baru berubah saat dipilih.
-  const [viewSide, setViewSide] = useState<RankSide>(side);
+  const [viewSideOverride, setViewSideOverride] = useState<{
+    base: RankSide;
+    value: RankSide;
+  } | null>(null);
+  const viewSide =
+    viewSideOverride && viewSideOverride.base === side ? viewSideOverride.value : side;
+  const setViewSide = (next: RankSide) =>
+    setViewSideOverride({ base: side, value: next });
   const viewChoice = useRankTierChoice(viewSide);
-
-  useEffect(() => {
-    setViewSide(side);
-  }, [side]);
 
   // Kepemilikan lama yang masih di cache browser dipindahkan ke profil (ikut sync database).
   useEffect(() => {

@@ -478,9 +478,11 @@ export default function Profil() {
       void loadProfilePhoto();
     };
 
-    refreshData();
-    setIsLoaded(true);
-    void loadProfilePhoto();
+    const initialTimer = window.setTimeout(() => {
+      refreshData();
+      setIsLoaded(true);
+      void loadProfilePhoto();
+    }, 0);
 
     window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadProfilePhoto);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshData);
@@ -488,6 +490,7 @@ export default function Profil() {
     window.addEventListener("storage", refresh);
 
     return () => {
+      window.clearTimeout(initialTimer);
       window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadProfilePhoto);
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshData);
       window.removeEventListener(XP_UPDATED_EVENT, refreshData);

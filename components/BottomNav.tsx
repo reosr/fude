@@ -371,7 +371,8 @@ export default function BottomNav() {
   const [profile, setProfile] = useState<FudeProfile>({ ...DEFAULT_PROFILE });
   const { url: photoSrc, loaded: photoLoaded } = useProfilePhotoState();
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
-  const [ready, setReady] = useState(false);
+  const [timedReady, setTimedReady] = useState(false);
+  const ready = timedReady || photoLoaded;
   const ringRef = useRingProgress(levelInfo.progressPercent, 900, ready);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const side = useRankSide();
@@ -448,7 +449,7 @@ export default function BottomNav() {
 
     // Tampilkan bulatan setelah data pertama siap (atau maksimal 600 ms), supaya tidak ada
     // loncatan LV 1 -> LV 2 atau inisial -> foto saat refresh.
-    const readyTimer = window.setTimeout(() => active && setReady(true), 600);
+    const readyTimer = window.setTimeout(() => active && setTimedReady(true), 600);
 
     return () => {
       active = false;
@@ -458,10 +459,6 @@ export default function BottomNav() {
       window.removeEventListener("storage", refreshAll);
     };
   }, []);
-
-  useEffect(() => {
-    if (photoLoaded) setReady(true);
-  }, [photoLoaded]);
 
   // Ganti halaman: dock kembali jadi bulatan.
   useEffect(() => {

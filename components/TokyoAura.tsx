@@ -1066,7 +1066,9 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
   const ref = useRef<HTMLCanvasElement>(null);
   const previewScale = useAuraPreviewScale();
   const goal = useRef({ colors, strength, grade, speed, prism, compact });
-  goal.current = { colors, strength, grade, speed, prism, compact };
+  useEffect(() => {
+    goal.current = { colors, strength, grade, speed, prism, compact };
+  }, [colors, strength, grade, speed, prism, compact]);
 
   useEffect(() => {
     const canvas = ref.current;

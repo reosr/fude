@@ -13,6 +13,7 @@ import { useAdminAccess } from "./AdminAccessProvider";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../lib/memorized";
 import { getMemorizedVocabKey } from "../lib/vocab-identity";
 import { assetUrl } from "../lib/asset-url";
+import { resolveVocabAudioUrl } from "../lib/vocab-audio";
 
 const HAS_KANJI = /[\u4e00-\u9faf\u3400-\u4dbf]/;
 const DAY_MS = 86_400_000;
@@ -110,13 +111,19 @@ export default function HomeStudyToday() {
 
   const { word } = state;
 
-  const play = useCallback(() => {
+  const play = useCallback(async () => {
     if (!word) return;
     const token = ++tokenRef.current;
     audioRef.current?.pause();
     window.speechSynthesis?.cancel();
 
-    const audio = new Audio(assetUrl(word.minnaAudioUrl || `/audio/vocab/${encodeURIComponent(word.kana)}.mp3`));
+    const audioUrl = await resolveVocabAudioUrl({
+      kanji: word.kanji,
+      kana: word.kana,
+      preferredUrl: word.minnaAudioUrl ?? word.audioUrl,
+    });
+    if (token !== tokenRef.current) return;
+    const audio = new Audio(assetUrl(audioUrl || `/audio/vocab/${encodeURIComponent(word.kana)}.mp3`));
     audio.playbackRate = speed;
     audio.preservesPitch = true;
     audioRef.current = audio;

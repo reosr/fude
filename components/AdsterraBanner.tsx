@@ -247,7 +247,9 @@ export default function AdsterraBanner({
   const containerId = `fude-ad-${reactId.replace(/[^a-zA-Z0-9_-]/g, "")}`;
   const [blocked, setBlocked] = useState(false);
   const callbacksRef = useRef({ onBlocked, onEmpty });
-  callbacksRef.current = { onBlocked, onEmpty };
+  useEffect(() => {
+    callbacksRef.current = { onBlocked, onEmpty };
+  }, [onBlocked, onEmpty]);
 
   let key = "";
   let scriptOverride = "";

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
 
 type RailItem = { index: number; label: string };
@@ -19,13 +19,11 @@ export default function PracticalMaterialEnhancer() {
   const [progress, setProgress] = useState(0);
   const [rail, setRail] = useState<RailItem[]>([]);
   const [activeSec, setActiveSec] = useState<number>(-1);
-  const railRef = useRef<RailItem[]>([]);
-  railRef.current = rail;
 
   useEffect(() => {
     if (!isTopic) {
-      setRail([]);
-      return;
+      const clearTimer = window.setTimeout(() => setRail([]), 0);
+      return () => window.clearTimeout(clearTimer);
     }
 
     let observer: MutationObserver | null = null;
@@ -88,7 +86,7 @@ export default function PracticalMaterialEnhancer() {
       const max = doc.scrollHeight - window.innerHeight;
       setProgress(max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0);
 
-      const items = railRef.current;
+      const items = rail;
       if (items.length) {
         const sections = Array.from(root.children).filter(
           (el): el is HTMLElement =>
