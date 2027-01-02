@@ -1,0 +1,1266 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 39,
+  "title": "Alasan dan Pertentangan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "te-riyuu": 10,
+      "ks-kute": 10,
+      "node": 10
+    }
+  },
+  "patterns": [
+    {
+      "key": "te-riyuu",
+      "label": "Vて／Vなくて",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, ..."
+    },
+    {
+      "key": "ks-kute",
+      "label": "KS くて／で／Nで",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), ..."
+    },
+    {
+      "key": "node",
+      "label": "普通形 + ので",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】普通形 + ので、～ — Karena ... / oleh karena ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b39-001",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena mendengar lagu favorit, saya menjadi semangat.",
+      "answer": "好きな歌を聞いて、元気になりました。",
+      "accepted": [
+        "すきなうたをきいて、げんきになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 好き (すき) = suka; 歌 (うた) = lagu; 聞きます (ききます) = mendengar; 元気 (げんき) = semangat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "好き",
+          "kana": "すき",
+          "meaning": "suka"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "mendengar"
+        },
+        {
+          "kanji": "元気",
+          "kana": "げんき",
+          "meaning": "semangat"
+        }
+      ]
+    },
+    {
+      "id": "b39-002",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena bertemu teman lama di stasiun, saya sangat terkejut.",
+      "answer": "駅で昔の友達に会って、びっくりしました。",
+      "accepted": [
+        "えきでむかしのともだちにあって、びっくりしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 昔 (むかし) = dahulu/lama; 友達 (ともだち) = teman; びっくりします = terkejut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "昔",
+          "kana": "むかし",
+          "meaning": "dahulu/lama"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "びっくりします",
+          "kana": "びっくりします",
+          "meaning": "terkejut"
+        }
+      ]
+    },
+    {
+      "id": "b39-003",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena tidak membawa ponsel, saya tidak bisa menghubungi keluarga.",
+      "answer": "携帯を持っていなくて、家族に連絡できませんでした。",
+      "accepted": [
+        "けいたいをもっていなくて、かぞくにれんらくできませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 携帯 (けいたい) = ponsel; 持ちます (もちます) = membawa; 家族 (かぞく) = keluarga; 連絡 (れんらく) = menghubungi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        },
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "連絡",
+          "kana": "れんらく",
+          "meaning": "menghubungi"
+        }
+      ]
+    },
+    {
+      "id": "b39-004",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena tidak punya waktu, saya tidak bisa membantu adik.",
+      "answer": "時間がなくて、弟を手伝えませんでした。",
+      "accepted": [
+        "じかんがなくて、おとうとをてつだえませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時間 (じかん) = waktu; 弟 (おとうと) = adik laki-laki; 手伝います (てつだいます) = membantu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "手伝います",
+          "kana": "てつだいます",
+          "meaning": "membantu"
+        }
+      ]
+    },
+    {
+      "id": "b39-005",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena tidak bisa membaca huruf kecil, saya memakai kacamata.",
+      "answer": "小さい字が読めなくて、眼鏡をかけました。",
+      "accepted": [
+        "ちいさいじがよめなくて、めがねをかけました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 小さい (ちいさい) = kecil; 字 (じ) = huruf; 読めます (よめます) = bisa membaca; 眼鏡 (めがね) = kacamata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "字",
+          "kana": "じ",
+          "meaning": "huruf"
+        },
+        {
+          "kanji": "読めます",
+          "kana": "よめます",
+          "meaning": "bisa membaca"
+        },
+        {
+          "kanji": "眼鏡",
+          "kana": "めがね",
+          "meaning": "kacamata"
+        }
+      ]
+    },
+    {
+      "id": "b39-006",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena taksi tidak datang, kami menunggu di hotel.",
+      "answer": "タクシーが来なくて、ホテルで待っていました。",
+      "accepted": [
+        "たくしーがこなくて、ほてるでまっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: タクシー = taksi; 来ます (きます) = datang; ホテル = hotel; 待ちます (まちます) = menunggu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "タクシー",
+          "kana": "タクシー",
+          "meaning": "taksi"
+        },
+        {
+          "kanji": "来ます",
+          "kana": "きます",
+          "meaning": "datang"
+        },
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        },
+        {
+          "kanji": "待ちます",
+          "kana": "まちます",
+          "meaning": "menunggu"
+        }
+      ]
+    },
+    {
+      "id": "b39-007",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena lupa membawa dompet, saya meminjam uang teman.",
+      "answer": "財布を忘れて、友達にお金を借りました。",
+      "accepted": [
+        "さいふをわすれて、ともだちにおかねをかりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 財布 (さいふ) = dompet; 忘れます (わすれます) = lupa; お金 (おかね) = uang; 借ります (かります) = meminjam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "財布",
+          "kana": "さいふ",
+          "meaning": "dompet"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "借ります",
+          "kana": "かります",
+          "meaning": "meminjam"
+        }
+      ]
+    },
+    {
+      "id": "b39-008",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena tersesat, saya bertanya kepada polisi.",
+      "answer": "道に迷って、警察に道を聞きました。",
+      "accepted": [
+        "みちにまよって、けいさつにみちをききました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalan; 迷います (まよいます) = tersesat; 警察 (けいさつ) = polisi; 聞きます (ききます) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "迷います",
+          "kana": "まよいます",
+          "meaning": "tersesat"
+        },
+        {
+          "kanji": "警察",
+          "kana": "けいさつ",
+          "meaning": "polisi"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "bertanya"
+        }
+      ]
+    },
+    {
+      "id": "b39-009",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena tidak lolos ujian, dia kecewa.",
+      "answer": "試験に合格できなくて、彼はがっかりしました。",
+      "accepted": [
+        "しけんにごうかくできなくて、かれはがっかりしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 合格 (ごうかく) = lulus; 彼 (かれ) = dia laki-laki; がっかりします = kecewa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "合格",
+          "kana": "ごうかく",
+          "meaning": "lulus"
+        },
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "がっかりします",
+          "kana": "がっかりします",
+          "meaning": "kecewa"
+        }
+      ]
+    },
+    {
+      "id": "b39-010",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena bangun kesiangan, saya berangkat tanpa sarapan.",
+      "answer": "寝坊して、朝ご飯を食べないで出かけました。",
+      "accepted": [
+        "ねぼうして、あさごはんをたべないででかけました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寝坊 (ねぼう) = bangun kesiangan; 朝ご飯 (あさごはん) = sarapan; 食べます (たべます) = makan; 出かけます (でかけます) = berangkat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, .... Kata kerja positif: V bentuk て + hasil/reaksi。Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寝坊",
+          "kana": "ねぼう",
+          "meaning": "bangun kesiangan"
+        },
+        {
+          "kanji": "朝ご飯",
+          "kana": "あさごはん",
+          "meaning": "sarapan"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        },
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "berangkat"
+        }
+      ]
+    },
+    {
+      "id": "b39-011",
+      "patternKey": "ks-kute",
+      "prompt": "Karena hari sangat dingin, saya memakai dua lapis mantel.",
+      "answer": "寒くて、コートを二枚着ました。",
+      "accepted": [
+        "さむくて、こーとをにまいきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寒い (さむい) = dingin; コート = mantel; 二枚 (にまい) = dua lapis; 着ます (きます) = memakai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寒い",
+          "kana": "さむい",
+          "meaning": "dingin"
+        },
+        {
+          "kanji": "コート",
+          "kana": "コート",
+          "meaning": "mantel"
+        },
+        {
+          "kanji": "二枚",
+          "kana": "にまい",
+          "meaning": "dua lapis"
+        },
+        {
+          "kanji": "着ます",
+          "kana": "きます",
+          "meaning": "memakai"
+        }
+      ]
+    },
+    {
+      "id": "b39-012",
+      "patternKey": "ks-kute",
+      "prompt": "Karena penjelasannya rumit, saya bertanya lagi kepada guru.",
+      "answer": "説明が複雑で、もう一度先生に聞きました。",
+      "accepted": [
+        "せつめいがふくざつで、もういちどせんせいにききました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 説明 (せつめい) = penjelasan; 複雑 (ふくざつ) = rumit; もう一度 (もういちど) = sekali lagi; 先生 (せんせい) = guru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "説明",
+          "kana": "せつめい",
+          "meaning": "penjelasan"
+        },
+        {
+          "kanji": "複雑",
+          "kana": "ふくざつ",
+          "meaning": "rumit"
+        },
+        {
+          "kanji": "もう一度",
+          "kana": "もういちど",
+          "meaning": "sekali lagi"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        }
+      ]
+    },
+    {
+      "id": "b39-013",
+      "patternKey": "ks-kute",
+      "prompt": "Karena kamar ini terang dan luas, saya sangat menyukainya.",
+      "answer": "この部屋は明るくて、とても気に入っています。",
+      "accepted": [
+        "このへやはあかるくて、とてもきにいっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 明るい (あかるい) = terang; 気に入ります (きにいります) = menyukai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "明るい",
+          "kana": "あかるい",
+          "meaning": "terang"
+        },
+        {
+          "kanji": "気に入ります",
+          "kana": "きにいります",
+          "meaning": "menyukai"
+        }
+      ]
+    },
+    {
+      "id": "b39-014",
+      "patternKey": "ks-kute",
+      "prompt": "Karena harga barang di toko itu murah, saya sering berbelanja di sana.",
+      "answer": "あの店の品物は安くて、よく買い物に行きます。",
+      "accepted": [
+        "あのみせのしなものはやすくて、よくかいものにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 品物 (しなもの) = barang; 安い (やすい) = murah; 買い物 (かいもの) = berbelanja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "品物",
+          "kana": "しなもの",
+          "meaning": "barang"
+        },
+        {
+          "kanji": "安い",
+          "kana": "やすい",
+          "meaning": "murah"
+        },
+        {
+          "kanji": "買い物",
+          "kana": "かいもの",
+          "meaning": "berbelanja"
+        }
+      ]
+    },
+    {
+      "id": "b39-015",
+      "patternKey": "ks-kute",
+      "prompt": "Karena hujan deras, acara di luar dibatalkan.",
+      "answer": "大雨で、外のイベントは中止になりました。",
+      "accepted": [
+        "おおあめで、そとのいべんとはちゅうしになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大雨 (おおあめ) = hujan deras; 外 (そと) = luar; 中止 (ちゅうし) = pembatalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大雨",
+          "kana": "おおあめ",
+          "meaning": "hujan deras"
+        },
+        {
+          "kanji": "外",
+          "kana": "そと",
+          "meaning": "luar"
+        },
+        {
+          "kanji": "中止",
+          "kana": "ちゅうし",
+          "meaning": "pembatalan"
+        }
+      ]
+    },
+    {
+      "id": "b39-016",
+      "patternKey": "ks-kute",
+      "prompt": "Karena kecelakaan kecil, dia terlambat datang.",
+      "answer": "小さな事故で、遅刻しました。",
+      "accepted": [
+        "ちいさなじこで、ちこくしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 小さい (ちいさい) = kecil; 事故 (じこ) = kecelakaan; 遅刻 (ちこく) = terlambat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "事故",
+          "kana": "じこ",
+          "meaning": "kecelakaan"
+        },
+        {
+          "kanji": "遅刻",
+          "kana": "ちこく",
+          "meaning": "terlambat"
+        }
+      ]
+    },
+    {
+      "id": "b39-017",
+      "patternKey": "ks-kute",
+      "prompt": "Karena dia sangat baik, dia populer di kalangan semua orang.",
+      "answer": "彼はとても親切で、みんなに人気があります。",
+      "accepted": [
+        "かれはとてもしんせつで、みんなににんきがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 親切 (しんせつ) = baik hati; 人気 (にんき) = populer."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "親切",
+          "kana": "しんせつ",
+          "meaning": "baik hati"
+        },
+        {
+          "kanji": "人気",
+          "kana": "にんき",
+          "meaning": "populer"
+        }
+      ]
+    },
+    {
+      "id": "b39-018",
+      "patternKey": "ks-kute",
+      "prompt": "Karena pekerjaan ini berat, saya butuh waktu lama.",
+      "answer": "この仕事は大変で、時間がかかります。",
+      "accepted": [
+        "このしごとはたいへんで、じかんがかかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 大変 (たいへん) = berat; 時間 (じかん) = waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "大変",
+          "kana": "たいへん",
+          "meaning": "berat"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        }
+      ]
+    },
+    {
+      "id": "b39-019",
+      "patternKey": "ks-kute",
+      "prompt": "Karena tulisannya kecil, saya sulit membacanya.",
+      "answer": "字が小さくて、読みにくいです。",
+      "accepted": [
+        "じがちいさくて、よみにくいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 字 (じ) = tulisan; 小さい (ちいさい) = kecil; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "字",
+          "kana": "じ",
+          "meaning": "tulisan"
+        },
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b39-020",
+      "patternKey": "ks-kute",
+      "prompt": "Karena jam sibuk, jalanan sangat macet.",
+      "answer": "ラッシュアワーで、道がとても混んでいます。",
+      "accepted": [
+        "らっしゅあわーで、みちがとてもこんでいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalanan; 混んでいます (こんでいます) = macet."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), .... [KS-i]: hilangkan い + くて。高い → 高くて; 忙しい → 忙しくて。[KS-na]: bentuk dasar + で。静か → 静かで; 便利 → 便利で。Kata benda: N + で。病気 → 病気で; 事故 → 事故で。Letakkan sebab terlebih dahulu, lalu akibat/reaksi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalanan"
+        },
+        {
+          "kanji": "混んでいます",
+          "kana": "こんでいます",
+          "meaning": "macet"
+        }
+      ]
+    },
+    {
+      "id": "b39-021",
+      "patternKey": "node",
+      "prompt": "Karena besok ada rapat pagi, saya pulang lebih awal malam ini.",
+      "answer": "明日は朝会議があるので、今夜は早く帰ります。",
+      "accepted": [
+        "あしたはあさかいぎがあるので、こんやははやくかえります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 朝会議 (あさかいぎ) = rapat pagi; 今夜 (こんや) = malam ini; 帰ります (かえります) = pulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "朝会議",
+          "kana": "あさかいぎ",
+          "meaning": "rapat pagi"
+        },
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        }
+      ]
+    },
+    {
+      "id": "b39-022",
+      "patternKey": "node",
+      "prompt": "Karena kereta penuh, saya menunggu kereta berikutnya.",
+      "answer": "電車が込んでいるので、次の電車を待ちます。",
+      "accepted": [
+        "でんしゃがこんでいるので、つぎのでんしゃをまちます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電車 (でんしゃ) = kereta; 込んでいます (こんでいます) = penuh; 次 (つぎ) = berikutnya; 待ちます (まちます) = menunggu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "込んでいます",
+          "kana": "こんでいます",
+          "meaning": "penuh"
+        },
+        {
+          "kanji": "次",
+          "kana": "つぎ",
+          "meaning": "berikutnya"
+        },
+        {
+          "kanji": "待ちます",
+          "kana": "まちます",
+          "meaning": "menunggu"
+        }
+      ]
+    },
+    {
+      "id": "b39-023",
+      "patternKey": "node",
+      "prompt": "Karena kantor sedang sibuk, saya lembur akhir pekan ini.",
+      "answer": "会社が忙しいので、今週末も出勤します。",
+      "accepted": [
+        "かいしゃがいそがしいので、こんしゅうまつもしゅっきんします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = kantor; 忙しい (いそがしい) = sibuk; 今週末 (こんしゅうまつ) = akhir pekan ini; 出勤 (しゅっきん) = masuk kerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        },
+        {
+          "kanji": "今週末",
+          "kana": "こんしゅうまつ",
+          "meaning": "akhir pekan ini"
+        },
+        {
+          "kanji": "出勤",
+          "kana": "しゅっきん",
+          "meaning": "masuk kerja"
+        }
+      ]
+    },
+    {
+      "id": "b39-024",
+      "patternKey": "node",
+      "prompt": "Karena kamar ini bersih, saya betah tinggal di sini.",
+      "answer": "この部屋はきれいなので、快適に暮らせます。",
+      "accepted": [
+        "このへやはきれいなので、かいてきにくらせます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; きれい = bersih; 快適 (かいてき) = nyaman; 暮らします (くらします) = tinggal/hidup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        },
+        {
+          "kanji": "快適",
+          "kana": "かいてき",
+          "meaning": "nyaman"
+        },
+        {
+          "kanji": "暮らします",
+          "kana": "くらします",
+          "meaning": "tinggal/hidup"
+        }
+      ]
+    },
+    {
+      "id": "b39-025",
+      "patternKey": "node",
+      "prompt": "Karena hari ini hari libur nasional, kantor pos tutup.",
+      "answer": "今日は祝日なので、郵便局は休みです。",
+      "accepted": [
+        "きょうはしゅくじつなので、ゆうびんきょくはやすみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今日 (きょう) = hari ini; 祝日 (しゅくじつ) = hari libur nasional; 郵便局 (ゆうびんきょく) = kantor pos; 休み (やすみ) = tutup/libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今日",
+          "kana": "きょう",
+          "meaning": "hari ini"
+        },
+        {
+          "kanji": "祝日",
+          "kana": "しゅくじつ",
+          "meaning": "hari libur nasional"
+        },
+        {
+          "kanji": "郵便局",
+          "kana": "ゆうびんきょく",
+          "meaning": "kantor pos"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "tutup/libur"
+        }
+      ]
+    },
+    {
+      "id": "b39-026",
+      "patternKey": "node",
+      "prompt": "Karena kemarin hujan deras, jalanan tergenang air.",
+      "answer": "昨日は大雨だったので、道が水につかっていました。",
+      "accepted": [
+        "きのうはおおあめだったので、みちがみずにつかっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 大雨 (おおあめ) = hujan deras; 道 (みち) = jalan; 水 (みず) = air."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "大雨",
+          "kana": "おおあめ",
+          "meaning": "hujan deras"
+        },
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        }
+      ]
+    },
+    {
+      "id": "b39-027",
+      "patternKey": "node",
+      "prompt": "Karena bus tidak datang, saya ikut ditumpangi mobil teman.",
+      "answer": "バスが来なかったので、友達の車に乗せてもらいました。",
+      "accepted": [
+        "ばすがこなかったので、ともだちのくるまにのせてもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: バス = bus; 来ます (きます) = datang; 友達 (ともだち) = teman; 車 (くるま) = mobil; 乗せてもらいます (のせてもらいます) = ikut ditumpangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "バス",
+          "kana": "バス",
+          "meaning": "bus"
+        },
+        {
+          "kanji": "来ます",
+          "kana": "きます",
+          "meaning": "datang"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "乗せてもらいます",
+          "kana": "のせてもらいます",
+          "meaning": "ikut ditumpangkan"
+        }
+      ]
+    },
+    {
+      "id": "b39-028",
+      "patternKey": "node",
+      "prompt": "Karena warna cat tidak cocok, saya ingin mengecat ulang.",
+      "answer": "ペンキの色が合わないので、塗り直したいです。",
+      "accepted": [
+        "ぺんきのいろがあわないので、ぬりなおしたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 色 (いろ) = warna; 合います (あいます) = cocok; 塗ります (ぬります) = mengecat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "色",
+          "kana": "いろ",
+          "meaning": "warna"
+        },
+        {
+          "kanji": "合います",
+          "kana": "あいます",
+          "meaning": "cocok"
+        },
+        {
+          "kanji": "塗ります",
+          "kana": "ぬります",
+          "meaning": "mengecat"
+        }
+      ]
+    },
+    {
+      "id": "b39-029",
+      "patternKey": "node",
+      "prompt": "Karena jalanan licin, saya berjalan pelan-pelan.",
+      "answer": "道が滑りやすいので、ゆっくり歩きます。",
+      "accepted": [
+        "みちがすべりやすいので、ゆっくりあるきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalanan; 滑ります (すべります) = licin/terpeleset; 歩きます (あるきます) = berjalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalanan"
+        },
+        {
+          "kanji": "滑ります",
+          "kana": "すべります",
+          "meaning": "licin/terpeleset"
+        },
+        {
+          "kanji": "歩きます",
+          "kana": "あるきます",
+          "meaning": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "b39-030",
+      "patternKey": "node",
+      "prompt": "Karena kualitasnya bagus, toko itu diminati banyak orang.",
+      "answer": "品質がいいので、あの店は人気があります。",
+      "accepted": [
+        "ひんしつがいいので、あのみせはにんきがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 品質 (ひんしつ) = kualitas; 店 (みせ) = toko; 人気 (にんき) = diminati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + ので、～ — Karena ... / oleh karena .... Kata kerja bentuk biasa + ので。[KS-i] bentuk biasa + ので。[KS-na] + な + ので。Kata benda + な + ので。Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "品質",
+          "kana": "ひんしつ",
+          "meaning": "kualitas"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "人気",
+          "kana": "にんき",
+          "meaning": "diminati"
+        }
+      ]
+    }
+  ]
+}

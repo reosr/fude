@@ -1,0 +1,1245 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 38,
+  "title": "Nominalisasi dengan の",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "no-wa-adj": 6,
+      "no-ga-suki": 6,
+      "no-wo-wasuremasu": 6,
+      "no-wo-shitte": 6,
+      "no-wa-kb2": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "no-wa-adj",
+      "label": "Vる + のは + Aです",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】V辞書形 + のは + Aです — Melakukan V itu ..."
+    },
+    {
+      "key": "no-ga-suki",
+      "label": "Vる + のが 好き／上手／下手です",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V"
+    },
+    {
+      "key": "no-wo-wasuremasu",
+      "label": "Vる + のを 忘れました",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V"
+    },
+    {
+      "key": "no-wo-shitte",
+      "label": "普通形 + のを 知っていますか",
+      "grammarIndex": 3,
+      "sourcePattern": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa ..."
+    },
+    {
+      "key": "no-wa-kb2",
+      "label": "普通形 + のは KB2です",
+      "grammarIndex": 4,
+      "sourcePattern": "【文型5】普通形 + のは KB2です（menegaskan informasi） — Yang ... adalah KB2"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b38-001",
+      "patternKey": "no-wa-adj",
+      "prompt": "Berjalan di taman pada pagi hari itu menyenangkan.",
+      "answer": "朝、公園を散歩するのは気持ちがいいです。",
+      "accepted": [
+        "あさ、こうえんをさんぽするのはきもちがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 朝 (あさ) = pagi; 公園 (こうえん) = taman; 散歩 (さんぽ) = jalan-jalan; 気持ちがいい (きもちがいい) = menyenangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形 + のは + Aです — Melakukan V itu .... Kata kerja bentuk kamus + の + は + kata sifat + です。Contoh: 読むのは楽しいです。の menjadikan kegiatan “membaca” sebagai topik/subjek; は menandai topik tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "朝",
+          "kana": "あさ",
+          "meaning": "pagi"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "散歩",
+          "kana": "さんぽ",
+          "meaning": "jalan-jalan"
+        },
+        {
+          "kanji": "気持ちがいい",
+          "kana": "きもちがいい",
+          "meaning": "menyenangkan"
+        }
+      ]
+    },
+    {
+      "id": "b38-002",
+      "patternKey": "no-wa-adj",
+      "prompt": "Menghafal kanji setiap hari itu melelahkan.",
+      "answer": "毎日漢字を覚えるのは大変です。",
+      "accepted": [
+        "まいにちかんじをおぼえるのはたいへんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎日 (まいにち) = setiap hari; 漢字 (かんじ) = kanji; 覚えます (おぼえます) = menghafal; 大変 (たいへん) = melelahkan/berat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形 + のは + Aです — Melakukan V itu .... Kata kerja bentuk kamus + の + は + kata sifat + です。Contoh: 読むのは楽しいです。の menjadikan kegiatan “membaca” sebagai topik/subjek; は menandai topik tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "漢字",
+          "kana": "かんじ",
+          "meaning": "kanji"
+        },
+        {
+          "kanji": "覚えます",
+          "kana": "おぼえます",
+          "meaning": "menghafal"
+        },
+        {
+          "kanji": "大変",
+          "kana": "たいへん",
+          "meaning": "melelahkan/berat"
+        }
+      ]
+    },
+    {
+      "id": "b38-003",
+      "patternKey": "no-wa-adj",
+      "prompt": "Membaca buku di kereta itu menyenangkan.",
+      "answer": "電車の中で本を読むのは楽しいです。",
+      "accepted": [
+        "でんしゃのなかでほんをよむのはたのしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電車 (でんしゃ) = kereta; 中 (なか) = dalam; 本 (ほん) = buku; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形 + のは + Aです — Melakukan V itu .... Kata kerja bentuk kamus + の + は + kata sifat + です。Contoh: 読むのは楽しいです。の menjadikan kegiatan “membaca” sebagai topik/subjek; は menandai topik tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "中",
+          "kana": "なか",
+          "meaning": "dalam"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b38-004",
+      "patternKey": "no-wa-adj",
+      "prompt": "Terlalu banyak makan malam itu tidak baik untuk kesehatan.",
+      "answer": "夜遅く食べすぎるのは体に悪いです。",
+      "accepted": [
+        "よるおそくたべすぎるのはからだにわるいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜 (よる) = malam; 遅い (おそい) = larut; 体 (からだ) = badan; 悪い (わるい) = tidak baik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形 + のは + Aです — Melakukan V itu .... Kata kerja bentuk kamus + の + は + kata sifat + です。Contoh: 読むのは楽しいです。の menjadikan kegiatan “membaca” sebagai topik/subjek; は menandai topik tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "遅い",
+          "kana": "おそい",
+          "meaning": "larut"
+        },
+        {
+          "kanji": "体",
+          "kana": "からだ",
+          "meaning": "badan"
+        },
+        {
+          "kanji": "悪い",
+          "kana": "わるい",
+          "meaning": "tidak baik"
+        }
+      ]
+    },
+    {
+      "id": "b38-005",
+      "patternKey": "no-wa-adj",
+      "prompt": "Berbelanja online itu praktis.",
+      "answer": "ネットで買い物するのは便利です。",
+      "accepted": [
+        "ねっとでかいものするのはべんりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ネット = internet; 買い物 (かいもの) = berbelanja; 便利 (べんり) = praktis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形 + のは + Aです — Melakukan V itu .... Kata kerja bentuk kamus + の + は + kata sifat + です。Contoh: 読むのは楽しいです。の menjadikan kegiatan “membaca” sebagai topik/subjek; は menandai topik tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ネット",
+          "kana": "ネット",
+          "meaning": "internet"
+        },
+        {
+          "kanji": "買い物",
+          "kana": "かいもの",
+          "meaning": "berbelanja"
+        },
+        {
+          "kanji": "便利",
+          "kana": "べんり",
+          "meaning": "praktis"
+        }
+      ]
+    },
+    {
+      "id": "b38-006",
+      "patternKey": "no-wa-adj",
+      "prompt": "Menjawab pertanyaan wawancara itu sulit.",
+      "answer": "面接の質問に答えるのは難しいです。",
+      "accepted": [
+        "めんせつのしつもんにこたえるのはむずかしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 面接 (めんせつ) = wawancara; 質問 (しつもん) = pertanyaan; 答えます (こたえます) = menjawab; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形 + のは + Aです — Melakukan V itu .... Kata kerja bentuk kamus + の + は + kata sifat + です。Contoh: 読むのは楽しいです。の menjadikan kegiatan “membaca” sebagai topik/subjek; は menandai topik tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "面接",
+          "kana": "めんせつ",
+          "meaning": "wawancara"
+        },
+        {
+          "kanji": "質問",
+          "kana": "しつもん",
+          "meaning": "pertanyaan"
+        },
+        {
+          "kanji": "答えます",
+          "kana": "こたえます",
+          "meaning": "menjawab"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b38-007",
+      "patternKey": "no-ga-suki",
+      "prompt": "Saya suka berjalan-jalan di pantai.",
+      "answer": "私は海岸を散歩するのが好きです。",
+      "accepted": [
+        "わたしはかいがんをさんぽするのがすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 海岸 (かいがん) = pantai; 散歩 (さんぽ) = jalan-jalan; 好き (すき) = suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V. Kegiatan dalam bentuk kamus + の + が + 好きです／嫌いです／上手です／下手です。Contoh: 歌うのが好きです; 料理するのが上手です。が menandai kegiatan yang disukai/tidak disukai atau dinilai kemampuannya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "海岸",
+          "kana": "かいがん",
+          "meaning": "pantai"
+        },
+        {
+          "kanji": "散歩",
+          "kana": "さんぽ",
+          "meaning": "jalan-jalan"
+        },
+        {
+          "kanji": "好き",
+          "kana": "すき",
+          "meaning": "suka"
+        }
+      ]
+    },
+    {
+      "id": "b38-008",
+      "patternKey": "no-ga-suki",
+      "prompt": "Adik laki-laki saya tidak suka membersihkan kamar.",
+      "answer": "弟は部屋を掃除するのが嫌いです。",
+      "accepted": [
+        "おとうとはへやをそうじするのがきらいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 部屋 (へや) = kamar; 掃除 (そうじ) = membersihkan; 嫌い (きらい) = tidak suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V. Kegiatan dalam bentuk kamus + の + が + 好きです／嫌いです／上手です／下手です。Contoh: 歌うのが好きです; 料理するのが上手です。が menandai kegiatan yang disukai/tidak disukai atau dinilai kemampuannya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "掃除",
+          "kana": "そうじ",
+          "meaning": "membersihkan"
+        },
+        {
+          "kanji": "嫌い",
+          "kana": "きらい",
+          "meaning": "tidak suka"
+        }
+      ]
+    },
+    {
+      "id": "b38-009",
+      "patternKey": "no-ga-suki",
+      "prompt": "Kakak perempuan saya pandai bermain piano.",
+      "answer": "姉はピアノを弾くのが上手です。",
+      "accepted": [
+        "あねはぴあのをひくのがじょうずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; ピアノ = piano; 弾きます (ひきます) = memainkan; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V. Kegiatan dalam bentuk kamus + の + が + 好きです／嫌いです／上手です／下手です。Contoh: 歌うのが好きです; 料理するのが上手です。が menandai kegiatan yang disukai/tidak disukai atau dinilai kemampuannya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        },
+        {
+          "kanji": "弾きます",
+          "kana": "ひきます",
+          "meaning": "memainkan"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b38-010",
+      "patternKey": "no-ga-suki",
+      "prompt": "Ayah kurang pandai memperbaiki mesin.",
+      "answer": "父は機械を直すのが下手です。",
+      "accepted": [
+        "ちちはきかいをなおすのがへたです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 機械 (きかい) = mesin; 直します (なおします) = memperbaiki; 下手 (へた) = kurang pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V. Kegiatan dalam bentuk kamus + の + が + 好きです／嫌いです／上手です／下手です。Contoh: 歌うのが好きです; 料理するのが上手です。が menandai kegiatan yang disukai/tidak disukai atau dinilai kemampuannya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "機械",
+          "kana": "きかい",
+          "meaning": "mesin"
+        },
+        {
+          "kanji": "直します",
+          "kana": "なおします",
+          "meaning": "memperbaiki"
+        },
+        {
+          "kanji": "下手",
+          "kana": "へた",
+          "meaning": "kurang pandai"
+        }
+      ]
+    },
+    {
+      "id": "b38-011",
+      "patternKey": "no-ga-suki",
+      "prompt": "Adik perempuan saya suka membuat kue.",
+      "answer": "妹はケーキを作るのが好きです。",
+      "accepted": [
+        "いもうとはけーきをつくるのがすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; ケーキ = kue; 作ります (つくります) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V. Kegiatan dalam bentuk kamus + の + が + 好きです／嫌いです／上手です／下手です。Contoh: 歌うのが好きです; 料理するのが上手です。が menandai kegiatan yang disukai/tidak disukai atau dinilai kemampuannya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        }
+      ]
+    },
+    {
+      "id": "b38-012",
+      "patternKey": "no-ga-suki",
+      "prompt": "Saya tidak suka berbicara di depan banyak orang.",
+      "answer": "私は大勢の前で話すのが嫌いです。",
+      "accepted": [
+        "わたしはおおぜいのまえではなすのがきらいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大勢 (おおぜい) = banyak orang; 前 (まえ) = depan; 話します (はなします) = berbicara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + のが 好き／嫌い／上手／下手です — Suka/tidak suka / mahir/kurang mahir melakukan V. Kegiatan dalam bentuk kamus + の + が + 好きです／嫌いです／上手です／下手です。Contoh: 歌うのが好きです; 料理するのが上手です。が menandai kegiatan yang disukai/tidak disukai atau dinilai kemampuannya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大勢",
+          "kana": "おおぜい",
+          "meaning": "banyak orang"
+        },
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "depan"
+        },
+        {
+          "kanji": "話します",
+          "kana": "はなします",
+          "meaning": "berbicara"
+        }
+      ]
+    },
+    {
+      "id": "b38-013",
+      "patternKey": "no-wo-wasuremasu",
+      "prompt": "Saya lupa mengirim email ke dosen.",
+      "answer": "先生にメールを送るのを忘れました。",
+      "accepted": [
+        "せんせいにめーるをおくるのをわすれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = dosen/guru; メール = email; 送ります (おくります) = mengirim; 忘れます (わすれます) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V. Kata kerja bentuk kamus + の + を + 忘れました／忘れます。Permintaan agar orang tidak lupa: V辞書形 + のを + 忘れないでください。Contoh: 電気を消すのを忘れました。Seluruh tindakan “mematikan lampu” dinominalkan oleh の dan menjadi objek 忘れました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "dosen/guru"
+        },
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b38-014",
+      "patternKey": "no-wo-wasuremasu",
+      "prompt": "Saya lupa mengembalikan buku perpustakaan.",
+      "answer": "図書館の本を返すのを忘れました。",
+      "accepted": [
+        "としょかんのほんをかえすのをわすれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 本 (ほん) = buku; 返します (かえします) = mengembalikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V. Kata kerja bentuk kamus + の + を + 忘れました／忘れます。Permintaan agar orang tidak lupa: V辞書形 + のを + 忘れないでください。Contoh: 電気を消すのを忘れました。Seluruh tindakan “mematikan lampu” dinominalkan oleh の dan menjadi objek 忘れました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "返します",
+          "kana": "かえします",
+          "meaning": "mengembalikan"
+        }
+      ]
+    },
+    {
+      "id": "b38-015",
+      "patternKey": "no-wo-wasuremasu",
+      "prompt": "Tolong jangan lupa membayar tagihan listrik.",
+      "answer": "電気代を払うのを忘れないでください。",
+      "accepted": [
+        "でんきだいをはらうのをわすれないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電気代 (でんきだい) = tagihan listrik; 払います (はらいます) = membayar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V. Kata kerja bentuk kamus + の + を + 忘れました／忘れます。Permintaan agar orang tidak lupa: V辞書形 + のを + 忘れないでください。Contoh: 電気を消すのを忘れました。Seluruh tindakan “mematikan lampu” dinominalkan oleh の dan menjadi objek 忘れました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電気代",
+          "kana": "でんきだい",
+          "meaning": "tagihan listrik"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        }
+      ]
+    },
+    {
+      "id": "b38-016",
+      "patternKey": "no-wo-wasuremasu",
+      "prompt": "Karena lupa mematikan kompor, dia panik.",
+      "answer": "ガスコンロを消すのを忘れて、慌てました。",
+      "accepted": [
+        "がすこんろをけすのをわすれて、あわてました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ガスコンロ = kompor gas; 消します (けします) = mematikan; 慌てます (あわてます) = panik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V. Kata kerja bentuk kamus + の + を + 忘れました／忘れます。Permintaan agar orang tidak lupa: V辞書形 + のを + 忘れないでください。Contoh: 電気を消すのを忘れました。Seluruh tindakan “mematikan lampu” dinominalkan oleh の dan menjadi objek 忘れました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ガスコンロ",
+          "kana": "ガスコンロ",
+          "meaning": "kompor gas"
+        },
+        {
+          "kanji": "消します",
+          "kana": "けします",
+          "meaning": "mematikan"
+        },
+        {
+          "kanji": "慌てます",
+          "kana": "あわてます",
+          "meaning": "panik"
+        }
+      ]
+    },
+    {
+      "id": "b38-017",
+      "patternKey": "no-wo-wasuremasu",
+      "prompt": "Saya lupa mengambil obat di apotek.",
+      "answer": "薬局で薬を受け取るのを忘れました。",
+      "accepted": [
+        "やっきょくでくすりをうけとるのをわすれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬局 (やっきょく) = apotek; 薬 (くすり) = obat; 受け取ります (うけとります) = mengambil/menerima."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V. Kata kerja bentuk kamus + の + を + 忘れました／忘れます。Permintaan agar orang tidak lupa: V辞書形 + のを + 忘れないでください。Contoh: 電気を消すのを忘れました。Seluruh tindakan “mematikan lampu” dinominalkan oleh の dan menjadi objek 忘れました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬局",
+          "kana": "やっきょく",
+          "meaning": "apotek"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "受け取ります",
+          "kana": "うけとります",
+          "meaning": "mengambil/menerima"
+        }
+      ]
+    },
+    {
+      "id": "b38-018",
+      "patternKey": "no-wo-wasuremasu",
+      "prompt": "Jangan lupa membuang sampah sebelum pergi.",
+      "answer": "出かける前にゴミを出すのを忘れないでください。",
+      "accepted": [
+        "でかけるまえにごみをだすのをわすれないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出かけます (でかけます) = pergi/berangkat; 前 (まえ) = sebelum; ゴミ = sampah; 出します (だします) = mengeluarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形 + のを 忘れました — Lupa melakukan V. Kata kerja bentuk kamus + の + を + 忘れました／忘れます。Permintaan agar orang tidak lupa: V辞書形 + のを + 忘れないでください。Contoh: 電気を消すのを忘れました。Seluruh tindakan “mematikan lampu” dinominalkan oleh の dan menjadi objek 忘れました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "pergi/berangkat"
+        },
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "sebelum"
+        },
+        {
+          "kanji": "ゴミ",
+          "kana": "ゴミ",
+          "meaning": "sampah"
+        },
+        {
+          "kanji": "出します",
+          "kana": "だします",
+          "meaning": "mengeluarkan"
+        }
+      ]
+    },
+    {
+      "id": "b38-019",
+      "patternKey": "no-wo-shitte",
+      "prompt": "Apakah kamu tahu bahwa kepala sekolah akan pensiun tahun depan?",
+      "answer": "校長先生が来年退職するのを知っていますか。",
+      "accepted": [
+        "こうちょうせんせいがらいねんたいしょくするのをしっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 校長先生 (こうちょうせんせい) = kepala sekolah; 来年 (らいねん) = tahun depan; 退職 (たいしょく) = pensiun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa .... Kata kerja / [KS-i] bentuk biasa + の + を + 知っていますか。[KS-na] / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。Contoh: 田中さんが来るのを知っていますか。Klausa informasi + のを + 知っています／知りませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "校長先生",
+          "kana": "こうちょうせんせい",
+          "meaning": "kepala sekolah"
+        },
+        {
+          "kanji": "来年",
+          "kana": "らいねん",
+          "meaning": "tahun depan"
+        },
+        {
+          "kanji": "退職",
+          "kana": "たいしょく",
+          "meaning": "pensiun"
+        }
+      ]
+    },
+    {
+      "id": "b38-020",
+      "patternKey": "no-wo-shitte",
+      "prompt": "Saya tidak tahu bahwa toko itu pindah ke dekat stasiun.",
+      "answer": "あの店が駅の近くに移ったのを知りませんでした。",
+      "accepted": [
+        "あのみせがえきのちかくにうつったのをしりませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 駅 (えき) = stasiun; 近く (ちかく) = dekat; 移ります (うつります) = pindah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa .... Kata kerja / [KS-i] bentuk biasa + の + を + 知っていますか。[KS-na] / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。Contoh: 田中さんが来るのを知っていますか。Klausa informasi + のを + 知っています／知りませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "移ります",
+          "kana": "うつります",
+          "meaning": "pindah"
+        }
+      ]
+    },
+    {
+      "id": "b38-021",
+      "patternKey": "no-wo-shitte",
+      "prompt": "Apakah kamu tahu bahwa acara besok dimulai lebih awal?",
+      "answer": "明日のイベントが早く始まるのを知っていますか。",
+      "accepted": [
+        "あしたのいべんとがはやくはじまるのをしっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 早く (はやく) = lebih awal; 始まります (はじまります) = dimulai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa .... Kata kerja / [KS-i] bentuk biasa + の + を + 知っていますか。[KS-na] / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。Contoh: 田中さんが来るのを知っていますか。Klausa informasi + のを + 知っています／知りませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "早く",
+          "kana": "はやく",
+          "meaning": "lebih awal"
+        },
+        {
+          "kanji": "始まります",
+          "kana": "はじまります",
+          "meaning": "dimulai"
+        }
+      ]
+    },
+    {
+      "id": "b38-022",
+      "patternKey": "no-wo-shitte",
+      "prompt": "Saya tahu bahwa dia punya anak kembar.",
+      "answer": "彼に双子の子どもがいるのを知っています。",
+      "accepted": [
+        "かれにふたごのこどもがいるのをしっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 双子 (ふたご) = anak kembar; 子ども (こども) = anak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa .... Kata kerja / [KS-i] bentuk biasa + の + を + 知っていますか。[KS-na] / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。Contoh: 田中さんが来るのを知っていますか。Klausa informasi + のを + 知っています／知りませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "双子",
+          "kana": "ふたご",
+          "meaning": "anak kembar"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        }
+      ]
+    },
+    {
+      "id": "b38-023",
+      "patternKey": "no-wo-shitte",
+      "prompt": "Apakah kamu tahu bahwa restoran itu tutup pada hari Senin?",
+      "answer": "あのレストランが月曜日は休みなのを知っていますか。",
+      "accepted": [
+        "あのれすとらんがげつようびはやすみなのをしっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 月曜日 (げつようび) = hari Senin; 休み (やすみ) = tutup/libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa .... Kata kerja / [KS-i] bentuk biasa + の + を + 知っていますか。[KS-na] / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。Contoh: 田中さんが来るのを知っていますか。Klausa informasi + のを + 知っています／知りませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "月曜日",
+          "kana": "げつようび",
+          "meaning": "hari Senin"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "tutup/libur"
+        }
+      ]
+    },
+    {
+      "id": "b38-024",
+      "patternKey": "no-wo-shitte",
+      "prompt": "Saya baru tahu bahwa dia bisa berbicara bahasa Prancis.",
+      "answer": "彼がフランス語を話せるのを初めて知りました。",
+      "accepted": [
+        "かれがふらんすごをはなせるのをはじめてしりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: フランス語 (ふらんすご) = bahasa Prancis; 話せます (はなせます) = bisa berbicara; 初めて (はじめて) = baru pertama kali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa .... Kata kerja / [KS-i] bentuk biasa + の + を + 知っていますか。[KS-na] / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。Contoh: 田中さんが来るのを知っていますか。Klausa informasi + のを + 知っています／知りませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "フランス語",
+          "kana": "ふらんすご",
+          "meaning": "bahasa Prancis"
+        },
+        {
+          "kanji": "話せます",
+          "kana": "はなせます",
+          "meaning": "bisa berbicara"
+        },
+        {
+          "kanji": "初めて",
+          "kana": "はじめて",
+          "meaning": "baru pertama kali"
+        }
+      ]
+    },
+    {
+      "id": "b38-025",
+      "patternKey": "no-wa-kb2",
+      "prompt": "Yang saya butuhkan adalah waktu setengah jam lagi.",
+      "answer": "私に必要なのはあと三十分だけです。",
+      "accepted": [
+        "わたしにひつようなのはあとさんじゅっぷんだけです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 必要 (ひつよう) = butuh; 三十分 (さんじゅっぷん) = tiga puluh menit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + のは KB2です（menegaskan informasi） — Yang ... adalah KB2. Klausa bentuk biasa + の + は + kata benda/informasi yang ditegaskan + です。Contoh: わたしが日本へ来たのは去年の3月です。Bagian sebelum のは menyebut kejadian; KB2 setelah は menyebut waktu/tempat/orang/alasan yang menjadi jawaban fokus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "必要",
+          "kana": "ひつよう",
+          "meaning": "butuh"
+        },
+        {
+          "kanji": "三十分",
+          "kana": "さんじゅっぷん",
+          "meaning": "tiga puluh menit"
+        }
+      ]
+    },
+    {
+      "id": "b38-026",
+      "patternKey": "no-wa-kb2",
+      "prompt": "Tempat kami pertama kali bertemu adalah kafe di dekat kampus.",
+      "answer": "私たちが初めて会ったのは大学の近くのカフェです。",
+      "accepted": [
+        "わたしたちがはじめてあったのはだいがくのちかくのかふぇです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 初めて (はじめて) = pertama kali; 会います (あいます) = bertemu; 大学 (だいがく) = kampus; カフェ = kafe."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + のは KB2です（menegaskan informasi） — Yang ... adalah KB2. Klausa bentuk biasa + の + は + kata benda/informasi yang ditegaskan + です。Contoh: わたしが日本へ来たのは去年の3月です。Bagian sebelum のは menyebut kejadian; KB2 setelah は menyebut waktu/tempat/orang/alasan yang menjadi jawaban fokus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "初めて",
+          "kana": "はじめて",
+          "meaning": "pertama kali"
+        },
+        {
+          "kanji": "会います",
+          "kana": "あいます",
+          "meaning": "bertemu"
+        },
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "kampus"
+        },
+        {
+          "kanji": "カフェ",
+          "kana": "カフェ",
+          "meaning": "kafe"
+        }
+      ]
+    },
+    {
+      "id": "b38-027",
+      "patternKey": "no-wa-kb2",
+      "prompt": "Yang membuat saya khawatir adalah kesehatan ibu.",
+      "answer": "私が心配しているのは母の健康です。",
+      "accepted": [
+        "わたしがしんぱいしているのはははのけんこうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 心配 (しんぱい) = khawatir; 母 (はは) = ibu sendiri; 健康 (けんこう) = kesehatan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + のは KB2です（menegaskan informasi） — Yang ... adalah KB2. Klausa bentuk biasa + の + は + kata benda/informasi yang ditegaskan + です。Contoh: わたしが日本へ来たのは去年の3月です。Bagian sebelum のは menyebut kejadian; KB2 setelah は menyebut waktu/tempat/orang/alasan yang menjadi jawaban fokus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "心配",
+          "kana": "しんぱい",
+          "meaning": "khawatir"
+        },
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu sendiri"
+        },
+        {
+          "kanji": "健康",
+          "kana": "けんこう",
+          "meaning": "kesehatan"
+        }
+      ]
+    },
+    {
+      "id": "b38-028",
+      "patternKey": "no-wa-kb2",
+      "prompt": "Pesta perpisahan diadakan Jumat depan.",
+      "answer": "お別れ会が開かれるのは来週の金曜日です。",
+      "accepted": [
+        "おわかれかいがひらかれるのはらいしゅうのきんようびです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 別れ会 (わかれかい) = pesta perpisahan; 開かれます (ひらかれます) = diadakan; 来週 (らいしゅう) = minggu depan; 金曜日 (きんようび) = hari Jumat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + のは KB2です（menegaskan informasi） — Yang ... adalah KB2. Klausa bentuk biasa + の + は + kata benda/informasi yang ditegaskan + です。Contoh: わたしが日本へ来たのは去年の3月です。Bagian sebelum のは menyebut kejadian; KB2 setelah は menyebut waktu/tempat/orang/alasan yang menjadi jawaban fokus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "別れ会",
+          "kana": "わかれかい",
+          "meaning": "pesta perpisahan"
+        },
+        {
+          "kanji": "開かれます",
+          "kana": "ひらかれます",
+          "meaning": "diadakan"
+        },
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "金曜日",
+          "kana": "きんようび",
+          "meaning": "hari Jumat"
+        }
+      ]
+    },
+    {
+      "id": "b38-029",
+      "patternKey": "no-wa-kb2",
+      "prompt": "Yang dia cari adalah kunci laci.",
+      "answer": "彼が探しているのは引き出しの鍵です。",
+      "accepted": [
+        "かれがさがしているのはひきだしのかぎです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 探します (さがします) = mencari; 引き出し (ひきだし) = laci; 鍵 (かぎ) = kunci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + のは KB2です（menegaskan informasi） — Yang ... adalah KB2. Klausa bentuk biasa + の + は + kata benda/informasi yang ditegaskan + です。Contoh: わたしが日本へ来たのは去年の3月です。Bagian sebelum のは menyebut kejadian; KB2 setelah は menyebut waktu/tempat/orang/alasan yang menjadi jawaban fokus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "探します",
+          "kana": "さがします",
+          "meaning": "mencari"
+        },
+        {
+          "kanji": "引き出し",
+          "kana": "ひきだし",
+          "meaning": "laci"
+        },
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        }
+      ]
+    },
+    {
+      "id": "b38-030",
+      "patternKey": "no-wa-kb2",
+      "prompt": "Saya mulai bekerja di perusahaan ini dua tahun lalu.",
+      "answer": "私がこの会社で働き始めたのは二年前です。",
+      "accepted": [
+        "わたしがこのかいしゃではたらきはじめたのはにねんまえです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = perusahaan; 働きます (はたらきます) = bekerja; 二年前 (にねんまえ) = dua tahun lalu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + のは KB2です（menegaskan informasi） — Yang ... adalah KB2. Klausa bentuk biasa + の + は + kata benda/informasi yang ditegaskan + です。Contoh: わたしが日本へ来たのは去年の3月です。Bagian sebelum のは menyebut kejadian; KB2 setelah は menyebut waktu/tempat/orang/alasan yang menjadi jawaban fokus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "働きます",
+          "kana": "はたらきます",
+          "meaning": "bekerja"
+        },
+        {
+          "kanji": "二年前",
+          "kana": "にねんまえ",
+          "meaning": "dua tahun lalu"
+        }
+      ]
+    }
+  ]
+}

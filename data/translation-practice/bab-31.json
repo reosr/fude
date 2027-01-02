@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 31,
+  "title": "Niat, Rencana, dan Ajakan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "ikoukei": 5,
+      "ikoukei-to-omoimasu": 5,
+      "mada-teimasen": 5,
+      "tsumori": 5,
+      "yotei": 5,
+      "ikoukei-ka": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "ikoukei",
+      "label": "V意向形",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan)"
+    },
+    {
+      "key": "ikoukei-to-omoimasu",
+      "label": "V意向形 + と思っています",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】V意向形 + と 思っています — Sedang berniat/berencana untuk V"
+    },
+    {
+      "key": "mada-teimasen",
+      "label": "まだ Vていません",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】まだ Vていません — Belum melakukan V"
+    },
+    {
+      "key": "tsumori",
+      "label": "V辞書形／Vない + つもりです",
+      "grammarIndex": 3,
+      "sourcePattern": "【文型4】V辞書形／Vない形 + つもりです — Berniat untuk V / berniat untuk tidak V"
+    },
+    {
+      "key": "yotei",
+      "label": "V辞書形／Nの + 予定です",
+      "grammarIndex": 4,
+      "sourcePattern": "【文型5】V辞書形／Nの + 予定です — Dijadwalkan / direncanakan akan ..."
+    },
+    {
+      "key": "ikoukei-ka",
+      "label": "V意向形 + か",
+      "grammarIndex": 5,
+      "sourcePattern": "【Ungkapan pendukung】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b31-001",
+      "patternKey": "ikoukei",
+      "prompt": "Ayo minum teh di toko itu.",
+      "answer": "あの店でお茶を飲もう。",
+      "accepted": [
+        "あのみせでおちゃをのもう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; お茶 (おちゃ) = teh; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan). Kelompok I: dari bentuk ます, ubah bunyi sebelum ます dari baris い ke baris お, lalu tambahkan う。例: 書きます → 書こう、飲みます → 飲もう、買います → 買おう、話します → 話そう。Kelompok II: hilangkan ます, lalu tambahkan よう。食べます → 食べよう、見ます → 見よう。Kelompok III: します → しよう、来ます（きます）→ 来よう（こよう）。Pemakaian: dapat berdiri sendiri untuk mengajak teman/kelompok secara akrab (“Ayo ...”) atau menyatakan keputusan spontan (“Saya akan ...”). Bentuk ini bukan bentuk sopan; bentuk sopan yang sepadan antara lain ～ましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "お茶",
+          "kana": "おちゃ",
+          "meaning": "teh"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b31-002",
+      "patternKey": "ikoukei",
+      "prompt": "Mari berkumpul di depan stasiun pukul lima.",
+      "answer": "五時に駅の前で会おう。",
+      "accepted": [
+        "ごじにえきのまえであおう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 五時 (ごじ) = jam lima; 駅 (えき) = stasiun; 会います (あいます) = bertemu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan). Kelompok I: dari bentuk ます, ubah bunyi sebelum ます dari baris い ke baris お, lalu tambahkan う。例: 書きます → 書こう、飲みます → 飲もう、買います → 買おう、話します → 話そう。Kelompok II: hilangkan ます, lalu tambahkan よう。食べます → 食べよう、見ます → 見よう。Kelompok III: します → しよう、来ます（きます）→ 来よう（こよう）。Pemakaian: dapat berdiri sendiri untuk mengajak teman/kelompok secara akrab (“Ayo ...”) atau menyatakan keputusan spontan (“Saya akan ...”). Bentuk ini bukan bentuk sopan; bentuk sopan yang sepadan antara lain ～ましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "五時",
+          "kana": "ごじ",
+          "meaning": "jam lima"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "会います",
+          "kana": "あいます",
+          "meaning": "bertemu"
+        }
+      ]
+    },
+    {
+      "id": "b31-003",
+      "patternKey": "ikoukei",
+      "prompt": "Karena besok ujian, ayo belajar bersama.",
+      "answer": "明日試験だから、一緒に勉強しよう。",
+      "accepted": [
+        "あしたしけんだから、いっしょにべんきょうしよう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 一緒に (いっしょに) = bersama; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan). Kelompok I: dari bentuk ます, ubah bunyi sebelum ます dari baris い ke baris お, lalu tambahkan う。例: 書きます → 書こう、飲みます → 飲もう、買います → 買おう、話します → 話そう。Kelompok II: hilangkan ます, lalu tambahkan よう。食べます → 食べよう、見ます → 見よう。Kelompok III: します → しよう、来ます（きます）→ 来よう（こよう）。Pemakaian: dapat berdiri sendiri untuk mengajak teman/kelompok secara akrab (“Ayo ...”) atau menyatakan keputusan spontan (“Saya akan ...”). Bentuk ini bukan bentuk sopan; bentuk sopan yang sepadan antara lain ～ましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "一緒に",
+          "kana": "いっしょに",
+          "meaning": "bersama"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b31-004",
+      "patternKey": "ikoukei",
+      "prompt": "Kalau lelah, biar saya yang membawa tas.",
+      "answer": "疲れたら、私が鞄を持とう。",
+      "accepted": [
+        "つかれたら、わたしがかばんをもとう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 疲れます (つかれます) = lelah; 鞄 (かばん) = tas; 持ちます (もちます) = membawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan). Kelompok I: dari bentuk ます, ubah bunyi sebelum ます dari baris い ke baris お, lalu tambahkan う。例: 書きます → 書こう、飲みます → 飲もう、買います → 買おう、話します → 話そう。Kelompok II: hilangkan ます, lalu tambahkan よう。食べます → 食べよう、見ます → 見よう。Kelompok III: します → しよう、来ます（きます）→ 来よう（こよう）。Pemakaian: dapat berdiri sendiri untuk mengajak teman/kelompok secara akrab (“Ayo ...”) atau menyatakan keputusan spontan (“Saya akan ...”). Bentuk ini bukan bentuk sopan; bentuk sopan yang sepadan antara lain ～ましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "疲れます",
+          "kana": "つかれます",
+          "meaning": "lelah"
+        },
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        }
+      ]
+    },
+    {
+      "id": "b31-005",
+      "patternKey": "ikoukei",
+      "prompt": "Ayo makan malam di restoran masakan Jepang.",
+      "answer": "日本料理の店で晩ご飯を食べよう。",
+      "accepted": [
+        "にほんりょうりのみせでばんごはんをたべよう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本料理 (にほんりょうり) = masakan Jepang; 晩ご飯 (ばんごはん) = makan malam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan). Kelompok I: dari bentuk ます, ubah bunyi sebelum ます dari baris い ke baris お, lalu tambahkan う。例: 書きます → 書こう、飲みます → 飲もう、買います → 買おう、話します → 話そう。Kelompok II: hilangkan ます, lalu tambahkan よう。食べます → 食べよう、見ます → 見よう。Kelompok III: します → しよう、来ます（きます）→ 来よう（こよう）。Pemakaian: dapat berdiri sendiri untuk mengajak teman/kelompok secara akrab (“Ayo ...”) atau menyatakan keputusan spontan (“Saya akan ...”). Bentuk ini bukan bentuk sopan; bentuk sopan yang sepadan antara lain ～ましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本料理",
+          "kana": "にほんりょうり",
+          "meaning": "masakan Jepang"
+        },
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        }
+      ]
+    },
+    {
+      "id": "b31-006",
+      "patternKey": "ikoukei-to-omoimasu",
+      "prompt": "Saya berniat melanjutkan ke sekolah pascasarjana.",
+      "answer": "大学院に進もうと思っています。",
+      "accepted": [
+        "だいがくいんにすすもうとおもっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大学院 (だいがくいん) = sekolah pascasarjana; 進みます (すすみます) = melanjutkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V意向形 + と 思っています — Sedang berniat/berencana untuk V. Kata kerja bentuk volisional（～よう／～おう）+ と + 思っています。Contoh perubahan: 日本へ行きます → 日本へ行こうと思っています; 留学します → 留学しようと思っています。Jika rencana sudah berupa niat untuk tidak melakukan sesuatu, ungkapkan dengan Vない + つもりです, bukan menambahkan と思っています secara sembarang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大学院",
+          "kana": "だいがくいん",
+          "meaning": "sekolah pascasarjana"
+        },
+        {
+          "kanji": "進みます",
+          "kana": "すすみます",
+          "meaning": "melanjutkan"
+        }
+      ]
+    },
+    {
+      "id": "b31-007",
+      "patternKey": "ikoukei-to-omoimasu",
+      "prompt": "Setelah lulus, saya berniat mencari pekerjaan di Tokyo.",
+      "answer": "卒業したら、東京で就職しようと思っています。",
+      "accepted": [
+        "そつぎょうしたら、とうきょうでしゅうしょくしようとおもっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 卒業 (そつぎょう) = lulus; 就職 (しゅうしょく) = mencari pekerjaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V意向形 + と 思っています — Sedang berniat/berencana untuk V. Kata kerja bentuk volisional（～よう／～おう）+ と + 思っています。Contoh perubahan: 日本へ行きます → 日本へ行こうと思っています; 留学します → 留学しようと思っています。Jika rencana sudah berupa niat untuk tidak melakukan sesuatu, ungkapkan dengan Vない + つもりです, bukan menambahkan と思っています secara sembarang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "卒業",
+          "kana": "そつぎょう",
+          "meaning": "lulus"
+        },
+        {
+          "kanji": "就職",
+          "kana": "しゅうしょく",
+          "meaning": "mencari pekerjaan"
+        }
+      ]
+    },
+    {
+      "id": "b31-008",
+      "patternKey": "ikoukei-to-omoimasu",
+      "prompt": "Akhir pekan saya berencana pergi memancing.",
+      "answer": "週末は釣りに行こうと思っています。",
+      "accepted": [
+        "しゅうまつはつりにいこうとおもっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 釣り (つり) = memancing."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V意向形 + と 思っています — Sedang berniat/berencana untuk V. Kata kerja bentuk volisional（～よう／～おう）+ と + 思っています。Contoh perubahan: 日本へ行きます → 日本へ行こうと思っています; 留学します → 留学しようと思っています。Jika rencana sudah berupa niat untuk tidak melakukan sesuatu, ungkapkan dengan Vない + つもりです, bukan menambahkan と思っています secara sembarang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "釣り",
+          "kana": "つり",
+          "meaning": "memancing"
+        }
+      ]
+    },
+    {
+      "id": "b31-009",
+      "patternKey": "ikoukei-to-omoimasu",
+      "prompt": "Saya berniat berhenti merokok mulai tahun ini.",
+      "answer": "今年からたばこをやめようと思っています。",
+      "accepted": [
+        "ことしからたばこをやめようとおもっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今年 (ことし) = tahun ini; やめます = berhenti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V意向形 + と 思っています — Sedang berniat/berencana untuk V. Kata kerja bentuk volisional（～よう／～おう）+ と + 思っています。Contoh perubahan: 日本へ行きます → 日本へ行こうと思っています; 留学します → 留学しようと思っています。Jika rencana sudah berupa niat untuk tidak melakukan sesuatu, ungkapkan dengan Vない + つもりです, bukan menambahkan と思っています secara sembarang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今年",
+          "kana": "ことし",
+          "meaning": "tahun ini"
+        },
+        {
+          "kanji": "やめます",
+          "kana": "やめます",
+          "meaning": "berhenti"
+        }
+      ]
+    },
+    {
+      "id": "b31-010",
+      "patternKey": "ikoukei-to-omoimasu",
+      "prompt": "Saya berniat menonton film berbahasa Inggris setiap minggu.",
+      "answer": "毎週英語の映画を見ようと思っています。",
+      "accepted": [
+        "まいしゅうえいごのえいがをみようとおもっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎週 (まいしゅう) = setiap minggu; 英語 (えいご) = bahasa Inggris; 映画 (えいが) = film."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V意向形 + と 思っています — Sedang berniat/berencana untuk V. Kata kerja bentuk volisional（～よう／～おう）+ と + 思っています。Contoh perubahan: 日本へ行きます → 日本へ行こうと思っています; 留学します → 留学しようと思っています。Jika rencana sudah berupa niat untuk tidak melakukan sesuatu, ungkapkan dengan Vない + つもりです, bukan menambahkan と思っています secara sembarang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎週",
+          "kana": "まいしゅう",
+          "meaning": "setiap minggu"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        }
+      ]
+    },
+    {
+      "id": "b31-011",
+      "patternKey": "mada-teimasen",
+      "prompt": "Saya belum membayar tagihan listrik bulan ini.",
+      "answer": "今月の電気代をまだ払っていません。",
+      "accepted": [
+        "こんげつのでんきだいをまだはらっていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今月 (こんげつ) = bulan ini; 電気代 (でんきだい) = tagihan listrik; 払います (はらいます) = membayar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】まだ Vていません — Belum melakukan V. まだ + kata kerja bentuk て + いません。• Kelompok I: buat bentuk て sesuai perubahan bunyi (読みます → 読んで → 読んでいません).• Kelompok II: hilangkan ます + て (食べます → 食べて → 食べていません).• Kelompok III: します → して、来ます → 来て。Jawaban singkat yang umum: いいえ、まだです。／まだ Vていません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今月",
+          "kana": "こんげつ",
+          "meaning": "bulan ini"
+        },
+        {
+          "kanji": "電気代",
+          "kana": "でんきだい",
+          "meaning": "tagihan listrik"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        }
+      ]
+    },
+    {
+      "id": "b31-012",
+      "patternKey": "mada-teimasen",
+      "prompt": "Adik perempuan saya belum bangun.",
+      "answer": "妹はまだ起きていません。",
+      "accepted": [
+        "いもうとはまだおきていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 起きます (おきます) = bangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】まだ Vていません — Belum melakukan V. まだ + kata kerja bentuk て + いません。• Kelompok I: buat bentuk て sesuai perubahan bunyi (読みます → 読んで → 読んでいません).• Kelompok II: hilangkan ます + て (食べます → 食べて → 食べていません).• Kelompok III: します → して、来ます → 来て。Jawaban singkat yang umum: いいえ、まだです。／まだ Vていません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "起きます",
+          "kana": "おきます",
+          "meaning": "bangun"
+        }
+      ]
+    },
+    {
+      "id": "b31-013",
+      "patternKey": "mada-teimasen",
+      "prompt": "Kami belum memutuskan tanggal perjalanan.",
+      "answer": "旅行の日はまだ決めていません。",
+      "accepted": [
+        "りょこうのひはまだきめていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = perjalanan; 日 (ひ) = tanggal/hari; 決めます (きめます) = memutuskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】まだ Vていません — Belum melakukan V. まだ + kata kerja bentuk て + いません。• Kelompok I: buat bentuk て sesuai perubahan bunyi (読みます → 読んで → 読んでいません).• Kelompok II: hilangkan ます + て (食べます → 食べて → 食べていません).• Kelompok III: します → して、来ます → 来て。Jawaban singkat yang umum: いいえ、まだです。／まだ Vていません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "日",
+          "kana": "ひ",
+          "meaning": "tanggal/hari"
+        },
+        {
+          "kanji": "決めます",
+          "kana": "きめます",
+          "meaning": "memutuskan"
+        }
+      ]
+    },
+    {
+      "id": "b31-014",
+      "patternKey": "mada-teimasen",
+      "prompt": "Dia belum membaca email dari bos.",
+      "answer": "彼は部長からのメールをまだ読んでいません。",
+      "accepted": [
+        "かれはぶちょうからのめーるをまだよんでいません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = bos/kepala bagian; メール = email; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】まだ Vていません — Belum melakukan V. まだ + kata kerja bentuk て + いません。• Kelompok I: buat bentuk て sesuai perubahan bunyi (読みます → 読んで → 読んでいません).• Kelompok II: hilangkan ます + て (食べます → 食べて → 食べていません).• Kelompok III: します → して、来ます → 来て。Jawaban singkat yang umum: いいえ、まだです。／まだ Vていません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "bos/kepala bagian"
+        },
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b31-015",
+      "patternKey": "mada-teimasen",
+      "prompt": "Saya belum pergi ke Hokkaido.",
+      "answer": "北海道へまだ行っていません。",
+      "accepted": [
+        "ほっかいどうへまだいっていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 北海道 (ほっかいどう) = Hokkaido; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】まだ Vていません — Belum melakukan V. まだ + kata kerja bentuk て + いません。• Kelompok I: buat bentuk て sesuai perubahan bunyi (読みます → 読んで → 読んでいません).• Kelompok II: hilangkan ます + て (食べます → 食べて → 食べていません).• Kelompok III: します → して、来ます → 来て。Jawaban singkat yang umum: いいえ、まだです。／まだ Vていません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "北海道",
+          "kana": "ほっかいどう",
+          "meaning": "Hokkaido"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b31-016",
+      "patternKey": "tsumori",
+      "prompt": "Saya berniat menabung tiga puluh ribu yen setiap bulan.",
+      "answer": "毎月三万円貯金するつもりです。",
+      "accepted": [
+        "まいつきさんまんえんちょきんするつもりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎月 (まいつき) = setiap bulan; 三万円 (さんまんえん) = 30.000 yen; 貯金 (ちょきん) = menabung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + つもりです — Berniat untuk V / berniat untuk tidak V. Niat melakukan: kata kerja bentuk kamus + つもりです。Niat tidak melakukan: kata kerja bentuk ない + つもりです。• 行きます → 行くつもりです／行かないつもりです。• 食べます → 食べるつもりです／食べないつもりです。• します → するつもりです／しないつもりです。Bentuk lampau: V辞書形／Vない形 + つもりでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎月",
+          "kana": "まいつき",
+          "meaning": "setiap bulan"
+        },
+        {
+          "kanji": "三万円",
+          "kana": "さんまんえん",
+          "meaning": "30.000 yen"
+        },
+        {
+          "kanji": "貯金",
+          "kana": "ちょきん",
+          "meaning": "menabung"
+        }
+      ]
+    },
+    {
+      "id": "b31-017",
+      "patternKey": "tsumori",
+      "prompt": "Tahun ini saya berniat tidak minum minuman manis.",
+      "answer": "今年は甘い飲み物を飲まないつもりです。",
+      "accepted": [
+        "ことしはあまいのみものをのまないつもりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 甘い (あまい) = manis; 飲み物 (のみもの) = minuman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + つもりです — Berniat untuk V / berniat untuk tidak V. Niat melakukan: kata kerja bentuk kamus + つもりです。Niat tidak melakukan: kata kerja bentuk ない + つもりです。• 行きます → 行くつもりです／行かないつもりです。• 食べます → 食べるつもりです／食べないつもりです。• します → するつもりです／しないつもりです。Bentuk lampau: V辞書形／Vない形 + つもりでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "甘い",
+          "kana": "あまい",
+          "meaning": "manis"
+        },
+        {
+          "kanji": "飲み物",
+          "kana": "のみもの",
+          "meaning": "minuman"
+        }
+      ]
+    },
+    {
+      "id": "b31-018",
+      "patternKey": "tsumori",
+      "prompt": "Saya berniat masuk sekolah kejuruan tahun depan.",
+      "answer": "来年、専門学校に進むつもりです。",
+      "accepted": [
+        "らいねん、せんもんがっこうにすすむつもりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 専門学校 (せんもんがっこう) = sekolah kejuruan; 進みます (すすみます) = melanjutkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + つもりです — Berniat untuk V / berniat untuk tidak V. Niat melakukan: kata kerja bentuk kamus + つもりです。Niat tidak melakukan: kata kerja bentuk ない + つもりです。• 行きます → 行くつもりです／行かないつもりです。• 食べます → 食べるつもりです／食べないつもりです。• します → するつもりです／しないつもりです。Bentuk lampau: V辞書形／Vない形 + つもりでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "専門学校",
+          "kana": "せんもんがっこう",
+          "meaning": "sekolah kejuruan"
+        },
+        {
+          "kanji": "進みます",
+          "kana": "すすみます",
+          "meaning": "melanjutkan"
+        }
+      ]
+    },
+    {
+      "id": "b31-019",
+      "patternKey": "tsumori",
+      "prompt": "Akhir pekan ini saya berniat tidak keluar rumah.",
+      "answer": "今週末は出かけないつもりです。",
+      "accepted": [
+        "こんしゅうまつはでかけないつもりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今週末 (こんしゅうまつ) = akhir pekan ini; 出かけます (でかけます) = keluar/pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + つもりです — Berniat untuk V / berniat untuk tidak V. Niat melakukan: kata kerja bentuk kamus + つもりです。Niat tidak melakukan: kata kerja bentuk ない + つもりです。• 行きます → 行くつもりです／行かないつもりです。• 食べます → 食べるつもりです／食べないつもりです。• します → するつもりです／しないつもりです。Bentuk lampau: V辞書形／Vない形 + つもりでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今週末",
+          "kana": "こんしゅうまつ",
+          "meaning": "akhir pekan ini"
+        },
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "keluar/pergi"
+        }
+      ]
+    },
+    {
+      "id": "b31-020",
+      "patternKey": "tsumori",
+      "prompt": "Saya berniat membeli kamus baru bulan depan.",
+      "answer": "来月新しい辞書を買うつもりです。",
+      "accepted": [
+        "らいげつあたらしいじしょをかうつもりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来月 (らいげつ) = bulan depan; 辞書 (じしょ) = kamus; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + つもりです — Berniat untuk V / berniat untuk tidak V. Niat melakukan: kata kerja bentuk kamus + つもりです。Niat tidak melakukan: kata kerja bentuk ない + つもりです。• 行きます → 行くつもりです／行かないつもりです。• 食べます → 食べるつもりです／食べないつもりです。• します → するつもりです／しないつもりです。Bentuk lampau: V辞書形／Vない形 + つもりでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b31-021",
+      "patternKey": "yotei",
+      "prompt": "Besok pagi saya dijadwalkan menghadiri rapat di kantor cabang.",
+      "answer": "明日の朝、支店で会議に出席する予定です。",
+      "accepted": [
+        "あしたのあさ、してんでかいぎにしゅっせきするよていです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 支店 (してん) = kantor cabang; 会議 (かいぎ) = rapat; 出席 (しゅっせき) = menghadiri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】V辞書形／Nの + 予定です — Dijadwalkan / direncanakan akan .... Kata kerja bentuk kamus + 予定です。Kata benda + の + 予定です。Contoh: 出張する予定です／会議の予定です。Untuk jadwal yang sudah terjadi/direncanakan pada masa lampau: V辞書形／Nの + 予定でした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "支店",
+          "kana": "してん",
+          "meaning": "kantor cabang"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "出席",
+          "kana": "しゅっせき",
+          "meaning": "menghadiri"
+        }
+      ]
+    },
+    {
+      "id": "b31-022",
+      "patternKey": "yotei",
+      "prompt": "Pertandingan sepak bola itu dijadwalkan mulai pukul tujuh malam.",
+      "answer": "サッカーの試合は夜七時に始まる予定です。",
+      "accepted": [
+        "さっかーのしあいはよるしちじにはじまるよていです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: サッカー = sepak bola; 試合 (しあい) = pertandingan; 始まります (はじまります) = dimulai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】V辞書形／Nの + 予定です — Dijadwalkan / direncanakan akan .... Kata kerja bentuk kamus + 予定です。Kata benda + の + 予定です。Contoh: 出張する予定です／会議の予定です。Untuk jadwal yang sudah terjadi/direncanakan pada masa lampau: V辞書形／Nの + 予定でした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "サッカー",
+          "kana": "サッカー",
+          "meaning": "sepak bola"
+        },
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        },
+        {
+          "kanji": "始まります",
+          "kana": "はじまります",
+          "meaning": "dimulai"
+        }
+      ]
+    },
+    {
+      "id": "b31-023",
+      "patternKey": "yotei",
+      "prompt": "Pameran foto itu dijadwalkan minggu depan.",
+      "answer": "写真の展覧会は来週の予定です。",
+      "accepted": [
+        "しゃしんのてんらんかいはらいしゅうのよていです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 写真 (しゃしん) = foto; 展覧会 (てんらんかい) = pameran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】V辞書形／Nの + 予定です — Dijadwalkan / direncanakan akan .... Kata kerja bentuk kamus + 予定です。Kata benda + の + 予定です。Contoh: 出張する予定です／会議の予定です。Untuk jadwal yang sudah terjadi/direncanakan pada masa lampau: V辞書形／Nの + 予定でした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        },
+        {
+          "kanji": "展覧会",
+          "kana": "てんらんかい",
+          "meaning": "pameran"
+        }
+      ]
+    },
+    {
+      "id": "b31-024",
+      "patternKey": "yotei",
+      "prompt": "Kereta ini dijadwalkan tiba di Stasiun Tokyo pukul sepuluh.",
+      "answer": "この電車は十時に東京駅に着く予定です。",
+      "accepted": [
+        "このでんしゃはじゅうじにとうきょうえきにつくよていです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 十時 (じゅうじ) = jam sepuluh; 東京駅 (とうきょうえき) = Stasiun Tokyo; 着きます (つきます) = tiba."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】V辞書形／Nの + 予定です — Dijadwalkan / direncanakan akan .... Kata kerja bentuk kamus + 予定です。Kata benda + の + 予定です。Contoh: 出張する予定です／会議の予定です。Untuk jadwal yang sudah terjadi/direncanakan pada masa lampau: V辞書形／Nの + 予定でした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "十時",
+          "kana": "じゅうじ",
+          "meaning": "jam sepuluh"
+        },
+        {
+          "kanji": "東京駅",
+          "kana": "とうきょうえき",
+          "meaning": "Stasiun Tokyo"
+        },
+        {
+          "kanji": "着きます",
+          "kana": "つきます",
+          "meaning": "tiba"
+        }
+      ]
+    },
+    {
+      "id": "b31-025",
+      "patternKey": "yotei",
+      "prompt": "Upacara pernikahan teman saya dijadwalkan bulan Oktober.",
+      "answer": "友達の結婚式は十月の予定です。",
+      "accepted": [
+        "ともだちのけっこんしきはじゅうがつのよていです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 結婚式 (けっこんしき) = upacara pernikahan; 十月 (じゅうがつ) = bulan Oktober."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】V辞書形／Nの + 予定です — Dijadwalkan / direncanakan akan .... Kata kerja bentuk kamus + 予定です。Kata benda + の + 予定です。Contoh: 出張する予定です／会議の予定です。Untuk jadwal yang sudah terjadi/direncanakan pada masa lampau: V辞書形／Nの + 予定でした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "結婚式",
+          "kana": "けっこんしき",
+          "meaning": "upacara pernikahan"
+        },
+        {
+          "kanji": "十月",
+          "kana": "じゅうがつ",
+          "meaning": "bulan Oktober"
+        }
+      ]
+    },
+    {
+      "id": "b31-026",
+      "patternKey": "ikoukei-ka",
+      "prompt": "Bagaimana kalau kita minum kopi di kedai kopi?",
+      "answer": "喫茶店でコーヒーを飲もうか。",
+      "accepted": [
+        "きっさてんでこーひーをのもうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 喫茶店 (きっさてん) = kedai kopi; コーヒー = kopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?. Kata kerja bentuk volisional + か。Contoh perubahan: 帰ります → 帰ろう → 帰ろうか; 休みます → 休もう → 休もうか; 手伝います → 手伝おう → 手伝おうか。Pola ini merupakan bentuk percakapan akrab untuk mengajukan usul atau menawarkan tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "喫茶店",
+          "kana": "きっさてん",
+          "meaning": "kedai kopi"
+        },
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        }
+      ]
+    },
+    {
+      "id": "b31-027",
+      "patternKey": "ikoukei-ka",
+      "prompt": "Bagaimana kalau saya bantu pekerjaanmu?",
+      "answer": "仕事を手伝おうか。",
+      "accepted": [
+        "しごとをてつだおうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 手伝います (てつだいます) = membantu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?. Kata kerja bentuk volisional + か。Contoh perubahan: 帰ります → 帰ろう → 帰ろうか; 休みます → 休もう → 休もうか; 手伝います → 手伝おう → 手伝おうか。Pola ini merupakan bentuk percakapan akrab untuk mengajukan usul atau menawarkan tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "手伝います",
+          "kana": "てつだいます",
+          "meaning": "membantu"
+        }
+      ]
+    },
+    {
+      "id": "b31-028",
+      "patternKey": "ikoukei-ka",
+      "prompt": "Bagaimana kalau kita pergi ke bioskop malam ini?",
+      "answer": "今夜映画館へ行こうか。",
+      "accepted": [
+        "こんやえいがかんへいこうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今夜 (こんや) = malam ini; 映画館 (えいがかん) = bioskop."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?. Kata kerja bentuk volisional + か。Contoh perubahan: 帰ります → 帰ろう → 帰ろうか; 休みます → 休もう → 休もうか; 手伝います → 手伝おう → 手伝おうか。Pola ini merupakan bentuk percakapan akrab untuk mengajukan usul atau menawarkan tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "映画館",
+          "kana": "えいがかん",
+          "meaning": "bioskop"
+        }
+      ]
+    },
+    {
+      "id": "b31-029",
+      "patternKey": "ikoukei-ka",
+      "prompt": "Perlukah saya memesan tiket kereta sekarang?",
+      "answer": "今から新幹線のチケットを予約しようか。",
+      "accepted": [
+        "いまからしんかんせんのちけっとをよやくしようか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新幹線 (しんかんせん) = kereta Shinkansen; 予約 (よやく) = reservasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?. Kata kerja bentuk volisional + か。Contoh perubahan: 帰ります → 帰ろう → 帰ろうか; 休みます → 休もう → 休もうか; 手伝います → 手伝おう → 手伝おうか。Pola ini merupakan bentuk percakapan akrab untuk mengajukan usul atau menawarkan tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新幹線",
+          "kana": "しんかんせん",
+          "meaning": "kereta Shinkansen"
+        },
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "reservasi"
+        }
+      ]
+    },
+    {
+      "id": "b31-030",
+      "patternKey": "ikoukei-ka",
+      "prompt": "Bagaimana kalau kita berlatih percakapan bahasa Jepang bersama?",
+      "answer": "一緒に日本語の会話を練習しようか。",
+      "accepted": [
+        "いっしょににほんごのかいわをれんしゅうしようか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会話 (かいわ) = percakapan; 練習 (れんしゅう) = latihan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?. Kata kerja bentuk volisional + か。Contoh perubahan: 帰ります → 帰ろう → 帰ろうか; 休みます → 休もう → 休もうか; 手伝います → 手伝おう → 手伝おうか。Pola ini merupakan bentuk percakapan akrab untuk mengajukan usul atau menawarkan tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会話",
+          "kana": "かいわ",
+          "meaning": "percakapan"
+        },
+        {
+          "kanji": "練習",
+          "kana": "れんしゅう",
+          "meaning": "latihan"
+        }
+      ]
+    }
+  ]
+}

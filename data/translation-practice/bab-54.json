@@ -1,0 +1,1735 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 54,
+  "title": "N3 Bunpou 4: Kesimpulan, Batasan, dan Hubungan Waktu",
+  "summary": {
+    "questionCount": 50,
+    "byPattern": {
+      "wake-da": 5,
+      "wake-ga-nai": 5,
+      "demo-okashiku-nai": 5,
+      "wake-ni-wa-ikanai": 5,
+      "to-wa-kagiranai": 5,
+      "koto-wa-nai": 5,
+      "totan": 5,
+      "sai-ni": 5,
+      "tokoro-datta": 5,
+      "nai-kagiri": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "wake-da",
+      "label": "～わけだ",
+      "grammarIndex": 0,
+      "sourcePattern": "Kalimat bentuk biasa + わけだ — pantaslah ...; berarti ..."
+    },
+    {
+      "key": "wake-ga-nai",
+      "label": "～わけがない",
+      "grammarIndex": 1,
+      "sourcePattern": "Kalimat bentuk biasa + わけがない — tidak mungkin ..."
+    },
+    {
+      "key": "demo-okashiku-nai",
+      "label": "～てもおかしくない／～ても不思議ではない",
+      "grammarIndex": 2,
+      "sourcePattern": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila ..."
+    },
+    {
+      "key": "wake-ni-wa-ikanai",
+      "label": "～わけにはいかない",
+      "grammarIndex": 4,
+      "sourcePattern": "Kata Kerja bentuk kamus／bentuk-ない + わけにはいかない — tidak bisa ...; tidak mungkin untuk tidak ..."
+    },
+    {
+      "key": "to-wa-kagiranai",
+      "label": "～とは限らない",
+      "grammarIndex": 5,
+      "sourcePattern": "Kalimat bentuk biasa + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない） — belum tentu ...; tidak selalu ..."
+    },
+    {
+      "key": "koto-wa-nai",
+      "label": "～ことはない",
+      "grammarIndex": 6,
+      "sourcePattern": "Kata Kerja bentuk kamus + ことはない — tidak perlu ..."
+    },
+    {
+      "key": "totan",
+      "label": "～たとたん",
+      "grammarIndex": 7,
+      "sourcePattern": "Kata Kerja bentuk-た + とたん（に） — begitu ... langsung ..."
+    },
+    {
+      "key": "sai-ni",
+      "label": "～際に",
+      "grammarIndex": 9,
+      "sourcePattern": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal)"
+    },
+    {
+      "key": "tokoro-datta",
+      "label": "～ところだった",
+      "grammarIndex": 10,
+      "sourcePattern": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi)"
+    },
+    {
+      "key": "nai-kagiri",
+      "label": "～ない限り",
+      "grammarIndex": 14,
+      "sourcePattern": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b54-001",
+      "patternKey": "wake-da",
+      "prompt": "Dia sudah tinggal di Jepang sepuluh tahun, ya. Pantas dia tahu banyak tentang Jepang.",
+      "answer": "日本に十年も住んでいるんですね。日本のことをよく知っているわけだ。",
+      "accepted": [
+        "にほんにじゅうねんもすんでいるんですね。にほんのことをよくしっているわけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 住む (すむ) = tinggal; 知る (しる) = tahu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけだ — pantaslah ...; berarti .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけだ。[KS-な／Kata Benda] + な + わけだ。Bentuk untuk mengonfirmasi kesimpulan: ～わけですね／～というわけですね。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "住む",
+          "kana": "すむ",
+          "meaning": "tinggal"
+        },
+        {
+          "kanji": "知る",
+          "kana": "しる",
+          "meaning": "tahu"
+        }
+      ]
+    },
+    {
+      "id": "b54-002",
+      "patternKey": "wake-da",
+      "prompt": "Karena harganya terus naik, pantas saja penjualannya menurun.",
+      "answer": "値段が上がり続けているので、売り上げが減ったわけだ。",
+      "accepted": [
+        "ねだんがあがりつづけているので、うりあげがへったわけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 売り上げ (うりあげ) = penjualan; 減る (へる) = menurun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけだ — pantaslah ...; berarti .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけだ。[KS-な／Kata Benda] + な + わけだ。Bentuk untuk mengonfirmasi kesimpulan: ～わけですね／～というわけですね。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "売り上げ",
+          "kana": "うりあげ",
+          "meaning": "penjualan"
+        },
+        {
+          "kanji": "減る",
+          "kana": "へる",
+          "meaning": "menurun"
+        }
+      ]
+    },
+    {
+      "id": "b54-003",
+      "patternKey": "wake-da",
+      "prompt": "Dia selalu menjaga makanannya, ya. Pantas saja badannya langsing.",
+      "answer": "いつも食事に気をつけているんですね。体が細いわけだ。",
+      "accepted": [
+        "いつもしょくじにきをつけているんですね。からだがほそいわけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食事 (しょくじ) = makanan; 細い (ほそい) = langsing."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけだ — pantaslah ...; berarti .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけだ。[KS-な／Kata Benda] + な + わけだ。Bentuk untuk mengonfirmasi kesimpulan: ～わけですね／～というわけですね。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食事",
+          "kana": "しょくじ",
+          "meaning": "makanan"
+        },
+        {
+          "kanji": "細い",
+          "kana": "ほそい",
+          "meaning": "langsing"
+        }
+      ]
+    },
+    {
+      "id": "b54-004",
+      "patternKey": "wake-da",
+      "prompt": "Karena semua tiket sudah habis terjual, pantas saja pertandingan ini ramai.",
+      "answer": "チケットが全部売り切れたので、この試合はにぎやかなわけだ。",
+      "accepted": [
+        "ちけっとがぜんぶうりきれたので、このしあいはにぎやかなわけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 売り切れる (うりきれる) = habis terjual; にぎやか = ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけだ — pantaslah ...; berarti .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけだ。[KS-な／Kata Benda] + な + わけだ。Bentuk untuk mengonfirmasi kesimpulan: ～わけですね／～というわけですね。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "売り切れる",
+          "kana": "うりきれる",
+          "meaning": "habis terjual"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "ramai"
+        }
+      ]
+    },
+    {
+      "id": "b54-005",
+      "patternKey": "wake-da",
+      "prompt": "Karena dia rajin berolahraga, pantas saja tubuhnya kuat.",
+      "answer": "毎日運動しているから、体が丈夫なわけだ。",
+      "accepted": [
+        "まいにちうんどうしているから、からだがじょうぶなわけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 運動 (うんどう) = olahraga; 丈夫 (じょうぶ) = kuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけだ — pantaslah ...; berarti .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけだ。[KS-な／Kata Benda] + な + わけだ。Bentuk untuk mengonfirmasi kesimpulan: ～わけですね／～というわけですね。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "運動",
+          "kana": "うんどう",
+          "meaning": "olahraga"
+        },
+        {
+          "kanji": "丈夫",
+          "kana": "じょうぶ",
+          "meaning": "kuat"
+        }
+      ]
+    },
+    {
+      "id": "b54-006",
+      "patternKey": "wake-ga-nai",
+      "prompt": "Tidak mungkin dia bisa berbahasa Indonesia.",
+      "answer": "彼がインドネシア語を話せるわけがない。",
+      "accepted": [
+        "かれがいんどねしあごをはなせるわけがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: インドネシア語 (インドネシアご) = bahasa Indonesia; 話せる (はなせる) = bisa berbicara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけがない — tidak mungkin .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけがない。[KS-な] + な + わけがない。[Kata Benda] + の + わけがない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "インドネシア語",
+          "kana": "インドネシアご",
+          "meaning": "bahasa Indonesia"
+        },
+        {
+          "kanji": "話せる",
+          "kana": "はなせる",
+          "meaning": "bisa berbicara"
+        }
+      ]
+    },
+    {
+      "id": "b54-007",
+      "patternKey": "wake-ga-nai",
+      "prompt": "Tidak mungkin harga rumah di kota ini turun tiba-tiba.",
+      "answer": "この町の家の値段が急に下がるわけがない。",
+      "accepted": [
+        "このまちのいえのねだんがきゅうにさがるわけがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 値段 (ねだん) = harga; 急に (きゅうに) = tiba-tiba."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけがない — tidak mungkin .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけがない。[KS-な] + な + わけがない。[Kata Benda] + の + わけがない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "急に",
+          "kana": "きゅうに",
+          "meaning": "tiba-tiba"
+        }
+      ]
+    },
+    {
+      "id": "b54-008",
+      "patternKey": "wake-ga-nai",
+      "prompt": "Pekerjaan sebanyak ini tidak mungkin selesai dalam satu hari.",
+      "answer": "こんなに多い仕事が一日で終わるわけがない。",
+      "accepted": [
+        "こんなにおおいしごとがいちにちでおわるわけがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 多い (おおい) = banyak; 終わる (おわる) = selesai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけがない — tidak mungkin .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけがない。[KS-な] + な + わけがない。[Kata Benda] + の + わけがない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "多い",
+          "kana": "おおい",
+          "meaning": "banyak"
+        },
+        {
+          "kanji": "終わる",
+          "kana": "おわる",
+          "meaning": "selesai"
+        }
+      ]
+    },
+    {
+      "id": "b54-009",
+      "patternKey": "wake-ga-nai",
+      "prompt": "Dia yang selalu rajin tidak mungkin datang terlambat.",
+      "answer": "いつも真面目な彼が遅刻するわけがない。",
+      "accepted": [
+        "いつもまじめなかれがちこくするわけがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 真面目 (まじめ) = rajin; 遅刻 (ちこく) = terlambat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけがない — tidak mungkin .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけがない。[KS-な] + な + わけがない。[Kata Benda] + の + わけがない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "真面目",
+          "kana": "まじめ",
+          "meaning": "rajin"
+        },
+        {
+          "kanji": "遅刻",
+          "kana": "ちこく",
+          "meaning": "terlambat"
+        }
+      ]
+    },
+    {
+      "id": "b54-010",
+      "patternKey": "wake-ga-nai",
+      "prompt": "Anak sekecil itu tidak mungkin bisa mengangkat koper seberat ini.",
+      "answer": "あんな小さな子供がこんなに重い荷物を持てるわけがない。",
+      "accepted": [
+        "あんなちいさなこどもがこんなにおもいにもつをもてるわけがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 荷物 (にもつ) = barang bawaan; 重い (おもい) = berat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + わけがない — tidak mungkin .... [Kata Kerja／Kata Sifat-い bentuk biasa] + わけがない。[KS-な] + な + わけがない。[Kata Benda] + の + わけがない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang bawaan"
+        },
+        {
+          "kanji": "重い",
+          "kana": "おもい",
+          "meaning": "berat"
+        }
+      ]
+    },
+    {
+      "id": "b54-011",
+      "patternKey": "demo-okashiku-nai",
+      "prompt": "Kalau sudah selama ini lapar, wajar saja kalau dia makan banyak.",
+      "answer": "これだけお腹が空いていれば、たくさん食べてもおかしくない。",
+      "accepted": [
+        "これだけおなかがすいていれば、たくさんたべてもおかしくない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お腹が空く (おなかがすく) = lapar; たくさん = banyak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila .... Kata Kerja: [Vて] + も + おかしくない／不思議ではない。Kata Sifat-い: [Aくて] + も + おかしくない。Kata Benda／KS-な: [N／Aな] + でも + おかしくない。Contoh: 怒る → 怒ってもおかしくない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お腹が空く",
+          "kana": "おなかがすく",
+          "meaning": "lapar"
+        },
+        {
+          "kanji": "たくさん",
+          "kana": "たくさん",
+          "meaning": "banyak"
+        }
+      ]
+    },
+    {
+      "id": "b54-012",
+      "patternKey": "demo-okashiku-nai",
+      "prompt": "Kalau musim dingin sedingin ini, tidak mengherankan kalau salju turun lebat.",
+      "answer": "こんなに寒い冬なら、大雪が降っても不思議ではない。",
+      "accepted": [
+        "こんなにさむいふゆなら、おおゆきがふってもふしぎではない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大雪 (おおゆき) = salju lebat; 不思議 (ふしぎ) = mengherankan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila .... Kata Kerja: [Vて] + も + おかしくない／不思議ではない。Kata Sifat-い: [Aくて] + も + おかしくない。Kata Benda／KS-な: [N／Aな] + でも + おかしくない。Contoh: 怒る → 怒ってもおかしくない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大雪",
+          "kana": "おおゆき",
+          "meaning": "salju lebat"
+        },
+        {
+          "kanji": "不思議",
+          "kana": "ふしぎ",
+          "meaning": "mengherankan"
+        }
+      ]
+    },
+    {
+      "id": "b54-013",
+      "patternKey": "demo-okashiku-nai",
+      "prompt": "Kalau ujiannya sesulit ini, wajar saja kalau banyak yang tidak lulus.",
+      "answer": "試験がこんなに難しいなら、不合格の人が多くてもおかしくない。",
+      "accepted": [
+        "しけんがこんなにむずかしいなら、ふごうかくのひとがおおくてもおかしくない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 不合格 (ふごうかく) = tidak lulus; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila .... Kata Kerja: [Vて] + も + おかしくない／不思議ではない。Kata Sifat-い: [Aくて] + も + おかしくない。Kata Benda／KS-な: [N／Aな] + でも + おかしくない。Contoh: 怒る → 怒ってもおかしくない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "不合格",
+          "kana": "ふごうかく",
+          "meaning": "tidak lulus"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b54-014",
+      "patternKey": "demo-okashiku-nai",
+      "prompt": "Karena dia berlatih piano setiap hari, wajar saja kalau dia bisa tampil bagus di pementasan.",
+      "answer": "毎日ピアノを練習しているのだから、発表会でうまく弾けてもおかしくない。",
+      "accepted": [
+        "まいにちぴあのをれんしゅうしているのだから、はっぴょうかいでうまくひけてもおかしくない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 発表会 (はっぴょうかい) = pementasan; 弾く (ひく) = bermain (alat musik)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila .... Kata Kerja: [Vて] + も + おかしくない／不思議ではない。Kata Sifat-い: [Aくて] + も + おかしくない。Kata Benda／KS-な: [N／Aな] + でも + おかしくない。Contoh: 怒る → 怒ってもおかしくない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "発表会",
+          "kana": "はっぴょうかい",
+          "meaning": "pementasan"
+        },
+        {
+          "kanji": "弾く",
+          "kana": "ひく",
+          "meaning": "bermain (alat musik)"
+        }
+      ]
+    },
+    {
+      "id": "b54-015",
+      "patternKey": "demo-okashiku-nai",
+      "prompt": "Kalau bicaranya seperti itu, tidak mengherankan kalau dia marah.",
+      "answer": "そんな言い方をすれば、彼女が怒っても不思議ではない。",
+      "accepted": [
+        "そんないいかたをすれば、かのじょがおこってもふしぎではない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 言い方 (いいかた) = cara bicara; 怒る (おこる) = marah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila .... Kata Kerja: [Vて] + も + おかしくない／不思議ではない。Kata Sifat-い: [Aくて] + も + おかしくない。Kata Benda／KS-な: [N／Aな] + でも + おかしくない。Contoh: 怒る → 怒ってもおかしくない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "言い方",
+          "kana": "いいかた",
+          "meaning": "cara bicara"
+        },
+        {
+          "kanji": "怒る",
+          "kana": "おこる",
+          "meaning": "marah"
+        }
+      ]
+    },
+    {
+      "id": "b54-016",
+      "patternKey": "wake-ni-wa-ikanai",
+      "prompt": "Karena besok ada presentasi penting, saya tidak bisa tidur larut malam.",
+      "answer": "大切な発表が明日にあるので、夜更かしするわけにはいかない。",
+      "accepted": [
+        "たいせつなはっぴょうがあしたにあるので、よふかしするわけにはいかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 発表 (はっぴょう) = presentasi; 夜更かし (よふかし) = begadang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + わけにはいかない — tidak bisa ...; tidak mungkin untuk tidak .... Tidak bisa melakukan: [Kata Kerja bentuk kamus] + わけにはいかない。Tidak bisa tidak melakukan: [Kata Kerja bentuk-ない] + わけにはいかない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "発表",
+          "kana": "はっぴょう",
+          "meaning": "presentasi"
+        },
+        {
+          "kanji": "夜更かし",
+          "kana": "よふかし",
+          "meaning": "begadang"
+        }
+      ]
+    },
+    {
+      "id": "b54-017",
+      "patternKey": "wake-ni-wa-ikanai",
+      "prompt": "Karena sudah berjanji dengan adik, saya tidak bisa melewatkan pesta ulang tahunnya.",
+      "answer": "弟と約束したから、誕生日会を欠席するわけにはいかない。",
+      "accepted": [
+        "おとうととやくそくしたから、たんじょうびかいをけっせきするわけにはいかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 約束 (やくそく) = janji; 誕生日会 (たんじょうびかい) = pesta ulang tahun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + わけにはいかない — tidak bisa ...; tidak mungkin untuk tidak .... Tidak bisa melakukan: [Kata Kerja bentuk kamus] + わけにはいかない。Tidak bisa tidak melakukan: [Kata Kerja bentuk-ない] + わけにはいかない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "約束",
+          "kana": "やくそく",
+          "meaning": "janji"
+        },
+        {
+          "kanji": "誕生日会",
+          "kana": "たんじょうびかい",
+          "meaning": "pesta ulang tahun"
+        }
+      ]
+    },
+    {
+      "id": "b54-018",
+      "patternKey": "wake-ni-wa-ikanai",
+      "prompt": "Karena ini rahasia kantor, saya tidak bisa menceritakannya kepada siapa pun.",
+      "answer": "これは会社の秘密なので、誰にも話すわけにはいかない。",
+      "accepted": [
+        "これはかいしゃのひみつなので、だれにもはなすわけにはいかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 秘密 (ひみつ) = rahasia; 話す (はなす) = menceritakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + わけにはいかない — tidak bisa ...; tidak mungkin untuk tidak .... Tidak bisa melakukan: [Kata Kerja bentuk kamus] + わけにはいかない。Tidak bisa tidak melakukan: [Kata Kerja bentuk-ない] + わけにはいかない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "秘密",
+          "kana": "ひみつ",
+          "meaning": "rahasia"
+        },
+        {
+          "kanji": "話す",
+          "kana": "はなす",
+          "meaning": "menceritakan"
+        }
+      ]
+    },
+    {
+      "id": "b54-019",
+      "patternKey": "wake-ni-wa-ikanai",
+      "prompt": "Besok pagi saya harus berangkat cepat, jadi malam ini tidak bisa begadang.",
+      "answer": "明日の朝は早く出かけるので、今夜は徹夜するわけにはいかない。",
+      "accepted": [
+        "あしたのあさははやくでかけるので、こんやはてつやするわけにはいかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 徹夜 (てつや) = begadang semalaman; 今夜 (こんや) = malam ini."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + わけにはいかない — tidak bisa ...; tidak mungkin untuk tidak .... Tidak bisa melakukan: [Kata Kerja bentuk kamus] + わけにはいかない。Tidak bisa tidak melakukan: [Kata Kerja bentuk-ない] + わけにはいかない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "徹夜",
+          "kana": "てつや",
+          "meaning": "begadang semalaman"
+        },
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        }
+      ]
+    },
+    {
+      "id": "b54-020",
+      "patternKey": "wake-ni-wa-ikanai",
+      "prompt": "Karena alat ini milik bersama, saya tidak bisa memakainya sendirian.",
+      "answer": "この道具はみんなのものなので、一人で使うわけにはいかない。",
+      "accepted": [
+        "このどうぐはみんなのものなので、ひとりでつかうわけにはいかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道具 (どうぐ) = alat; 一人で (ひとりで) = sendirian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + わけにはいかない — tidak bisa ...; tidak mungkin untuk tidak .... Tidak bisa melakukan: [Kata Kerja bentuk kamus] + わけにはいかない。Tidak bisa tidak melakukan: [Kata Kerja bentuk-ない] + わけにはいかない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道具",
+          "kana": "どうぐ",
+          "meaning": "alat"
+        },
+        {
+          "kanji": "一人で",
+          "kana": "ひとりで",
+          "meaning": "sendirian"
+        }
+      ]
+    },
+    {
+      "id": "b54-021",
+      "patternKey": "to-wa-kagiranai",
+      "prompt": "Meskipun lulus dari universitas terkenal, belum tentu mendapat pekerjaan bagus.",
+      "answer": "有名な大学を卒業しても、いい仕事が見つかるとは限らない。",
+      "accepted": [
+        "ゆうめいなだいがくをそつぎょうしても、いいしごとがみつかるとはかぎらない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 卒業 (そつぎょう) = lulus; 見つかる (みつかる) = mendapat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + とは限らない（かぎらない） — belum tentu ...; tidak selalu .... [Kata Kerja／Kata Sifat-い bentuk biasa] + とは限らない（かぎらない／belum tentu）。[KS-な／Kata Benda] + だ + とは限らない（かぎらない／belum tentu）。Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは限らない（かぎらない／belum tentu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "卒業",
+          "kana": "そつぎょう",
+          "meaning": "lulus"
+        },
+        {
+          "kanji": "見つかる",
+          "kana": "みつかる",
+          "meaning": "mendapat"
+        }
+      ]
+    },
+    {
+      "id": "b54-022",
+      "patternKey": "to-wa-kagiranai",
+      "prompt": "Meskipun mahal, belum tentu enak.",
+      "answer": "値段が高くても、おいしいとは限らない。",
+      "accepted": [
+        "ねだんがたかくても、おいしいとはかぎらない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 値段 (ねだん) = harga; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + とは限らない（かぎらない） — belum tentu ...; tidak selalu .... [Kata Kerja／Kata Sifat-い bentuk biasa] + とは限らない（かぎらない／belum tentu）。[KS-な／Kata Benda] + だ + とは限らない（かぎらない／belum tentu）。Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは限らない（かぎらない／belum tentu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b54-023",
+      "patternKey": "to-wa-kagiranai",
+      "prompt": "Meskipun sudah berumur, belum tentu dia dewasa.",
+      "answer": "年を取っていても、考え方が大人だとは限らない。",
+      "accepted": [
+        "としをとっていても、かんがえかたがおとなだとはかぎらない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 年を取る (としをとる) = berumur; 考え方 (かんがえかた) = cara berpikir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + とは限らない（かぎらない） — belum tentu ...; tidak selalu .... [Kata Kerja／Kata Sifat-い bentuk biasa] + とは限らない（かぎらない／belum tentu）。[KS-な／Kata Benda] + だ + とは限らない（かぎらない／belum tentu）。Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは限らない（かぎらない／belum tentu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "年を取る",
+          "kana": "としをとる",
+          "meaning": "berumur"
+        },
+        {
+          "kanji": "考え方",
+          "kana": "かんがえかた",
+          "meaning": "cara berpikir"
+        }
+      ]
+    },
+    {
+      "id": "b54-024",
+      "patternKey": "to-wa-kagiranai",
+      "prompt": "Meskipun tinggal di luar negeri, belum tentu bisa berbahasa Inggris.",
+      "answer": "海外に住んでいても、英語が話せるとは限らない。",
+      "accepted": [
+        "かいがいにすんでいても、えいごがはなせるとはかぎらない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 海外 (かいがい) = luar negeri; 英語 (えいご) = bahasa Inggris."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + とは限らない（かぎらない） — belum tentu ...; tidak selalu .... [Kata Kerja／Kata Sifat-い bentuk biasa] + とは限らない（かぎらない／belum tentu）。[KS-な／Kata Benda] + だ + とは限らない（かぎらない／belum tentu）。Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは限らない（かぎらない／belum tentu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        }
+      ]
+    },
+    {
+      "id": "b54-025",
+      "patternKey": "to-wa-kagiranai",
+      "prompt": "Meskipun semua orang merekomendasikannya, belum tentu cocok untuk saya.",
+      "answer": "みんなが勧める料理でも、私に合うとは限らない。",
+      "accepted": [
+        "みんながすすめるりょうりでも、わたしにあうとはかぎらない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 勧める (すすめる) = merekomendasikan; 合う (あう) = cocok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + とは限らない（かぎらない） — belum tentu ...; tidak selalu .... [Kata Kerja／Kata Sifat-い bentuk biasa] + とは限らない（かぎらない／belum tentu）。[KS-な／Kata Benda] + だ + とは限らない（かぎらない／belum tentu）。Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは限らない（かぎらない／belum tentu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "勧める",
+          "kana": "すすめる",
+          "meaning": "merekomendasikan"
+        },
+        {
+          "kanji": "合う",
+          "kana": "あう",
+          "meaning": "cocok"
+        }
+      ]
+    },
+    {
+      "id": "b54-026",
+      "patternKey": "koto-wa-nai",
+      "prompt": "Anda tidak perlu menunggu di sini.",
+      "answer": "ここで待つことはない。",
+      "accepted": [
+        "ここでまつことはない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 待つ (まつ) = menunggu; ここ = di sini."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ことはない — tidak perlu .... [Kata Kerja bentuk kamus] + ことはない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "待つ",
+          "kana": "まつ",
+          "meaning": "menunggu"
+        },
+        {
+          "kanji": "ここ",
+          "kana": "ここ",
+          "meaning": "di sini"
+        }
+      ]
+    },
+    {
+      "id": "b54-027",
+      "patternKey": "koto-wa-nai",
+      "prompt": "Karena harganya cukup mahal, tidak perlu membeli dua.",
+      "answer": "値段が高いので、二つ買うことはない。",
+      "accepted": [
+        "ねだんがたかいので、ふたつかうことはない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 二つ (ふたつ) = dua buah; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ことはない — tidak perlu .... [Kata Kerja bentuk kamus] + ことはない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "二つ",
+          "kana": "ふたつ",
+          "meaning": "dua buah"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b54-028",
+      "patternKey": "koto-wa-nai",
+      "prompt": "Kamu tidak perlu meminta maaf terus-menerus.",
+      "answer": "何度も謝ることはない。",
+      "accepted": [
+        "なんどもあやまることはない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 謝る (あやまる) = meminta maaf; 何度も (なんども) = berkali-kali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ことはない — tidak perlu .... [Kata Kerja bentuk kamus] + ことはない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "謝る",
+          "kana": "あやまる",
+          "meaning": "meminta maaf"
+        },
+        {
+          "kanji": "何度も",
+          "kana": "なんども",
+          "meaning": "berkali-kali"
+        }
+      ]
+    },
+    {
+      "id": "b54-029",
+      "patternKey": "koto-wa-nai",
+      "prompt": "Karena nanti saya yang mengantar, kamu tidak perlu menyewa mobil.",
+      "answer": "後で送ってあげるから、車を借りることはない。",
+      "accepted": [
+        "あとでおくってあげるから、くるまをかりることはない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 送る (おくる) = mengantar; 借りる (かりる) = menyewa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ことはない — tidak perlu .... [Kata Kerja bentuk kamus] + ことはない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "送る",
+          "kana": "おくる",
+          "meaning": "mengantar"
+        },
+        {
+          "kanji": "借りる",
+          "kana": "かりる",
+          "meaning": "menyewa"
+        }
+      ]
+    },
+    {
+      "id": "b54-030",
+      "patternKey": "koto-wa-nai",
+      "prompt": "Karena dia sudah minta maaf, tidak perlu marah terus.",
+      "answer": "彼が謝ったのだから、そんなに怒ることはない。",
+      "accepted": [
+        "かれがあやまったのだから、そんなにおこることはない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 怒る (おこる) = marah; そんなに = begitu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ことはない — tidak perlu .... [Kata Kerja bentuk kamus] + ことはない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "怒る",
+          "kana": "おこる",
+          "meaning": "marah"
+        },
+        {
+          "kanji": "そんなに",
+          "kana": "そんなに",
+          "meaning": "begitu"
+        }
+      ]
+    },
+    {
+      "id": "b54-031",
+      "patternKey": "totan",
+      "prompt": "Begitu saya duduk di kursi, telepon langsung berdering.",
+      "answer": "椅子に座ったとたん、電話が鳴り始めた。",
+      "accepted": [
+        "いすにすわったとたん、でんわがなりはじめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 椅子 (いす) = kursi; 鳴り始める (なりはじめる) = mulai berbunyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た + とたん（に） — begitu ... langsung .... [Kata Kerja bentuk-た] + とたん（に）、[kejadian yang langsung terjadi]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "鳴り始める",
+          "kana": "なりはじめる",
+          "meaning": "mulai berbunyi"
+        }
+      ]
+    },
+    {
+      "id": "b54-032",
+      "patternKey": "totan",
+      "prompt": "Begitu makan sup pedas, keringat langsung keluar.",
+      "answer": "辛いスープを飲んだとたん、汗が出てきた。",
+      "accepted": [
+        "からいすーぷをのんだとたん、あせがでてきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 辛い (からい) = pedas; 汗 (あせ) = keringat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た + とたん（に） — begitu ... langsung .... [Kata Kerja bentuk-た] + とたん（に）、[kejadian yang langsung terjadi]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "辛い",
+          "kana": "からい",
+          "meaning": "pedas"
+        },
+        {
+          "kanji": "汗",
+          "kana": "あせ",
+          "meaning": "keringat"
+        }
+      ]
+    },
+    {
+      "id": "b54-033",
+      "patternKey": "totan",
+      "prompt": "Begitu mendengar kabar itu, wajahnya langsung berubah pucat.",
+      "answer": "その知らせを聞いたとたん、彼の顔色が変わった。",
+      "accepted": [
+        "そのしらせをきいたとたん、かれのかおいろがかわった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 知らせ (しらせ) = kabar; 顔色 (かおいろ) = warna wajah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た + とたん（に） — begitu ... langsung .... [Kata Kerja bentuk-た] + とたん（に）、[kejadian yang langsung terjadi]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "知らせ",
+          "kana": "しらせ",
+          "meaning": "kabar"
+        },
+        {
+          "kanji": "顔色",
+          "kana": "かおいろ",
+          "meaning": "warna wajah"
+        }
+      ]
+    },
+    {
+      "id": "b54-034",
+      "patternKey": "totan",
+      "prompt": "Begitu saya menekan tombol, pintu langsung terbuka.",
+      "answer": "ボタンを押したとたん、ドアが開いた。",
+      "accepted": [
+        "ぼたんをおしたとたん、どあがあいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ボタン = tombol; 押す (おす) = menekan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た + とたん（に） — begitu ... langsung .... [Kata Kerja bentuk-た] + とたん（に）、[kejadian yang langsung terjadi]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ボタン",
+          "kana": "ボタン",
+          "meaning": "tombol"
+        },
+        {
+          "kanji": "押す",
+          "kana": "おす",
+          "meaning": "menekan"
+        }
+      ]
+    },
+    {
+      "id": "b54-035",
+      "patternKey": "totan",
+      "prompt": "Begitu lampu padam, ruangan langsung hening.",
+      "answer": "電気が消えたとたん、部屋が静かになった。",
+      "accepted": [
+        "でんきがきえたとたん、へやがしずかになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 消える (きえる) = padam; 静か (しずか) = hening."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た + とたん（に） — begitu ... langsung .... [Kata Kerja bentuk-た] + とたん（に）、[kejadian yang langsung terjadi]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "消える",
+          "kana": "きえる",
+          "meaning": "padam"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "hening"
+        }
+      ]
+    },
+    {
+      "id": "b54-036",
+      "patternKey": "sai-ni",
+      "prompt": "Pada saat mendaftar keanggotaan, silakan tunjukkan kartu identitas.",
+      "answer": "会員登録の際に、身分証明書を見せてください。",
+      "accepted": [
+        "かいいんとうろくのさいに、みぶんしょうめいしょをみせてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会員登録 (かいいんとうろく) = pendaftaran anggota; 身分証明書 (みぶんしょうめいしょ) = kartu identitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal). Kata Kerja: [bentuk kamus／bentuk-た] + 際に。Kata Benda: [Kata Benda] + の + 際に。Instruksi atau pemberitahuan: ～際は juga sering digunakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会員登録",
+          "kana": "かいいんとうろく",
+          "meaning": "pendaftaran anggota"
+        },
+        {
+          "kanji": "身分証明書",
+          "kana": "みぶんしょうめいしょ",
+          "meaning": "kartu identitas"
+        }
+      ]
+    },
+    {
+      "id": "b54-037",
+      "patternKey": "sai-ni",
+      "prompt": "Pada saat berangkat ke luar negeri, mohon periksa masa berlaku paspor.",
+      "answer": "海外へ行く際に、パスポートの期限を確認してください。",
+      "accepted": [
+        "かいがいへいくさいに、ぱすぽーとのきげんをかくにんしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 期限 (きげん) = masa berlaku; 確認 (かくにん) = memeriksa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal). Kata Kerja: [bentuk kamus／bentuk-た] + 際に。Kata Benda: [Kata Benda] + の + 際に。Instruksi atau pemberitahuan: ～際は juga sering digunakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "期限",
+          "kana": "きげん",
+          "meaning": "masa berlaku"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "memeriksa"
+        }
+      ]
+    },
+    {
+      "id": "b54-038",
+      "patternKey": "sai-ni",
+      "prompt": "Pada saat membeli barang di toko, saya mendapat potongan harga.",
+      "answer": "店で買い物をした際に、割引券をもらいました。",
+      "accepted": [
+        "みせでかいものをしたさいに、わりびきけんをもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 割引券 (わりびきけん) = kupon diskon; もらう = mendapat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal). Kata Kerja: [bentuk kamus／bentuk-た] + 際に。Kata Benda: [Kata Benda] + の + 際に。Instruksi atau pemberitahuan: ～際は juga sering digunakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "割引券",
+          "kana": "わりびきけん",
+          "meaning": "kupon diskon"
+        },
+        {
+          "kanji": "もらう",
+          "kana": "もらう",
+          "meaning": "mendapat"
+        }
+      ]
+    },
+    {
+      "id": "b54-039",
+      "patternKey": "sai-ni",
+      "prompt": "Pada saat mendaftar ke universitas, saya perlu menulis alasan.",
+      "answer": "大学に出願する際に、志望理由を書く必要がある。",
+      "accepted": [
+        "だいがくにしゅつがんするさいに、しぼうりゆうをかくひつようがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出願 (しゅつがん) = mendaftar; 志望理由 (しぼうりゆう) = alasan mendaftar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal). Kata Kerja: [bentuk kamus／bentuk-た] + 際に。Kata Benda: [Kata Benda] + の + 際に。Instruksi atau pemberitahuan: ～際は juga sering digunakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出願",
+          "kana": "しゅつがん",
+          "meaning": "mendaftar"
+        },
+        {
+          "kanji": "志望理由",
+          "kana": "しぼうりゆう",
+          "meaning": "alasan mendaftar"
+        }
+      ]
+    },
+    {
+      "id": "b54-040",
+      "patternKey": "sai-ni",
+      "prompt": "Pada saat bertemu pertama kali, dia memberi salam dengan sopan.",
+      "answer": "初めてお会いした際に、丁寧にあいさつをされました。",
+      "accepted": [
+        "はじめておあいしたさいに、ていねいにあいさつをされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 丁寧 (ていねい) = sopan; あいさつ = salam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal). Kata Kerja: [bentuk kamus／bentuk-た] + 際に。Kata Benda: [Kata Benda] + の + 際に。Instruksi atau pemberitahuan: ～際は juga sering digunakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "丁寧",
+          "kana": "ていねい",
+          "meaning": "sopan"
+        },
+        {
+          "kanji": "あいさつ",
+          "kana": "あいさつ",
+          "meaning": "salam"
+        }
+      ]
+    },
+    {
+      "id": "b54-041",
+      "patternKey": "tokoro-datta",
+      "prompt": "Karena terburu-buru, saya hampir saja lupa mematikan kompor.",
+      "answer": "急いでいたので、コンロの火を消すところだった。",
+      "accepted": [
+        "いそいでいたので、こんろのひをけすところだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コンロ = kompor; 消す (けす) = mematikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi). [Kata Kerja bentuk kamus] + ところだった。Sering diperkuat dengan もう少しで（もうすこしで／sedikit lagi） atau 危うく（あやうく／nyaris; hampir saja）。Bentuk sopan: ～ところでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コンロ",
+          "kana": "コンロ",
+          "meaning": "kompor"
+        },
+        {
+          "kanji": "消す",
+          "kana": "けす",
+          "meaning": "mematikan"
+        }
+      ]
+    },
+    {
+      "id": "b54-042",
+      "patternKey": "tokoro-datta",
+      "prompt": "Kalau tidak ditolong teman, saya hampir saja jatuh di tangga.",
+      "answer": "友達に助けられなかったら、階段で転ぶところだった。",
+      "accepted": [
+        "ともだちにたすけられなかったら、かいだんでころぶところだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 階段 (かいだん) = tangga; 転ぶ (ころぶ) = jatuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi). [Kata Kerja bentuk kamus] + ところだった。Sering diperkuat dengan もう少しで（もうすこしで／sedikit lagi） atau 危うく（あやうく／nyaris; hampir saja）。Bentuk sopan: ～ところでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "階段",
+          "kana": "かいだん",
+          "meaning": "tangga"
+        },
+        {
+          "kanji": "転ぶ",
+          "kana": "ころぶ",
+          "meaning": "jatuh"
+        }
+      ]
+    },
+    {
+      "id": "b54-043",
+      "patternKey": "tokoro-datta",
+      "prompt": "Saya hampir saja salah naik kereta yang menuju ke utara.",
+      "answer": "北へ行く電車に間違えて乗るところだった。",
+      "accepted": [
+        "きたへいくでんしゃにまちがえてのるところだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 北 (きた) = utara; 間違える (まちがえる) = salah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi). [Kata Kerja bentuk kamus] + ところだった。Sering diperkuat dengan もう少しで（もうすこしで／sedikit lagi） atau 危うく（あやうく／nyaris; hampir saja）。Bentuk sopan: ～ところでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "北",
+          "kana": "きた",
+          "meaning": "utara"
+        },
+        {
+          "kanji": "間違える",
+          "kana": "まちがえる",
+          "meaning": "salah"
+        }
+      ]
+    },
+    {
+      "id": "b54-044",
+      "patternKey": "tokoro-datta",
+      "prompt": "Karena terlalu lelah, saya hampir saja tertidur di depan komputer.",
+      "answer": "疲れすぎていたので、パソコンの前で眠るところだった。",
+      "accepted": [
+        "つかれすぎていたので、ぱそこんのまえでねむるところだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 疲れすぎる (つかれすぎる) = terlalu lelah; 眠る (ねむる) = tertidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi). [Kata Kerja bentuk kamus] + ところだった。Sering diperkuat dengan もう少しで（もうすこしで／sedikit lagi） atau 危うく（あやうく／nyaris; hampir saja）。Bentuk sopan: ～ところでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "疲れすぎる",
+          "kana": "つかれすぎる",
+          "meaning": "terlalu lelah"
+        },
+        {
+          "kanji": "眠る",
+          "kana": "ねむる",
+          "meaning": "tertidur"
+        }
+      ]
+    },
+    {
+      "id": "b54-045",
+      "patternKey": "tokoro-datta",
+      "prompt": "Saya hampir saja menyebut nama yang salah saat memperkenalkan diri.",
+      "answer": "自己紹介のとき、名前を間違えるところだった。",
+      "accepted": [
+        "じこしょうかいのとき、なまえをまちがえるところだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自己紹介 (じこしょうかい) = memperkenalkan diri; 間違える (まちがえる) = salah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi). [Kata Kerja bentuk kamus] + ところだった。Sering diperkuat dengan もう少しで（もうすこしで／sedikit lagi） atau 危うく（あやうく／nyaris; hampir saja）。Bentuk sopan: ～ところでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自己紹介",
+          "kana": "じこしょうかい",
+          "meaning": "memperkenalkan diri"
+        },
+        {
+          "kanji": "間違える",
+          "kana": "まちがえる",
+          "meaning": "salah"
+        }
+      ]
+    },
+    {
+      "id": "b54-046",
+      "patternKey": "nai-kagiri",
+      "prompt": "Kecuali ada izin dari kepala sekolah, kita tidak bisa menggunakan ruangan ini.",
+      "answer": "校長先生の許可がない限り、この部屋は使えません。",
+      "accepted": [
+        "こうちょうせんせいのきょかがないかぎり、このへやはつかえません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 許可 (きょか) = izin; 校長先生 (こうちょうせんせい) = kepala sekolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika .... [Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。[Kata Benda／KS-な] + でない限り（でないかぎり／selama bukan）。Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "許可",
+          "kana": "きょか",
+          "meaning": "izin"
+        },
+        {
+          "kanji": "校長先生",
+          "kana": "こうちょうせんせい",
+          "meaning": "kepala sekolah"
+        }
+      ]
+    },
+    {
+      "id": "b54-047",
+      "patternKey": "nai-kagiri",
+      "prompt": "Selama sakitnya belum sembuh, dia tidak bisa kembali bekerja.",
+      "answer": "病気が治らない限り、彼は仕事に戻れない。",
+      "accepted": [
+        "びょうきがなおらないかぎり、かれはしごとにもどれない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 病気 (びょうき) = penyakit; 治る (なおる) = sembuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika .... [Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。[Kata Benda／KS-な] + でない限り（でないかぎり／selama bukan）。Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "病気",
+          "kana": "びょうき",
+          "meaning": "penyakit"
+        },
+        {
+          "kanji": "治る",
+          "kana": "なおる",
+          "meaning": "sembuh"
+        }
+      ]
+    },
+    {
+      "id": "b54-048",
+      "patternKey": "nai-kagiri",
+      "prompt": "Kecuali kamu datang sendiri, kami tidak bisa memulai rapat.",
+      "answer": "あなたが自分で来ない限り、会議を始められません。",
+      "accepted": [
+        "あなたがじぶんでこないかぎり、かいぎをはじめられません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議 (かいぎ) = rapat; 始める (はじめる) = memulai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika .... [Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。[Kata Benda／KS-な] + でない限り（でないかぎり／selama bukan）。Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "始める",
+          "kana": "はじめる",
+          "meaning": "memulai"
+        }
+      ]
+    },
+    {
+      "id": "b54-049",
+      "patternKey": "nai-kagiri",
+      "prompt": "Selama harganya tidak turun, saya tidak akan membeli rumah itu.",
+      "answer": "値段が下がらない限り、あの家は買わない。",
+      "accepted": [
+        "ねだんがさがらないかぎり、あのいえはかわない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 下がる (さがる) = turun; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika .... [Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。[Kata Benda／KS-な] + でない限り（でないかぎり／selama bukan）。Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "下がる",
+          "kana": "さがる",
+          "meaning": "turun"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b54-050",
+      "patternKey": "nai-kagiri",
+      "prompt": "Kecuali ada masalah besar, rencana ini tetap dijalankan.",
+      "answer": "大きな問題が出ない限り、この計画は実行する。",
+      "accepted": [
+        "おおきなもんだいがでないかぎり、このけいかくはじっこうする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 計画 (けいかく) = rencana; 実行 (じっこう) = menjalankan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika .... [Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。[Kata Benda／KS-な] + でない限り（でないかぎり／selama bukan）。Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "実行",
+          "kana": "じっこう",
+          "meaning": "menjalankan"
+        }
+      ]
+    }
+  ]
+}

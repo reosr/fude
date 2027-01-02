@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 75,
+  "title": "Kosakata N3 17: Pertanian, Hasil Panen, dan Perikanan",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 3,
+      "lesson-2": 3,
+      "lesson-3": 3,
+      "lesson-4": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Kondisi tanah, lahan, dan sarana pertanian",
+      "grammarIndex": 0,
+      "sourcePattern": "Kondisi tanah, lahan, dan sarana pertanian"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Persiapan sawah dan budidaya padi",
+      "grammarIndex": 1,
+      "sourcePattern": "Persiapan sawah dan budidaya padi"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Perawatan tanaman dan distribusi hasil pertanian",
+      "grammarIndex": 2,
+      "sourcePattern": "Perawatan tanaman dan distribusi hasil pertanian"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Hasil panen dan jumlah tangkapan",
+      "grammarIndex": 3,
+      "sourcePattern": "Hasil panen dan jumlah tangkapan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Industri perikanan dan kegiatan nelayan",
+      "grammarIndex": 4,
+      "sourcePattern": "Industri perikanan dan kegiatan nelayan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b75-001",
+      "patternKey": "lesson-0",
+      "prompt": "Petani memeriksa kondisi tanah lalu menaburkan pupuk.",
+      "answer": "農家は土壌を調べてから肥料をまいた。",
+      "accepted": [
+        "のうかはどじょうをしらべてからひりょうをまいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 土壌 (どじょう) = tanah; 肥料 (ひりょう) = pupuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani/pelaku] は + 肥料（ひりょう／pupuk）を + まく（menaburkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "土壌",
+          "kana": "どじょう",
+          "meaning": "tanah"
+        },
+        {
+          "kanji": "肥料",
+          "kana": "ひりょう",
+          "meaning": "pupuk"
+        }
+      ]
+    },
+    {
+      "id": "b75-002",
+      "patternKey": "lesson-0",
+      "prompt": "Varietas padi yang baru dilindungi dari hama dengan pestisida.",
+      "answer": "新しい品種の稲を農薬で守っている。",
+      "accepted": [
+        "あたらしいひんしゅのいねをのうやくでまもっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 品種 (ひんしゅ) = varietas; 農薬 (のうやく) = pestisida."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani/pelaku] は + 肥料（ひりょう／pupuk）を + まく（menaburkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "品種",
+          "kana": "ひんしゅ",
+          "meaning": "varietas"
+        },
+        {
+          "kanji": "農薬",
+          "kana": "のうやく",
+          "meaning": "pestisida"
+        }
+      ]
+    },
+    {
+      "id": "b75-003",
+      "patternKey": "lesson-0",
+      "prompt": "Di lahan pertanian itu ada rumah kaca untuk sayuran.",
+      "answer": "あの農地には野菜のための温室がある。",
+      "accepted": [
+        "あののうちにはやさいのためのおんしつがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 農地 (のうち) = lahan pertanian; 温室 (おんしつ) = rumah kaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani/pelaku] は + 肥料（ひりょう／pupuk）を + まく（menaburkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "農地",
+          "kana": "のうち",
+          "meaning": "lahan pertanian"
+        },
+        {
+          "kanji": "温室",
+          "kana": "おんしつ",
+          "meaning": "rumah kaca"
+        }
+      ]
+    },
+    {
+      "id": "b75-004",
+      "patternKey": "lesson-1",
+      "prompt": "Sebelum penanaman bibit padi, petani membajak sawah.",
+      "answer": "田植えの前に、農家は田んぼを耕す。",
+      "accepted": [
+        "たうえのまえに、のうかはたんぼをたがやす。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 田植え (たうえ) = penanaman bibit padi; 田んぼ (たんぼ) = sawah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani/pelaku] は + 田んぼ（たんぼ／sawah）に + 水（みず／air）を + 入れる（いれる／memasukkan atau mengalirkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "田植え",
+          "kana": "たうえ",
+          "meaning": "penanaman bibit padi"
+        },
+        {
+          "kanji": "田んぼ",
+          "kana": "たんぼ",
+          "meaning": "sawah"
+        }
+      ]
+    },
+    {
+      "id": "b75-005",
+      "patternKey": "lesson-1",
+      "prompt": "Budidaya padi dimulai dari penaburan benih.",
+      "answer": "稲作は種まきから始まる。",
+      "accepted": [
+        "いなさくはたねまきからはじまる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 稲作 (いなさく) = budidaya padi; 種まき (たねまき) = penaburan benih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani/pelaku] は + 田んぼ（たんぼ／sawah）に + 水（みず／air）を + 入れる（いれる／memasukkan atau mengalirkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "稲作",
+          "kana": "いなさく",
+          "meaning": "budidaya padi"
+        },
+        {
+          "kanji": "種まき",
+          "kana": "たねまき",
+          "meaning": "penaburan benih"
+        }
+      ]
+    },
+    {
+      "id": "b75-006",
+      "patternKey": "lesson-1",
+      "prompt": "Di desa itu mereka membudidayakan padi, dan penanaman bibit padi dimulai bulan Mei.",
+      "answer": "その村では米を栽培しており、田植えは五月に始まる。",
+      "accepted": [
+        "そのむらではこめをさいばいしており、たうえはごがつにはじまる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 栽培する (さいばいする) = membudidayakan; 田植え (たうえ) = penanaman bibit padi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani/pelaku] は + 田んぼ（たんぼ／sawah）に + 水（みず／air）を + 入れる（いれる／memasukkan atau mengalirkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "栽培する",
+          "kana": "さいばいする",
+          "meaning": "membudidayakan"
+        },
+        {
+          "kanji": "田植え",
+          "kana": "たうえ",
+          "meaning": "penanaman bibit padi"
+        }
+      ]
+    },
+    {
+      "id": "b75-007",
+      "patternKey": "lesson-2",
+      "prompt": "Petani menanam bibit pohon buah di lereng bukit.",
+      "answer": "農家は丘の斜面に果樹の苗木を植え付けた。",
+      "accepted": [
+        "のうかはおかのしゃめんにかじゅのなえぎをうえつけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 果樹 (かじゅ) = pohon buah; 植え付ける (うえつける) = menanam bibit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani] は + 苗木（なえぎ／bibit pohon）を + 植え付ける（うえつける／menanam）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "果樹",
+          "kana": "かじゅ",
+          "meaning": "pohon buah"
+        },
+        {
+          "kanji": "植え付ける",
+          "kana": "うえつける",
+          "meaning": "menanam bibit"
+        }
+      ]
+    },
+    {
+      "id": "b75-008",
+      "patternKey": "lesson-2",
+      "prompt": "Koperasi pertanian membantu para petani membesarkan bibit.",
+      "answer": "農協は農家が苗を育成するのを手伝っている。",
+      "accepted": [
+        "のうきょうはのうかがなえをいくせいするのをてつだっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 農協 (のうきょう) = koperasi pertanian; 育成する (いくせいする) = membesarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani] は + 苗木（なえぎ／bibit pohon）を + 植え付ける（うえつける／menanam）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "農協",
+          "kana": "のうきょう",
+          "meaning": "koperasi pertanian"
+        },
+        {
+          "kanji": "育成する",
+          "kana": "いくせいする",
+          "meaning": "membesarkan"
+        }
+      ]
+    },
+    {
+      "id": "b75-009",
+      "patternKey": "lesson-2",
+      "prompt": "Hasil pertanian segar dikirim ke kota setiap pagi.",
+      "answer": "新鮮な農産物が毎朝、町へ出荷される。",
+      "accepted": [
+        "しんせんなのうさんぶつがまいあさ、まちへしゅっかされる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 農産物 (のうさんぶつ) = hasil pertanian; 出荷する (しゅっかする) = mengirim hasil produksi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petani] は + 苗木（なえぎ／bibit pohon）を + 植え付ける（うえつける／menanam）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "農産物",
+          "kana": "のうさんぶつ",
+          "meaning": "hasil pertanian"
+        },
+        {
+          "kanji": "出荷する",
+          "kana": "しゅっかする",
+          "meaning": "mengirim hasil produksi"
+        }
+      ]
+    },
+    {
+      "id": "b75-010",
+      "patternKey": "lesson-3",
+      "prompt": "Karena buahnya berbuah lebat, tahun ini panen melimpah.",
+      "answer": "果物がよく実ったので、今年は豊作だ。",
+      "accepted": [
+        "くだものがよくみのったので、ことしはほうさくだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 実る (みのる) = berbuah; 豊作 (ほうさく) = panen melimpah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tahun/daerah] は + 豊作（ほうさく／panen melimpah）／不作（ふさく／hasil panen buruk）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "実る",
+          "kana": "みのる",
+          "meaning": "berbuah"
+        },
+        {
+          "kanji": "豊作",
+          "kana": "ほうさく",
+          "meaning": "panen melimpah"
+        }
+      ]
+    },
+    {
+      "id": "b75-011",
+      "patternKey": "lesson-3",
+      "prompt": "Cuaca buruk menyebabkan hasil panen buruk, dan di daerah utara terjadi gagal panen berat.",
+      "answer": "悪天候で不作になり、北部では凶作になった。",
+      "accepted": [
+        "あくてんこうでふさくになり、ほくぶではきょうさくになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 不作 (ふさく) = hasil panen buruk; 凶作 (きょうさく) = gagal panen berat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tahun/daerah] は + 豊作（ほうさく／panen melimpah）／不作（ふさく／hasil panen buruk）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "不作",
+          "kana": "ふさく",
+          "meaning": "hasil panen buruk"
+        },
+        {
+          "kanji": "凶作",
+          "kana": "きょうさく",
+          "meaning": "gagal panen berat"
+        }
+      ]
+    },
+    {
+      "id": "b75-012",
+      "patternKey": "lesson-3",
+      "prompt": "Tahun ini jumlah hasil panen meningkat, tetapi jumlah tangkapan ikan menurun.",
+      "answer": "今年は収穫量が増えたが、漁獲量はへった。",
+      "accepted": [
+        "ことしはしゅうかくりょうがふえたが、ぎょかくりょうはへった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 収穫量 (しゅうかくりょう) = jumlah hasil panen; 漁獲量 (ぎょかくりょう) = jumlah tangkapan ikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tahun/daerah] は + 豊作（ほうさく／panen melimpah）／不作（ふさく／hasil panen buruk）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "収穫量",
+          "kana": "しゅうかくりょう",
+          "meaning": "jumlah hasil panen"
+        },
+        {
+          "kanji": "漁獲量",
+          "kana": "ぎょかくりょう",
+          "meaning": "jumlah tangkapan ikan"
+        }
+      ]
+    },
+    {
+      "id": "b75-013",
+      "patternKey": "lesson-4",
+      "prompt": "Para nelayan mencari nafkah dari perikanan.",
+      "answer": "漁師たちは漁業で生計を立てている。",
+      "accepted": [
+        "りょうしたちはぎょぎょうでせいけいをたてている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 漁師 (りょうし) = nelayan; 漁業 (ぎょぎょう) = perikanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "漁業（ぎょぎょう／perikanan）が + 盛ん（さかん／aktif atau berkembang pesat）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "漁師",
+          "kana": "りょうし",
+          "meaning": "nelayan"
+        },
+        {
+          "kanji": "漁業",
+          "kana": "ぎょぎょう",
+          "meaning": "perikanan"
+        }
+      ]
+    },
+    {
+      "id": "b75-014",
+      "patternKey": "lesson-4",
+      "prompt": "Berkat membudidayakan ikan, industri perikanan dan hasil laut berkembang.",
+      "answer": "魚を養殖するおかげで、水産業が発展した。",
+      "accepted": [
+        "さかなをようしょくするおかげで、すいさんぎょうがはってんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 養殖する (ようしょくする) = membudidayakan ikan; 水産業 (すいさんぎょう) = industri perikanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "漁業（ぎょぎょう／perikanan）が + 盛ん（さかん／aktif atau berkembang pesat）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "養殖する",
+          "kana": "ようしょくする",
+          "meaning": "membudidayakan ikan"
+        },
+        {
+          "kanji": "水産業",
+          "kana": "すいさんぎょう",
+          "meaning": "industri perikanan"
+        }
+      ]
+    },
+    {
+      "id": "b75-015",
+      "patternKey": "lesson-4",
+      "prompt": "Di pelabuhan perikanan, kapal-kapal penangkap ikan berjajar berhenti.",
+      "answer": "漁港には漁船が並んで停まっている。",
+      "accepted": [
+        "ぎょこうにはぎょせんがならんでとまっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 漁港 (ぎょこう) = pelabuhan perikanan; 漁船 (ぎょせん) = kapal penangkap ikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "漁業（ぎょぎょう／perikanan）が + 盛ん（さかん／aktif atau berkembang pesat）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "漁港",
+          "kana": "ぎょこう",
+          "meaning": "pelabuhan perikanan"
+        },
+        {
+          "kanji": "漁船",
+          "kana": "ぎょせん",
+          "meaning": "kapal penangkap ikan"
+        }
+      ]
+    }
+  ]
+}

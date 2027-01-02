@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 80,
+  "title": "Kosakata N3 22: Berita, Jurnalistik, dan Penerbitan",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 3,
+      "lesson-5": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Pemberitaan, laporan, dan media massa",
+      "grammarIndex": 0,
+      "sourcePattern": "Pemberitaan, laporan, dan media massa"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Peliputan dan sumber informasi",
+      "grammarIndex": 1,
+      "sourcePattern": "Peliputan dan sumber informasi"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Penerbitan dan penyuntingan",
+      "grammarIndex": 2,
+      "sourcePattern": "Penerbitan dan penyuntingan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Terbitan berkala dan susunan tulisan",
+      "grammarIndex": 3,
+      "sourcePattern": "Terbitan berkala dan susunan tulisan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Pembaca dan penyebaran tulisan",
+      "grammarIndex": 4,
+      "sourcePattern": "Pembaca dan penyebaran tulisan"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Penyiaran, pengumuman, dan distribusi konten",
+      "grammarIndex": 5,
+      "sourcePattern": "Penyiaran, pengumuman, dan distribusi konten"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b80-001",
+      "patternKey": "lesson-0",
+      "prompt": "Perusahaan surat kabar itu memberitakan insiden tersebut dengan cepat.",
+      "answer": "その新聞社は事件をすぐに報道した。",
+      "accepted": [
+        "そのしんぶんしゃはじけんをすぐにほうどうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新聞社 (しんぶんしゃ) = perusahaan surat kabar; 報道する (ほうどうする) = memberitakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Hasil/kegiatan] を + 報告する（ほうこくする／melaporkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新聞社",
+          "kana": "しんぶんしゃ",
+          "meaning": "perusahaan surat kabar"
+        },
+        {
+          "kanji": "報道する",
+          "kana": "ほうどうする",
+          "meaning": "memberitakan"
+        }
+      ]
+    },
+    {
+      "id": "b80-002",
+      "patternKey": "lesson-0",
+      "prompt": "Lembaga media massa melaporkan hasil penyelidikan kepada masyarakat.",
+      "answer": "報道機関が調査の結果を報告した。",
+      "accepted": [
+        "ほうどうきかんがちょうさのけっかをほうこくした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 報道機関 (ほうどうきかん) = lembaga media massa; 報告 (ほうこく) = laporan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Hasil/kegiatan] を + 報告する（ほうこくする／melaporkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "報道機関",
+          "kana": "ほうどうきかん",
+          "meaning": "lembaga media massa"
+        },
+        {
+          "kanji": "報告",
+          "kana": "ほうこく",
+          "meaning": "laporan"
+        }
+      ]
+    },
+    {
+      "id": "b80-003",
+      "patternKey": "lesson-0",
+      "prompt": "Surat kabar memberitakan bencana itu, dan pemberitaannya menuai kritik.",
+      "answer": "新聞が災害を報道し、その報道に批判が集まった。",
+      "accepted": [
+        "しんぶんがさいがいをほうどうし、そのほうどうにひはんがあつまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 報道する (ほうどうする) = memberitakan; 報道 (ほうどう) = pemberitaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Hasil/kegiatan] を + 報告する（ほうこくする／melaporkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "報道する",
+          "kana": "ほうどうする",
+          "meaning": "memberitakan"
+        },
+        {
+          "kanji": "報道",
+          "kana": "ほうどう",
+          "meaning": "pemberitaan"
+        }
+      ]
+    },
+    {
+      "id": "b80-004",
+      "patternKey": "lesson-1",
+      "prompt": "Wartawan melakukan peliputan di lokasi dan memastikan sumber informasinya.",
+      "answer": "記者は現場で取材し、情報源を確かめた。",
+      "accepted": [
+        "きしゃはげんばでしゅざいし、じょうほうげんをたしかめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 取材する (しゅざいする) = melakukan peliputan; 情報源 (じょうほうげん) = sumber informasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jurnalis] は + 現場（げんば／lokasi kejadian）で + 取材する（しゅざいする／melakukan peliputan atau mencari informasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "取材する",
+          "kana": "しゅざいする",
+          "meaning": "melakukan peliputan"
+        },
+        {
+          "kanji": "情報源",
+          "kana": "じょうほうげん",
+          "meaning": "sumber informasi"
+        }
+      ]
+    },
+    {
+      "id": "b80-005",
+      "patternKey": "lesson-1",
+      "prompt": "Berita kilat itu ditulis langsung oleh penulis artikel tersebut.",
+      "answer": "速報の記事は筆者が直接書いた。",
+      "accepted": [
+        "そくほうのきじはひっしゃがちょくせつかいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 速報 (そくほう) = berita kilat; 筆者 (ひっしゃ) = penulis tulisan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jurnalis] は + 現場（げんば／lokasi kejadian）で + 取材する（しゅざいする／melakukan peliputan atau mencari informasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "速報",
+          "kana": "そくほう",
+          "meaning": "berita kilat"
+        },
+        {
+          "kanji": "筆者",
+          "kana": "ひっしゃ",
+          "meaning": "penulis tulisan"
+        }
+      ]
+    },
+    {
+      "id": "b80-006",
+      "patternKey": "lesson-2",
+      "prompt": "Editor memeriksa naskah yang dikirim penulis.",
+      "answer": "編集者は届いた原稿に目を通した。",
+      "accepted": [
+        "へんしゅうしゃはとどいたげんこうにめをとおした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 編集者 (へんしゅうしゃ) = editor; 原稿 (げんこう) = naskah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penulis] は + 原稿（げんこう／naskah）を + 出版社（しゅっぱんしゃ／penerbit）に + 送る（おくる／mengirim）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "編集者",
+          "kana": "へんしゅうしゃ",
+          "meaning": "editor"
+        },
+        {
+          "kanji": "原稿",
+          "kana": "げんこう",
+          "meaning": "naskah"
+        }
+      ]
+    },
+    {
+      "id": "b80-007",
+      "patternKey": "lesson-2",
+      "prompt": "Penerbit memutuskan akan menerbitkan buku itu bulan depan.",
+      "answer": "出版社は来月、その書籍を出版すると決めた。",
+      "accepted": [
+        "しゅっぱんしゃはらいげつ、そのしょせきをしゅっぱんするときめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出版社 (しゅっぱんしゃ) = penerbit; 出版 (しゅっぱん) = penerbitan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penulis] は + 原稿（げんこう／naskah）を + 出版社（しゅっぱんしゃ／penerbit）に + 送る（おくる／mengirim）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出版社",
+          "kana": "しゅっぱんしゃ",
+          "meaning": "penerbit"
+        },
+        {
+          "kanji": "出版",
+          "kana": "しゅっぱん",
+          "meaning": "penerbitan"
+        }
+      ]
+    },
+    {
+      "id": "b80-008",
+      "patternKey": "lesson-2",
+      "prompt": "Sebelum menyunting naskah, dia berkonsultasi dengan penerbit.",
+      "answer": "原稿を編集する前に、出版社に相談した。",
+      "accepted": [
+        "げんこうをへんしゅうするまえに、しゅっぱんしゃにそうだんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 編集する (へんしゅうする) = menyunting; 出版社 (しゅっぱんしゃ) = penerbit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penulis] は + 原稿（げんこう／naskah）を + 出版社（しゅっぱんしゃ／penerbit）に + 送る（おくる／mengirim）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "編集する",
+          "kana": "へんしゅうする",
+          "meaning": "menyunting"
+        },
+        {
+          "kanji": "出版社",
+          "kana": "しゅっぱんしゃ",
+          "meaning": "penerbit"
+        }
+      ]
+    },
+    {
+      "id": "b80-009",
+      "patternKey": "lesson-3",
+      "prompt": "Majalah mingguan baru itu mulai diterbitkan bulan ini.",
+      "answer": "新しい週刊誌が今月から発行された。",
+      "accepted": [
+        "あたらしいしゅうかんしがこんげつからはっこうされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週刊誌 (しゅうかんし) = majalah mingguan; 発行 (はっこう) = penerbitan terbitan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penerbit] は + [Terbitan] を + 発行する（はっこうする／menerbitkan; mengeluarkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週刊誌",
+          "kana": "しゅうかんし",
+          "meaning": "majalah mingguan"
+        },
+        {
+          "kanji": "発行",
+          "kana": "はっこう",
+          "meaning": "penerbitan terbitan"
+        }
+      ]
+    },
+    {
+      "id": "b80-010",
+      "patternKey": "lesson-3",
+      "prompt": "Judul beritanya menjadi bahan pembicaraan, dan liputan khususnya menjadi seri tiga kali.",
+      "answer": "見出しが話題になり、その特集は三回の連載になった。",
+      "accepted": [
+        "みだしがわだいになり、そのとくしゅうはさんかいのれんさいになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 見出し (みだし) = judul berita; 連載 (れんさい) = seri tulisan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penerbit] は + [Terbitan] を + 発行する（はっこうする／menerbitkan; mengeluarkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "見出し",
+          "kana": "みだし",
+          "meaning": "judul berita"
+        },
+        {
+          "kanji": "連載",
+          "kana": "れんさい",
+          "meaning": "seri tulisan"
+        }
+      ]
+    },
+    {
+      "id": "b80-011",
+      "patternKey": "lesson-4",
+      "prompt": "Artikel yang dimuat di majalah itu menuai pendapat dari pembaca.",
+      "answer": "雑誌に掲載された記事に、読者から意見が届いた。",
+      "accepted": [
+        "ざっしにけいさいされたきじに、どくしゃからいけんがとどいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 掲載する (けいさいする) = memuat; 読者 (どくしゃ) = pembaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Media/penerbit] は + 記事（きじ／artikel）を + 掲載する（けいさいする／memuat atau menerbitkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "掲載する",
+          "kana": "けいさいする",
+          "meaning": "memuat"
+        },
+        {
+          "kanji": "読者",
+          "kana": "どくしゃ",
+          "meaning": "pembaca"
+        }
+      ]
+    },
+    {
+      "id": "b80-012",
+      "patternKey": "lesson-4",
+      "prompt": "Dia mengirim tulisannya ke media lalu menyebarkan informasi itu melalui internet.",
+      "answer": "彼は記事を投稿し、インターネットで情報を発信した。",
+      "accepted": [
+        "かれはきじをとうこうし、いんたーねっとでじょうほうをはっしんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 投稿する (とうこうする) = mengirim tulisan; 発信する (はっしんする) = menyebarkan informasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Media/penerbit] は + 記事（きじ／artikel）を + 掲載する（けいさいする／memuat atau menerbitkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "投稿する",
+          "kana": "とうこうする",
+          "meaning": "mengirim tulisan"
+        },
+        {
+          "kanji": "発信する",
+          "kana": "はっしんする",
+          "meaning": "menyebarkan informasi"
+        }
+      ]
+    },
+    {
+      "id": "b80-013",
+      "patternKey": "lesson-4",
+      "prompt": "Melalui artikel yang dikirim, pemikirannya disampaikan kepada banyak orang.",
+      "answer": "投稿した記事を通じて、彼の考えが多くの人に伝達された。",
+      "accepted": [
+        "とうこうしたきじをつうじて、かれのかんがえがおおくのひとにでんたつされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 投稿する (とうこうする) = mengirim tulisan; 伝達する (でんたつする) = menyampaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Media/penerbit] は + 記事（きじ／artikel）を + 掲載する（けいさいする／memuat atau menerbitkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "投稿する",
+          "kana": "とうこうする",
+          "meaning": "mengirim tulisan"
+        },
+        {
+          "kanji": "伝達する",
+          "kana": "でんたつする",
+          "meaning": "menyampaikan"
+        }
+      ]
+    },
+    {
+      "id": "b80-014",
+      "patternKey": "lesson-5",
+      "prompt": "Stasiun penyiaran itu menyiarkan kabar penting pada malam hari.",
+      "answer": "その放送局は夜、大切なお知らせを放送した。",
+      "accepted": [
+        "そのほうそうきょくはよる、たいせつなおしらせをほうそうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 放送局 (ほうそうきょく) = stasiun penyiaran; 放送する (ほうそうする) = menyiarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak] は + お知らせ（pengumuman）を + 掲示する（けいじする／memasang atau menampilkan pengumuman）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "放送局",
+          "kana": "ほうそうきょく",
+          "meaning": "stasiun penyiaran"
+        },
+        {
+          "kanji": "放送する",
+          "kana": "ほうそうする",
+          "meaning": "menyiarkan"
+        }
+      ]
+    },
+    {
+      "id": "b80-015",
+      "patternKey": "lesson-5",
+      "prompt": "Setelah pengumuman program dipasang, distribusi kepada pemirsa dimulai.",
+      "answer": "番組の掲示が出てから、視聴者への配信が始まった。",
+      "accepted": [
+        "ばんぐみのけいじがでてから、しちょうしゃへのはいしんがはじまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 掲示 (けいじ) = pengumuman tertempel; 配信する (はいしんする) = mendistribusikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak] は + お知らせ（pengumuman）を + 掲示する（けいじする／memasang atau menampilkan pengumuman）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "掲示",
+          "kana": "けいじ",
+          "meaning": "pengumuman tertempel"
+        },
+        {
+          "kanji": "配信する",
+          "kana": "はいしんする",
+          "meaning": "mendistribusikan"
+        }
+      ]
+    }
+  ]
+}

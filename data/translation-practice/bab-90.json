@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 90,
+  "title": "N3 Bunpou 40: Ungkapan Waktu dan Penegasan Lanjutan",
+  "summary": {
+    "questionCount": 40,
+    "byPattern": {
+      "somosomo": 5,
+      "ittai": 5,
+      "hotondo": 5,
+      "mattaku": 5,
+      "hitomazu": 5,
+      "arakajime": 5,
+      "aratamete": 5,
+      "aete": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "somosomo",
+      "label": "そもそも",
+      "grammarIndex": 0,
+      "sourcePattern": "そもそも — sejak awal; pada dasarnya; dari awal"
+    },
+    {
+      "key": "ittai",
+      "label": "いったい",
+      "grammarIndex": 1,
+      "sourcePattern": "いったい — apa sih; apa gerangan; ... sebenarnya"
+    },
+    {
+      "key": "hotondo",
+      "label": "ほとんど",
+      "grammarIndex": 2,
+      "sourcePattern": "ほとんど — hampir; hampir semua; hampir tidak"
+    },
+    {
+      "key": "mattaku",
+      "label": "まったく",
+      "grammarIndex": 3,
+      "sourcePattern": "まったく — sama sekali; benar-benar; totally"
+    },
+    {
+      "key": "hitomazu",
+      "label": "ひとまず",
+      "grammarIndex": 4,
+      "sourcePattern": "ひとまず — untuk sementara; untuk saat ini; for now"
+    },
+    {
+      "key": "arakajime",
+      "label": "あらかじめ",
+      "grammarIndex": 5,
+      "sourcePattern": "あらかじめ — sebelumnya; terlebih dahulu; in advance"
+    },
+    {
+      "key": "aratamete",
+      "label": "あらためて",
+      "grammarIndex": 6,
+      "sourcePattern": "あらためて — sekali lagi; anew; once more"
+    },
+    {
+      "key": "aete",
+      "label": "あえて",
+      "grammarIndex": 7,
+      "sourcePattern": "あえて — berani; dengan sengaja (menantang)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b90-001",
+      "patternKey": "somosomo",
+      "prompt": "Sejak awal, waktu keberangkatan salah.",
+      "answer": "そもそも、出発の時間が間違っていた。",
+      "accepted": [
+        "そもそも、しゅっぱつのじかんがまちがっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出発 (しゅっぱつ) = keberangkatan; 間違う (まちがう) = salah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そもそも — sejak awal; pada dasarnya; dari awal. そもそも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出発",
+          "kana": "しゅっぱつ",
+          "meaning": "keberangkatan"
+        },
+        {
+          "kanji": "間違う",
+          "kana": "まちがう",
+          "meaning": "salah"
+        }
+      ]
+    },
+    {
+      "id": "b90-002",
+      "patternKey": "somosomo",
+      "prompt": "Dari awal, dia tidak punya kualifikasi itu.",
+      "answer": "そもそも、彼にはその資格がない。",
+      "accepted": [
+        "そもそも、かれにはそのしかくがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 資格 (しかく) = kualifikasi; 彼 (かれ) = dia (laki-laki)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そもそも — sejak awal; pada dasarnya; dari awal. そもそも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "資格",
+          "kana": "しかく",
+          "meaning": "kualifikasi"
+        },
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia (laki-laki)"
+        }
+      ]
+    },
+    {
+      "id": "b90-003",
+      "patternKey": "somosomo",
+      "prompt": "Sebenarnya, kenapa memilih pekerjaan ini?",
+      "answer": "そもそも、なぜこの仕事を選んだのですか。",
+      "accepted": [
+        "そもそも、なぜこのしごとをえらんだのですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 選ぶ (えらぶ) = memilih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そもそも — sejak awal; pada dasarnya; dari awal. そもそも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "選ぶ",
+          "kana": "えらぶ",
+          "meaning": "memilih"
+        }
+      ]
+    },
+    {
+      "id": "b90-004",
+      "patternKey": "somosomo",
+      "prompt": "Sejak awal, masalahnya memang tidak ada cukup waktu.",
+      "answer": "そもそも、そんなに時間がないのが問題だ。",
+      "accepted": [
+        "そもそも、そんなにじかんがないのがもんだいだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時間 (じかん) = waktu; 問題 (もんだい) = masalah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そもそも — sejak awal; pada dasarnya; dari awal. そもそも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "masalah"
+        }
+      ]
+    },
+    {
+      "id": "b90-005",
+      "patternKey": "somosomo",
+      "prompt": "Dari awal, saya tidak mendengar dia akan datang.",
+      "answer": "そもそも、彼が来ると聞いていなかった。",
+      "accepted": [
+        "そもそも、かれがくるときいていなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来る (くる) = datang; 聞く (きく) = mendengar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そもそも — sejak awal; pada dasarnya; dari awal. そもそも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来る",
+          "kana": "くる",
+          "meaning": "datang"
+        },
+        {
+          "kanji": "聞く",
+          "kana": "きく",
+          "meaning": "mendengar"
+        }
+      ]
+    },
+    {
+      "id": "b90-006",
+      "patternKey": "ittai",
+      "prompt": "Apa sih yang terjadi?",
+      "answer": "いったい、何が起きたんですか。",
+      "accepted": [
+        "いったい、なにがおきたんですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 何 (なに) = apa; 起きる (おきる) = terjadi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いったい — apa sih; apa gerangan; ... sebenarnya. いったい + [Kata Tanya] + ... (＋だろう／だろうか)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "何",
+          "kana": "なに",
+          "meaning": "apa"
+        },
+        {
+          "kanji": "起きる",
+          "kana": "おきる",
+          "meaning": "terjadi"
+        }
+      ]
+    },
+    {
+      "id": "b90-007",
+      "patternKey": "ittai",
+      "prompt": "Saya ingin tahu siapa sih yang memberitahumu cerita itu.",
+      "answer": "いったい、その話は誰から聞いたのか知りたい。",
+      "accepted": [
+        "いったい、そのはなしはだれからきいたのかしりたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 話 (はなし) = cerita; 誰 (だれ) = siapa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いったい — apa sih; apa gerangan; ... sebenarnya. いったい + [Kata Tanya] + ... (＋だろう／だろうか)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "話",
+          "kana": "はなし",
+          "meaning": "cerita"
+        },
+        {
+          "kanji": "誰",
+          "kana": "だれ",
+          "meaning": "siapa"
+        }
+      ]
+    },
+    {
+      "id": "b90-008",
+      "patternKey": "ittai",
+      "prompt": "Barang ini sebenarnya mau dikirim ke mana, ya?",
+      "answer": "いったい、この荷物はどこへ届けるんだろうか。",
+      "accepted": [
+        "いったい、このにもつはどこへとどけるんだろうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 荷物 (にもつ) = barang; 届ける (とどける) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いったい — apa sih; apa gerangan; ... sebenarnya. いったい + [Kata Tanya] + ... (＋だろう／だろうか)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang"
+        },
+        {
+          "kanji": "届ける",
+          "kana": "とどける",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b90-009",
+      "patternKey": "ittai",
+      "prompt": "Apa sih yang dia marahi?",
+      "answer": "いったい、彼は何を怒っているんだろう。",
+      "accepted": [
+        "いったい、かれはなにをおこっているんだろう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 怒る (おこる) = marah; 何 (なに) = apa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いったい — apa sih; apa gerangan; ... sebenarnya. いったい + [Kata Tanya] + ... (＋だろう／だろうか)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "怒る",
+          "kana": "おこる",
+          "meaning": "marah"
+        },
+        {
+          "kanji": "何",
+          "kana": "なに",
+          "meaning": "apa"
+        }
+      ]
+    },
+    {
+      "id": "b90-010",
+      "patternKey": "ittai",
+      "prompt": "Mesin itu sebenarnya berapa harganya?",
+      "answer": "いったい、その機械はいくらだったんですか。",
+      "accepted": [
+        "いったい、そのきかいはいくらだったんですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機械 (きかい) = mesin; いくら = berapa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いったい — apa sih; apa gerangan; ... sebenarnya. いったい + [Kata Tanya] + ... (＋だろう／だろうか)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機械",
+          "kana": "きかい",
+          "meaning": "mesin"
+        },
+        {
+          "kanji": "いくら",
+          "kana": "いくら",
+          "meaning": "berapa"
+        }
+      ]
+    },
+    {
+      "id": "b90-011",
+      "patternKey": "hotondo",
+      "prompt": "Di stasiun ini hampir tidak ada orang.",
+      "answer": "この駅はほとんど人がいなかった。",
+      "accepted": [
+        "このえきはほとんどひとがいなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 人 (ひと) = orang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ほとんど — hampir; hampir semua; hampir tidak. ほとんど + [Kata Benda／Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        }
+      ]
+    },
+    {
+      "id": "b90-012",
+      "patternKey": "hotondo",
+      "prompt": "Pekerjaan hampir beres.",
+      "answer": "仕事はほとんど片付いた。",
+      "accepted": [
+        "しごとはほとんどかたづいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 片付く (かたづく) = beres."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ほとんど — hampir; hampir semua; hampir tidak. ほとんど + [Kata Benda／Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "片付く",
+          "kana": "かたづく",
+          "meaning": "beres"
+        }
+      ]
+    },
+    {
+      "id": "b90-013",
+      "patternKey": "hotondo",
+      "prompt": "Hampir semua toko sudah tutup.",
+      "answer": "ほとんどの店がもう閉まっていた。",
+      "accepted": [
+        "ほとんどのみせがもうしまっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 閉まる (しまる) = tutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ほとんど — hampir; hampir semua; hampir tidak. ほとんど + [Kata Benda／Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "閉まる",
+          "kana": "しまる",
+          "meaning": "tutup"
+        }
+      ]
+    },
+    {
+      "id": "b90-014",
+      "patternKey": "hotondo",
+      "prompt": "Saya hampir tidak bisa memahami apa yang dia katakan.",
+      "answer": "彼の言うことはほとんど理解できなかった。",
+      "accepted": [
+        "かれのいうことはほとんどりかいできなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 理解 (りかい) = memahami; 言う (いう) = berkata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ほとんど — hampir; hampir semua; hampir tidak. ほとんど + [Kata Benda／Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "理解",
+          "kana": "りかい",
+          "meaning": "memahami"
+        },
+        {
+          "kanji": "言う",
+          "kana": "いう",
+          "meaning": "berkata"
+        }
+      ]
+    },
+    {
+      "id": "b90-015",
+      "patternKey": "hotondo",
+      "prompt": "Dalam perjalanan ini saya hampir menghabiskan semua uang.",
+      "answer": "この旅行でほとんどお金を使ってしまった。",
+      "accepted": [
+        "このりょこうでほとんどおかねをつかってしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = perjalanan; お金 (おかね) = uang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ほとんど — hampir; hampir semua; hampir tidak. ほとんど + [Kata Benda／Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        }
+      ]
+    },
+    {
+      "id": "b90-016",
+      "patternKey": "mattaku",
+      "prompt": "Ini cerita yang sama sekali tidak ada hubungannya dengan saya.",
+      "answer": "私にはまったく関係のない話だ。",
+      "accepted": [
+        "わたしにはまったくかんけいのないはなしだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 関係 (かんけい) = hubungan; 話 (はなし) = cerita."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まったく — sama sekali; benar-benar; totally. まったく + [Kalimat] (＋ない／だ／です)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "関係",
+          "kana": "かんけい",
+          "meaning": "hubungan"
+        },
+        {
+          "kanji": "話",
+          "kana": "はなし",
+          "meaning": "cerita"
+        }
+      ]
+    },
+    {
+      "id": "b90-017",
+      "patternKey": "mattaku",
+      "prompt": "Benar-benar, mengulangi kesalahan yang sama terus.",
+      "answer": "まったく、同じ失敗を繰り返すものだ。",
+      "accepted": [
+        "まったく、おなじしっぱいをくりかえすものだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 失敗 (しっぱい) = kesalahan; 繰り返す (くりかえす) = mengulangi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まったく — sama sekali; benar-benar; totally. まったく + [Kalimat] (＋ない／だ／です)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "失敗",
+          "kana": "しっぱい",
+          "meaning": "kesalahan"
+        },
+        {
+          "kanji": "繰り返す",
+          "kana": "くりかえす",
+          "meaning": "mengulangi"
+        }
+      ]
+    },
+    {
+      "id": "b90-018",
+      "patternKey": "mattaku",
+      "prompt": "Musik ini sama sekali tidak menyentuh hati.",
+      "answer": "この音楽はまったく心に響かなかった。",
+      "accepted": [
+        "このおんがくはまったくこころにひびかなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 音楽 (おんがく) = musik; 心 (こころ) = hati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まったく — sama sekali; benar-benar; totally. まったく + [Kalimat] (＋ない／だ／です)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "音楽",
+          "kana": "おんがく",
+          "meaning": "musik"
+        },
+        {
+          "kanji": "心",
+          "kana": "こころ",
+          "meaning": "hati"
+        }
+      ]
+    },
+    {
+      "id": "b90-019",
+      "patternKey": "mattaku",
+      "prompt": "Alasan dia juga benar-benar wajar.",
+      "answer": "彼女の言い分もまったくもっともだ。",
+      "accepted": [
+        "かのじょのいいぶんもまったくもっともだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 言い分 (いいぶん) = alasan; 彼女 (かのじょ) = dia (perempuan)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まったく — sama sekali; benar-benar; totally. まったく + [Kalimat] (＋ない／だ／です)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "言い分",
+          "kana": "いいぶん",
+          "meaning": "alasan"
+        },
+        {
+          "kanji": "彼女",
+          "kana": "かのじょ",
+          "meaning": "dia (perempuan)"
+        }
+      ]
+    },
+    {
+      "id": "b90-020",
+      "patternKey": "mattaku",
+      "prompt": "Saya sama sekali tidak tahu hal seperti itu.",
+      "answer": "そんなことはまったく知らなかった。",
+      "accepted": [
+        "そんなことはまったくしらなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 知る (しる) = tahu; そんな = seperti itu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まったく — sama sekali; benar-benar; totally. まったく + [Kalimat] (＋ない／だ／です)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "知る",
+          "kana": "しる",
+          "meaning": "tahu"
+        },
+        {
+          "kanji": "そんな",
+          "kana": "そんな",
+          "meaning": "seperti itu"
+        }
+      ]
+    },
+    {
+      "id": "b90-021",
+      "patternKey": "hitomazu",
+      "prompt": "Karena hujan deras, untuk sementara mari kembali ke hotel.",
+      "answer": "大雨なので、ひとまずホテルに戻ろう。",
+      "accepted": [
+        "おおあめなので、ひとまずほてるにもどろう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大雨 (おおあめ) = hujan deras; 戻る (もどる) = kembali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ひとまず — untuk sementara; untuk saat ini; for now. ひとまず + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大雨",
+          "kana": "おおあめ",
+          "meaning": "hujan deras"
+        },
+        {
+          "kanji": "戻る",
+          "kana": "もどる",
+          "meaning": "kembali"
+        }
+      ]
+    },
+    {
+      "id": "b90-022",
+      "patternKey": "hitomazu",
+      "prompt": "Untuk sementara saya beli dulu barang-barang yang diperlukan.",
+      "answer": "ひとまず必要なものを買ってくる。",
+      "accepted": [
+        "ひとまずひつようなものをかってくる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 必要 (ひつよう) = perlu; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ひとまず — untuk sementara; untuk saat ini; for now. ひとまず + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "必要",
+          "kana": "ひつよう",
+          "meaning": "perlu"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b90-023",
+      "patternKey": "hitomazu",
+      "prompt": "Untuk saat ini izinkan saya mengucapkan terima kasih.",
+      "answer": "ひとまずお礼を言わせてください。",
+      "accepted": [
+        "ひとまずおれいをいわせてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お礼 (おれい) = terima kasih; 言う (いう) = mengucapkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ひとまず — untuk sementara; untuk saat ini; for now. ひとまず + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お礼",
+          "kana": "おれい",
+          "meaning": "terima kasih"
+        },
+        {
+          "kanji": "言う",
+          "kana": "いう",
+          "meaning": "mengucapkan"
+        }
+      ]
+    },
+    {
+      "id": "b90-024",
+      "patternKey": "hitomazu",
+      "prompt": "Untuk sementara mari coba ajukan rencana ini.",
+      "answer": "ひとまずこの案を提出してみよう。",
+      "accepted": [
+        "ひとまずこのあんをていしゅつしてみよう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 案 (あん) = rencana; 提出 (ていしゅつ) = mengajukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ひとまず — untuk sementara; untuk saat ini; for now. ひとまず + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "案",
+          "kana": "あん",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "提出",
+          "kana": "ていしゅつ",
+          "meaning": "mengajukan"
+        }
+      ]
+    },
+    {
+      "id": "b90-025",
+      "patternKey": "hitomazu",
+      "prompt": "Detailnya nanti dibicarakan, untuk sementara tenanglah.",
+      "answer": "詳しいことは後で話すので、ひとまず安心してください。",
+      "accepted": [
+        "くわしいことはあとではなすので、ひとまずあんしんしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 後で (あとで) = nanti; 安心 (あんしん) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ひとまず — untuk sementara; untuk saat ini; for now. ひとまず + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "後で",
+          "kana": "あとで",
+          "meaning": "nanti"
+        },
+        {
+          "kanji": "安心",
+          "kana": "あんしん",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b90-026",
+      "patternKey": "arakajime",
+      "prompt": "Saya sudah memastikan jadwal terlebih dahulu.",
+      "answer": "あらかじめ日程を確認しておきました。",
+      "accepted": [
+        "あらかじめにっていをかくにんしておきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日程 (にってい) = jadwal; 確認 (かくにん) = memastikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらかじめ — sebelumnya; terlebih dahulu; in advance. あらかじめ + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日程",
+          "kana": "にってい",
+          "meaning": "jadwal"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "memastikan"
+        }
+      ]
+    },
+    {
+      "id": "b90-027",
+      "patternKey": "arakajime",
+      "prompt": "Kalau bahan dipotong dulu sebelumnya, memasak jadi cepat.",
+      "answer": "あらかじめ材料を切っておくと、料理が早い。",
+      "accepted": [
+        "あらかじめざいりょうをきっておくと、りょうりがはやい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 材料 (ざいりょう) = bahan; 切る (きる) = memotong."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらかじめ — sebelumnya; terlebih dahulu; in advance. あらかじめ + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "材料",
+          "kana": "ざいりょう",
+          "meaning": "bahan"
+        },
+        {
+          "kanji": "切る",
+          "kana": "きる",
+          "meaning": "memotong"
+        }
+      ]
+    },
+    {
+      "id": "b90-028",
+      "patternKey": "arakajime",
+      "prompt": "Tolong siapkan dokumen yang diperlukan terlebih dahulu.",
+      "answer": "必要な書類はあらかじめ用意しておいてください。",
+      "accepted": [
+        "ひつようなしょるいはあらかじめよういしておいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 書類 (しょるい) = dokumen; 用意 (ようい) = menyiapkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらかじめ — sebelumnya; terlebih dahulu; in advance. あらかじめ + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "用意",
+          "kana": "ようい",
+          "meaning": "menyiapkan"
+        }
+      ]
+    },
+    {
+      "id": "b90-029",
+      "patternKey": "arakajime",
+      "prompt": "Saya memesan hotel dulu sebelum pergi.",
+      "answer": "あらかじめホテルを予約してから行った。",
+      "accepted": [
+        "あらかじめほてるをよやくしてからいった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 予約 (よやく) = memesan; 行く (いく) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらかじめ — sebelumnya; terlebih dahulu; in advance. あらかじめ + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "memesan"
+        },
+        {
+          "kanji": "行く",
+          "kana": "いく",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b90-030",
+      "patternKey": "arakajime",
+      "prompt": "Untuk rapat besok, saya kumpulkan pendapat terlebih dahulu.",
+      "answer": "明日の会議であらかじめ意見をまとめておく。",
+      "accepted": [
+        "あしたのかいぎであらかじめいけんをまとめておく。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議 (かいぎ) = rapat; 意見 (いけん) = pendapat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらかじめ — sebelumnya; terlebih dahulu; in advance. あらかじめ + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "意見",
+          "kana": "いけん",
+          "meaning": "pendapat"
+        }
+      ]
+    },
+    {
+      "id": "b90-031",
+      "patternKey": "aratamete",
+      "prompt": "Minggu depan saya akan berkunjung memberi salam sekali lagi.",
+      "answer": "来週、あらためてご挨拶に伺います。",
+      "accepted": [
+        "らいしゅう、あらためてごあいさつにうかがいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 挨拶 (あいさつ) = salam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらためて — sekali lagi; anew; once more. あらためて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "挨拶",
+          "kana": "あいさつ",
+          "meaning": "salam"
+        }
+      ]
+    },
+    {
+      "id": "b90-032",
+      "patternKey": "aratamete",
+      "prompt": "Kalau dilihat sekali lagi, lukisan ini sangat indah.",
+      "answer": "あらためて見ると、この絵はとてもきれいだ。",
+      "accepted": [
+        "あらためてみると、このえはとてもきれいだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 見る (みる) = melihat; 絵 (え) = lukisan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらためて — sekali lagi; anew; once more. あらためて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "見る",
+          "kana": "みる",
+          "meaning": "melihat"
+        },
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "lukisan"
+        }
+      ]
+    },
+    {
+      "id": "b90-033",
+      "patternKey": "aratamete",
+      "prompt": "Setelah mendengar ceritanya, saya menyadari kesalahan sendiri lagi.",
+      "answer": "彼の話を聞いて、あらためて自分の間違いに気づいた。",
+      "accepted": [
+        "かれのはなしをきいて、あらためてじぶんのまちがいにきづいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 間違い (まちがい) = kesalahan; 気づく (きづく) = menyadari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらためて — sekali lagi; anew; once more. あらためて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "間違い",
+          "kana": "まちがい",
+          "meaning": "kesalahan"
+        },
+        {
+          "kanji": "気づく",
+          "kana": "きづく",
+          "meaning": "menyadari"
+        }
+      ]
+    },
+    {
+      "id": "b90-034",
+      "patternKey": "aratamete",
+      "prompt": "Masalah ini perlu ditinjau ulang.",
+      "answer": "この件はあらためて検討する必要がある。",
+      "accepted": [
+        "このけんはあらためてけんとうするひつようがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 件 (けん) = masalah/hal; 検討 (けんとう) = meninjau."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらためて — sekali lagi; anew; once more. あらためて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "件",
+          "kana": "けん",
+          "meaning": "masalah/hal"
+        },
+        {
+          "kanji": "検討",
+          "kana": "けんとう",
+          "meaning": "meninjau"
+        }
+      ]
+    },
+    {
+      "id": "b90-035",
+      "patternKey": "aratamete",
+      "prompt": "Penyebab kecelakaan menjadi harus diperiksa ulang.",
+      "answer": "事故の原因をあらためて調べることになった。",
+      "accepted": [
+        "じこのげんいんをあらためてしらべることになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 事故 (じこ) = kecelakaan; 原因 (げんいん) = penyebab."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あらためて — sekali lagi; anew; once more. あらためて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "事故",
+          "kana": "じこ",
+          "meaning": "kecelakaan"
+        },
+        {
+          "kanji": "原因",
+          "kana": "げんいん",
+          "meaning": "penyebab"
+        }
+      ]
+    },
+    {
+      "id": "b90-036",
+      "patternKey": "aete",
+      "prompt": "Saya berani menantang soal sulit.",
+      "answer": "あえて難しい問題に挑戦した。",
+      "accepted": [
+        "あえてむずかしいもんだいにちょうせんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 難しい (むずかしい) = sulit; 挑戦 (ちょうせん) = menantang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あえて — berani; dengan sengaja (menantang). あえて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        },
+        {
+          "kanji": "挑戦",
+          "kana": "ちょうせん",
+          "meaning": "menantang"
+        }
+      ]
+    },
+    {
+      "id": "b90-037",
+      "patternKey": "aete",
+      "prompt": "Dia sengaja meninggalkan tempat itu.",
+      "answer": "彼はあえてその場を離れた。",
+      "accepted": [
+        "かれはあえてそのばをはなれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 場 (ば) = tempat; 離れる (はなれる) = meninggalkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あえて — berani; dengan sengaja (menantang). あえて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "場",
+          "kana": "ば",
+          "meaning": "tempat"
+        },
+        {
+          "kanji": "離れる",
+          "kana": "はなれる",
+          "meaning": "meninggalkan"
+        }
+      ]
+    },
+    {
+      "id": "b90-038",
+      "patternKey": "aete",
+      "prompt": "Kalau boleh berterus terang, strategi itu berbahaya.",
+      "answer": "あえて言わせてもらえば、その作戦は危ない。",
+      "accepted": [
+        "あえていわせてもらえば、そのさくせんはあぶない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 作戦 (さくせん) = strategi; 危ない (あぶない) = berbahaya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あえて — berani; dengan sengaja (menantang). あえて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "作戦",
+          "kana": "さくせん",
+          "meaning": "strategi"
+        },
+        {
+          "kanji": "危ない",
+          "kana": "あぶない",
+          "meaning": "berbahaya"
+        }
+      ]
+    },
+    {
+      "id": "b90-039",
+      "patternKey": "aete",
+      "prompt": "Dia dengan berani pergi bepergian sendirian.",
+      "answer": "彼女はあえて一人で旅に出た。",
+      "accepted": [
+        "かのじょはあえてひとりでたびにでた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一人 (ひとり) = sendirian; 旅 (たび) = perjalanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あえて — berani; dengan sengaja (menantang). あえて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一人",
+          "kana": "ひとり",
+          "meaning": "sendirian"
+        },
+        {
+          "kanji": "旅",
+          "kana": "たび",
+          "meaning": "perjalanan"
+        }
+      ]
+    },
+    {
+      "id": "b90-040",
+      "patternKey": "aete",
+      "prompt": "Tidak ada yang setuju, tapi saya berani mengusulkan.",
+      "answer": "誰も賛成しないが、あえて提案したい。",
+      "accepted": [
+        "だれもさんせいしないが、あえてていあんしたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 賛成 (さんせい) = setuju; 提案 (ていあん) = mengusulkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あえて — berani; dengan sengaja (menantang). あえて + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "賛成",
+          "kana": "さんせい",
+          "meaning": "setuju"
+        },
+        {
+          "kanji": "提案",
+          "kana": "ていあん",
+          "meaning": "mengusulkan"
+        }
+      ]
+    }
+  ]
+}

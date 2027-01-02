@@ -1,0 +1,1145 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 30,
+  "title": "Persiapan dan Tindakan yang Dibiarkan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "ga-te-arimasu": 6,
+      "wa-te-arimasu": 6,
+      "te-okimasu-junbi": 6,
+      "te-okimasu-joutai": 6,
+      "mada": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "ga-te-arimasu",
+      "label": "N が Vて あります",
+      "grammarIndex": 0,
+      "sourcePattern": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat"
+    },
+    {
+      "key": "wa-te-arimasu",
+      "label": "N は Vて あります",
+      "grammarIndex": 1,
+      "sourcePattern": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan"
+    },
+    {
+      "key": "te-okimasu-junbi",
+      "label": "Vて おきます（persiapan）",
+      "grammarIndex": 2,
+      "sourcePattern": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi"
+    },
+    {
+      "key": "te-okimasu-joutai",
+      "label": "Vて おきます（membiarkan keadaan）",
+      "grammarIndex": 3,
+      "sourcePattern": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan ..."
+    },
+    {
+      "key": "mada",
+      "label": "まだ + kalimat positif／negatif",
+      "grammarIndex": 4,
+      "sourcePattern": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b30-001",
+      "patternKey": "ga-te-arimasu",
+      "prompt": "Di papan pengumuman sekolah sudah tertempel pengumuman festival.",
+      "answer": "学校の掲示板に祭りのお知らせが貼ってあります。",
+      "accepted": [
+        "がっこうのけいじばんにまつりのおしらせがはってあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 掲示板 (けいじばん) = papan pengumuman; 祭り (まつり) = festival; お知らせ (おしらせ) = pengumuman; 貼ります (はります) = menempel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat. Tempat + に + benda + が + kata kerja TRANSITIF bentuk て + あります。Contoh bentuk verba: 貼ります → 貼ってあります; 置きます → 置いてあります; 書きます → 書いてあります。が menandai benda yang berada dalam keadaan hasil."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "掲示板",
+          "kana": "けいじばん",
+          "meaning": "papan pengumuman"
+        },
+        {
+          "kanji": "祭り",
+          "kana": "まつり",
+          "meaning": "festival"
+        },
+        {
+          "kanji": "お知らせ",
+          "kana": "おしらせ",
+          "meaning": "pengumuman"
+        },
+        {
+          "kanji": "貼ります",
+          "kana": "はります",
+          "meaning": "menempel"
+        }
+      ]
+    },
+    {
+      "id": "b30-002",
+      "patternKey": "ga-te-arimasu",
+      "prompt": "Di rak sudah disusun buku-buku baru.",
+      "answer": "棚に新しい本が並べてあります。",
+      "accepted": [
+        "たなにあたらしいほんがならべてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 棚 (たな) = rak; 並べます (ならべます) = menyusun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat. Tempat + に + benda + が + kata kerja TRANSITIF bentuk て + あります。Contoh bentuk verba: 貼ります → 貼ってあります; 置きます → 置いてあります; 書きます → 書いてあります。が menandai benda yang berada dalam keadaan hasil."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "棚",
+          "kana": "たな",
+          "meaning": "rak"
+        },
+        {
+          "kanji": "並べます",
+          "kana": "ならべます",
+          "meaning": "menyusun"
+        }
+      ]
+    },
+    {
+      "id": "b30-003",
+      "patternKey": "ga-te-arimasu",
+      "prompt": "Di dinding kamar sudah digantung kalender besar.",
+      "answer": "部屋の壁に大きいカレンダーが掛けてあります。",
+      "accepted": [
+        "へやのかべにおおきいかれんだーがかけてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 壁 (かべ) = dinding; カレンダー = kalender; 掛けます (かけます) = menggantung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat. Tempat + に + benda + が + kata kerja TRANSITIF bentuk て + あります。Contoh bentuk verba: 貼ります → 貼ってあります; 置きます → 置いてあります; 書きます → 書いてあります。が menandai benda yang berada dalam keadaan hasil."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "壁",
+          "kana": "かべ",
+          "meaning": "dinding"
+        },
+        {
+          "kanji": "カレンダー",
+          "kana": "カレンダー",
+          "meaning": "kalender"
+        },
+        {
+          "kanji": "掛けます",
+          "kana": "かけます",
+          "meaning": "menggantung"
+        }
+      ]
+    },
+    {
+      "id": "b30-004",
+      "patternKey": "ga-te-arimasu",
+      "prompt": "Di pojok ruangan sudah diletakkan vas bunga.",
+      "answer": "部屋の隅に花瓶が置いてあります。",
+      "accepted": [
+        "へやのすみにかびんがおいてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 隅 (すみ) = pojok; 花瓶 (かびん) = vas bunga; 置きます (おきます) = meletakkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat. Tempat + に + benda + が + kata kerja TRANSITIF bentuk て + あります。Contoh bentuk verba: 貼ります → 貼ってあります; 置きます → 置いてあります; 書きます → 書いてあります。が menandai benda yang berada dalam keadaan hasil."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "隅",
+          "kana": "すみ",
+          "meaning": "pojok"
+        },
+        {
+          "kanji": "花瓶",
+          "kana": "かびん",
+          "meaning": "vas bunga"
+        },
+        {
+          "kanji": "置きます",
+          "kana": "おきます",
+          "meaning": "meletakkan"
+        }
+      ]
+    },
+    {
+      "id": "b30-005",
+      "patternKey": "ga-te-arimasu",
+      "prompt": "Di dapur sudah diletakkan sayur-sayuran segar.",
+      "answer": "台所に新鮮な野菜が置いてあります。",
+      "accepted": [
+        "だいどころにしんせんなやさいがおいてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 台所 (だいどころ) = dapur; 新鮮 (しんせん) = segar; 野菜 (やさい) = sayur; 置きます (おきます) = meletakkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat. Tempat + に + benda + が + kata kerja TRANSITIF bentuk て + あります。Contoh bentuk verba: 貼ります → 貼ってあります; 置きます → 置いてあります; 書きます → 書いてあります。が menandai benda yang berada dalam keadaan hasil."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "新鮮",
+          "kana": "しんせん",
+          "meaning": "segar"
+        },
+        {
+          "kanji": "野菜",
+          "kana": "やさい",
+          "meaning": "sayur"
+        },
+        {
+          "kanji": "置きます",
+          "kana": "おきます",
+          "meaning": "meletakkan"
+        }
+      ]
+    },
+    {
+      "id": "b30-006",
+      "patternKey": "ga-te-arimasu",
+      "prompt": "Di laci sudah disimpan surat-surat penting.",
+      "answer": "引き出しに大切な手紙がしまってあります。",
+      "accepted": [
+        "ひきだしにたいせつなてがみがしまってあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引き出し (ひきだし) = laci; 大切 (たいせつ) = penting; 手紙 (てがみ) = surat; しまいます = menyimpan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて あります（hasil tindakan yang disengaja） — N sudah di-V-kan dan hasilnya masih ada/terlihat. Tempat + に + benda + が + kata kerja TRANSITIF bentuk て + あります。Contoh bentuk verba: 貼ります → 貼ってあります; 置きます → 置いてあります; 書きます → 書いてあります。が menandai benda yang berada dalam keadaan hasil."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引き出し",
+          "kana": "ひきだし",
+          "meaning": "laci"
+        },
+        {
+          "kanji": "大切",
+          "kana": "たいせつ",
+          "meaning": "penting"
+        },
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "しまいます",
+          "kana": "しまいます",
+          "meaning": "menyimpan"
+        }
+      ]
+    },
+    {
+      "id": "b30-007",
+      "patternKey": "wa-te-arimasu",
+      "prompt": "Jendela kamar sudah dibuka.",
+      "answer": "部屋の窓は開けてあります。",
+      "accepted": [
+        "へやのまどはあけてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓 (まど) = jendela; 開けます (あけます) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan. Benda + は + tempat/keterangan + kata kerja TRANSITIF bentuk て + あります。Jika tempat didahulukan: tempat + に + benda + は + Vてあります。は menggantikan が ketika benda yang sama sudah menjadi topik atau sedang dibedakan dari benda lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "membuka"
+        }
+      ]
+    },
+    {
+      "id": "b30-008",
+      "patternKey": "wa-te-arimasu",
+      "prompt": "AC-nya sudah dinyalakan.",
+      "answer": "エアコンはつけてあります。",
+      "accepted": [
+        "えあこんはつけてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エアコン = AC; つけます = menyalakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan. Benda + は + tempat/keterangan + kata kerja TRANSITIF bentuk て + あります。Jika tempat didahulukan: tempat + に + benda + は + Vてあります。は menggantikan が ketika benda yang sama sudah menjadi topik atau sedang dibedakan dari benda lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "AC"
+        },
+        {
+          "kanji": "つけます",
+          "kana": "つけます",
+          "meaning": "menyalakan"
+        }
+      ]
+    },
+    {
+      "id": "b30-009",
+      "patternKey": "wa-te-arimasu",
+      "prompt": "Tiket sudah saya simpan di dalam tas.",
+      "answer": "チケットは鞄の中にしまってあります。",
+      "accepted": [
+        "ちけっとはかばんのなかにしまってあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チケット = tiket; 鞄 (かばん) = tas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan. Benda + は + tempat/keterangan + kata kerja TRANSITIF bentuk て + あります。Jika tempat didahulukan: tempat + に + benda + は + Vてあります。は menggantikan が ketika benda yang sama sudah menjadi topik atau sedang dibedakan dari benda lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        }
+      ]
+    },
+    {
+      "id": "b30-010",
+      "patternKey": "wa-te-arimasu",
+      "prompt": "Pintu sudah dikunci.",
+      "answer": "ドアは鍵がかけてあります。",
+      "accepted": [
+        "どあはかぎがかけてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ドア = pintu; 鍵 (かぎ) = kunci; かけます = mengunci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan. Benda + は + tempat/keterangan + kata kerja TRANSITIF bentuk て + あります。Jika tempat didahulukan: tempat + に + benda + は + Vてあります。は menggantikan が ketika benda yang sama sudah menjadi topik atau sedang dibedakan dari benda lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ドア",
+          "kana": "ドア",
+          "meaning": "pintu"
+        },
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "かけます",
+          "kana": "かけます",
+          "meaning": "mengunci"
+        }
+      ]
+    },
+    {
+      "id": "b30-011",
+      "patternKey": "wa-te-arimasu",
+      "prompt": "Uang sudah saya masukkan ke dompet.",
+      "answer": "お金は財布に入れてあります。",
+      "accepted": [
+        "おかねはさいふにはいれてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 財布 (さいふ) = dompet; 入れます (いれます) = memasukkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan. Benda + は + tempat/keterangan + kata kerja TRANSITIF bentuk て + あります。Jika tempat didahulukan: tempat + に + benda + は + Vてあります。は menggantikan が ketika benda yang sama sudah menjadi topik atau sedang dibedakan dari benda lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "財布",
+          "kana": "さいふ",
+          "meaning": "dompet"
+        },
+        {
+          "kanji": "入れます",
+          "kana": "いれます",
+          "meaning": "memasukkan"
+        }
+      ]
+    },
+    {
+      "id": "b30-012",
+      "patternKey": "wa-te-arimasu",
+      "prompt": "Makanan sudah disiapkan di dapur.",
+      "answer": "食べ物は台所に用意してあります。",
+      "accepted": [
+        "たべものはだいどころによういしてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食べ物 (たべもの) = makanan; 用意 (ようい) = menyiapkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて あります（menjadikan benda sebagai topik） — Kalau mengenai N, N sudah di-V-kan / disiapkan. Benda + は + tempat/keterangan + kata kerja TRANSITIF bentuk て + あります。Jika tempat didahulukan: tempat + に + benda + は + Vてあります。は menggantikan が ketika benda yang sama sudah menjadi topik atau sedang dibedakan dari benda lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食べ物",
+          "kana": "たべもの",
+          "meaning": "makanan"
+        },
+        {
+          "kanji": "用意",
+          "kana": "ようい",
+          "meaning": "menyiapkan"
+        }
+      ]
+    },
+    {
+      "id": "b30-013",
+      "patternKey": "te-okimasu-junbi",
+      "prompt": "Sebelum pergi ke Jepang, saya akan sedikit belajar bahasa Jepang.",
+      "answer": "日本へ行く前に、日本語を少し勉強しておきます。",
+      "accepted": [
+        "にほんへいくまえに、にほんごをすこしべんきょうしておきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 前に (まえに) = sebelum; 日本語 (にほんご) = bahasa Jepang; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi. Kata kerja bentuk て + おきます。• Sekarang/masa depan: Vておきます。• Lampau: Vておきました。• Bentuk negatif: Vないでおきます (memilih untuk tidak melakukan V sebagai langkah sementara/persiapan).Dalam percakapan, ～ておく sering disingkat ～とく; ～でおく menjadi ～どく."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "前に",
+          "kana": "まえに",
+          "meaning": "sebelum"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b30-014",
+      "patternKey": "te-okimasu-junbi",
+      "prompt": "Besok ada ujian, jadi malam ini saya akan mengulang pelajaran.",
+      "answer": "明日試験があるから、今夜復習しておきます。",
+      "accepted": [
+        "あしたしけんがあるから、こんやふくしゅうしておきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 今夜 (こんや) = malam ini; 復習 (ふくしゅう) = mengulang pelajaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi. Kata kerja bentuk て + おきます。• Sekarang/masa depan: Vておきます。• Lampau: Vておきました。• Bentuk negatif: Vないでおきます (memilih untuk tidak melakukan V sebagai langkah sementara/persiapan).Dalam percakapan, ～ておく sering disingkat ～とく; ～でおく menjadi ～どく."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "復習",
+          "kana": "ふくしゅう",
+          "meaning": "mengulang pelajaran"
+        }
+      ]
+    },
+    {
+      "id": "b30-015",
+      "patternKey": "te-okimasu-junbi",
+      "prompt": "Tadi malam saya sudah mengepak barang.",
+      "answer": "ゆうべ荷造りをしておきました。",
+      "accepted": [
+        "ゆうべにづくりをしておきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ゆうべ = tadi malam; 荷造り (にづくり) = mengepak barang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi. Kata kerja bentuk て + おきます。• Sekarang/masa depan: Vておきます。• Lampau: Vておきました。• Bentuk negatif: Vないでおきます (memilih untuk tidak melakukan V sebagai langkah sementara/persiapan).Dalam percakapan, ～ておく sering disingkat ～とく; ～でおく menjadi ～どく."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ゆうべ",
+          "kana": "ゆうべ",
+          "meaning": "tadi malam"
+        },
+        {
+          "kanji": "荷造り",
+          "kana": "にづくり",
+          "meaning": "mengepak barang"
+        }
+      ]
+    },
+    {
+      "id": "b30-016",
+      "patternKey": "te-okimasu-junbi",
+      "prompt": "Kue ini akan saya simpan untuk adik perempuan.",
+      "answer": "このケーキは妹のために取っておきます。",
+      "accepted": [
+        "このけーきはいもうとのためにとっておきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ケーキ = kue; 妹 (いもうと) = adik perempuan; 取っておきます (とっておきます) = menyimpan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi. Kata kerja bentuk て + おきます。• Sekarang/masa depan: Vておきます。• Lampau: Vておきました。• Bentuk negatif: Vないでおきます (memilih untuk tidak melakukan V sebagai langkah sementara/persiapan).Dalam percakapan, ～ておく sering disingkat ～とく; ～でおく menjadi ～どく."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "取っておきます",
+          "kana": "とっておきます",
+          "meaning": "menyimpan"
+        }
+      ]
+    },
+    {
+      "id": "b30-017",
+      "patternKey": "te-okimasu-junbi",
+      "prompt": "Sebelum memasak, saya akan memeriksa bahannya terlebih dahulu.",
+      "answer": "料理を作る前に、材料を確認しておきます。",
+      "accepted": [
+        "りょうりをつくるまえに、ざいりょうをかくにんしておきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 材料 (ざいりょう) = bahan; 確認 (かくにん) = memeriksa/memastikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi. Kata kerja bentuk て + おきます。• Sekarang/masa depan: Vておきます。• Lampau: Vておきました。• Bentuk negatif: Vないでおきます (memilih untuk tidak melakukan V sebagai langkah sementara/persiapan).Dalam percakapan, ～ておく sering disingkat ～とく; ～でおく menjadi ～どく."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "材料",
+          "kana": "ざいりょう",
+          "meaning": "bahan"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "memeriksa/memastikan"
+        }
+      ]
+    },
+    {
+      "id": "b30-018",
+      "patternKey": "te-okimasu-junbi",
+      "prompt": "Karena besok libur, saya memilih untuk tidak memasang alarm.",
+      "answer": "明日は休みだから、アラームをかけないでおきます。",
+      "accepted": [
+        "あしたはやすみだから、あらーむをかけないでおきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休み (やすみ) = libur; アラーム = alarm; かけます = memasang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（melakukan persiapan／tindakan sebelumnya） — Melakukan V terlebih dahulu sebagai persiapan / langkah antisipasi. Kata kerja bentuk て + おきます。• Sekarang/masa depan: Vておきます。• Lampau: Vておきました。• Bentuk negatif: Vないでおきます (memilih untuk tidak melakukan V sebagai langkah sementara/persiapan).Dalam percakapan, ～ておく sering disingkat ～とく; ～でおく menjadi ～どく."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        },
+        {
+          "kanji": "アラーム",
+          "kana": "アラーム",
+          "meaning": "alarm"
+        },
+        {
+          "kanji": "かけます",
+          "kana": "かけます",
+          "meaning": "memasang"
+        }
+      ]
+    },
+    {
+      "id": "b30-019",
+      "patternKey": "te-okimasu-joutai",
+      "prompt": "Karena kamar masih gelap, tolong biarkan lampunya tetap menyala.",
+      "answer": "部屋がまだ暗いから、電気はつけておいてください。",
+      "accepted": [
+        "へやがまだくらいから、でんきはつけておいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 暗い (くらい) = gelap; 電気 (でんき) = lampu/listrik; つけます = menyalakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan .... Kata kerja bentuk て + おきます／おいてください。Ungkapan: そのままにしておく (membiarkan seperti itu), 開けておく (membiarkan terbuka), 置いておく (membiarkan tetap diletakkan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "暗い",
+          "kana": "くらい",
+          "meaning": "gelap"
+        },
+        {
+          "kanji": "電気",
+          "kana": "でんき",
+          "meaning": "lampu/listrik"
+        },
+        {
+          "kanji": "つけます",
+          "kana": "つけます",
+          "meaning": "menyalakan"
+        }
+      ]
+    },
+    {
+      "id": "b30-020",
+      "patternKey": "te-okimasu-joutai",
+      "prompt": "Tolong biarkan buku itu tetap di atas meja.",
+      "answer": "その本は机の上に置いておいてください。",
+      "accepted": [
+        "そのほんはつくえのうえにおいておいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 机 (つくえ) = meja; 置きます (おきます) = meletakkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan .... Kata kerja bentuk て + おきます／おいてください。Ungkapan: そのままにしておく (membiarkan seperti itu), 開けておく (membiarkan terbuka), 置いておく (membiarkan tetap diletakkan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "机",
+          "kana": "つくえ",
+          "meaning": "meja"
+        },
+        {
+          "kanji": "置きます",
+          "kana": "おきます",
+          "meaning": "meletakkan"
+        }
+      ]
+    },
+    {
+      "id": "b30-021",
+      "patternKey": "te-okimasu-joutai",
+      "prompt": "Karena akan dipakai nanti, tolong biarkan kursi itu tetap di koridor.",
+      "answer": "後で使うから、椅子は廊下に出しておいてください。",
+      "accepted": [
+        "あとでつかうから、いすはろうかにだしておいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 後で (あとで) = nanti; 椅子 (いす) = kursi; 廊下 (ろうか) = koridor; 出します (だします) = mengeluarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan .... Kata kerja bentuk て + おきます／おいてください。Ungkapan: そのままにしておく (membiarkan seperti itu), 開けておく (membiarkan terbuka), 置いておく (membiarkan tetap diletakkan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "後で",
+          "kana": "あとで",
+          "meaning": "nanti"
+        },
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "廊下",
+          "kana": "ろうか",
+          "meaning": "koridor"
+        },
+        {
+          "kanji": "出します",
+          "kana": "だします",
+          "meaning": "mengeluarkan"
+        }
+      ]
+    },
+    {
+      "id": "b30-022",
+      "patternKey": "te-okimasu-joutai",
+      "prompt": "Karena hujan, tolong biarkan jendela tetap tertutup.",
+      "answer": "雨が降っているから、窓は閉めておいてください。",
+      "accepted": [
+        "あめがふっているから、まどはしめておいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雨 (あめ) = hujan; 閉めます (しめます) = menutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan .... Kata kerja bentuk て + おきます／おいてください。Ungkapan: そのままにしておく (membiarkan seperti itu), 開けておく (membiarkan terbuka), 置いておく (membiarkan tetap diletakkan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "閉めます",
+          "kana": "しめます",
+          "meaning": "menutup"
+        }
+      ]
+    },
+    {
+      "id": "b30-023",
+      "patternKey": "te-okimasu-joutai",
+      "prompt": "Dokumen itu masih akan dipakai, jadi biarkan saja seperti itu.",
+      "answer": "その書類はまだ使うから、そのままでいいですよ。",
+      "accepted": [
+        "そのしょるいはまだつかうから、そのままでいいですよ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 書類 (しょるい) = dokumen; そのまま = seperti itu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan .... Kata kerja bentuk て + おきます／おいてください。Ungkapan: そのままにしておく (membiarkan seperti itu), 開けておく (membiarkan terbuka), 置いておく (membiarkan tetap diletakkan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "そのまま",
+          "kana": "そのまま",
+          "meaning": "seperti itu"
+        }
+      ]
+    },
+    {
+      "id": "b30-024",
+      "patternKey": "te-okimasu-joutai",
+      "prompt": "Karena adik masih tidur, biarkan pintu kamar tertutup.",
+      "answer": "妹がまだ寝ているから、部屋のドアは閉めておいてください。",
+      "accepted": [
+        "いもうとがまだねているから、へやのどあはしめておいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 寝ます (ねます) = tidur; 閉めます (しめます) = menutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて おきます（membiarkan keadaan／menjaga tetap seperti itu） — Membiarkan N tetap dalam keadaan .... Kata kerja bentuk て + おきます／おいてください。Ungkapan: そのままにしておく (membiarkan seperti itu), 開けておく (membiarkan terbuka), 置いておく (membiarkan tetap diletakkan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        },
+        {
+          "kanji": "閉めます",
+          "kana": "しめます",
+          "meaning": "menutup"
+        }
+      ]
+    },
+    {
+      "id": "b30-025",
+      "patternKey": "mada",
+      "prompt": "Masih ada waktu, jadi ayo minum kopi dulu.",
+      "answer": "まだ時間があるから、コーヒーを飲みましょう。",
+      "accepted": [
+        "まだじかんがあるから、こーひーをのみましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: まだ = masih; 時間 (じかん) = waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum .... まだ + predikat positif = masih ...。まだ + predikat negatif = belum ...。Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "まだ",
+          "kana": "まだ",
+          "meaning": "masih"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        }
+      ]
+    },
+    {
+      "id": "b30-026",
+      "patternKey": "mada",
+      "prompt": "Sejak pagi hujan belum berhenti.",
+      "answer": "朝からまだ雨が降っています。",
+      "accepted": [
+        "あさからあめはまだふっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 朝 (あさ) = pagi; 降ります (ふります) = turun (hujan)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum .... まだ + predikat positif = masih ...。まだ + predikat negatif = belum ...。Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "朝",
+          "kana": "あさ",
+          "meaning": "pagi"
+        },
+        {
+          "kanji": "降ります",
+          "kana": "ふります",
+          "meaning": "turun (hujan)"
+        }
+      ]
+    },
+    {
+      "id": "b30-027",
+      "patternKey": "mada",
+      "prompt": "Taman bermain itu masih ramai sampai malam.",
+      "answer": "公園は夜までまだにぎやかです。",
+      "accepted": [
+        "こうえんはよるまでまだにぎやかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; 夜 (よる) = malam; にぎやか = ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum .... まだ + predikat positif = masih ...。まだ + predikat negatif = belum ...。Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "ramai"
+        }
+      ]
+    },
+    {
+      "id": "b30-028",
+      "patternKey": "mada",
+      "prompt": "Saya belum membeli hadiah untuk ibu.",
+      "answer": "母へのプレゼントをまだ買っていません。",
+      "accepted": [
+        "ははへのぷれぜんとをまだかっていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; プレゼント = hadiah; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum .... まだ + predikat positif = masih ...。まだ + predikat negatif = belum ...。Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "hadiah"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b30-029",
+      "patternKey": "mada",
+      "prompt": "Karena masih ada sisa uang, saya tidak perlu menarik tabungan.",
+      "answer": "まだお金が残っているから、貯金を下ろさなくてもいいです。",
+      "accepted": [
+        "まだおかねがのこっているから、ちょきんをおろさなくてもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 残ります (のこります) = tersisa; 貯金 (ちょきん) = tabungan; 下ろします (おろします) = menarik (uang)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum .... まだ + predikat positif = masih ...。まだ + predikat negatif = belum ...。Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "残ります",
+          "kana": "のこります",
+          "meaning": "tersisa"
+        },
+        {
+          "kanji": "貯金",
+          "kana": "ちょきん",
+          "meaning": "tabungan"
+        },
+        {
+          "kanji": "下ろします",
+          "kana": "おろします",
+          "meaning": "menarik (uang)"
+        }
+      ]
+    },
+    {
+      "id": "b30-030",
+      "patternKey": "mada",
+      "prompt": "Sampai sekarang saya belum pernah melihat salju.",
+      "answer": "今まで雪をまだ見たことがありません。",
+      "accepted": [
+        "いままでゆきをまだみたことがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今まで (いままで) = sampai sekarang; 雪 (ゆき) = salju; 見たことがあります (みたことがあります) = pernah melihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum .... まだ + predikat positif = masih ...。まだ + predikat negatif = belum ...。Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今まで",
+          "kana": "いままで",
+          "meaning": "sampai sekarang"
+        },
+        {
+          "kanji": "雪",
+          "kana": "ゆき",
+          "meaning": "salju"
+        },
+        {
+          "kanji": "見たことがあります",
+          "kana": "みたことがあります",
+          "meaning": "pernah melihat"
+        }
+      ]
+    }
+  ]
+}

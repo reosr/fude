@@ -1,0 +1,1225 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 25,
+  "title": "Kondisi dengan Tara dan Konsesi",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "tara": 6,
+      "ks-tara": 6,
+      "moshi-tara": 6,
+      "temo": 6,
+      "ks-temo": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "tara",
+      "label": "Vたら、～（syarat／setelah）",
+      "grammarIndex": 0,
+      "sourcePattern": "Vたら、～（syarat／setelah） — Kalau V / setelah V selesai"
+    },
+    {
+      "key": "ks-tara",
+      "label": "KS-i／KS-na／N + たら",
+      "grammarIndex": 1,
+      "sourcePattern": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan)"
+    },
+    {
+      "key": "moshi-tara",
+      "label": "もし + たら",
+      "grammarIndex": 2,
+      "sourcePattern": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya ..."
+    },
+    {
+      "key": "temo",
+      "label": "Vても、～（walaupun）",
+      "grammarIndex": 3,
+      "sourcePattern": "Vても、～（walaupun／meskipun） — Walaupun V / meskipun tidak V, ..."
+    },
+    {
+      "key": "ks-temo",
+      "label": "KS-i／KS-na／N + ても",
+      "grammarIndex": 4,
+      "sourcePattern": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b25-001",
+      "patternKey": "tara",
+      "prompt": "Setelah sampai di bandara, segera kirim pesan.",
+      "answer": "空港に着いたら、すぐにメッセージを送ってください。",
+      "accepted": [
+        "くうこうについたら、すぐにめっせーじをおくってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 空港 (くうこう) = bandara; 着きます (つきます) = tiba; メッセージ = pesan; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたら、～（syarat／setelah） — Kalau V / setelah V selesai. Kata kerja bentuk た + ら、+ klausa utama。Kelompok I／II／III: ubah kata kerja ke bentuk た dahulu, lalu tambahkan ら.Negatif: Vなかった + ら。Klausa utama dapat berupa perintah, ajakan, keinginan, atau keputusan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "空港",
+          "kana": "くうこう",
+          "meaning": "bandara"
+        },
+        {
+          "kanji": "着きます",
+          "kana": "つきます",
+          "meaning": "tiba"
+        },
+        {
+          "kanji": "メッセージ",
+          "kana": "メッセージ",
+          "meaning": "pesan"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b25-002",
+      "patternKey": "tara",
+      "prompt": "Kalau lulus ujian, saya akan pergi ke Jepang.",
+      "answer": "試験に合格したら、日本へ行きます。",
+      "accepted": [
+        "しけんにごうかくしたら、にほんへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 合格 (ごうかく) = lulus; 日本 (にほん) = Jepang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたら、～（syarat／setelah） — Kalau V / setelah V selesai. Kata kerja bentuk た + ら、+ klausa utama。Kelompok I／II／III: ubah kata kerja ke bentuk た dahulu, lalu tambahkan ら.Negatif: Vなかった + ら。Klausa utama dapat berupa perintah, ajakan, keinginan, atau keputusan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "合格",
+          "kana": "ごうかく",
+          "meaning": "lulus"
+        },
+        {
+          "kanji": "日本",
+          "kana": "にほん",
+          "meaning": "Jepang"
+        }
+      ]
+    },
+    {
+      "id": "b25-003",
+      "patternKey": "tara",
+      "prompt": "Setelah membayar, silakan ambil struknya.",
+      "answer": "お金を払ったら、レシートを受け取ってください。",
+      "accepted": [
+        "おかねをはらったら、れしーとをうけとってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お金 (おかね) = uang; 払います (はらいます) = membayar; レシート = struk; 受け取ります (うけとります) = menerima/mengambil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたら、～（syarat／setelah） — Kalau V / setelah V selesai. Kata kerja bentuk た + ら、+ klausa utama。Kelompok I／II／III: ubah kata kerja ke bentuk た dahulu, lalu tambahkan ら.Negatif: Vなかった + ら。Klausa utama dapat berupa perintah, ajakan, keinginan, atau keputusan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        },
+        {
+          "kanji": "レシート",
+          "kana": "レシート",
+          "meaning": "struk"
+        },
+        {
+          "kanji": "受け取ります",
+          "kana": "うけとります",
+          "meaning": "menerima/mengambil"
+        }
+      ]
+    },
+    {
+      "id": "b25-004",
+      "patternKey": "tara",
+      "prompt": "Kalau sudah selesai membaca, kembalikan bukunya ke rak.",
+      "answer": "本を読み終わったら、棚に返してください。",
+      "accepted": [
+        "ほんをよみおわったら、たなにかえしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 読み終わります (よみおわります) = selesai membaca; 棚 (たな) = rak; 返します (かえします) = mengembalikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたら、～（syarat／setelah） — Kalau V / setelah V selesai. Kata kerja bentuk た + ら、+ klausa utama。Kelompok I／II／III: ubah kata kerja ke bentuk た dahulu, lalu tambahkan ら.Negatif: Vなかった + ら。Klausa utama dapat berupa perintah, ajakan, keinginan, atau keputusan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "読み終わります",
+          "kana": "よみおわります",
+          "meaning": "selesai membaca"
+        },
+        {
+          "kanji": "棚",
+          "kana": "たな",
+          "meaning": "rak"
+        },
+        {
+          "kanji": "返します",
+          "kana": "かえします",
+          "meaning": "mengembalikan"
+        }
+      ]
+    },
+    {
+      "id": "b25-005",
+      "patternKey": "tara",
+      "prompt": "Kalau besok tidak hujan, ayo berjalan-jalan.",
+      "answer": "明日雨が降らなかったら、散歩に行きましょう。",
+      "accepted": [
+        "あしたあめがふらなかったら、さんぽにいきましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雨 (あめ) = hujan; 降ります (ふります) = turun (hujan); 散歩 (さんぽ) = jalan-jalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたら、～（syarat／setelah） — Kalau V / setelah V selesai. Kata kerja bentuk た + ら、+ klausa utama。Kelompok I／II／III: ubah kata kerja ke bentuk た dahulu, lalu tambahkan ら.Negatif: Vなかった + ら。Klausa utama dapat berupa perintah, ajakan, keinginan, atau keputusan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "降ります",
+          "kana": "ふります",
+          "meaning": "turun (hujan)"
+        },
+        {
+          "kanji": "散歩",
+          "kana": "さんぽ",
+          "meaning": "jalan-jalan"
+        }
+      ]
+    },
+    {
+      "id": "b25-006",
+      "patternKey": "tara",
+      "prompt": "Kalau ada pertanyaan, silakan angkat tangan.",
+      "answer": "質問があったら、手を挙げてください。",
+      "accepted": [
+        "しつもんがあったら、てをあげてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 質問 (しつもん) = pertanyaan; 手 (て) = tangan; 挙げます (あげます) = mengangkat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたら、～（syarat／setelah） — Kalau V / setelah V selesai. Kata kerja bentuk た + ら、+ klausa utama。Kelompok I／II／III: ubah kata kerja ke bentuk た dahulu, lalu tambahkan ら.Negatif: Vなかった + ら。Klausa utama dapat berupa perintah, ajakan, keinginan, atau keputusan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "質問",
+          "kana": "しつもん",
+          "meaning": "pertanyaan"
+        },
+        {
+          "kanji": "手",
+          "kana": "て",
+          "meaning": "tangan"
+        },
+        {
+          "kanji": "挙げます",
+          "kana": "あげます",
+          "meaning": "mengangkat"
+        }
+      ]
+    },
+    {
+      "id": "b25-007",
+      "patternKey": "ks-tara",
+      "prompt": "Kalau besok panas, saya akan minum banyak air.",
+      "answer": "明日暑かったら、水をたくさん飲みます。",
+      "accepted": [
+        "あしたあつかったら、みずをたくさんのみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 暑い (あつい) = panas; 水 (みず) = air; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan). [KS-i]: hilangkan い + かったら（安い → 安かったら）。[KS-na]: + だったら（静か → 静かだったら）。Kata benda: + だったら（雨 → 雨だったら）。Bentuk negatif: くなかったら／じゃなかったら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "暑い",
+          "kana": "あつい",
+          "meaning": "panas"
+        },
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b25-008",
+      "patternKey": "ks-tara",
+      "prompt": "Kalau kamar ini tidak sempit, saya ingin menyewanya.",
+      "answer": "この部屋が狭くなかったら、借りたいです。",
+      "accepted": [
+        "このへやがせまくなかったら、かりたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 狭い (せまい) = sempit; 借ります (かります) = menyewa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan). [KS-i]: hilangkan い + かったら（安い → 安かったら）。[KS-na]: + だったら（静か → 静かだったら）。Kata benda: + だったら（雨 → 雨だったら）。Bentuk negatif: くなかったら／じゃなかったら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "狭い",
+          "kana": "せまい",
+          "meaning": "sempit"
+        },
+        {
+          "kanji": "借ります",
+          "kana": "かります",
+          "meaning": "menyewa"
+        }
+      ]
+    },
+    {
+      "id": "b25-009",
+      "patternKey": "ks-tara",
+      "prompt": "Kalau orang itu ramah, saya ingin berteman dengannya.",
+      "answer": "あの人が親切だったら、友達になりたいです。",
+      "accepted": [
+        "あのひとがしんせつだったら、ともだちになりたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 人 (ひと) = orang; 親切 (しんせつ) = ramah/baik hati; 友達 (ともだち) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan). [KS-i]: hilangkan い + かったら（安い → 安かったら）。[KS-na]: + だったら（静か → 静かだったら）。Kata benda: + だったら（雨 → 雨だったら）。Bentuk negatif: くなかったら／じゃなかったら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        },
+        {
+          "kanji": "親切",
+          "kana": "しんせつ",
+          "meaning": "ramah/baik hati"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b25-010",
+      "patternKey": "ks-tara",
+      "prompt": "Kalau pekerjaannya tidak berat, saya ingin melanjutkan.",
+      "answer": "仕事が大変じゃなかったら、続けたいです。",
+      "accepted": [
+        "しごとがたいへんじゃなかったら、つづけたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 大変 (たいへん) = berat; 続けます (つづけます) = melanjutkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan). [KS-i]: hilangkan い + かったら（安い → 安かったら）。[KS-na]: + だったら（静か → 静かだったら）。Kata benda: + だったら（雨 → 雨だったら）。Bentuk negatif: くなかったら／じゃなかったら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "大変",
+          "kana": "たいへん",
+          "meaning": "berat"
+        },
+        {
+          "kanji": "続けます",
+          "kana": "つづけます",
+          "meaning": "melanjutkan"
+        }
+      ]
+    },
+    {
+      "id": "b25-011",
+      "patternKey": "ks-tara",
+      "prompt": "Kalau besok libur, saya berencana pergi ke gunung.",
+      "answer": "明日休みだったら、山へ行くつもりです。",
+      "accepted": [
+        "あしたやすみだったら、やまへいくつもりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休み (やすみ) = libur; 山 (やま) = gunung; つもり = berencana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan). [KS-i]: hilangkan い + かったら（安い → 安かったら）。[KS-na]: + だったら（静か → 静かだったら）。Kata benda: + だったら（雨 → 雨だったら）。Bentuk negatif: くなかったら／じゃなかったら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        },
+        {
+          "kanji": "山",
+          "kana": "やま",
+          "meaning": "gunung"
+        },
+        {
+          "kanji": "つもり",
+          "kana": "つもり",
+          "meaning": "berencana"
+        }
+      ]
+    },
+    {
+      "id": "b25-012",
+      "patternKey": "ks-tara",
+      "prompt": "Kalau besok bukan hari Minggu, toko itu buka.",
+      "answer": "明日が日曜日じゃなかったら、あの店は開いています。",
+      "accepted": [
+        "あしたがにちようびじゃなかったら、あのみせはあいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日曜日 (にちようび) = hari Minggu; 店 (みせ) = toko; 開いています (あいています) = sedang buka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan). [KS-i]: hilangkan い + かったら（安い → 安かったら）。[KS-na]: + だったら（静か → 静かだったら）。Kata benda: + だったら（雨 → 雨だったら）。Bentuk negatif: くなかったら／じゃなかったら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "開いています",
+          "kana": "あいています",
+          "meaning": "sedang buka"
+        }
+      ]
+    },
+    {
+      "id": "b25-013",
+      "patternKey": "moshi-tara",
+      "prompt": "Seandainya menang lotre, saya ingin keliling dunia.",
+      "answer": "もし宝くじが当たったら、世界を旅行したいです。",
+      "accepted": [
+        "もし たからくじがあたったら、せかいをりょこうしたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宝くじ (たからくじ) = lotre; 当たります (あたります) = menang (lotre); 世界 (せかい) = dunia; 旅行 (りょこう) = berwisata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya .... もし + [kata kerja bentuk た + ら]、+ klausa utama。もし bersifat opsional; たら tetap menjadi penanda syarat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宝くじ",
+          "kana": "たからくじ",
+          "meaning": "lotre"
+        },
+        {
+          "kanji": "当たります",
+          "kana": "あたります",
+          "meaning": "menang (lotre)"
+        },
+        {
+          "kanji": "世界",
+          "kana": "せかい",
+          "meaning": "dunia"
+        },
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "berwisata"
+        }
+      ]
+    },
+    {
+      "id": "b25-014",
+      "patternKey": "moshi-tara",
+      "prompt": "Seandainya besok turun salju, perjalanannya dibatalkan.",
+      "answer": "もし明日雪が降ったら、旅行は中止です。",
+      "accepted": [
+        "もしあしたゆきがふったら、りょこうはちゅうしです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雪 (ゆき) = salju; 降ります (ふります) = turun; 旅行 (りょこう) = perjalanan; 中止 (ちゅうし) = pembatalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya .... もし + [kata kerja bentuk た + ら]、+ klausa utama。もし bersifat opsional; たら tetap menjadi penanda syarat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雪",
+          "kana": "ゆき",
+          "meaning": "salju"
+        },
+        {
+          "kanji": "降ります",
+          "kana": "ふります",
+          "meaning": "turun"
+        },
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "中止",
+          "kana": "ちゅうし",
+          "meaning": "pembatalan"
+        }
+      ]
+    },
+    {
+      "id": "b25-015",
+      "patternKey": "moshi-tara",
+      "prompt": "Seandainya ada kesempatan, saya ingin mencoba belajar di luar negeri.",
+      "answer": "もしチャンスがあったら、ぜひ留学したいと思っています。",
+      "accepted": [
+        "もしちゃんすがあったら、ぜひりゅうがくしたいとおもっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チャンス = kesempatan; ぜひ = sungguh ingin; 留学 (りゅうがく) = belajar di luar negeri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya .... もし + [kata kerja bentuk た + ら]、+ klausa utama。もし bersifat opsional; たら tetap menjadi penanda syarat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チャンス",
+          "kana": "チャンス",
+          "meaning": "kesempatan"
+        },
+        {
+          "kanji": "ぜひ",
+          "kana": "ぜひ",
+          "meaning": "sungguh ingin"
+        },
+        {
+          "kanji": "留学",
+          "kana": "りゅうがく",
+          "meaning": "belajar di luar negeri"
+        }
+      ]
+    },
+    {
+      "id": "b25-016",
+      "patternKey": "moshi-tara",
+      "prompt": "Seandainya tidak ada masalah, rapat akan dimulai pukul sepuluh.",
+      "answer": "もし問題がなかったら、会議は十時に始まります。",
+      "accepted": [
+        "もしもんだいがなかったら、かいぎはじゅうじにはじまります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 問題 (もんだい) = masalah; 会議 (かいぎ) = rapat; 十時 (じゅうじ) = pukul sepuluh; 始まります (はじまります) = dimulai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya .... もし + [kata kerja bentuk た + ら]、+ klausa utama。もし bersifat opsional; たら tetap menjadi penanda syarat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "masalah"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "十時",
+          "kana": "じゅうじ",
+          "meaning": "pukul sepuluh"
+        },
+        {
+          "kanji": "始まります",
+          "kana": "はじまります",
+          "meaning": "dimulai"
+        }
+      ]
+    },
+    {
+      "id": "b25-017",
+      "patternKey": "moshi-tara",
+      "prompt": "Seandainya harga tiket naik, saya akan mengurungkan niat ke konser.",
+      "answer": "もしチケットが高かったら、コンサートをあきらめます。",
+      "accepted": [
+        "もしちけっとがたかかったら、こんさーとをあきらめます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チケット = tiket; コンサート = konser; あきらめます = mengurungkan niat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya .... もし + [kata kerja bentuk た + ら]、+ klausa utama。もし bersifat opsional; たら tetap menjadi penanda syarat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "コンサート",
+          "kana": "コンサート",
+          "meaning": "konser"
+        },
+        {
+          "kanji": "あきらめます",
+          "kana": "あきらめます",
+          "meaning": "mengurungkan niat"
+        }
+      ]
+    },
+    {
+      "id": "b25-018",
+      "patternKey": "moshi-tara",
+      "prompt": "Seandainya dia tidak bisa datang, rapatnya kita tunda.",
+      "answer": "もし彼が来られなかったら、会議を延期します。",
+      "accepted": [
+        "もしかれがこられなかったら、かいぎをえんきします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 来られます (こられます) = bisa datang; 会議 (かいぎ) = rapat; 延期 (えんき) = penundaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya .... もし + [kata kerja bentuk た + ら]、+ klausa utama。もし bersifat opsional; たら tetap menjadi penanda syarat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "来られます",
+          "kana": "こられます",
+          "meaning": "bisa datang"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "延期",
+          "kana": "えんき",
+          "meaning": "penundaan"
+        }
+      ]
+    },
+    {
+      "id": "b25-019",
+      "patternKey": "temo",
+      "prompt": "Meskipun tidak makan malam, saya tidak merasa lapar.",
+      "answer": "晩ご飯を食べなくても、おなかはすきません。",
+      "accepted": [
+        "ばんごはんをたべなくても、おなかはすきません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 晩ご飯 (ばんごはん) = makan malam; 食べます (たべます) = makan; すきます = menjadi lapar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vても、～（walaupun／meskipun） — Walaupun V / meskipun tidak V, .... Kata kerja bentuk て + も、+ klausa utama。Negatif: Vなくても、+ klausa utama。て／で pada akhir bentuk て selalu ditambah も."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        },
+        {
+          "kanji": "すきます",
+          "kana": "すきます",
+          "meaning": "menjadi lapar"
+        }
+      ]
+    },
+    {
+      "id": "b25-020",
+      "patternKey": "temo",
+      "prompt": "Walaupun sudah dicoba berkali-kali, dia tidak berhasil.",
+      "answer": "何度も試しても、彼は成功しませんでした。",
+      "accepted": [
+        "なんどもためしても、かれはせいこうしませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 何度も (なんども) = berkali-kali; 試します (ためします) = mencoba; 成功 (せいこう) = berhasil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vても、～（walaupun／meskipun） — Walaupun V / meskipun tidak V, .... Kata kerja bentuk て + も、+ klausa utama。Negatif: Vなくても、+ klausa utama。て／で pada akhir bentuk て selalu ditambah も."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "何度も",
+          "kana": "なんども",
+          "meaning": "berkali-kali"
+        },
+        {
+          "kanji": "試します",
+          "kana": "ためします",
+          "meaning": "mencoba"
+        },
+        {
+          "kanji": "成功",
+          "kana": "せいこう",
+          "meaning": "berhasil"
+        }
+      ]
+    },
+    {
+      "id": "b25-021",
+      "patternKey": "temo",
+      "prompt": "Walaupun berlari cepat, saya tidak akan sampai tepat waktu.",
+      "answer": "走っても、時間に間に合いません。",
+      "accepted": [
+        "はしっても、じかんにまにあいません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 走ります (はしります) = berlari; 時間 (じかん) = waktu; 間に合います (まにあいます) = tepat waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vても、～（walaupun／meskipun） — Walaupun V / meskipun tidak V, .... Kata kerja bentuk て + も、+ klausa utama。Negatif: Vなくても、+ klausa utama。て／で pada akhir bentuk て selalu ditambah も."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "走ります",
+          "kana": "はしります",
+          "meaning": "berlari"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "kanji": "間に合います",
+          "kana": "まにあいます",
+          "meaning": "tepat waktu"
+        }
+      ]
+    },
+    {
+      "id": "b25-022",
+      "patternKey": "temo",
+      "prompt": "Walaupun tidak ada peta, saya tahu jalannya.",
+      "answer": "地図がなくても、道が分かります。",
+      "accepted": [
+        "ちずがなくても、みちがわかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地図 (ちず) = peta; 道 (みち) = jalan; 分かります (わかります) = mengerti/tahu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vても、～（walaupun／meskipun） — Walaupun V / meskipun tidak V, .... Kata kerja bentuk て + も、+ klausa utama。Negatif: Vなくても、+ klausa utama。て／で pada akhir bentuk て selalu ditambah も."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "mengerti/tahu"
+        }
+      ]
+    },
+    {
+      "id": "b25-023",
+      "patternKey": "temo",
+      "prompt": "Walaupun besok ada ujian, malam ini dia menonton sepak bola.",
+      "answer": "明日試験があっても、今夜はサッカーを見ます。",
+      "accepted": [
+        "あしたしけんがあっても、こんやはさっかーをみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 今夜 (こんや) = malam ini; サッカー = sepak bola."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vても、～（walaupun／meskipun） — Walaupun V / meskipun tidak V, .... Kata kerja bentuk て + も、+ klausa utama。Negatif: Vなくても、+ klausa utama。て／で pada akhir bentuk て selalu ditambah も."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "サッカー",
+          "kana": "サッカー",
+          "meaning": "sepak bola"
+        }
+      ]
+    },
+    {
+      "id": "b25-024",
+      "patternKey": "temo",
+      "prompt": "Walaupun sudah larut malam, ayah masih bekerja.",
+      "answer": "夜遅くなっても、父はまだ働いています。",
+      "accepted": [
+        "よるおそくなっても、ちちはまだはたらいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜 (よる) = malam; 遅くなります (おそくなります) = menjadi larut; 働きます (はたらきます) = bekerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vても、～（walaupun／meskipun） — Walaupun V / meskipun tidak V, .... Kata kerja bentuk て + も、+ klausa utama。Negatif: Vなくても、+ klausa utama。て／で pada akhir bentuk て selalu ditambah も."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "遅くなります",
+          "kana": "おそくなります",
+          "meaning": "menjadi larut"
+        },
+        {
+          "kanji": "働きます",
+          "kana": "はたらきます",
+          "meaning": "bekerja"
+        }
+      ]
+    },
+    {
+      "id": "b25-025",
+      "patternKey": "ks-temo",
+      "prompt": "Walaupun kamar ini sempit, cukup nyaman untuk ditinggali.",
+      "answer": "この部屋は狭くても、住みやすいです。",
+      "accepted": [
+        "このへやはせまくても、すみやすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 狭い (せまい) = sempit; 住みやすい (すみやすい) = nyaman untuk ditinggali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan). [KS-i]: hilangkan い + くても（高い → 高くても）。[KS-na]: + でも（静か → 静かでも）。Kata benda: + でも（雨 → 雨でも）。Negatif: くなくても／じゃなくても."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "狭い",
+          "kana": "せまい",
+          "meaning": "sempit"
+        },
+        {
+          "kanji": "住みやすい",
+          "kana": "すみやすい",
+          "meaning": "nyaman untuk ditinggali"
+        }
+      ]
+    },
+    {
+      "id": "b25-026",
+      "patternKey": "ks-temo",
+      "prompt": "Meskipun cuaca tidak cerah, kami tetap pergi berjalan-jalan.",
+      "answer": "天気がよくなくても、散歩に行きます。",
+      "accepted": [
+        "てんきがよくなくても、さんぽにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 天気 (てんき) = cuaca; いい = bagus; 散歩 (さんぽ) = jalan-jalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan). [KS-i]: hilangkan い + くても（高い → 高くても）。[KS-na]: + でも（静か → 静かでも）。Kata benda: + でも（雨 → 雨でも）。Negatif: くなくても／じゃなくても."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "天気",
+          "kana": "てんき",
+          "meaning": "cuaca"
+        },
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        },
+        {
+          "kanji": "散歩",
+          "kana": "さんぽ",
+          "meaning": "jalan-jalan"
+        }
+      ]
+    },
+    {
+      "id": "b25-027",
+      "patternKey": "ks-temo",
+      "prompt": "Walaupun pekerjaan itu berat, dia tidak menyerah.",
+      "answer": "仕事が大変でも、彼はあきらめません。",
+      "accepted": [
+        "しごとがたいへんでも、かれはあきらめません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 大変 (たいへん) = berat; あきらめます = menyerah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan). [KS-i]: hilangkan い + くても（高い → 高くても）。[KS-na]: + でも（静か → 静かでも）。Kata benda: + でも（雨 → 雨でも）。Negatif: くなくても／じゃなくても."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "大変",
+          "kana": "たいへん",
+          "meaning": "berat"
+        },
+        {
+          "kanji": "あきらめます",
+          "kana": "あきらめます",
+          "meaning": "menyerah"
+        }
+      ]
+    },
+    {
+      "id": "b25-028",
+      "patternKey": "ks-temo",
+      "prompt": "Meskipun tempat itu tidak terkenal, pemandangannya indah.",
+      "answer": "あの場所は有名じゃなくても、景色がきれいです。",
+      "accepted": [
+        "あのばしょはゆうめいじゃなくても、けしきがきれいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 場所 (ばしょ) = tempat; 有名 (ゆうめい) = terkenal; 景色 (けしき) = pemandangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan). [KS-i]: hilangkan い + くても（高い → 高くても）。[KS-na]: + でも（静か → 静かでも）。Kata benda: + でも（雨 → 雨でも）。Negatif: くなくても／じゃなくても."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "場所",
+          "kana": "ばしょ",
+          "meaning": "tempat"
+        },
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "terkenal"
+        },
+        {
+          "kanji": "景色",
+          "kana": "けしき",
+          "meaning": "pemandangan"
+        }
+      ]
+    },
+    {
+      "id": "b25-029",
+      "patternKey": "ks-temo",
+      "prompt": "Walaupun musim panas, kota ini tetap sejuk.",
+      "answer": "夏でも、この町は涼しいです。",
+      "accepted": [
+        "なつでも、このまちはすずしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夏 (なつ) = musim panas; 町 (まち) = kota; 涼しい (すずしい) = sejuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan). [KS-i]: hilangkan い + くても（高い → 高くても）。[KS-na]: + でも（静か → 静かでも）。Kata benda: + でも（雨 → 雨でも）。Negatif: くなくても／じゃなくても."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夏",
+          "kana": "なつ",
+          "meaning": "musim panas"
+        },
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "涼しい",
+          "kana": "すずしい",
+          "meaning": "sejuk"
+        }
+      ]
+    },
+    {
+      "id": "b25-030",
+      "patternKey": "ks-temo",
+      "prompt": "Meskipun bukan orang Jepang, dia bisa membaca kanji.",
+      "answer": "日本人じゃなくても、彼は漢字が読めます。",
+      "accepted": [
+        "にほんじんじゃなくても、かれはかんじがよめます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本人 (にほんじん) = orang Jepang; 彼 (かれ) = dia; 漢字 (かんじ) = kanji; 読めます (よめます) = bisa membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan). [KS-i]: hilangkan い + くても（高い → 高くても）。[KS-na]: + でも（静か → 静かでも）。Kata benda: + でも（雨 → 雨でも）。Negatif: くなくても／じゃなくても."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本人",
+          "kana": "にほんじん",
+          "meaning": "orang Jepang"
+        },
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "漢字",
+          "kana": "かんじ",
+          "meaning": "kanji"
+        },
+        {
+          "kanji": "読めます",
+          "kana": "よめます",
+          "meaning": "bisa membaca"
+        }
+      ]
+    }
+  ]
+}

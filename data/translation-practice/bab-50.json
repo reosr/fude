@@ -1,0 +1,1150 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 50,
+  "title": "Bahasa Rendah Hati dan Bahasa Sopan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "kenjougo": 6,
+      "o-shimasu": 6,
+      "tokubetsu": 6,
+      "gozaimasu": 6,
+      "o-itashimasu": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "kenjougo",
+      "label": "謙譲語 (kenjougo)",
+      "grammarIndex": 0,
+      "sourcePattern": "謙譲語（けんじょうご／kenjougo）— fungsi dan pemilihan bentuk — Bahasa rendah hati untuk menghormati lawan bicara melalui tindakan diri sendiri"
+    },
+    {
+      "key": "o-shimasu",
+      "label": "お／ご + Vます + します",
+      "grammarIndex": 1,
+      "sourcePattern": "お + Vます-stem + します／ご + Nします — Saya/kami akan melakukan V untuk pihak yang dihormati"
+    },
+    {
+      "key": "tokubetsu",
+      "label": "Kata kerja rendah hati khusus",
+      "grammarIndex": 2,
+      "sourcePattern": "特別な謙譲語（kata kerja kenjougo khusus） — Bentuk khusus untuk merendahkan tindakan diri sendiri"
+    },
+    {
+      "key": "gozaimasu",
+      "label": "ございます／Nでございます",
+      "grammarIndex": 3,
+      "sourcePattern": "ございます／Nでございます（丁寧語／teineigo） — Ada/tersedia (sangat sopan); adalah N (sangat sopan)"
+    },
+    {
+      "key": "o-itashimasu",
+      "label": "お／ご + Vます + いたします",
+      "grammarIndex": 4,
+      "sourcePattern": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b50-001",
+      "patternKey": "kenjougo",
+      "prompt": "Saya akan menyerahkan peta kepada tamu.",
+      "answer": "私がお客様に地図をお渡しします。",
+      "accepted": [
+        "わたしがおきゃくさまにちずをおわたしします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; お客様 (おきゃくさま) = tamu; 地図 (ちず) = peta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "謙譲語（けんじょうご／kenjougo）— fungsi dan pemilihan bentuk — Bahasa rendah hati untuk menghormati lawan bicara melalui tindakan diri sendiri. Gunakan 謙譲語 untuk tindakan pembicara/kelompok pembicara yang berhubungan dengan orang yang dihormati.1. お + Vます-stem + します／いたします。2. ご + kata benda verbal + します／いたします。3. Kata kerja rendah hati khusus (参ります, 伺います, 拝見します, dll.)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        }
+      ]
+    },
+    {
+      "id": "b50-002",
+      "patternKey": "kenjougo",
+      "prompt": "Senin minggu depan saya akan datang ke kantor Anda.",
+      "answer": "来週の月曜日に御社へ参ります。",
+      "accepted": [
+        "らいしゅうのげつようびにおんしゃへまいります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 月曜日 (げつようび) = Senin; 御社 (おんしゃ) = kantor Anda."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "謙譲語（けんじょうご／kenjougo）— fungsi dan pemilihan bentuk — Bahasa rendah hati untuk menghormati lawan bicara melalui tindakan diri sendiri. Gunakan 謙譲語 untuk tindakan pembicara/kelompok pembicara yang berhubungan dengan orang yang dihormati.1. お + Vます-stem + します／いたします。2. ご + kata benda verbal + します／いたします。3. Kata kerja rendah hati khusus (参ります, 伺います, 拝見します, dll.)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "月曜日",
+          "kana": "げつようび",
+          "meaning": "Senin"
+        },
+        {
+          "kanji": "御社",
+          "kana": "おんしゃ",
+          "meaning": "kantor Anda"
+        }
+      ]
+    },
+    {
+      "id": "b50-003",
+      "patternKey": "kenjougo",
+      "prompt": "Barang yang dipesan akan saya antar besok.",
+      "answer": "注文した商品を明日お届けいたします。",
+      "accepted": [
+        "ちゅうもんしたしょうひんをあしたおとどけいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 注文 (ちゅうもん) = pesanan; 商品 (しょうひん) = barang; 明日 (あした) = besok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "謙譲語（けんじょうご／kenjougo）— fungsi dan pemilihan bentuk — Bahasa rendah hati untuk menghormati lawan bicara melalui tindakan diri sendiri. Gunakan 謙譲語 untuk tindakan pembicara/kelompok pembicara yang berhubungan dengan orang yang dihormati.1. お + Vます-stem + します／いたします。2. ご + kata benda verbal + します／いたします。3. Kata kerja rendah hati khusus (参ります, 伺います, 拝見します, dll.)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "注文",
+          "kana": "ちゅうもん",
+          "meaning": "pesanan"
+        },
+        {
+          "kanji": "商品",
+          "kana": "しょうひん",
+          "meaning": "barang"
+        },
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        }
+      ]
+    },
+    {
+      "id": "b50-004",
+      "patternKey": "kenjougo",
+      "prompt": "Saya akan mengantar barang tamu sampai lobi.",
+      "answer": "お客様の荷物をロビーまでお運びします。",
+      "accepted": [
+        "おきゃくさまのにもつをろびーまでおはこびします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = tamu; 荷物 (にもつ) = barang bawaan; ロビー = lobi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "謙譲語（けんじょうご／kenjougo）— fungsi dan pemilihan bentuk — Bahasa rendah hati untuk menghormati lawan bicara melalui tindakan diri sendiri. Gunakan 謙譲語 untuk tindakan pembicara/kelompok pembicara yang berhubungan dengan orang yang dihormati.1. お + Vます-stem + します／いたします。2. ご + kata benda verbal + します／いたします。3. Kata kerja rendah hati khusus (参ります, 伺います, 拝見します, dll.)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang bawaan"
+        },
+        {
+          "kanji": "ロビー",
+          "kana": "ロビー",
+          "meaning": "lobi"
+        }
+      ]
+    },
+    {
+      "id": "b50-005",
+      "patternKey": "kenjougo",
+      "prompt": "Saya akan mengonfirmasi kontrak ini kepada penanggung jawab.",
+      "answer": "この契約について担当の者に確認いたします。",
+      "accepted": [
+        "このけいやくについてたんとうのものにかくにんいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 契約 (けいやく) = kontrak; 担当 (たんとう) = penanggung jawab; 確認 (かくにん) = konfirmasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "謙譲語（けんじょうご／kenjougo）— fungsi dan pemilihan bentuk — Bahasa rendah hati untuk menghormati lawan bicara melalui tindakan diri sendiri. Gunakan 謙譲語 untuk tindakan pembicara/kelompok pembicara yang berhubungan dengan orang yang dihormati.1. お + Vます-stem + します／いたします。2. ご + kata benda verbal + します／いたします。3. Kata kerja rendah hati khusus (参ります, 伺います, 拝見します, dll.)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "契約",
+          "kana": "けいやく",
+          "meaning": "kontrak"
+        },
+        {
+          "kanji": "担当",
+          "kana": "たんとう",
+          "meaning": "penanggung jawab"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "konfirmasi"
+        }
+      ]
+    },
+    {
+      "id": "b50-006",
+      "patternKey": "kenjougo",
+      "prompt": "Saya yang akan membuat surat penawaran harga.",
+      "answer": "私が見積書を作成いたします。",
+      "accepted": [
+        "わたしがみつもりしょをさくせいいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 見積書 (みつもりしょ) = surat penawaran harga; 作成 (さくせい) = pembuatan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "謙譲語（けんじょうご／kenjougo）— fungsi dan pemilihan bentuk — Bahasa rendah hati untuk menghormati lawan bicara melalui tindakan diri sendiri. Gunakan 謙譲語 untuk tindakan pembicara/kelompok pembicara yang berhubungan dengan orang yang dihormati.1. お + Vます-stem + します／いたします。2. ご + kata benda verbal + します／いたします。3. Kata kerja rendah hati khusus (参ります, 伺います, 拝見します, dll.)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "見積書",
+          "kana": "みつもりしょ",
+          "meaning": "surat penawaran harga"
+        },
+        {
+          "kanji": "作成",
+          "kana": "さくせい",
+          "meaning": "pembuatan"
+        }
+      ]
+    },
+    {
+      "id": "b50-007",
+      "patternKey": "o-shimasu",
+      "prompt": "Mari saya antar Anda ke ruang rapat.",
+      "answer": "私が会議室へご案内します。",
+      "accepted": [
+        "わたしがかいぎしつへごあんないします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議室 (かいぎしつ) = ruang rapat; 案内 (あんない) = pemanduan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お + Vます-stem + します／ご + Nします — Saya/kami akan melakukan V untuk pihak yang dihormati. Kata kerja kelompok I/II: お + pangkal ます + します。Contoh: 持ちます→お持ちします、調べます→お調べします。Kata benda verbal + する: ご + N + します。Contoh: 案内します→ご案内します、連絡します→ご連絡します。Bentuk lebih formal: お／ご + bentuk di atas + いたします (gunakan sesuai ungkapan lazim)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        },
+        {
+          "kanji": "案内",
+          "kana": "あんない",
+          "meaning": "pemanduan"
+        }
+      ]
+    },
+    {
+      "id": "b50-008",
+      "patternKey": "o-shimasu",
+      "prompt": "Besok kami akan mengantar barang pesanan.",
+      "answer": "明日、商品をお届けします。",
+      "accepted": [
+        "あした、しょうひんをおとどけします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 商品 (しょうひん) = barang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お + Vます-stem + します／ご + Nします — Saya/kami akan melakukan V untuk pihak yang dihormati. Kata kerja kelompok I/II: お + pangkal ます + します。Contoh: 持ちます→お持ちします、調べます→お調べします。Kata benda verbal + する: ご + N + します。Contoh: 案内します→ご案内します、連絡します→ご連絡します。Bentuk lebih formal: お／ご + bentuk di atas + いたします (gunakan sesuai ungkapan lazim)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "商品",
+          "kana": "しょうひん",
+          "meaning": "barang"
+        }
+      ]
+    },
+    {
+      "id": "b50-009",
+      "patternKey": "o-shimasu",
+      "prompt": "Saya akan menyampaikan hal itu kepada kepala bagian.",
+      "answer": "そのことを部長にお伝えします。",
+      "accepted": [
+        "そのことをぶちょうにおつたえします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 伝えます (つたえます) = menyampaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お + Vます-stem + します／ご + Nします — Saya/kami akan melakukan V untuk pihak yang dihormati. Kata kerja kelompok I/II: お + pangkal ます + します。Contoh: 持ちます→お持ちします、調べます→お調べします。Kata benda verbal + する: ご + N + します。Contoh: 案内します→ご案内します、連絡します→ご連絡します。Bentuk lebih formal: お／ご + bentuk di atas + いたします (gunakan sesuai ungkapan lazim)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "伝えます",
+          "kana": "つたえます",
+          "meaning": "menyampaikan"
+        }
+      ]
+    },
+    {
+      "id": "b50-010",
+      "patternKey": "o-shimasu",
+      "prompt": "Saya akan membawakan mantel tamu.",
+      "answer": "お客様のコートをお持ちします。",
+      "accepted": [
+        "おきゃくさまのこーとをおもちします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = tamu; コート = mantel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お + Vます-stem + します／ご + Nします — Saya/kami akan melakukan V untuk pihak yang dihormati. Kata kerja kelompok I/II: お + pangkal ます + します。Contoh: 持ちます→お持ちします、調べます→お調べします。Kata benda verbal + する: ご + N + します。Contoh: 案内します→ご案内します、連絡します→ご連絡します。Bentuk lebih formal: お／ご + bentuk di atas + いたします (gunakan sesuai ungkapan lazim)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "コート",
+          "kana": "コート",
+          "meaning": "mantel"
+        }
+      ]
+    },
+    {
+      "id": "b50-011",
+      "patternKey": "o-shimasu",
+      "prompt": "Saya akan segera memeriksa masalah ini.",
+      "answer": "この件をすぐお調べします。",
+      "accepted": [
+        "このけんをすぐおしらべします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 件 (けん) = masalah; 調べます (しらべます) = memeriksa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お + Vます-stem + します／ご + Nします — Saya/kami akan melakukan V untuk pihak yang dihormati. Kata kerja kelompok I/II: お + pangkal ます + します。Contoh: 持ちます→お持ちします、調べます→お調べします。Kata benda verbal + する: ご + N + します。Contoh: 案内します→ご案内します、連絡します→ご連絡します。Bentuk lebih formal: お／ご + bentuk di atas + いたします (gunakan sesuai ungkapan lazim)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "件",
+          "kana": "けん",
+          "meaning": "masalah"
+        },
+        {
+          "kanji": "調べます",
+          "kana": "しらべます",
+          "meaning": "memeriksa"
+        }
+      ]
+    },
+    {
+      "id": "b50-012",
+      "patternKey": "o-shimasu",
+      "prompt": "Hasilnya akan saya beritahukan besok.",
+      "answer": "結果は明日お知らせします。",
+      "accepted": [
+        "けっかはあしたおしらせします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 結果 (けっか) = hasil; 明日 (あした) = besok; 知らせます (しらせます) = memberitahukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お + Vます-stem + します／ご + Nします — Saya/kami akan melakukan V untuk pihak yang dihormati. Kata kerja kelompok I/II: お + pangkal ます + します。Contoh: 持ちます→お持ちします、調べます→お調べします。Kata benda verbal + する: ご + N + します。Contoh: 案内します→ご案内します、連絡します→ご連絡します。Bentuk lebih formal: お／ご + bentuk di atas + いたします (gunakan sesuai ungkapan lazim)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "結果",
+          "kana": "けっか",
+          "meaning": "hasil"
+        },
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "知らせます",
+          "kana": "しらせます",
+          "meaning": "memberitahukan"
+        }
+      ]
+    },
+    {
+      "id": "b50-013",
+      "patternKey": "tokubetsu",
+      "prompt": "Bulan depan saya akan pergi ke perusahaan mitra bisnis.",
+      "answer": "来月、取引先の会社へ参ります。",
+      "accepted": [
+        "らいげつ、とりひきさきのかいしゃへまいります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来月 (らいげつ) = bulan depan; 取引先 (とりひきさき) = mitra bisnis; 会社 (かいしゃ) = perusahaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な謙譲語（kata kerja kenjougo khusus） — Bentuk khusus untuk merendahkan tindakan diri sendiri. 行く／来る → 参ります。いる → おります。言う → 申します／申し上げます。見る → 拝見します。聞く／尋ねる／訪問する → 伺います。会う → お目にかかります。する → いたします。食べる／飲む／もらう → いただきます (makna ditentukan konteks).知っている → 存じております／存じています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "取引先",
+          "kana": "とりひきさき",
+          "meaning": "mitra bisnis"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        }
+      ]
+    },
+    {
+      "id": "b50-014",
+      "patternKey": "tokubetsu",
+      "prompt": "Kemarin saya melihat ruang kerja guru.",
+      "answer": "昨日、先生の研究室を拝見しました。",
+      "accepted": [
+        "きのう、せんせいのけんきゅうしつをはいけんしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 先生 (せんせい) = guru; 研究室 (けんきゅうしつ) = ruang kerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な謙譲語（kata kerja kenjougo khusus） — Bentuk khusus untuk merendahkan tindakan diri sendiri. 行く／来る → 参ります。いる → おります。言う → 申します／申し上げます。見る → 拝見します。聞く／尋ねる／訪問する → 伺います。会う → お目にかかります。する → いたします。食べる／飲む／もらう → いただきます (makna ditentukan konteks).知っている → 存じております／存じています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "研究室",
+          "kana": "けんきゅうしつ",
+          "meaning": "ruang kerja"
+        }
+      ]
+    },
+    {
+      "id": "b50-015",
+      "patternKey": "tokubetsu",
+      "prompt": "Minggu lalu saya berkunjung ke rumah tamu.",
+      "answer": "先週、お客様のお宅へお伺いしました。",
+      "accepted": [
+        "せんしゅう、おきゃくさまのおたくへおうかがいしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; お客様 (おきゃくさま) = tamu; お宅 (おたく) = rumah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な謙譲語（kata kerja kenjougo khusus） — Bentuk khusus untuk merendahkan tindakan diri sendiri. 行く／来る → 参ります。いる → おります。言う → 申します／申し上げます。見る → 拝見します。聞く／尋ねる／訪問する → 伺います。会う → お目にかかります。する → いたします。食べる／飲む／もらう → いただきます (makna ditentukan konteks).知っている → 存じております／存じています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "お宅",
+          "kana": "おたく",
+          "meaning": "rumah"
+        }
+      ]
+    },
+    {
+      "id": "b50-016",
+      "patternKey": "tokubetsu",
+      "prompt": "Saya Sato dari bagian penjualan.",
+      "answer": "営業部の佐藤と申します。",
+      "accepted": [
+        "えいぎょうぶのさとうともうします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 営業部 (えいぎょうぶ) = bagian penjualan; 佐藤 (さとう) = Sato."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な謙譲語（kata kerja kenjougo khusus） — Bentuk khusus untuk merendahkan tindakan diri sendiri. 行く／来る → 参ります。いる → おります。言う → 申します／申し上げます。見る → 拝見します。聞く／尋ねる／訪問する → 伺います。会う → お目にかかります。する → いたします。食べる／飲む／もらう → いただきます (makna ditentukan konteks).知っている → 存じております／存じています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "営業部",
+          "kana": "えいぎょうぶ",
+          "meaning": "bagian penjualan"
+        },
+        {
+          "kanji": "佐藤",
+          "kana": "さとう",
+          "meaning": "Sato"
+        }
+      ]
+    },
+    {
+      "id": "b50-017",
+      "patternKey": "tokubetsu",
+      "prompt": "Saya sudah sangat memahami peraturan perusahaan.",
+      "answer": "会社の規則はよく存じています。",
+      "accepted": [
+        "かいしゃのきそくはよくぞんじています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = perusahaan; 規則 (きそく) = peraturan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な謙譲語（kata kerja kenjougo khusus） — Bentuk khusus untuk merendahkan tindakan diri sendiri. 行く／来る → 参ります。いる → おります。言う → 申します／申し上げます。見る → 拝見します。聞く／尋ねる／訪問する → 伺います。会う → お目にかかります。する → いたします。食べる／飲む／もらう → いただきます (makna ditentukan konteks).知っている → 存じております／存じています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "規則",
+          "kana": "きそく",
+          "meaning": "peraturan"
+        }
+      ]
+    },
+    {
+      "id": "b50-018",
+      "patternKey": "tokubetsu",
+      "prompt": "Saya akan menangani rencana ini.",
+      "answer": "この企画を私が担当いたします。",
+      "accepted": [
+        "このきかくをわたしがたんとういたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 企画 (きかく) = rencana; 私 (わたし) = saya; 担当 (たんとう) = penanganan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な謙譲語（kata kerja kenjougo khusus） — Bentuk khusus untuk merendahkan tindakan diri sendiri. 行く／来る → 参ります。いる → おります。言う → 申します／申し上げます。見る → 拝見します。聞く／尋ねる／訪問する → 伺います。会う → お目にかかります。する → いたします。食べる／飲む／もらう → いただきます (makna ditentukan konteks).知っている → 存じております／存じています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "企画",
+          "kana": "きかく",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "担当",
+          "kana": "たんとう",
+          "meaning": "penanganan"
+        }
+      ]
+    },
+    {
+      "id": "b50-019",
+      "patternKey": "gozaimasu",
+      "prompt": "Ruang rapat ada di lantai tiga.",
+      "answer": "会議室は三階にございます。",
+      "accepted": [
+        "かいぎしつはさんがいにございます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議室 (かいぎしつ) = ruang rapat; 三階 (さんがい) = lantai tiga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ございます／Nでございます（丁寧語／teineigo） — Ada/tersedia (sangat sopan); adalah N (sangat sopan). ある → ございます: Nがございます／場所にございます (ada/tersedia); bentuk negatif: ございません (tidak ada).です → でございます: Nでございます (adalah N, sangat sopan).Pertanyaan sopan: ～でよろしいでしょうか／～でございますか sesuai konteks layanan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        },
+        {
+          "kanji": "三階",
+          "kana": "さんがい",
+          "meaning": "lantai tiga"
+        }
+      ]
+    },
+    {
+      "id": "b50-020",
+      "patternKey": "gozaimasu",
+      "prompt": "Brosur pariwisata tersedia di dekat pintu masuk.",
+      "answer": "入口の近くに観光パンフレットがございます。",
+      "accepted": [
+        "いりぐちのちかくにかんこうぱんふれっとがございます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 入口 (いりぐち) = pintu masuk; 近く (ちかく) = dekat; 観光 (かんこう) = pariwisata; パンフレット = brosur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ございます／Nでございます（丁寧語／teineigo） — Ada/tersedia (sangat sopan); adalah N (sangat sopan). ある → ございます: Nがございます／場所にございます (ada/tersedia); bentuk negatif: ございません (tidak ada).です → でございます: Nでございます (adalah N, sangat sopan).Pertanyaan sopan: ～でよろしいでしょうか／～でございますか sesuai konteks layanan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "入口",
+          "kana": "いりぐち",
+          "meaning": "pintu masuk"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "観光",
+          "kana": "かんこう",
+          "meaning": "pariwisata"
+        },
+        {
+          "kanji": "パンフレット",
+          "kana": "パンフレット",
+          "meaning": "brosur"
+        }
+      ]
+    },
+    {
+      "id": "b50-021",
+      "patternKey": "gozaimasu",
+      "prompt": "Saya Yamada, staf bagian penjualan.",
+      "answer": "営業部の山田でございます。",
+      "accepted": [
+        "えいぎょうぶのやまだでございます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 営業部 (えいぎょうぶ) = bagian penjualan; 山田 (やまだ) = Yamada."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ございます／Nでございます（丁寧語／teineigo） — Ada/tersedia (sangat sopan); adalah N (sangat sopan). ある → ございます: Nがございます／場所にございます (ada/tersedia); bentuk negatif: ございません (tidak ada).です → でございます: Nでございます (adalah N, sangat sopan).Pertanyaan sopan: ～でよろしいでしょうか／～でございますか sesuai konteks layanan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "営業部",
+          "kana": "えいぎょうぶ",
+          "meaning": "bagian penjualan"
+        },
+        {
+          "kanji": "山田",
+          "kana": "やまだ",
+          "meaning": "Yamada"
+        }
+      ]
+    },
+    {
+      "id": "b50-022",
+      "patternKey": "gozaimasu",
+      "prompt": "Penjelasan hari ini diadakan di aula lantai dua.",
+      "answer": "本日の説明会は二階のホールでございます。",
+      "accepted": [
+        "ほんじつのせつめいかいはにかいのほーるでございます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本日 (ほんじつ) = hari ini; 説明会 (せつめいかい) = penjelasan; 二階 (にかい) = lantai dua; ホール = aula."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ございます／Nでございます（丁寧語／teineigo） — Ada/tersedia (sangat sopan); adalah N (sangat sopan). ある → ございます: Nがございます／場所にございます (ada/tersedia); bentuk negatif: ございません (tidak ada).です → でございます: Nでございます (adalah N, sangat sopan).Pertanyaan sopan: ～でよろしいでしょうか／～でございますか sesuai konteks layanan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本日",
+          "kana": "ほんじつ",
+          "meaning": "hari ini"
+        },
+        {
+          "kanji": "説明会",
+          "kana": "せつめいかい",
+          "meaning": "penjelasan"
+        },
+        {
+          "kanji": "二階",
+          "kana": "にかい",
+          "meaning": "lantai dua"
+        },
+        {
+          "kanji": "ホール",
+          "kana": "ホール",
+          "meaning": "aula"
+        }
+      ]
+    },
+    {
+      "id": "b50-023",
+      "patternKey": "gozaimasu",
+      "prompt": "Apakah bisa membayar dengan kartu kredit?",
+      "answer": "クレジットカードでのお支払いは可能でしょうか。",
+      "accepted": [
+        "くれじっとかーどでのおしはらいはかのうでしょうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 支払い (しはらい) = pembayaran; クレジットカード = kartu kredit; 可能 (かのう) = bisa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ございます／Nでございます（丁寧語／teineigo） — Ada/tersedia (sangat sopan); adalah N (sangat sopan). ある → ございます: Nがございます／場所にございます (ada/tersedia); bentuk negatif: ございません (tidak ada).です → でございます: Nでございます (adalah N, sangat sopan).Pertanyaan sopan: ～でよろしいでしょうか／～でございますか sesuai konteks layanan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "支払い",
+          "kana": "しはらい",
+          "meaning": "pembayaran"
+        },
+        {
+          "kanji": "クレジットカード",
+          "kana": "クレジットカード",
+          "meaning": "kartu kredit"
+        },
+        {
+          "kanji": "可能",
+          "kana": "かのう",
+          "meaning": "bisa"
+        }
+      ]
+    },
+    {
+      "id": "b50-024",
+      "patternKey": "gozaimasu",
+      "prompt": "Maaf, saya tidak bisa menjawab pertanyaan itu.",
+      "answer": "申し訳ございませんが、その質問にはお答えできません。",
+      "accepted": [
+        "もうしわけございませんが、そのしつもんにはおこたえできません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 申し訳 (もうしわけ) = permohonan maaf; 質問 (しつもん) = pertanyaan; 答えます (こたえます) = menjawab."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ございます／Nでございます（丁寧語／teineigo） — Ada/tersedia (sangat sopan); adalah N (sangat sopan). ある → ございます: Nがございます／場所にございます (ada/tersedia); bentuk negatif: ございません (tidak ada).です → でございます: Nでございます (adalah N, sangat sopan).Pertanyaan sopan: ～でよろしいでしょうか／～でございますか sesuai konteks layanan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "申し訳",
+          "kana": "もうしわけ",
+          "meaning": "permohonan maaf"
+        },
+        {
+          "kanji": "質問",
+          "kana": "しつもん",
+          "meaning": "pertanyaan"
+        },
+        {
+          "kanji": "答えます",
+          "kana": "こたえます",
+          "meaning": "menjawab"
+        }
+      ]
+    },
+    {
+      "id": "b50-025",
+      "patternKey": "o-itashimasu",
+      "prompt": "Konfirmasi kehadiran akan kami kirimkan melalui email nanti.",
+      "answer": "後ほど、出席の確認をメールでお送りいたします。",
+      "accepted": [
+        "あとほど、しゅっせきのかくにんをめーるでおおくりいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出席 (しゅっせき) = kehadiran; 確認 (かくにん) = konfirmasi; メール = email."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal). Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます → tambahkan お di depan pangkal + いたします。Kata benda verbal + いたす dapat membentuk ご + N + いたします bila ungkapannya lazim. Contoh: お送りします／ご説明いたします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出席",
+          "kana": "しゅっせき",
+          "meaning": "kehadiran"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "konfirmasi"
+        },
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        }
+      ]
+    },
+    {
+      "id": "b50-026",
+      "patternKey": "o-itashimasu",
+      "prompt": "Saya akan memandu alur prosedur pendaftaran dengan jelas.",
+      "answer": "申込手続きの流れを丁寧にご案内いたします。",
+      "accepted": [
+        "もうしこみてつづきのながれをていねいにごあんないいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 申込 (もうしこみ) = pendaftaran; 手続き (てつづき) = prosedur; 流れ (ながれ) = alur; 丁寧 (ていねい) = dengan jelas dan sopan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal). Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます → tambahkan お di depan pangkal + いたします。Kata benda verbal + いたす dapat membentuk ご + N + いたします bila ungkapannya lazim. Contoh: お送りします／ご説明いたします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "申込",
+          "kana": "もうしこみ",
+          "meaning": "pendaftaran"
+        },
+        {
+          "kanji": "手続き",
+          "kana": "てつづき",
+          "meaning": "prosedur"
+        },
+        {
+          "kanji": "流れ",
+          "kana": "ながれ",
+          "meaning": "alur"
+        },
+        {
+          "kanji": "丁寧",
+          "kana": "ていねい",
+          "meaning": "dengan jelas dan sopan"
+        }
+      ]
+    },
+    {
+      "id": "b50-027",
+      "patternKey": "o-itashimasu",
+      "prompt": "Saya akan mengirimkan katalog produk ke rumah Anda.",
+      "answer": "商品のカタログをご自宅にお送りいたします。",
+      "accepted": [
+        "しょうひんのかたろぐをごたくにおおくりいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 商品 (しょうひん) = produk; カタログ = katalog; ご自宅 (ごたく) = rumah Anda."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal). Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます → tambahkan お di depan pangkal + いたします。Kata benda verbal + いたす dapat membentuk ご + N + いたします bila ungkapannya lazim. Contoh: お送りします／ご説明いたします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "商品",
+          "kana": "しょうひん",
+          "meaning": "produk"
+        },
+        {
+          "kanji": "カタログ",
+          "kana": "カタログ",
+          "meaning": "katalog"
+        },
+        {
+          "kanji": "ご自宅",
+          "kana": "ごたく",
+          "meaning": "rumah Anda"
+        }
+      ]
+    },
+    {
+      "id": "b50-028",
+      "patternKey": "o-itashimasu",
+      "prompt": "Saya akan segera menyiapkan ruang tunggu.",
+      "answer": "すぐに待合室をご用意いたします。",
+      "accepted": [
+        "すぐにまちあいしつをごよういいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 待合室 (まちあいしつ) = ruang tunggu; 用意 (ようい) = persiapan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal). Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます → tambahkan お di depan pangkal + いたします。Kata benda verbal + いたす dapat membentuk ご + N + いたします bila ungkapannya lazim. Contoh: お送りします／ご説明いたします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "待合室",
+          "kana": "まちあいしつ",
+          "meaning": "ruang tunggu"
+        },
+        {
+          "kanji": "用意",
+          "kana": "ようい",
+          "meaning": "persiapan"
+        }
+      ]
+    },
+    {
+      "id": "b50-029",
+      "patternKey": "o-itashimasu",
+      "prompt": "Saya akan menyimpan kunci kamar Anda untuk sementara.",
+      "answer": "お部屋の鍵をしばらくお預かりいたします。",
+      "accepted": [
+        "おへやのかぎをしばらくおあずかりいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 鍵 (かぎ) = kunci; 預かります (あずかります) = menyimpan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal). Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます → tambahkan お di depan pangkal + いたします。Kata benda verbal + いたす dapat membentuk ご + N + いたします bila ungkapannya lazim. Contoh: お送りします／ご説明いたします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "預かります",
+          "kana": "あずかります",
+          "meaning": "menyimpan"
+        }
+      ]
+    },
+    {
+      "id": "b50-030",
+      "patternKey": "o-itashimasu",
+      "prompt": "Saya akan menghubungi bagian pemasaran nanti.",
+      "answer": "後ほど、販売課へお電話いたします。",
+      "accepted": [
+        "あとほど、はんばいかへおでんわいたします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 販売課 (はんばいか) = bagian pemasaran; 電話 (でんわ) = telepon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal). Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます → tambahkan お di depan pangkal + いたします。Kata benda verbal + いたす dapat membentuk ご + N + いたします bila ungkapannya lazim. Contoh: お送りします／ご説明いたします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "販売課",
+          "kana": "はんばいか",
+          "meaning": "bagian pemasaran"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        }
+      ]
+    }
+  ]
+}

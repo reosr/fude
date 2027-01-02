@@ -1,0 +1,1137 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 7,
+  "title": "Sarana, Bahasa, dan Pemberian",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "alat-de": 5,
+      "bahasa-de": 5,
+      "kb1-wa-bahasa-de-kb2": 5,
+      "agemasu": 5,
+      "moraimasu": 5,
+      "mou-mashita-ka": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "alat-de",
+      "label": "Alat/sarana で Vます",
+      "grammarIndex": 0,
+      "sourcePattern": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana"
+    },
+    {
+      "key": "bahasa-de",
+      "label": "Bahasa で Vます",
+      "grammarIndex": 1,
+      "sourcePattern": "Bahasa で Vます — Melakukan sesuatu dalam bahasa ..."
+    },
+    {
+      "key": "kb1-wa-bahasa-de-kb2",
+      "label": "KB1 は [bahasa] で KB2 です",
+      "grammarIndex": 2,
+      "sourcePattern": "KB1 は [bahasa] で KB2 です（terjemahan/ungkapan） — KB1 dalam bahasa ... adalah KB2"
+    },
+    {
+      "key": "agemasu",
+      "label": "A は B に N を あげます",
+      "grammarIndex": 3,
+      "sourcePattern": "A は B に N を あげます — A memberikan N kepada B"
+    },
+    {
+      "key": "moraimasu",
+      "label": "A は B に／から N を もらいます",
+      "grammarIndex": 4,
+      "sourcePattern": "A は B に／から N を もらいます — A menerima N dari B"
+    },
+    {
+      "key": "mou-mashita-ka",
+      "label": "もう Vました／まだです",
+      "grammarIndex": 5,
+      "sourcePattern": "もう Vました／まだです — Sudah ...? / Sudah. / Belum."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b7-001",
+      "patternKey": "alat-de",
+      "prompt": "Saya memotong kertas dengan gunting.",
+      "answer": "はさみで紙を切ります。",
+      "accepted": [
+        "はさみでかみをきります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: はさみ = gunting; 紙 (かみ) = kertas; 切ります (きります) = memotong."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana. (Orang/topik, jika disebut) + は + [alat atau sarana] + で + (objek, jika ada) + を + [kata kerja]。Contoh susunan: 私は + ナイフで + 肉を + 切ります。 Jika kata kerja tidak memakai objek langsung, bagian (objek + を) dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "はさみ",
+          "kana": "はさみ",
+          "meaning": "gunting"
+        },
+        {
+          "kanji": "紙",
+          "kana": "かみ",
+          "meaning": "kertas"
+        },
+        {
+          "kanji": "切ります",
+          "kana": "きります",
+          "meaning": "memotong"
+        }
+      ]
+    },
+    {
+      "id": "b7-002",
+      "patternKey": "alat-de",
+      "prompt": "Saya makan nasi dengan sendok.",
+      "answer": "スプーンでご飯を食べます。",
+      "accepted": [
+        "すぷーんでごはんをたべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: スプーン = sendok; ご飯 (ごはん) = nasi; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana. (Orang/topik, jika disebut) + は + [alat atau sarana] + で + (objek, jika ada) + を + [kata kerja]。Contoh susunan: 私は + ナイフで + 肉を + 切ります。 Jika kata kerja tidak memakai objek langsung, bagian (objek + を) dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "スプーン",
+          "kana": "スプーン",
+          "meaning": "sendok"
+        },
+        {
+          "kanji": "ご飯",
+          "kana": "ごはん",
+          "meaning": "nasi"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b7-003",
+      "patternKey": "alat-de",
+      "prompt": "Saya mengirim foto dengan ponsel.",
+      "answer": "ケータイで写真を送ります。",
+      "accepted": [
+        "けーたいでしゃしんをおくります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ケータイ = ponsel; 写真 (しゃしん) = foto; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana. (Orang/topik, jika disebut) + は + [alat atau sarana] + で + (objek, jika ada) + を + [kata kerja]。Contoh susunan: 私は + ナイフで + 肉を + 切ります。 Jika kata kerja tidak memakai objek langsung, bagian (objek + を) dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ケータイ",
+          "kana": "ケータイ",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b7-004",
+      "patternKey": "alat-de",
+      "prompt": "Saya menggambar dengan pensil.",
+      "answer": "鉛筆で絵を描きます。",
+      "accepted": [
+        "えんぴつでえをかきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鉛筆 (えんぴつ) = pensil; 絵 (え) = gambar/lukisan; 描きます (かきます) = menggambar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana. (Orang/topik, jika disebut) + は + [alat atau sarana] + で + (objek, jika ada) + を + [kata kerja]。Contoh susunan: 私は + ナイフで + 肉を + 切ります。 Jika kata kerja tidak memakai objek langsung, bagian (objek + を) dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鉛筆",
+          "kana": "えんぴつ",
+          "meaning": "pensil"
+        },
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "gambar/lukisan"
+        },
+        {
+          "kanji": "描きます",
+          "kana": "かきます",
+          "meaning": "menggambar"
+        }
+      ]
+    },
+    {
+      "id": "b7-005",
+      "patternKey": "alat-de",
+      "prompt": "Saya makan kue dengan garpu.",
+      "answer": "フォークでケーキを食べます。",
+      "accepted": [
+        "ふぉーくでけーきをたべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: フォーク = garpu; ケーキ = kue."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana. (Orang/topik, jika disebut) + は + [alat atau sarana] + で + (objek, jika ada) + を + [kata kerja]。Contoh susunan: 私は + ナイフで + 肉を + 切ります。 Jika kata kerja tidak memakai objek langsung, bagian (objek + を) dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "フォーク",
+          "kana": "フォーク",
+          "meaning": "garpu"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        }
+      ]
+    },
+    {
+      "id": "b7-006",
+      "patternKey": "bahasa-de",
+      "prompt": "Saya mendengarkan berita dalam bahasa Inggris.",
+      "answer": "英語でニュースを聞きます。",
+      "accepted": [
+        "えいごでにゅーすをききます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 英語 (えいご) = bahasa Inggris; ニュース = berita; 聞きます (ききます) = mendengarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bahasa で Vます — Melakukan sesuatu dalam bahasa .... (Orang/topik, jika disebut) + は + [bahasa yang digunakan] + で + (isi/objek, jika ada) + を + [kata kerja komunikasi atau penulisan]。Contoh susunan: 私は + 日本語で + 手紙を + 書きます。 Untuk 話します, bagian (objek + を) dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "ニュース",
+          "kana": "ニュース",
+          "meaning": "berita"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "mendengarkan"
+        }
+      ]
+    },
+    {
+      "id": "b7-007",
+      "patternKey": "bahasa-de",
+      "prompt": "Saya berbicara dalam bahasa Jepang dengan keluarga.",
+      "answer": "私は家族と日本語で話します。",
+      "accepted": [
+        "わたしはかぞくと にほんごではなします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家族 (かぞく) = keluarga; 日本語 (にほんご) = bahasa Jepang; 話します (はなします) = berbicara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bahasa で Vます — Melakukan sesuatu dalam bahasa .... (Orang/topik, jika disebut) + は + [bahasa yang digunakan] + で + (isi/objek, jika ada) + を + [kata kerja komunikasi atau penulisan]。Contoh susunan: 私は + 日本語で + 手紙を + 書きます。 Untuk 話します, bagian (objek + を) dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "話します",
+          "kana": "はなします",
+          "meaning": "berbicara"
+        }
+      ]
+    },
+    {
+      "id": "b7-008",
+      "patternKey": "bahasa-de",
+      "prompt": "Saya menjawab dalam bahasa Inggris.",
+      "answer": "英語で答えます。",
+      "accepted": [
+        "えいごでこたえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 英語 (えいご) = bahasa Inggris; 答えます (こたえます) = menjawab."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bahasa で Vます — Melakukan sesuatu dalam bahasa .... (Orang/topik, jika disebut) + は + [bahasa yang digunakan] + で + (isi/objek, jika ada) + を + [kata kerja komunikasi atau penulisan]。Contoh susunan: 私は + 日本語で + 手紙を + 書きます。 Untuk 話します, bagian (objek + を) dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "答えます",
+          "kana": "こたえます",
+          "meaning": "menjawab"
+        }
+      ]
+    },
+    {
+      "id": "b7-009",
+      "patternKey": "bahasa-de",
+      "prompt": "Saya mengirim surat dalam bahasa Inggris.",
+      "answer": "英語で手紙を送ります。",
+      "accepted": [
+        "えいごでてがみをおくります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 英語 (えいご) = bahasa Inggris; 手紙 (てがみ) = surat; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bahasa で Vます — Melakukan sesuatu dalam bahasa .... (Orang/topik, jika disebut) + は + [bahasa yang digunakan] + で + (isi/objek, jika ada) + を + [kata kerja komunikasi atau penulisan]。Contoh susunan: 私は + 日本語で + 手紙を + 書きます。 Untuk 話します, bagian (objek + を) dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b7-010",
+      "patternKey": "bahasa-de",
+      "prompt": "Saya bernyanyi dalam bahasa Inggris.",
+      "answer": "英語で歌を歌います。",
+      "accepted": [
+        "えいごでうたをうたいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 英語 (えいご) = bahasa Inggris; 歌 (うた) = lagu; 歌います (うたいます) = bernyanyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bahasa で Vます — Melakukan sesuatu dalam bahasa .... (Orang/topik, jika disebut) + は + [bahasa yang digunakan] + で + (isi/objek, jika ada) + を + [kata kerja komunikasi atau penulisan]。Contoh susunan: 私は + 日本語で + 手紙を + 書きます。 Untuk 話します, bagian (objek + を) dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "bernyanyi"
+        }
+      ]
+    },
+    {
+      "id": "b7-011",
+      "patternKey": "kb1-wa-bahasa-de-kb2",
+      "prompt": "Apa arti kata 「水」 dalam bahasa Indonesia?",
+      "answer": "「水」はインドネシア語で「air」です。",
+      "accepted": [
+        "みずはいんどねしあごで「あいる」です。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水 (みず) = air; インドネシア語 (インドネシアご) = bahasa Indonesia."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は [bahasa] で KB2 です（terjemahan/ungkapan） — KB1 dalam bahasa ... adalah KB2. [Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        },
+        {
+          "kanji": "インドネシア語",
+          "kana": "インドネシアご",
+          "meaning": "bahasa Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "b7-012",
+      "patternKey": "kb1-wa-bahasa-de-kb2",
+      "prompt": "Kata 「山」 dalam bahasa Inggris disebut apa?",
+      "answer": "「山」は英語で「mountain」です。",
+      "accepted": [
+        "やまはえいごで「まうんてん」です。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 山 (やま) = gunung; 英語 (えいご) = bahasa Inggris."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は [bahasa] で KB2 です（terjemahan/ungkapan） — KB1 dalam bahasa ... adalah KB2. [Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "山",
+          "kana": "やま",
+          "meaning": "gunung"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        }
+      ]
+    },
+    {
+      "id": "b7-013",
+      "patternKey": "kb1-wa-bahasa-de-kb2",
+      "prompt": "Bagaimana menyebut 「友達」 dalam bahasa Inggris?",
+      "answer": "「友達」は英語で「friend」です。",
+      "accepted": [
+        "ともだちはえいごで「ふれんど」です。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 英語 (えいご) = bahasa Inggris."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は [bahasa] で KB2 です（terjemahan/ungkapan） — KB1 dalam bahasa ... adalah KB2. [Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        }
+      ]
+    },
+    {
+      "id": "b7-014",
+      "patternKey": "kb1-wa-bahasa-de-kb2",
+      "prompt": "Apa bahasa Indonesia dari 「先生」?",
+      "answer": "「先生」はインドネシア語で「guru」です。",
+      "accepted": [
+        "せんせいはインドネシアごで「ぐる」です。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; インドネシア語 (インドネシアご) = bahasa Indonesia."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は [bahasa] で KB2 です（terjemahan/ungkapan） — KB1 dalam bahasa ... adalah KB2. [Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "インドネシア語",
+          "kana": "インドネシアご",
+          "meaning": "bahasa Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "b7-015",
+      "patternKey": "kb1-wa-bahasa-de-kb2",
+      "prompt": "Bagaimana cara mengatakan 「花」 dalam bahasa Inggris?",
+      "answer": "「花」は英語で「flower」です。",
+      "accepted": [
+        "はなはえいごで「ふらわー」です。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 花 (はな) = bunga; 英語 (えいご) = bahasa Inggris."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は [bahasa] で KB2 です（terjemahan/ungkapan） — KB1 dalam bahasa ... adalah KB2. [Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "花",
+          "kana": "はな",
+          "meaning": "bunga"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        }
+      ]
+    },
+    {
+      "id": "b7-016",
+      "patternKey": "agemasu",
+      "prompt": "Saya memberikan CD kepada adik laki-laki.",
+      "answer": "私は弟にCDをあげました。",
+      "accepted": [
+        "わたしはおとうとにしーでぃーをあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; CD (シーディー) = CD; あげます = memberi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に N を あげます — A memberikan N kepada B. [Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "CD",
+          "kana": "シーディー",
+          "meaning": "CD"
+        },
+        {
+          "kanji": "あげます",
+          "kana": "あげます",
+          "meaning": "memberi"
+        }
+      ]
+    },
+    {
+      "id": "b7-017",
+      "patternKey": "agemasu",
+      "prompt": "Kakak laki-laki saya memberikan hadiah kepada pacarnya.",
+      "answer": "兄は彼女にプレゼントをあげました。",
+      "accepted": [
+        "あにはかのじょにぷれぜんとをあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 彼女 (かのじょ) = pacar perempuan/dia (perempuan); プレゼント = hadiah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に N を あげます — A memberikan N kepada B. [Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "彼女",
+          "kana": "かのじょ",
+          "meaning": "pacar perempuan/dia (perempuan)"
+        },
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "hadiah"
+        }
+      ]
+    },
+    {
+      "id": "b7-018",
+      "patternKey": "agemasu",
+      "prompt": "Guru memberikan buku kepada siswa.",
+      "answer": "先生は学生に本をあげました。",
+      "accepted": [
+        "せんせいはがくせいにほんをあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 学生 (がくせい) = siswa; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に N を あげます — A memberikan N kepada B. [Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "siswa"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b7-019",
+      "patternKey": "agemasu",
+      "prompt": "Saya memberikan oleh-oleh kepada keluarga.",
+      "answer": "私は家族にお土産をあげました。",
+      "accepted": [
+        "わたしはかぞくにおみやげをあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家族 (かぞく) = keluarga; お土産 (おみやげ) = oleh-oleh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に N を あげます — A memberikan N kepada B. [Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "お土産",
+          "kana": "おみやげ",
+          "meaning": "oleh-oleh"
+        }
+      ]
+    },
+    {
+      "id": "b7-020",
+      "patternKey": "agemasu",
+      "prompt": "Dia memberikan kartu pos kepada guru.",
+      "answer": "彼は先生に葉書をあげました。",
+      "accepted": [
+        "かれはせんせいにはがきをあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 葉書 (はがき) = kartu pos."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に N を あげます — A memberikan N kepada B. [Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "葉書",
+          "kana": "はがき",
+          "meaning": "kartu pos"
+        }
+      ]
+    },
+    {
+      "id": "b7-021",
+      "patternKey": "moraimasu",
+      "prompt": "Saya menerima ponsel dari ayah.",
+      "answer": "私は父からケータイをもらいました。",
+      "accepted": [
+        "わたしはちちからけーたいをもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; ケータイ = ponsel; もらいます = menerima."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に／から N を もらいます — A menerima N dari B. [Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "ケータイ",
+          "kana": "ケータイ",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "もらいます",
+          "kana": "もらいます",
+          "meaning": "menerima"
+        }
+      ]
+    },
+    {
+      "id": "b7-022",
+      "patternKey": "moraimasu",
+      "prompt": "Kakak perempuan saya menerima buku dari seniornya.",
+      "answer": "姉は先輩から本をもらいました。",
+      "accepted": [
+        "あねはせんぱいからほんをもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 先輩 (せんぱい) = senior; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に／から N を もらいます — A menerima N dari B. [Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b7-023",
+      "patternKey": "moraimasu",
+      "prompt": "Kakak laki-laki saya menerima tiket dari paman.",
+      "answer": "兄は叔父から切符をもらいました。",
+      "accepted": [
+        "あにはおじからきっぷをもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 叔父 (おじ) = paman; 切符 (きっぷ) = tiket."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に／から N を もらいます — A menerima N dari B. [Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "叔父",
+          "kana": "おじ",
+          "meaning": "paman"
+        },
+        {
+          "kanji": "切符",
+          "kana": "きっぷ",
+          "meaning": "tiket"
+        }
+      ]
+    },
+    {
+      "id": "b7-024",
+      "patternKey": "moraimasu",
+      "prompt": "Ibu menerima kue dari tetangga.",
+      "answer": "母は隣の人からケーキをもらいました。",
+      "accepted": [
+        "はははとなりのひとからけーきをもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 隣の人 (となりのひと) = tetangga; ケーキ = kue."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に／から N を もらいます — A menerima N dari B. [Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "隣の人",
+          "kana": "となりのひと",
+          "meaning": "tetangga"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        }
+      ]
+    },
+    {
+      "id": "b7-025",
+      "patternKey": "moraimasu",
+      "prompt": "Adik perempuan saya menerima lukisan dari kakak perempuan.",
+      "answer": "妹は姉から絵をもらいました。",
+      "accepted": [
+        "いもうとはあねからえをもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 姉 (あね) = kakak perempuan; 絵 (え) = lukisan/gambar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "A は B に／から N を もらいます — A menerima N dari B. [Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "lukisan/gambar"
+        }
+      ]
+    },
+    {
+      "id": "b7-026",
+      "patternKey": "mou-mashita-ka",
+      "prompt": "Apakah kamu sudah membaca buku itu?",
+      "answer": "もうその本を読みましたか。",
+      "accepted": [
+        "もうそのほんをよみましたか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: もう = sudah; 本 (ほん) = buku; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.. Pertanyaan: もう + [kata kerja bentuk ました] + か。Jawaban sudah: はい、もう + [Vました]。Jawaban belum: いいえ、まだです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "もう",
+          "kana": "もう",
+          "meaning": "sudah"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b7-027",
+      "patternKey": "mou-mashita-ka",
+      "prompt": "Apakah kamu sudah mengirim email?",
+      "answer": "もうメールを送りましたか。",
+      "accepted": [
+        "もうめーるをおくりましたか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: メール = email; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.. Pertanyaan: もう + [kata kerja bentuk ました] + か。Jawaban sudah: はい、もう + [Vました]。Jawaban belum: いいえ、まだです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b7-028",
+      "patternKey": "mou-mashita-ka",
+      "prompt": "Sudah, saya sudah minum obat.",
+      "answer": "はい、もう薬を飲みました。",
+      "accepted": [
+        "はい、もうくすりをのみました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.. Pertanyaan: もう + [kata kerja bentuk ました] + か。Jawaban sudah: はい、もう + [Vました]。Jawaban belum: いいえ、まだです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b7-029",
+      "patternKey": "mou-mashita-ka",
+      "prompt": "Apakah kamu sudah membeli hadiah?",
+      "answer": "もうプレゼントを買いましたか。",
+      "accepted": [
+        "もうぷれぜんとをかいましたか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: プレゼント = hadiah; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.. Pertanyaan: もう + [kata kerja bentuk ました] + か。Jawaban sudah: はい、もう + [Vました]。Jawaban belum: いいえ、まだです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "hadiah"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b7-030",
+      "patternKey": "mou-mashita-ka",
+      "prompt": "Apakah kamu sudah memesan tiket? — Tidak, belum.",
+      "answer": "もう切符を予約しましたか。いいえ、まだです。",
+      "accepted": [
+        "もうきっぷをよやくしましたか。いいえ、まだです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 切符 (きっぷ) = tiket; 予約 (よやく) = pemesanan/reservasi; まだ = belum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.. Pertanyaan: もう + [kata kerja bentuk ました] + か。Jawaban sudah: はい、もう + [Vました]。Jawaban belum: いいえ、まだです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "切符",
+          "kana": "きっぷ",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "pemesanan/reservasi"
+        },
+        {
+          "kanji": "まだ",
+          "kana": "まだ",
+          "meaning": "belum"
+        }
+      ]
+    }
+  ]
+}

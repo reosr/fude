@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 69,
+  "title": "Kosakata N3 11: Alam, Pekerjaan, dan Kehidupan Masyarakat",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Usaha, manajemen, dan pekerjaan",
+      "grammarIndex": 0,
+      "sourcePattern": "Usaha, manajemen, dan pekerjaan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Pasokan, penjualan, dan konsumsi",
+      "grammarIndex": 1,
+      "sourcePattern": "Pasokan, penjualan, dan konsumsi"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Cuaca, iklim, dan lingkungan",
+      "grammarIndex": 2,
+      "sourcePattern": "Cuaca, iklim, dan lingkungan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Bentang alam dan gejala alam",
+      "grammarIndex": 3,
+      "sourcePattern": "Bentang alam dan gejala alam"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Bahan, zat, dan kegiatan memasak",
+      "grammarIndex": 4,
+      "sourcePattern": "Bahan, zat, dan kegiatan memasak"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Kehidupan sosial dan urusan publik",
+      "grammarIndex": 5,
+      "sourcePattern": "Kehidupan sosial dan urusan publik"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Penderitaan, perasaan, dan ungkapan kuat",
+      "grammarIndex": 6,
+      "sourcePattern": "Penderitaan, perasaan, dan ungkapan kuat"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b69-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dia mempelajari pengelolaan perusahaan lalu memikirkan cara menjaga hartanya.",
+      "answer": "彼は会社の経営を学び、財産を守る方法を考えた。",
+      "accepted": [
+        "かれはかいしゃのけいえいをまなび、ざいさんをまもるほうほうをかんがえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 経営 (けいえい) = pengelolaan usaha; 財産 (ざいさん) = harta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Perusahaan] を + 経営する（けいえいする／mengelola atau menjalankan usaha）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "経営",
+          "kana": "けいえい",
+          "meaning": "pengelolaan usaha"
+        },
+        {
+          "kanji": "財産",
+          "kana": "ざいさん",
+          "meaning": "harta"
+        }
+      ]
+    },
+    {
+      "id": "b69-002",
+      "patternKey": "lesson-0",
+      "prompt": "Pedagang itu mengelola tokonya dengan baik.",
+      "answer": "あの商人は店をうまく管理している。",
+      "accepted": [
+        "あのしょうにんはみせをうまくかんりしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 商人 (しょうにん) = pedagang; 管理 (かんり) = pengelolaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Perusahaan] を + 経営する（けいえいする／mengelola atau menjalankan usaha）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "商人",
+          "kana": "しょうにん",
+          "meaning": "pedagang"
+        },
+        {
+          "kanji": "管理",
+          "kana": "かんり",
+          "meaning": "pengelolaan"
+        }
+      ]
+    },
+    {
+      "id": "b69-003",
+      "patternKey": "lesson-0",
+      "prompt": "Setelah kehilangan pekerjaan, dia memulai usaha kecil.",
+      "answer": "失業したあと、彼は小さな商売を始めた。",
+      "accepted": [
+        "しつぎょうしたあと、かれはちいさなしょうばいをはじめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 失業 (しつぎょう) = pengangguran; 商売 (しょうばい) = usaha."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Perusahaan] を + 経営する（けいえいする／mengelola atau menjalankan usaha）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "失業",
+          "kana": "しつぎょう",
+          "meaning": "pengangguran"
+        },
+        {
+          "kanji": "商売",
+          "kana": "しょうばい",
+          "meaning": "usaha"
+        }
+      ]
+    },
+    {
+      "id": "b69-004",
+      "patternKey": "lesson-1",
+      "prompt": "Pasokan listrik tidak mencukupi konsumsi kota.",
+      "answer": "町の消費に電力の供給が追いつかない。",
+      "accepted": [
+        "まちのしょうひにでんりょくのきょうきゅうがおいつかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 消費 (しょうひ) = konsumsi; 供給 (きょうきゅう) = pasokan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyedia] は + [Barang/layanan] を + 供給する（きょうきゅうする／memasok atau menyediakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "消費",
+          "kana": "しょうひ",
+          "meaning": "konsumsi"
+        },
+        {
+          "kanji": "供給",
+          "kana": "きょうきゅう",
+          "meaning": "pasokan"
+        }
+      ]
+    },
+    {
+      "id": "b69-005",
+      "patternKey": "lesson-1",
+      "prompt": "Dia membantu pekerjaan pertanian lalu menjual beras yang sudah dipanen.",
+      "answer": "農業の仕事を手伝い、採れた米を販売した。",
+      "accepted": [
+        "のうぎょうのしごとをてつだい、とれたこめをはんばいした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 農業 (のうぎょう) = pertanian; 販売 (はんばい) = penjualan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyedia] は + [Barang/layanan] を + 供給する（きょうきゅうする／memasok atau menyediakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "農業",
+          "kana": "のうぎょう",
+          "meaning": "pertanian"
+        },
+        {
+          "kanji": "販売",
+          "kana": "はんばい",
+          "meaning": "penjualan"
+        }
+      ]
+    },
+    {
+      "id": "b69-006",
+      "patternKey": "lesson-2",
+      "prompt": "Selama musim hujan, suhu udara turun sedikit.",
+      "answer": "梅雨の間は気温が少し下がる。",
+      "accepted": [
+        "つゆのあいだはきおんがすこしさがる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 梅雨 (つゆ) = musim hujan; 気温 (きおん) = suhu udara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/waktu] は + 気温（きおん／suhu udara）が + 上がる（あがる／meningkat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "梅雨",
+          "kana": "つゆ",
+          "meaning": "musim hujan"
+        },
+        {
+          "kanji": "気温",
+          "kana": "きおん",
+          "meaning": "suhu udara"
+        }
+      ]
+    },
+    {
+      "id": "b69-007",
+      "patternKey": "lesson-2",
+      "prompt": "Perubahan iklim dan pencemaran memengaruhi wilayah ini.",
+      "answer": "気候の変化と汚染がこの地域に影響している。",
+      "accepted": [
+        "きこうのへんかとおせんがこのちいきにえいきょうしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 気候 (きこう) = iklim; 汚染 (おせん) = pencemaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/waktu] は + 気温（きおん／suhu udara）が + 上がる（あがる／meningkat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "気候",
+          "kana": "きこう",
+          "meaning": "iklim"
+        },
+        {
+          "kanji": "汚染",
+          "kana": "おせん",
+          "meaning": "pencemaran"
+        }
+      ]
+    },
+    {
+      "id": "b69-008",
+      "patternKey": "lesson-3",
+      "prompt": "Suara guntur bergema di lembah.",
+      "answer": "雷の音が谷に響き渡った。",
+      "accepted": [
+        "かみなりのおとがたにひびきわたった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雷 (かみなり) = guntur; 谷 (たに) = lembah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "雷（かみなり／guntur）が + 鳴る（なる／berbunyi atau menggelegar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雷",
+          "kana": "かみなり",
+          "meaning": "guntur"
+        },
+        {
+          "kanji": "谷",
+          "kana": "たに",
+          "meaning": "lembah"
+        }
+      ]
+    },
+    {
+      "id": "b69-009",
+      "patternKey": "lesson-3",
+      "prompt": "Di daerah tropis matahari terbenam perlahan di garis cakrawala.",
+      "answer": "熱帯では太陽が地平線にゆっくり沈む。",
+      "accepted": [
+        "ねったいではたいようがちへいせんにゆっくりしずむ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 熱帯 (ねったい) = daerah tropis; 地平線 (ちへいせん) = garis cakrawala."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "雷（かみなり／guntur）が + 鳴る（なる／berbunyi atau menggelegar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "熱帯",
+          "kana": "ねったい",
+          "meaning": "daerah tropis"
+        },
+        {
+          "kanji": "地平線",
+          "kana": "ちへいせん",
+          "meaning": "garis cakrawala"
+        }
+      ]
+    },
+    {
+      "id": "b69-010",
+      "patternKey": "lesson-4",
+      "prompt": "Zat itu dimasukkan ke dalam panci lalu dipanaskan.",
+      "answer": "あの物質を鍋に入れて温めた。",
+      "accepted": [
+        "あのぶっしつをなべにいれてあたためた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 物質 (ぶっしつ) = zat; 鍋 (なべ) = panci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[物質] は + [温度] で + 溶ける（とける／meleleh atau larut）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "物質",
+          "kana": "ぶっしつ",
+          "meaning": "zat"
+        },
+        {
+          "kanji": "鍋",
+          "kana": "なべ",
+          "meaning": "panci"
+        }
+      ]
+    },
+    {
+      "id": "b69-011",
+      "patternKey": "lesson-4",
+      "prompt": "Dia melelehkan keju di dalam panci.",
+      "answer": "彼は鍋の中でチーズを溶かした。",
+      "accepted": [
+        "かれはなべのなかでちーずをとかした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍋 (なべ) = panci; チーズ = keju."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[物質] は + [温度] で + 溶ける（とける／meleleh atau larut）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍋",
+          "kana": "なべ",
+          "meaning": "panci"
+        },
+        {
+          "kanji": "チーズ",
+          "kana": "チーズ",
+          "meaning": "keju"
+        }
+      ]
+    },
+    {
+      "id": "b69-012",
+      "patternKey": "lesson-5",
+      "prompt": "Detektif itu mengawasi demonstrasi di depan gedung.",
+      "answer": "刑事はビルの前のデモを見守っていた。",
+      "accepted": [
+        "けいじはびるのまえのでもをみまもっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 刑事 (けいじ) = detektif; デモ = demonstrasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "首相（しゅしょう／perdana menteri）が + [Kebijakan/informasi] を + 発表する（はっぴょうする／mengumumkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "刑事",
+          "kana": "けいじ",
+          "meaning": "detektif"
+        },
+        {
+          "kanji": "デモ",
+          "kana": "デモ",
+          "meaning": "demonstrasi"
+        }
+      ]
+    },
+    {
+      "id": "b69-013",
+      "patternKey": "lesson-5",
+      "prompt": "Perdana menteri dan menteri kabinet mengadakan rapat.",
+      "answer": "首相と大臣が会議を開いた。",
+      "accepted": [
+        "しゅしょうとだいじんがかいぎをひらいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 首相 (しゅしょう) = perdana menteri; 大臣 (だいじん) = menteri kabinet."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "首相（しゅしょう／perdana menteri）が + [Kebijakan/informasi] を + 発表する（はっぴょうする／mengumumkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "首相",
+          "kana": "しゅしょう",
+          "meaning": "perdana menteri"
+        },
+        {
+          "kanji": "大臣",
+          "kana": "だいじん",
+          "meaning": "menteri kabinet"
+        }
+      ]
+    },
+    {
+      "id": "b69-014",
+      "patternKey": "lesson-6",
+      "prompt": "Dia menderita karena penyakitnya dan mengeluh tidak tertahankan sakitnya.",
+      "answer": "彼は病気に苦しみ、痛くてたまらないと訴えた。",
+      "accepted": [
+        "かれはびょうきにくるしみ、いたくてたまらないとうったえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 苦しむ (くるしむ) = menderita; たまらない = tidak tertahankan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata sifat-い bentuk-く] + て + たまらない。Contoh: おいしい → おいしくてたまらない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "苦しむ",
+          "kana": "くるしむ",
+          "meaning": "menderita"
+        },
+        {
+          "kanji": "たまらない",
+          "kana": "たまらない",
+          "meaning": "tidak tertahankan"
+        }
+      ]
+    },
+    {
+      "id": "b69-015",
+      "patternKey": "lesson-6",
+      "prompt": "Mendengar cerita yang tidak masuk akal itu, dia sangat menderita.",
+      "answer": "そんなとんでもない話を聞いて、彼はひどく苦しんだ。",
+      "accepted": [
+        "そんなとんでもないはなしをきいて、かれはひどくくるしんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: とんでもない = tidak masuk akal; 苦しむ (くるしむ) = menderita."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata sifat-い bentuk-く] + て + たまらない。Contoh: おいしい → おいしくてたまらない。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "とんでもない",
+          "kana": "とんでもない",
+          "meaning": "tidak masuk akal"
+        },
+        {
+          "kanji": "苦しむ",
+          "kana": "くるしむ",
+          "meaning": "menderita"
+        }
+      ]
+    }
+  ]
+}

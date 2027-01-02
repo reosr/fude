@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 81,
+  "title": "Kosakata N3 23: Layanan Kesehatan dan Perawatan Medis",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 3,
+      "lesson-4": 2,
+      "lesson-5": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Pemeriksaan dan diagnosis",
+      "grammarIndex": 0,
+      "sourcePattern": "Pemeriksaan dan diagnosis"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Petugas, pasien, dan fasilitas kesehatan",
+      "grammarIndex": 1,
+      "sourcePattern": "Petugas, pasien, dan fasilitas kesehatan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Perawatan dan rawat inap",
+      "grammarIndex": 2,
+      "sourcePattern": "Perawatan dan rawat inap"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Resep dan penggunaan obat",
+      "grammarIndex": 3,
+      "sourcePattern": "Resep dan penggunaan obat"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Gejala dan penyakit infeksi",
+      "grammarIndex": 4,
+      "sourcePattern": "Gejala dan penyakit infeksi"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Pemeriksaan kesehatan, pertolongan pertama, dan pemulihan",
+      "grammarIndex": 5,
+      "sourcePattern": "Pemeriksaan kesehatan, pertolongan pertama, dan pemulihan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b81-001",
+      "patternKey": "lesson-0",
+      "prompt": "Setelah memeriksa pasien, dokter mendiagnosis penyakitnya.",
+      "answer": "医師は患者を診察してから、病気を診断した。",
+      "accepted": [
+        "いしはかんじゃをしんさつしてから、びょうきをしんだんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 診察 (しんさつ) = pemeriksaan medis; 診断する (しんだんする) = mendiagnosis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien] は + 診察（しんさつ／pemeriksaan dokter）を + 受ける（うける／menjalani）前（まえ／sebelum）に + [Tindakan berikutnya]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "診察",
+          "kana": "しんさつ",
+          "meaning": "pemeriksaan medis"
+        },
+        {
+          "kanji": "診断する",
+          "kana": "しんだんする",
+          "meaning": "mendiagnosis"
+        }
+      ]
+    },
+    {
+      "id": "b81-002",
+      "patternKey": "lesson-0",
+      "prompt": "Dia membuat janji pelayanan medis di fasilitas kesehatan terdekat.",
+      "answer": "近くの医療機関で診療の予約をした。",
+      "accepted": [
+        "ちかくのいりょうきかんでしんりょうのよやくをした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 医療機関 (いりょうきかん) = fasilitas kesehatan; 診療 (しんりょう) = pelayanan medis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien] は + 診察（しんさつ／pemeriksaan dokter）を + 受ける（うける／menjalani）前（まえ／sebelum）に + [Tindakan berikutnya]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "医療機関",
+          "kana": "いりょうきかん",
+          "meaning": "fasilitas kesehatan"
+        },
+        {
+          "kanji": "診療",
+          "kana": "しんりょう",
+          "meaning": "pelayanan medis"
+        }
+      ]
+    },
+    {
+      "id": "b81-003",
+      "patternKey": "lesson-0",
+      "prompt": "Berdasarkan pemeriksaan, diagnosis penyakitnya cepat diketahui.",
+      "answer": "診察の結果、病気の診断がすぐにわかった。",
+      "accepted": [
+        "しんさつのけっか、びょうきのしんだんがすぐにわかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 診察 (しんさつ) = pemeriksaan medis; 診断 (しんだん) = diagnosis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien] は + 診察（しんさつ／pemeriksaan dokter）を + 受ける（うける／menjalani）前（まえ／sebelum）に + [Tindakan berikutnya]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "診察",
+          "kana": "しんさつ",
+          "meaning": "pemeriksaan medis"
+        },
+        {
+          "kanji": "診断",
+          "kana": "しんだん",
+          "meaning": "diagnosis"
+        }
+      ]
+    },
+    {
+      "id": "b81-004",
+      "patternKey": "lesson-1",
+      "prompt": "Perawat melihat keadaan pasien di kamar pasien.",
+      "answer": "看護師が病室で患者の様子を見た。",
+      "accepted": [
+        "かんごしがびょうしつでかんじゃのようすをみた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 看護師 (かんごし) = perawat; 患者 (かんじゃ) = pasien."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas kesehatan] は + 患者（かんじゃ／pasien）の + 体調（たいちょう／kondisi fisik）を + 確認する（かくにんする／memeriksa）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "看護師",
+          "kana": "かんごし",
+          "meaning": "perawat"
+        },
+        {
+          "kanji": "患者",
+          "kana": "かんじゃ",
+          "meaning": "pasien"
+        }
+      ]
+    },
+    {
+      "id": "b81-005",
+      "patternKey": "lesson-1",
+      "prompt": "Klinik kecil itu tidak memiliki bangsal rumah sakit.",
+      "answer": "あの小さな診療所には病棟がない。",
+      "accepted": [
+        "あのちいさなしんりょうじょにはびょうとうがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 診療所 (しんりょうじょ) = klinik; 病棟 (びょうとう) = bangsal rumah sakit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas kesehatan] は + 患者（かんじゃ／pasien）の + 体調（たいちょう／kondisi fisik）を + 確認する（かくにんする／memeriksa）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "診療所",
+          "kana": "しんりょうじょ",
+          "meaning": "klinik"
+        },
+        {
+          "kanji": "病棟",
+          "kana": "びょうとう",
+          "meaning": "bangsal rumah sakit"
+        }
+      ]
+    },
+    {
+      "id": "b81-006",
+      "patternKey": "lesson-2",
+      "prompt": "Karena dokter perlu mengobatinya, dia dirawat inap.",
+      "answer": "医師が治療する必要があったため、入院することになった。",
+      "accepted": [
+        "いしがちりょうするひつようがあったため、にゅういんすることになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 治療する (ちりょうする) = mengobati; 入院する (にゅういんする) = dirawat inap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien] は + 三日間（みっかかん／selama tiga hari）+ 入院する（にゅういんする／menjalani rawat inap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "治療する",
+          "kana": "ちりょうする",
+          "meaning": "mengobati"
+        },
+        {
+          "kanji": "入院する",
+          "kana": "にゅういんする",
+          "meaning": "dirawat inap"
+        }
+      ]
+    },
+    {
+      "id": "b81-007",
+      "patternKey": "lesson-2",
+      "prompt": "Setelah keluar dari rumah sakit, dia berobat jalan setiap minggu.",
+      "answer": "退院したあと、週に一度通院している。",
+      "accepted": [
+        "たいいんしたあと、しゅうにいちどつういんしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 退院する (たいいんする) = keluar dari rumah sakit; 通院する (つういんする) = berobat jalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien] は + 三日間（みっかかん／selama tiga hari）+ 入院する（にゅういんする／menjalani rawat inap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "退院する",
+          "kana": "たいいんする",
+          "meaning": "keluar dari rumah sakit"
+        },
+        {
+          "kanji": "通院する",
+          "kana": "つういんする",
+          "meaning": "berobat jalan"
+        }
+      ]
+    },
+    {
+      "id": "b81-008",
+      "patternKey": "lesson-2",
+      "prompt": "Terapi baru kemungkinan menjadi pusat pengobatan.",
+      "answer": "新しい療法が治療の中心になる見込みだ。",
+      "accepted": [
+        "あたらしいりょうほうがちりょうのちゅうしんになるみこみだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 療法 (りょうほう) = terapi; 治療 (ちりょう) = pengobatan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien] は + 三日間（みっかかん／selama tiga hari）+ 入院する（にゅういんする／menjalani rawat inap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "療法",
+          "kana": "りょうほう",
+          "meaning": "terapi"
+        },
+        {
+          "kanji": "治療",
+          "kana": "ちりょう",
+          "meaning": "pengobatan"
+        }
+      ]
+    },
+    {
+      "id": "b81-009",
+      "patternKey": "lesson-3",
+      "prompt": "Dokter meresepkan obat lalu menyerahkan resepnya.",
+      "answer": "医師は薬を処方し、処方箋を渡した。",
+      "accepted": [
+        "いしはくすりをしょほうし、しょほうせんをわたした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 処方する (しょほうする) = meresepkan obat; 処方箋 (しょほうせん) = resep dokter."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Dokter] は + [Pasien] に + 薬（くすり／obat）を + 処方する（しょほうする／meresepkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "処方する",
+          "kana": "しょほうする",
+          "meaning": "meresepkan obat"
+        },
+        {
+          "kanji": "処方箋",
+          "kana": "しょほうせん",
+          "meaning": "resep dokter"
+        }
+      ]
+    },
+    {
+      "id": "b81-010",
+      "patternKey": "lesson-3",
+      "prompt": "Di apotek, apoteker menyerahkan obatnya.",
+      "answer": "薬局で薬剤師が薬を手渡した。",
+      "accepted": [
+        "やっきょくでやくざいしがくすりをてわたした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬局 (やっきょく) = apotek; 薬剤師 (やくざいし) = apoteker."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Dokter] は + [Pasien] に + 薬（くすり／obat）を + 処方する（しょほうする／meresepkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬局",
+          "kana": "やっきょく",
+          "meaning": "apotek"
+        },
+        {
+          "kanji": "薬剤師",
+          "kana": "やくざいし",
+          "meaning": "apoteker"
+        }
+      ]
+    },
+    {
+      "id": "b81-011",
+      "patternKey": "lesson-3",
+      "prompt": "Dia menebus resep di apotek lalu meminum obat sesuai aturan.",
+      "answer": "薬局で処方箋を出し、決められたとおりに薬を服用した。",
+      "accepted": [
+        "やっきょくでしょほうせんをだし、きめられたとおりにくすりをふくようした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬局 (やっきょく) = apotek; 服用する (ふくようする) = meminum obat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Dokter] は + [Pasien] に + 薬（くすり／obat）を + 処方する（しょほうする／meresepkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬局",
+          "kana": "やっきょく",
+          "meaning": "apotek"
+        },
+        {
+          "kanji": "服用する",
+          "kana": "ふくようする",
+          "meaning": "meminum obat"
+        }
+      ]
+    },
+    {
+      "id": "b81-012",
+      "patternKey": "lesson-4",
+      "prompt": "Karena penyakit infeksi, demam berlangsung selama tiga hari.",
+      "answer": "感染症のため、三日間発熱が続いた。",
+      "accepted": [
+        "かんせんしょうのため、みっかかんはつねつがつづいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 感染症 (かんせんしょう) = penyakit infeksi; 発熱 (はつねつ) = demam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/lembaga] は + 感染症（かんせんしょう／penyakit infeksi）を + 予防する（よぼうする／mencegah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "感染症",
+          "kana": "かんせんしょう",
+          "meaning": "penyakit infeksi"
+        },
+        {
+          "kanji": "発熱",
+          "kana": "はつねつ",
+          "meaning": "demam"
+        }
+      ]
+    },
+    {
+      "id": "b81-013",
+      "patternKey": "lesson-4",
+      "prompt": "Setelah terinfeksi, dia merasa mual dan tekanan darahnya turun.",
+      "answer": "感染してから吐き気がし、血圧も下がった。",
+      "accepted": [
+        "かんせんしてからはきけがし、けつあつもさがった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 吐き気 (はきけ) = rasa mual; 血圧 (けつあつ) = tekanan darah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/lembaga] は + 感染症（かんせんしょう／penyakit infeksi）を + 予防する（よぼうする／mencegah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "吐き気",
+          "kana": "はきけ",
+          "meaning": "rasa mual"
+        },
+        {
+          "kanji": "血圧",
+          "kana": "けつあつ",
+          "meaning": "tekanan darah"
+        }
+      ]
+    },
+    {
+      "id": "b81-014",
+      "patternKey": "lesson-5",
+      "prompt": "Pada pemeriksaan kesehatan, setiap tahun tes darah juga dilakukan.",
+      "answer": "健康診断では毎年、血液検査も行われる。",
+      "accepted": [
+        "けんこうしんだんではまいとし、けつえきけんさもおこなわれる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 健康診断 (けんこうしんだん) = pemeriksaan kesehatan; 血液検査 (けつえきけんさ) = tes darah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien/kondisi] は + 少しずつ（すこしずつ／sedikit demi sedikit）+ 回復する（かいふくする／pulih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "健康診断",
+          "kana": "けんこうしんだん",
+          "meaning": "pemeriksaan kesehatan"
+        },
+        {
+          "kanji": "血液検査",
+          "kana": "けつえきけんさ",
+          "meaning": "tes darah"
+        }
+      ]
+    },
+    {
+      "id": "b81-015",
+      "patternKey": "lesson-5",
+      "prompt": "Berkat pertolongan pertama yang tepat, pemulihan lukanya lebih cepat.",
+      "answer": "適切な応急処置で、けがの回復が早まった。",
+      "accepted": [
+        "てきせつなおうきゅうしょちで、けがのかいふくがはやまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 応急処置 (おうきゅうしょち) = pertolongan pertama; 回復 (かいふく) = pemulihan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pasien/kondisi] は + 少しずつ（すこしずつ／sedikit demi sedikit）+ 回復する（かいふくする／pulih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "応急処置",
+          "kana": "おうきゅうしょち",
+          "meaning": "pertolongan pertama"
+        },
+        {
+          "kanji": "回復",
+          "kana": "かいふく",
+          "meaning": "pemulihan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 85,
+  "title": "Kosakata N3 27: Dunia Kerja dan Ketenagakerjaan",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Status pekerjaan dan perubahan karier",
+      "grammarIndex": 0,
+      "sourcePattern": "Status pekerjaan dan perubahan karier"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Tempat kerja dan jam kerja",
+      "grammarIndex": 1,
+      "sourcePattern": "Tempat kerja dan jam kerja"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Gaji dan imbalan kerja",
+      "grammarIndex": 2,
+      "sourcePattern": "Gaji dan imbalan kerja"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Tunjangan dan cuti",
+      "grammarIndex": 3,
+      "sourcePattern": "Tunjangan dan cuti"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Kontrak kerja dan status karyawan",
+      "grammarIndex": 4,
+      "sourcePattern": "Kontrak kerja dan status karyawan"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Kegiatan kerja dan proses melamar",
+      "grammarIndex": 5,
+      "sourcePattern": "Kegiatan kerja dan proses melamar"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b85-001",
+      "patternKey": "lesson-0",
+      "prompt": "Setelah lulus ujian perekrutan yang ketat, dia bisa mulai bekerja di perusahaan impiannya.",
+      "answer": "厳しい採用試験に合格し、念願の会社に就職できた。",
+      "accepted": [
+        "きびしいさいようしけんにごうかくし、ねんがんのかいしゃにしゅうしょくできた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 採用 (さいよう) = perekrutan; 就職 (しゅうしょく) = mulai bekerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 会社（かいしゃ／perusahaan）に + 就職する（しゅうしょくする／mulai bekerja）。／[Orang] は + 別の会社（べつのかいしゃ／perusahaan lain）に + 転職する（てんしょくする／berpindah pekerjaan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "採用",
+          "kana": "さいよう",
+          "meaning": "perekrutan"
+        },
+        {
+          "kanji": "就職",
+          "kana": "しゅうしょく",
+          "meaning": "mulai bekerja"
+        }
+      ]
+    },
+    {
+      "id": "b85-002",
+      "patternKey": "lesson-0",
+      "prompt": "Setelah berhenti dari perusahaan sebelumnya, dia mempertimbangkan berganti pekerjaan.",
+      "answer": "前の会社を退職したあと、転職を考えた。",
+      "accepted": [
+        "まえのかいしゃをたいしょくしたあと、てんしょくをかんがえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 退職 (たいしょく) = berhenti bekerja; 転職 (てんしょく) = berganti pekerjaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 会社（かいしゃ／perusahaan）に + 就職する（しゅうしょくする／mulai bekerja）。／[Orang] は + 別の会社（べつのかいしゃ／perusahaan lain）に + 転職する（てんしょくする／berpindah pekerjaan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "退職",
+          "kana": "たいしょく",
+          "meaning": "berhenti bekerja"
+        },
+        {
+          "kanji": "転職",
+          "kana": "てんしょく",
+          "meaning": "berganti pekerjaan"
+        }
+      ]
+    },
+    {
+      "id": "b85-003",
+      "patternKey": "lesson-0",
+      "prompt": "Karena perusahaan menambah lapangan kerja, perekrutan juga meluas.",
+      "answer": "会社が雇用を増やしたため、採用の枠も広がった。",
+      "accepted": [
+        "かいしゃがこようをふやしたため、さいようのわくもひろがった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雇用 (こよう) = mempekerjakan; 採用 (さいよう) = perekrutan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 会社（かいしゃ／perusahaan）に + 就職する（しゅうしょくする／mulai bekerja）。／[Orang] は + 別の会社（べつのかいしゃ／perusahaan lain）に + 転職する（てんしょくする／berpindah pekerjaan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雇用",
+          "kana": "こよう",
+          "meaning": "mempekerjakan"
+        },
+        {
+          "kanji": "採用",
+          "kana": "さいよう",
+          "meaning": "perekrutan"
+        }
+      ]
+    },
+    {
+      "id": "b85-004",
+      "patternKey": "lesson-1",
+      "prompt": "Tempat kerjanya dekat stasiun, dan dia bekerja di sana setiap hari.",
+      "answer": "勤務先は駅の近くで、毎日そこで勤務している。",
+      "accepted": [
+        "きんむさきはえきのちかくで、まいにちそこできんむしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 勤務先 (きんむさき) = tempat kerja; 勤務 (きんむ) = dinas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [Perusahaan/tempat kerja] に + 勤務する（きんむする／bekerja atau bertugas）。／[Orang] は + 残業（ざんぎょう／kerja lembur）を + する（melakukan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "勤務先",
+          "kana": "きんむさき",
+          "meaning": "tempat kerja"
+        },
+        {
+          "kanji": "勤務",
+          "kana": "きんむ",
+          "meaning": "dinas"
+        }
+      ]
+    },
+    {
+      "id": "b85-005",
+      "patternKey": "lesson-1",
+      "prompt": "Jam kerjanya panjang, dan lembur maupun masuk di hari libur juga banyak.",
+      "answer": "勤務時間が長く、残業や休日出勤も多い。",
+      "accepted": [
+        "きんむじかんがながく、ざんぎょうやきゅうじつしゅっきんもおおい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 勤務時間 (きんむじかん) = jam kerja; 休日出勤 (きゅうじつしゅっきん) = masuk di hari libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [Perusahaan/tempat kerja] に + 勤務する（きんむする／bekerja atau bertugas）。／[Orang] は + 残業（ざんぎょう／kerja lembur）を + する（melakukan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "勤務時間",
+          "kana": "きんむじかん",
+          "meaning": "jam kerja"
+        },
+        {
+          "kanji": "休日出勤",
+          "kana": "きゅうじつしゅっきん",
+          "meaning": "masuk di hari libur"
+        }
+      ]
+    },
+    {
+      "id": "b85-006",
+      "patternKey": "lesson-2",
+      "prompt": "Gaji bulan ini ditambah bonus, sehingga pendapatan bersihnya bertambah.",
+      "answer": "今月の給与に賞与が加わり、手取りが増えた。",
+      "accepted": [
+        "こんげつのきゅうよにしょうよがくわわり、てどりがふえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 給与 (きゅうよ) = gaji; 賞与 (しょうよ) = bonus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pekerja] は + [Perusahaan] から + 給与（きゅうよ／gaji）／賞与（しょうよ／bonus）を + 受け取る（うけとる／menerima）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "給与",
+          "kana": "きゅうよ",
+          "meaning": "gaji"
+        },
+        {
+          "kanji": "賞与",
+          "kana": "しょうよ",
+          "meaning": "bonus"
+        }
+      ]
+    },
+    {
+      "id": "b85-007",
+      "patternKey": "lesson-2",
+      "prompt": "Pekerja paruh waktu dibayar per jam, sedangkan karyawan tetap bergaji bulanan.",
+      "answer": "パートは時給で、正社員は月給だ。",
+      "accepted": [
+        "ぱーとはじきゅうで、せいしゃいんはげっきゅうだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時給 (じきゅう) = upah per jam; 月給 (げっきゅう) = gaji bulanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pekerja] は + [Perusahaan] から + 給与（きゅうよ／gaji）／賞与（しょうよ／bonus）を + 受け取る（うけとる／menerima）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時給",
+          "kana": "じきゅう",
+          "meaning": "upah per jam"
+        },
+        {
+          "kanji": "月給",
+          "kana": "げっきゅう",
+          "meaning": "gaji bulanan"
+        }
+      ]
+    },
+    {
+      "id": "b85-008",
+      "patternKey": "lesson-2",
+      "prompt": "Upah minimum naik, dan upah per jam pekerja paruh waktu juga naik.",
+      "answer": "最低賃金が上がり、パートの時給も上がった。",
+      "accepted": [
+        "さいていちんぎんがあがり、ぱーとのじきゅうもあがった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 賃金 (ちんぎん) = upah; 時給 (じきゅう) = upah per jam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pekerja] は + [Perusahaan] から + 給与（きゅうよ／gaji）／賞与（しょうよ／bonus）を + 受け取る（うけとる／menerima）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "賃金",
+          "kana": "ちんぎん",
+          "meaning": "upah"
+        },
+        {
+          "kanji": "時給",
+          "kana": "じきゅう",
+          "meaning": "upah per jam"
+        }
+      ]
+    },
+    {
+      "id": "b85-009",
+      "patternKey": "lesson-3",
+      "prompt": "Perusahaan ini tunjangannya lengkap, dan fasilitas kesejahteraan karyawannya juga bagus.",
+      "answer": "この会社は手当が充実しており、福利厚生もいい。",
+      "accepted": [
+        "このかいしゃはてあてがじゅうじつしており、ふくりこうせいもいい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手当 (てあて) = tunjangan; 福利厚生 (ふくりこうせい) = fasilitas kesejahteraan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Karyawan] は + 通勤手当（つうきんてあて／tunjangan transportasi）を + 受ける（うける／menerima）。／[Karyawan] は + 有給休暇（ゆうきゅうきゅうか／cuti berbayar）を + 取得する（しゅとくする／mengambil secara resmi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手当",
+          "kana": "てあて",
+          "meaning": "tunjangan"
+        },
+        {
+          "kanji": "福利厚生",
+          "kana": "ふくりこうせい",
+          "meaning": "fasilitas kesejahteraan"
+        }
+      ]
+    },
+    {
+      "id": "b85-010",
+      "patternKey": "lesson-3",
+      "prompt": "Setelah cuti melahirkan, dia mengambil cuti pengasuhan anak, dan cuti berbayarnya masih disimpan.",
+      "answer": "産休のあと育児休暇を取り、有給休暇も残してある。",
+      "accepted": [
+        "さんきゅうのあといくじきゅうかをとり、ゆうきゅうきゅうかものこしてある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 育児休暇 (いくじきゅうか) = cuti pengasuhan anak; 産休 (さんきゅう) = cuti melahirkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Karyawan] は + 通勤手当（つうきんてあて／tunjangan transportasi）を + 受ける（うける／menerima）。／[Karyawan] は + 有給休暇（ゆうきゅうきゅうか／cuti berbayar）を + 取得する（しゅとくする／mengambil secara resmi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "育児休暇",
+          "kana": "いくじきゅうか",
+          "meaning": "cuti pengasuhan anak"
+        },
+        {
+          "kanji": "産休",
+          "kana": "さんきゅう",
+          "meaning": "cuti melahirkan"
+        }
+      ]
+    },
+    {
+      "id": "b85-011",
+      "patternKey": "lesson-4",
+      "prompt": "Sebelum membuat kontrak kerja, dia bertanya tentang syarat kerja.",
+      "answer": "雇用契約を結ぶ前に、労働条件について質問した。",
+      "accepted": [
+        "こようけいやくをむすぶまえに、ろうどうじょうけんについてしつもんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雇用契約 (こようけいやく) = kontrak kerja; 労働条件 (ろうどうじょうけん) = syarat kerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pekerja/perusahaan] は + [Pihak lain] と + 雇用契約（こようけいやく／kontrak kerja）を + 結ぶ（むすぶ／membuat atau mengikat perjanjian）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雇用契約",
+          "kana": "こようけいやく",
+          "meaning": "kontrak kerja"
+        },
+        {
+          "kanji": "労働条件",
+          "kana": "ろうどうじょうけん",
+          "meaning": "syarat kerja"
+        }
+      ]
+    },
+    {
+      "id": "b85-012",
+      "patternKey": "lesson-4",
+      "prompt": "Di perusahaan itu, selain karyawan tetap, karyawan kontrak dan pekerja penyalur juga bekerja.",
+      "answer": "その会社には正社員のほか、契約社員や派遣社員も働いている。",
+      "accepted": [
+        "そのかいしゃにはせいしゃいんのほか、けいやくしゃいんやはけんしゃいんもはたらいている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 契約社員 (けいやくしゃいん) = karyawan kontrak; 派遣社員 (はけんしゃいん) = pekerja penyalur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pekerja/perusahaan] は + [Pihak lain] と + 雇用契約（こようけいやく／kontrak kerja）を + 結ぶ（むすぶ／membuat atau mengikat perjanjian）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "契約社員",
+          "kana": "けいやくしゃいん",
+          "meaning": "karyawan kontrak"
+        },
+        {
+          "kanji": "派遣社員",
+          "kana": "はけんしゃいん",
+          "meaning": "pekerja penyalur"
+        }
+      ]
+    },
+    {
+      "id": "b85-013",
+      "patternKey": "lesson-5",
+      "prompt": "Melihat lowongan pekerjaan baru, dia memutuskan segera melamar.",
+      "answer": "新しい仕事の募集を見て、すぐに応募することにした。",
+      "accepted": [
+        "あたらしいしごとのぼしゅうをみて、すぐにおうぼすることにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 募集 (ぼしゅう) = lowongan; 応募 (おうぼ) = melamar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelamar] は + [Lowongan] に + 応募する（おうぼする／melamar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "募集",
+          "kana": "ぼしゅう",
+          "meaning": "lowongan"
+        },
+        {
+          "kanji": "応募",
+          "kana": "おうぼ",
+          "meaning": "melamar"
+        }
+      ]
+    },
+    {
+      "id": "b85-014",
+      "patternKey": "lesson-5",
+      "prompt": "Untuk melamar pekerjaan paruh waktu, dia menulis daftar riwayat hidup.",
+      "answer": "パートの仕事に応募するため、履歴書を書いた。",
+      "accepted": [
+        "ぱーとのしごとにおうぼするため、りれきしょをかいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: パート = pekerjaan paruh waktu; 履歴書 (りれきしょ) = daftar riwayat hidup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelamar] は + [Lowongan] に + 応募する（おうぼする／melamar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "パート",
+          "kana": "パート",
+          "meaning": "pekerjaan paruh waktu"
+        },
+        {
+          "kanji": "履歴書",
+          "kana": "りれきしょ",
+          "meaning": "daftar riwayat hidup"
+        }
+      ]
+    },
+    {
+      "id": "b85-015",
+      "patternKey": "lesson-5",
+      "prompt": "Sambil bekerja paruh waktu, dia belajar beratnya bekerja.",
+      "answer": "パートで働きながら、労働の大変さを学んだ。",
+      "accepted": [
+        "ぱーとではたらきながら、ろうどうのたいへんさをまなんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 労働 (ろうどう) = kegiatan bekerja; パート = pekerjaan paruh waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelamar] は + [Lowongan] に + 応募する（おうぼする／melamar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "労働",
+          "kana": "ろうどう",
+          "meaning": "kegiatan bekerja"
+        },
+        {
+          "kanji": "パート",
+          "kana": "パート",
+          "meaning": "pekerjaan paruh waktu"
+        }
+      ]
+    }
+  ]
+}

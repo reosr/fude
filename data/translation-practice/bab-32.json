@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 32,
+  "title": "Saran dan Perkiraan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "hou-ga-ii": 8,
+      "deshou": 8,
+      "kamoshiremasen": 8,
+      "de-jikan": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "hou-ga-ii",
+      "label": "Vた／Vない + ほうがいいです",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V"
+    },
+    {
+      "key": "deshou",
+      "label": "普通形 + でしょう",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan ..."
+    },
+    {
+      "key": "kamoshiremasen",
+      "label": "普通形 + かもしれません",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan ..."
+    },
+    {
+      "key": "de-jikan",
+      "label": "数量／期間 + で",
+      "grammarIndex": 3,
+      "sourcePattern": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b32-001",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Kalau sakit perut, sebaiknya minum obat ini.",
+      "answer": "お腹が痛いなら、この薬を飲んだほうがいいです。",
+      "accepted": [
+        "おなかがいたいなら、このくすりをのんだほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お腹 (おなか) = perut; 痛い (いたい) = sakit; 薬 (くすり) = obat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お腹",
+          "kana": "おなか",
+          "meaning": "perut"
+        },
+        {
+          "kanji": "痛い",
+          "kana": "いたい",
+          "meaning": "sakit"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        }
+      ]
+    },
+    {
+      "id": "b32-002",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Sebaiknya jangan makan makanan pedas sebelum tidur.",
+      "answer": "寝る前に辛い物を食べないほうがいいです。",
+      "accepted": [
+        "ねるまえにからいものをたべないほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寝ます (ねます) = tidur; 辛い (からい) = pedas; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        },
+        {
+          "kanji": "辛い",
+          "kana": "からい",
+          "meaning": "pedas"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b32-003",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Kalau tidak paham, sebaiknya bertanya kepada senior.",
+      "answer": "分からないなら、先輩に聞いたほうがいいと思います。",
+      "accepted": [
+        "わからないなら、せんぱいにきいたほうがいいとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 分かります (わかります) = paham; 先輩 (せんぱい) = senior; 聞きます (ききます) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "paham"
+        },
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "bertanya"
+        }
+      ]
+    },
+    {
+      "id": "b32-004",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Sebaiknya jangan minum kopi terlalu banyak.",
+      "answer": "コーヒーを飲みすぎないほうがいいです。",
+      "accepted": [
+        "こーひーをのみすぎないほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コーヒー = kopi; 飲みすぎます (のみすぎます) = minum terlalu banyak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "飲みすぎます",
+          "kana": "のみすぎます",
+          "meaning": "minum terlalu banyak"
+        }
+      ]
+    },
+    {
+      "id": "b32-005",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Kalau pergi ke luar negeri, sebaiknya membeli asuransi.",
+      "answer": "外国へ行くなら、保険に入ったほうがいいです。",
+      "accepted": [
+        "がいこくへいくなら、ほけんにはいったほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 外国 (がいこく) = luar negeri; 保険 (ほけん) = asuransi; 入ります (はいります) = masuk/ikut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "外国",
+          "kana": "がいこく",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "保険",
+          "kana": "ほけん",
+          "meaning": "asuransi"
+        },
+        {
+          "kanji": "入ります",
+          "kana": "はいります",
+          "meaning": "masuk/ikut"
+        }
+      ]
+    },
+    {
+      "id": "b32-006",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Sebaiknya menabung untuk keadaan darurat.",
+      "answer": "急な時のためにお金を貯めたほうがいいです。",
+      "accepted": [
+        "きゅうなときのためにおかねをためたほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 急な (きゅうな) = mendadak; 時 (とき) = saat; お金 (おかね) = uang; 貯めます (ためます) = menabung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "急な",
+          "kana": "きゅうな",
+          "meaning": "mendadak"
+        },
+        {
+          "kanji": "時",
+          "kana": "とき",
+          "meaning": "saat"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "貯めます",
+          "kana": "ためます",
+          "meaning": "menabung"
+        }
+      ]
+    },
+    {
+      "id": "b32-007",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Tiket sebaiknya dipesan lewat internet.",
+      "answer": "チケットはインターネットで予約したほうがいいです。",
+      "accepted": [
+        "ちけっとはいんたーねっとでよやくしたほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チケット = tiket; インターネット = internet; 予約 (よやく) = reservasi/pemesanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "インターネット",
+          "kana": "インターネット",
+          "meaning": "internet"
+        },
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "reservasi/pemesanan"
+        }
+      ]
+    },
+    {
+      "id": "b32-008",
+      "patternKey": "hou-ga-ii",
+      "prompt": "Sebaiknya jangan meminjam uang dari teman.",
+      "answer": "友達からお金を借りないほうがいいです。",
+      "accepted": [
+        "ともだちからおかねをかりないほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 借ります (かります) = meminjam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V. Saran melakukan: kata kerja bentuk た + ほうがいいです。Saran tidak melakukan: kata kerja bentuk ない + ほうがいいです。Contoh perubahan: 飲みます → 飲んだほうがいいです／飲まないほうがいいです。Bentuk lebih halus: Vた／Vない + ほうがいいと思います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "借ります",
+          "kana": "かります",
+          "meaning": "meminjam"
+        }
+      ]
+    },
+    {
+      "id": "b32-009",
+      "patternKey": "deshou",
+      "prompt": "Besok sepertinya hujan.",
+      "answer": "明日は雨でしょう。",
+      "accepted": [
+        "あしたはあめでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 雨 (あめ) = hujan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        }
+      ]
+    },
+    {
+      "id": "b32-010",
+      "patternKey": "deshou",
+      "prompt": "Ujian minggu depan sepertinya berat.",
+      "answer": "来週の試験は大変でしょう。",
+      "accepted": [
+        "らいしゅうのしけんはたいへんでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 試験 (しけん) = ujian; 大変 (たいへん) = berat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "大変",
+          "kana": "たいへん",
+          "meaning": "berat"
+        }
+      ]
+    },
+    {
+      "id": "b32-011",
+      "patternKey": "deshou",
+      "prompt": "Dia sepertinya tidak akan datang ke pesta malam ini.",
+      "answer": "彼は今夜のパーティーに来ないでしょう。",
+      "accepted": [
+        "かれはこんやのぱーてぃーにこないでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今夜 (こんや) = malam ini; パーティー = pesta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        }
+      ]
+    },
+    {
+      "id": "b32-012",
+      "patternKey": "deshou",
+      "prompt": "Cuaca besok sepertinya cerah.",
+      "answer": "明日の天気は晴れるでしょう。",
+      "accepted": [
+        "あしたのてんきははれるでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 天気 (てんき) = cuaca; 晴れます (はれます) = cerah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "天気",
+          "kana": "てんき",
+          "meaning": "cuaca"
+        },
+        {
+          "kanji": "晴れます",
+          "kana": "はれます",
+          "meaning": "cerah"
+        }
+      ]
+    },
+    {
+      "id": "b32-013",
+      "patternKey": "deshou",
+      "prompt": "Kota ini sepertinya ramai di musim panas.",
+      "answer": "この町は夏ににぎやかでしょう。",
+      "accepted": [
+        "このまちはなつににぎやかでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 夏 (なつ) = musim panas; にぎやか = ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "夏",
+          "kana": "なつ",
+          "meaning": "musim panas"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "ramai"
+        }
+      ]
+    },
+    {
+      "id": "b32-014",
+      "patternKey": "deshou",
+      "prompt": "Pertandingan kemarin sepertinya seru.",
+      "answer": "昨日の試合はとても楽しかったでしょう。",
+      "accepted": [
+        "きのうのしあいはとてもたのしかったでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 試合 (しあい) = pertandingan; 楽しい (たのしい) = seru/menyenangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        },
+        {
+          "kanji": "楽しい",
+          "kana": "たのしい",
+          "meaning": "seru/menyenangkan"
+        }
+      ]
+    },
+    {
+      "id": "b32-015",
+      "patternKey": "deshou",
+      "prompt": "Dia sepertinya tidak terlalu suka makanan pedas.",
+      "answer": "彼は辛い料理があまり好きではないでしょう。",
+      "accepted": [
+        "かれはからいりょうりがあまりすきではないでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 辛い (からい) = pedas; 料理 (りょうり) = masakan; 好き (すき) = suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "辛い",
+          "kana": "からい",
+          "meaning": "pedas"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "好き",
+          "kana": "すき",
+          "meaning": "suka"
+        }
+      ]
+    },
+    {
+      "id": "b32-016",
+      "patternKey": "deshou",
+      "prompt": "Anak-anak sepertinya sudah tidur.",
+      "answer": "子どもたちはもう寝たでしょう。",
+      "accepted": [
+        "こどもたちはもうねたでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子どもたち (こどもたち) = anak-anak; もう = sudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan .... Kata kerja bentuk biasa + でしょう。[KS-i] bentuk biasa + でしょう。[KS-na] + でしょう（tanpa だ pada bentuk nonlampau positif）。Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子どもたち",
+          "kana": "こどもたち",
+          "meaning": "anak-anak"
+        },
+        {
+          "kanji": "もう",
+          "kana": "もう",
+          "meaning": "sudah"
+        }
+      ]
+    },
+    {
+      "id": "b32-017",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Mungkin dia sudah tahu berita itu.",
+      "answer": "彼はそのニュースをもう知っているかもしれません。",
+      "accepted": [
+        "かれはそのにゅーすをもうしっているかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ニュース = berita; 知っています (しっています) = tahu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ニュース",
+          "kana": "ニュース",
+          "meaning": "berita"
+        },
+        {
+          "kanji": "知っています",
+          "kana": "しっています",
+          "meaning": "tahu"
+        }
+      ]
+    },
+    {
+      "id": "b32-018",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Saya mungkin akan terlambat sedikit.",
+      "answer": "少し遅れるかもしれません。",
+      "accepted": [
+        "すこしおくれるかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 少し (すこし) = sedikit; 遅れます (おくれます) = terlambat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sedikit"
+        },
+        {
+          "kanji": "遅れます",
+          "kana": "おくれます",
+          "meaning": "terlambat"
+        }
+      ]
+    },
+    {
+      "id": "b32-019",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Harga tiket mungkin naik bulan depan.",
+      "answer": "来月からチケットの値段が上がるかもしれません。",
+      "accepted": [
+        "らいげつからちけっとのねだんがあがるかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 値段 (ねだん) = harga; 上がります (あがります) = naik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "上がります",
+          "kana": "あがります",
+          "meaning": "naik"
+        }
+      ]
+    },
+    {
+      "id": "b32-020",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Dia mungkin tidak setuju dengan rencana ini.",
+      "answer": "彼はこの計画に賛成しないかもしれません。",
+      "accepted": [
+        "かれはこのけいかくにさんせいしないかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 計画 (けいかく) = rencana; 賛成 (さんせい) = setuju."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "賛成",
+          "kana": "さんせい",
+          "meaning": "setuju"
+        }
+      ]
+    },
+    {
+      "id": "b32-021",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Sore ini mungkin mendung.",
+      "answer": "午後は曇るかもしれません。",
+      "accepted": [
+        "ごごはくもるかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 午後 (ごご) = sore; 曇ります (くもります) = mendung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "sore"
+        },
+        {
+          "kanji": "曇ります",
+          "kana": "くもります",
+          "meaning": "mendung"
+        }
+      ]
+    },
+    {
+      "id": "b32-022",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Ponsel saya mungkin tertinggal di dalam kereta.",
+      "answer": "携帯を電車の中に忘れたかもしれません。",
+      "accepted": [
+        "けいたいをでんしゃのなかにわすれたかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 携帯 (けいたい) = ponsel; 電車 (でんしゃ) = kereta; 忘れます (わすれます) = lupa/tertinggal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa/tertinggal"
+        }
+      ]
+    },
+    {
+      "id": "b32-023",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Masakan ini mungkin terlalu pedas untuk anak-anak.",
+      "answer": "この料理は子どもには辛すぎるかもしれません。",
+      "accepted": [
+        "このりょうりはこどもにはからすぎるかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料理 (りょうり) = masakan; 子ども (こども) = anak-anak; 辛い (からい) = pedas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak-anak"
+        },
+        {
+          "kanji": "辛い",
+          "kana": "からい",
+          "meaning": "pedas"
+        }
+      ]
+    },
+    {
+      "id": "b32-024",
+      "patternKey": "kamoshiremasen",
+      "prompt": "Dia mungkin terkena flu.",
+      "answer": "彼はインフルエンザかもしれません。",
+      "accepted": [
+        "かれはいんふるえんざかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; インフルエンザ = flu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan .... Kata kerja bentuk biasa + かもしれません。[KS-i] bentuk biasa + かもしれません。[KS-na] + かもしれません（bentuk positif nonlampau: tanpa だ）。Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "インフルエンザ",
+          "kana": "インフルエンザ",
+          "meaning": "flu"
+        }
+      ]
+    },
+    {
+      "id": "b32-025",
+      "patternKey": "de-jikan",
+      "prompt": "Saya menulis laporan ini dalam waktu satu jam.",
+      "answer": "私はこのレポートを一時間で書きました。",
+      "accepted": [
+        "わたしはこのれぽーとをいちじかんでかきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一時間 (いちじかん) = satu jam; 書きます (かきます) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang. Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一時間",
+          "kana": "いちじかん",
+          "meaning": "satu jam"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b32-026",
+      "patternKey": "de-jikan",
+      "prompt": "Kami bertiga membersihkan kelas.",
+      "answer": "三人で教室を掃除しました。",
+      "accepted": [
+        "さんにんできょうしつをそうじしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 三人 (さんにん) = tiga orang; 教室 (きょうしつ) = kelas; 掃除 (そうじ) = membersihkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang. Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "三人",
+          "kana": "さんにん",
+          "meaning": "tiga orang"
+        },
+        {
+          "kanji": "教室",
+          "kana": "きょうしつ",
+          "meaning": "kelas"
+        },
+        {
+          "kanji": "掃除",
+          "kana": "そうじ",
+          "meaning": "membersihkan"
+        }
+      ]
+    },
+    {
+      "id": "b32-027",
+      "patternKey": "de-jikan",
+      "prompt": "Saya membeli kamus ini dengan harga 5.000 yen.",
+      "answer": "この辞書は五千円で買いました。",
+      "accepted": [
+        "このじしょはごせんえんでかいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 辞書 (じしょ) = kamus; 五千円 (ごせんえん) = 5.000 yen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang. Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "五千円",
+          "kana": "ごせんえん",
+          "meaning": "5.000 yen"
+        }
+      ]
+    },
+    {
+      "id": "b32-028",
+      "patternKey": "de-jikan",
+      "prompt": "Kereta ini tiba di bandara dalam 30 menit.",
+      "answer": "この電車は三十分で空港に着きます。",
+      "accepted": [
+        "このでんしゃはさんじゅっぷんでくうこうにつきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 三十分 (さんじゅっぷん) = 30 menit; 空港 (くうこう) = bandara; 着きます (つきます) = tiba."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang. Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "三十分",
+          "kana": "さんじゅっぷん",
+          "meaning": "30 menit"
+        },
+        {
+          "kanji": "空港",
+          "kana": "くうこう",
+          "meaning": "bandara"
+        },
+        {
+          "kanji": "着きます",
+          "kana": "つきます",
+          "meaning": "tiba"
+        }
+      ]
+    },
+    {
+      "id": "b32-029",
+      "patternKey": "de-jikan",
+      "prompt": "Ayo makan siang berlima.",
+      "answer": "五人で昼ご飯を食べましょう。",
+      "accepted": [
+        "ごにんでひるごはんをたべましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 五人 (ごにん) = lima orang; 昼ご飯 (ひるごはん) = makan siang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang. Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "五人",
+          "kana": "ごにん",
+          "meaning": "lima orang"
+        },
+        {
+          "kanji": "昼ご飯",
+          "kana": "ひるごはん",
+          "meaning": "makan siang"
+        }
+      ]
+    },
+    {
+      "id": "b32-030",
+      "patternKey": "de-jikan",
+      "prompt": "Dia menyelesaikan maraton dalam tiga jam.",
+      "answer": "彼はマラソンを三時間で走りました。",
+      "accepted": [
+        "かれはまらそんをさんじかんではしりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: マラソン = maraton; 三時間 (さんじかん) = tiga jam; 走ります (はしります) = berlari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang. Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "マラソン",
+          "kana": "マラソン",
+          "meaning": "maraton"
+        },
+        {
+          "kanji": "三時間",
+          "kana": "さんじかん",
+          "meaning": "tiga jam"
+        },
+        {
+          "kanji": "走ります",
+          "kana": "はしります",
+          "meaning": "berlari"
+        }
+      ]
+    }
+  ]
+}

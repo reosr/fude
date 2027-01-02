@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 13,
+  "title": "Keinginan dan Tujuan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "n-ga-hoshii": 8,
+      "tai-desu": 8,
+      "tujuan-ni-ikimasu": 7,
+      "nanka-dareka": 7
+    }
+  },
+  "patterns": [
+    {
+      "key": "n-ga-hoshii",
+      "label": "N が ほしいです",
+      "grammarIndex": 0,
+      "sourcePattern": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda"
+    },
+    {
+      "key": "tai-desu",
+      "label": "Vます-stem + たいです",
+      "grammarIndex": 1,
+      "sourcePattern": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan"
+    },
+    {
+      "key": "tujuan-ni-ikimasu",
+      "label": "Tempat へ Vます-stem／N に 行きます",
+      "grammarIndex": 2,
+      "sourcePattern": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu"
+    },
+    {
+      "key": "nanka-dareka",
+      "label": "何か／どこか／だれか",
+      "grammarIndex": 3,
+      "sourcePattern": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b13-001",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Saya ingin kamera baru.",
+      "answer": "私は新しいカメラがほしいです。",
+      "accepted": [
+        "わたしはあたらしいかめらがほしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新しい (あたらしい) = baru; カメラ = kamera; ほしい = ingin memiliki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新しい",
+          "kana": "あたらしい",
+          "meaning": "baru"
+        },
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        },
+        {
+          "kanji": "ほしい",
+          "kana": "ほしい",
+          "meaning": "ingin memiliki"
+        }
+      ]
+    },
+    {
+      "id": "b13-002",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Sekarang saya ingin sepatu baru.",
+      "answer": "私は今、新しい靴がほしいです。",
+      "accepted": [
+        "わたしはいま、あたらしいくつがほしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今 (いま) = sekarang; 靴 (くつ) = sepatu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        }
+      ]
+    },
+    {
+      "id": "b13-003",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Waktu kecil saya ingin punya anjing.",
+      "answer": "子どものとき、犬がほしかったです。",
+      "accepted": [
+        "こどものとき、いぬがほしかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子ども (こども) = anak; 犬 (いぬ) = anjing; ほしかった = ingin memiliki (lampau)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "ほしかった",
+          "kana": "ほしかった",
+          "meaning": "ingin memiliki (lampau)"
+        }
+      ]
+    },
+    {
+      "id": "b13-004",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Tahun lalu saya tidak ingin game.",
+      "answer": "去年はゲームがほしくなかったです。",
+      "accepted": [
+        "きょねんはげーむがほしくなかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 去年 (きょねん) = tahun lalu; ゲーム = game/permainan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "去年",
+          "kana": "きょねん",
+          "meaning": "tahun lalu"
+        },
+        {
+          "kanji": "ゲーム",
+          "kana": "ゲーム",
+          "meaning": "game/permainan"
+        }
+      ]
+    },
+    {
+      "id": "b13-005",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Sekarang saya ingin waktu istirahat sebentar.",
+      "answer": "今、少し休みがほしいです。",
+      "accepted": [
+        "いま、すこしやすみがほしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 少し (すこし) = sedikit/sebentar; 休み (やすみ) = istirahat/libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sedikit/sebentar"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "istirahat/libur"
+        }
+      ]
+    },
+    {
+      "id": "b13-006",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Untuk perjalanan saya ingin uang.",
+      "answer": "旅行のためにお金がほしいです。",
+      "accepted": [
+        "りょこうのためにおかねがほしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = perjalanan; お金 (おかね) = uang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        }
+      ]
+    },
+    {
+      "id": "b13-007",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Di hari panas saya ingin es krim.",
+      "answer": "暑い日はアイスクリームがほしいです。",
+      "accepted": [
+        "あついひはあいすくりーむがほしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 暑い (あつい) = panas; アイスクリーム = es krim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "暑い",
+          "kana": "あつい",
+          "meaning": "panas"
+        },
+        {
+          "kanji": "アイスクリーム",
+          "kana": "アイスクリーム",
+          "meaning": "es krim"
+        }
+      ]
+    },
+    {
+      "id": "b13-008",
+      "patternKey": "n-ga-hoshii",
+      "prompt": "Saya ingin kamar sendiri.",
+      "answer": "私は自分の部屋がほしいです。",
+      "accepted": [
+        "わたしはじぶんのへやがほしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自分 (じぶん) = sendiri; 部屋 (へや) = kamar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda. orang/topik + は + benda yang diinginkan + が + ほしいです。Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自分",
+          "kana": "じぶん",
+          "meaning": "sendiri"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        }
+      ]
+    },
+    {
+      "id": "b13-009",
+      "patternKey": "tai-desu",
+      "prompt": "Saya mau makan sushi.",
+      "answer": "私は寿司を食べたいです。",
+      "accepted": [
+        "わたしはすしをたべたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寿司 (すし) = sushi; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寿司",
+          "kana": "すし",
+          "meaning": "sushi"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b13-010",
+      "patternKey": "tai-desu",
+      "prompt": "Hari ini saya ingin beristirahat santai di rumah.",
+      "answer": "今日は家でゆっくり休みたいです。",
+      "accepted": [
+        "きょうはいえでゆっくりやすみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家 (いえ) = rumah; ゆっくり = santai/perlahan; 休みます (やすみます) = beristirahat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "ゆっくり",
+          "kana": "ゆっくり",
+          "meaning": "santai/perlahan"
+        },
+        {
+          "kanji": "休みます",
+          "kana": "やすみます",
+          "meaning": "beristirahat"
+        }
+      ]
+    },
+    {
+      "id": "b13-011",
+      "patternKey": "tai-desu",
+      "prompt": "Tahun depan saya ingin pergi bermain ski ke Hokkaido.",
+      "answer": "来年、北海道へスキーに行きたいです。",
+      "accepted": [
+        "らいねん、ほっかいどうへすきーにいきたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来年 (らいねん) = tahun depan; 北海道 (ほっかいどう) = Hokkaido; スキー = ski."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来年",
+          "kana": "らいねん",
+          "meaning": "tahun depan"
+        },
+        {
+          "kanji": "北海道",
+          "kana": "ほっかいどう",
+          "meaning": "Hokkaido"
+        },
+        {
+          "kanji": "スキー",
+          "kana": "スキー",
+          "meaning": "ski"
+        }
+      ]
+    },
+    {
+      "id": "b13-012",
+      "patternKey": "tai-desu",
+      "prompt": "Kemarin saya tidak ingin belajar banyak.",
+      "answer": "昨日はあまり勉強したくありませんでした。",
+      "accepted": [
+        "きのうはあまりべんきょうしたくありませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; あまり = tidak terlalu; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "tidak terlalu"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b13-013",
+      "patternKey": "tai-desu",
+      "prompt": "Waktu kecil saya ingin menjadi guru.",
+      "answer": "子どものころ、先生になりたかったです。",
+      "accepted": [
+        "こどものころ、せんせいになりたかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子ども (こども) = anak; 先生 (せんせい) = guru; なりたかった = ingin menjadi (lampau)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "なりたかった",
+          "kana": "なりたかった",
+          "meaning": "ingin menjadi (lampau)"
+        }
+      ]
+    },
+    {
+      "id": "b13-014",
+      "patternKey": "tai-desu",
+      "prompt": "Sekarang saya tidak ingin makan apa pun.",
+      "answer": "今は何も食べたくないです。",
+      "accepted": [
+        "いまはなにもたべたくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 何も (なにも) = apa-apa pun; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "何も",
+          "kana": "なにも",
+          "meaning": "apa-apa pun"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b13-015",
+      "patternKey": "tai-desu",
+      "prompt": "Libur musim panas saya ingin berwisata dengan keluarga.",
+      "answer": "夏休みに家族と旅行したいです。",
+      "accepted": [
+        "なつやすみにかぞくとりょこうしたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夏休み (なつやすみ) = libur musim panas; 家族 (かぞく) = keluarga; 旅行 (りょこう) = berwisata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夏休み",
+          "kana": "なつやすみ",
+          "meaning": "libur musim panas"
+        },
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "berwisata"
+        }
+      ]
+    },
+    {
+      "id": "b13-016",
+      "patternKey": "tai-desu",
+      "prompt": "Saya ingin membeli sepeda baru.",
+      "answer": "新しい自転車を買いたいです。",
+      "accepted": [
+        "あたらしいじてんしゃをかいたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan. ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。食べます → 食べたいです。Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b13-017",
+      "patternKey": "tujuan-ni-ikimasu",
+      "prompt": "Akhir pekan saya pergi ke museum seni untuk melihat lukisan.",
+      "answer": "週末、美術館へ絵を見に行きます。",
+      "accepted": [
+        "しゅうまつ、びじゅつかんへえをみにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 美術館 (びじゅつかん) = museum seni; 絵 (え) = lukisan/gambar; 見ます (みます) = melihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu. tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "美術館",
+          "kana": "びじゅつかん",
+          "meaning": "museum seni"
+        },
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "lukisan/gambar"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "melihat"
+        }
+      ]
+    },
+    {
+      "id": "b13-018",
+      "patternKey": "tujuan-ni-ikimasu",
+      "prompt": "Besok saya pergi berenang ke laut bersama teman.",
+      "answer": "明日、友達と海へ泳ぎに行きます。",
+      "accepted": [
+        "あした、ともだちとうみへおよぎにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 海 (うみ) = laut; 泳ぎます (およぎます) = berenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu. tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "海",
+          "kana": "うみ",
+          "meaning": "laut"
+        },
+        {
+          "kanji": "泳ぎます",
+          "kana": "およぎます",
+          "meaning": "berenang"
+        }
+      ]
+    },
+    {
+      "id": "b13-019",
+      "patternKey": "tujuan-ni-ikimasu",
+      "prompt": "Siang nanti saya pergi ke bank untuk menarik uang.",
+      "answer": "午後、銀行へお金を下ろしに行きます。",
+      "accepted": [
+        "ごご、ぎんこうへおかねをおろしにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 午後 (ごご) = siang/sore; 銀行 (ぎんこう) = bank; 下ろします (おろします) = menarik/mengambil (uang)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu. tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "siang/sore"
+        },
+        {
+          "kanji": "銀行",
+          "kana": "ぎんこう",
+          "meaning": "bank"
+        },
+        {
+          "kanji": "下ろします",
+          "kana": "おろします",
+          "meaning": "menarik/mengambil (uang)"
+        }
+      ]
+    },
+    {
+      "id": "b13-020",
+      "patternKey": "tujuan-ni-ikimasu",
+      "prompt": "Hari Minggu saya pergi ke stasiun untuk menjemput ayah.",
+      "answer": "日曜日に父を迎えに駅へ行きます。",
+      "accepted": [
+        "にちようびにちちをむかえにえきへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日曜日 (にちようび) = hari Minggu; 父 (ちち) = ayah; 迎えます (むかえます) = menjemput; 駅 (えき) = stasiun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu. tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "迎えます",
+          "kana": "むかえます",
+          "meaning": "menjemput"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        }
+      ]
+    },
+    {
+      "id": "b13-021",
+      "patternKey": "tujuan-ni-ikimasu",
+      "prompt": "Kakak laki-laki saya pergi ke Tokyo untuk perjalanan dinas bulan depan.",
+      "answer": "兄は来月、東京へ出張に行きます。",
+      "accepted": [
+        "あにはらいげつ、とうきょうへしゅっちょうにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 来月 (らいげつ) = bulan depan; 東京 (とうきょう) = Tokyo; 出張 (しゅっちょう) = perjalanan dinas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu. tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "東京",
+          "kana": "とうきょう",
+          "meaning": "Tokyo"
+        },
+        {
+          "kanji": "出張",
+          "kana": "しゅっちょう",
+          "meaning": "perjalanan dinas"
+        }
+      ]
+    },
+    {
+      "id": "b13-022",
+      "patternKey": "tujuan-ni-ikimasu",
+      "prompt": "Malam ini teman datang ke rumah untuk makan malam.",
+      "answer": "今夜、友達が晩ご飯を食べに来ます。",
+      "accepted": [
+        "こんや、ともだちがばんごはんをたべにきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今夜 (こんや) = malam ini; 晩ご飯 (ばんごはん) = makan malam; 来ます (きます) = datang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu. tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        },
+        {
+          "kanji": "来ます",
+          "kana": "きます",
+          "meaning": "datang"
+        }
+      ]
+    },
+    {
+      "id": "b13-023",
+      "patternKey": "tujuan-ni-ikimasu",
+      "prompt": "Akhir pekan saya pergi memancing dengan ayah.",
+      "answer": "週末、父と釣りに行きます。",
+      "accepted": [
+        "しゅうまつ、ちちとつりにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 父 (ちち) = ayah; 釣り (つり) = memancing."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu. tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "釣り",
+          "kana": "つり",
+          "meaning": "memancing"
+        }
+      ]
+    },
+    {
+      "id": "b13-024",
+      "patternKey": "nanka-dareka",
+      "prompt": "Saya ingin membeli sesuatu sebagai oleh-oleh.",
+      "answer": "何かお土産を買いたいです。",
+      "accepted": [
+        "なにおみやげをかいたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 何か (なにか) = sesuatu; お土産 (おみやげ) = oleh-oleh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik. kata tanya + か。何か = sesuatu; どこか = suatu tempat; だれか = seseorang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "何か",
+          "kana": "なにか",
+          "meaning": "sesuatu"
+        },
+        {
+          "kanji": "お土産",
+          "kana": "おみやげ",
+          "meaning": "oleh-oleh"
+        }
+      ]
+    },
+    {
+      "id": "b13-025",
+      "patternKey": "nanka-dareka",
+      "prompt": "Saya ingin minum kopi di suatu toko yang tenang.",
+      "answer": "どこか静かな店でコーヒーを飲みたいです。",
+      "accepted": [
+        "どこかしずかなみせでこーひーをのみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: どこか = suatu tempat; 静か (しずか) = tenang; 店 (みせ) = toko."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik. kata tanya + か。何か = sesuatu; どこか = suatu tempat; だれか = seseorang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "どこか",
+          "kana": "どこか",
+          "meaning": "suatu tempat"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        }
+      ]
+    },
+    {
+      "id": "b13-026",
+      "patternKey": "nanka-dareka",
+      "prompt": "Kemarin seseorang menggunakan payung saya.",
+      "answer": "昨日、誰かが私の傘を使いました。",
+      "accepted": [
+        "きのう、だれかがわたしのかさをつかいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誰か (だれか) = seseorang; 傘 (かさ) = payung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik. kata tanya + か。何か = sesuatu; どこか = suatu tempat; だれか = seseorang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誰か",
+          "kana": "だれか",
+          "meaning": "seseorang"
+        },
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        }
+      ]
+    },
+    {
+      "id": "b13-027",
+      "patternKey": "nanka-dareka",
+      "prompt": "Tolong panggilkan seseorang yang paham bahasa Jepang.",
+      "answer": "だれか日本語が分かる人を呼んでください。",
+      "accepted": [
+        "だれかにほんごがわかるひとをよんでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 分かります (わかります) = mengerti; 呼びます (よびます) = memanggil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik. kata tanya + か。何か = sesuatu; どこか = suatu tempat; だれか = seseorang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "mengerti"
+        },
+        {
+          "kanji": "呼びます",
+          "kana": "よびます",
+          "meaning": "memanggil"
+        }
+      ]
+    },
+    {
+      "id": "b13-028",
+      "patternKey": "nanka-dareka",
+      "prompt": "Mau berwisata ke suatu tempat saat libur musim panas?",
+      "answer": "夏休みにどこかへ旅行しませんか。",
+      "accepted": [
+        "なつやすみにどこかへりょこうしませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夏休み (なつやすみ) = libur musim panas; 旅行 (りょこう) = berwisata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik. kata tanya + か。何か = sesuatu; どこか = suatu tempat; だれか = seseorang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夏休み",
+          "kana": "なつやすみ",
+          "meaning": "libur musim panas"
+        },
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "berwisata"
+        }
+      ]
+    },
+    {
+      "id": "b13-029",
+      "patternKey": "nanka-dareka",
+      "prompt": "Apakah ada sesuatu berita yang bagus?",
+      "answer": "何かいいニュースがありますか。",
+      "accepted": [
+        "なにかいいにゅーすがありますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: いい = bagus; ニュース = berita."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik. kata tanya + か。何か = sesuatu; どこか = suatu tempat; だれか = seseorang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        },
+        {
+          "kanji": "ニュース",
+          "kana": "ニュース",
+          "meaning": "berita"
+        }
+      ]
+    },
+    {
+      "id": "b13-030",
+      "patternKey": "nanka-dareka",
+      "prompt": "Dia sedang membicarakan sesuatu yang penting.",
+      "answer": "彼は何か大切なことを話していました。",
+      "accepted": [
+        "かれはなにかたいせつなことをはなしていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 大切 (たいせつ) = penting; 話します (はなします) = membicarakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik. kata tanya + か。何か = sesuatu; どこか = suatu tempat; だれか = seseorang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "大切",
+          "kana": "たいせつ",
+          "meaning": "penting"
+        },
+        {
+          "kanji": "話します",
+          "kana": "はなします",
+          "meaning": "membicarakan"
+        }
+      ]
+    }
+  ]
+}

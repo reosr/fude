@@ -92,6 +92,19 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   white-space: nowrap;
 }
 .ls-badge svg { color: var(--ls-gold); }
+.ls-exitrow__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem 0.85rem;
+  min-width: 0;
+}
+.ls-badge--link {
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.ls-badge--link:hover { color: var(--ls-ink); }
 .ls-nav__row {
   display: flex;
   flex-direction: column;

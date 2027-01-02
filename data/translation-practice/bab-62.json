@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 62,
+  "title": "Kosakata N3 4: Pendidikan, Pekerjaan, dan Kehidupan",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Pekerjaan dan pembayaran",
+      "grammarIndex": 0,
+      "sourcePattern": "Pekerjaan dan pembayaran"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Warga, kesehatan, dan kualitas hidup",
+      "grammarIndex": 1,
+      "sourcePattern": "Warga, kesehatan, dan kualitas hidup"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Kesehatan, tubuh, dan pemeriksaan",
+      "grammarIndex": 2,
+      "sourcePattern": "Kesehatan, tubuh, dan pemeriksaan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Pendidikan, bimbingan, dan masa depan",
+      "grammarIndex": 3,
+      "sourcePattern": "Pendidikan, bimbingan, dan masa depan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Makanan, konsumsi, dan kebutuhan sehari-hari",
+      "grammarIndex": 4,
+      "sourcePattern": "Makanan, konsumsi, dan kebutuhan sehari-hari"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Masyarakat, tempat tinggal, dan layanan",
+      "grammarIndex": 5,
+      "sourcePattern": "Masyarakat, tempat tinggal, dan layanan"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Hubungan, kepercayaan, dan sikap",
+      "grammarIndex": 6,
+      "sourcePattern": "Hubungan, kepercayaan, dan sikap"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Istilah, penghubung, dan penekanan",
+      "grammarIndex": 7,
+      "sourcePattern": "Istilah, penghubung, dan penekanan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b62-001",
+      "patternKey": "lesson-0",
+      "prompt": "Tunjangan yang diberikan berbeda-beda menurut profesinya.",
+      "answer": "職業によって支給される手当が違う。",
+      "accepted": [
+        "しょくぎょうによってしきゅうされるてあてがちがう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 職業 (しょくぎょう) = profesi; 支給する (しきゅうする) = memberikan tunjangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "会社（かいしゃ／perusahaan）は + 社員（しゃいん／karyawan）に + 手当（てあて／tunjangan）を + 支給する（しきゅうする／memberikan atau menyalurkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "職業",
+          "kana": "しょくぎょう",
+          "meaning": "profesi"
+        },
+        {
+          "kanji": "支給する",
+          "kana": "しきゅうする",
+          "meaning": "memberikan tunjangan"
+        }
+      ]
+    },
+    {
+      "id": "b62-002",
+      "patternKey": "lesson-0",
+      "prompt": "Karena pembayaran sewa mahal, bulan ini saya mengeluarkan uang lebih banyak.",
+      "answer": "家賃の支払が高いので、今月は余分にお金を支出した。",
+      "accepted": [
+        "やちんのしはらいがたかいので、こんげつはよぶんにおかねをししゅつした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 支払 (しはらい) = pembayaran; 支出する (ししゅつする) = mengeluarkan uang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "会社（かいしゃ／perusahaan）は + 社員（しゃいん／karyawan）に + 手当（てあて／tunjangan）を + 支給する（しきゅうする／memberikan atau menyalurkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "支払",
+          "kana": "しはらい",
+          "meaning": "pembayaran"
+        },
+        {
+          "kanji": "支出する",
+          "kana": "ししゅつする",
+          "meaning": "mengeluarkan uang"
+        }
+      ]
+    },
+    {
+      "id": "b62-003",
+      "patternKey": "lesson-1",
+      "prompt": "Penduduk menolak pembangunan perumahan baru.",
+      "answer": "住民は新しい住宅の建設に反対している。",
+      "accepted": [
+        "じゅうみんはあたらしいじゅうたくのけんせつにはんたいしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 住民 (じゅうみん) = penduduk; 住宅 (じゅうたく) = perumahan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "住民（じゅうみん／warga）の + 意見（いけん／pendapat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "住民",
+          "kana": "じゅうみん",
+          "meaning": "penduduk"
+        },
+        {
+          "kanji": "住宅",
+          "kana": "じゅうたく",
+          "meaning": "perumahan"
+        }
+      ]
+    },
+    {
+      "id": "b62-004",
+      "patternKey": "lesson-1",
+      "prompt": "Dia tidur cepat dan cukup tidur, lalu paginya makan ikan segar.",
+      "answer": "早く寝て睡眠をしっかり取り、朝は新鮮な魚を食べた。",
+      "accepted": [
+        "はやくねてすいみんをしっかりとり、あさはしんせんなさかなをたべた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 睡眠 (すいみん) = tidur; 新鮮 (しんせん) = segar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "住民（じゅうみん／warga）の + 意見（いけん／pendapat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "睡眠",
+          "kana": "すいみん",
+          "meaning": "tidur"
+        },
+        {
+          "kanji": "新鮮",
+          "kana": "しんせん",
+          "meaning": "segar"
+        }
+      ]
+    },
+    {
+      "id": "b62-005",
+      "patternKey": "lesson-2",
+      "prompt": "Saraf di otak melemah jika kekurangan oksigen.",
+      "answer": "脳の神経は酸素が足りないと弱る。",
+      "accepted": [
+        "のうのしんけいはさんそがたりないとよわる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 神経 (しんけい) = saraf; 酸素 (さんそ) = oksigen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "人間（にんげん／manusia）は + 酸素（さんそ／oksigen）を + 吸う（すう／menghirup）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "神経",
+          "kana": "しんけい",
+          "meaning": "saraf"
+        },
+        {
+          "kanji": "酸素",
+          "kana": "さんそ",
+          "meaning": "oksigen"
+        }
+      ]
+    },
+    {
+      "id": "b62-006",
+      "patternKey": "lesson-2",
+      "prompt": "Dokter memeriksa saraf pasien dengan teliti.",
+      "answer": "医者は患者の神経を詳しく診察した。",
+      "accepted": [
+        "いしゃはかんじゃのしんけいをくわしくしんさつした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 診察する (しんさつする) = memeriksa pasien; 神経 (しんけい) = saraf."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "人間（にんげん／manusia）は + 酸素（さんそ／oksigen）を + 吸う（すう／menghirup）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "診察する",
+          "kana": "しんさつする",
+          "meaning": "memeriksa pasien"
+        },
+        {
+          "kanji": "神経",
+          "kana": "しんけい",
+          "meaning": "saraf"
+        }
+      ]
+    },
+    {
+      "id": "b62-007",
+      "patternKey": "lesson-3",
+      "prompt": "Berkat beasiswa, dia bisa melanjutkan ke fakultas yang diimpikannya.",
+      "answer": "奨学金のおかげで、彼は希望の学部に進学できた。",
+      "accepted": [
+        "しょうがくきんのおかげで、かれはきぼうのがくぶにしんがくできた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 奨学金 (しょうがくきん) = beasiswa; 進学する (しんがくする) = melanjutkan pendidikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelajar)] は + 大学（だいがく／universitas）に + 進学する（しんがくする／melanjutkan pendidikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "奨学金",
+          "kana": "しょうがくきん",
+          "meaning": "beasiswa"
+        },
+        {
+          "kanji": "進学する",
+          "kana": "しんがくする",
+          "meaning": "melanjutkan pendidikan"
+        }
+      ]
+    },
+    {
+      "id": "b62-008",
+      "patternKey": "lesson-3",
+      "prompt": "Guru membimbingnya lalu merekomendasikan dia ke perusahaan.",
+      "answer": "先生が彼を指導し、会社に推薦した。",
+      "accepted": [
+        "せんせいがかれをしどうし、かいしゃにすいせんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 指導する (しどうする) = membimbing; 推薦する (すいせんする) = merekomendasikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelajar)] は + 大学（だいがく／universitas）に + 進学する（しんがくする／melanjutkan pendidikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "指導する",
+          "kana": "しどうする",
+          "meaning": "membimbing"
+        },
+        {
+          "kanji": "推薦する",
+          "kana": "すいせんする",
+          "meaning": "merekomendasikan"
+        }
+      ]
+    },
+    {
+      "id": "b62-009",
+      "patternKey": "lesson-4",
+      "prompt": "Rakyat banyak mengonsumsi produk makanan impor.",
+      "answer": "国民は輸入された食品を多く消費している。",
+      "accepted": [
+        "こくみんはゆにゅうされたしょくひんをおおくしょうひしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食品 (しょくひん) = produk pangan; 消費する (しょうひする) = mengonsumsi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 電気（でんき／listrik）の + 消費（しょうひ／konsumsi）を + 減らす（へらす／mengurangi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食品",
+          "kana": "しょくひん",
+          "meaning": "produk pangan"
+        },
+        {
+          "kanji": "消費する",
+          "kana": "しょうひする",
+          "meaning": "mengonsumsi"
+        }
+      ]
+    },
+    {
+      "id": "b62-010",
+      "patternKey": "lesson-4",
+      "prompt": "Karena konsumsi meningkat, persediaan makanan di rumah berkurang.",
+      "answer": "消費が増えたため、家の食料が少なくなった。",
+      "accepted": [
+        "しょうひがふえたため、いえのしょくりょうがすくなくなった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食料 (しょくりょう) = persediaan makanan; 消費する (しょうひする) = konsumsi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 電気（でんき／listrik）の + 消費（しょうひ／konsumsi）を + 減らす（へらす／mengurangi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食料",
+          "kana": "しょくりょう",
+          "meaning": "persediaan makanan"
+        },
+        {
+          "kanji": "消費する",
+          "kana": "しょうひする",
+          "meaning": "konsumsi"
+        }
+      ]
+    },
+    {
+      "id": "b62-011",
+      "patternKey": "lesson-5",
+      "prompt": "Di sekitar ibu kota, permintaan perumahan tinggi.",
+      "answer": "首都の周囲では住宅の需要が高い。",
+      "accepted": [
+        "しゅとのしゅういではじゅうたくのじゅようがたかい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 周囲 (しゅうい) = sekitar; 首都 (しゅと) = ibu kota."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wilayah] では + [宿泊施設（しゅくはくしせつ／fasilitas penginapan）] への + 需要（じゅよう／permintaan） が + 高まる（たかまる／meningkat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "周囲",
+          "kana": "しゅうい",
+          "meaning": "sekitar"
+        },
+        {
+          "kanji": "首都",
+          "kana": "しゅと",
+          "meaning": "ibu kota"
+        }
+      ]
+    },
+    {
+      "id": "b62-012",
+      "patternKey": "lesson-5",
+      "prompt": "Karena wisatawan asing mulai menginap di kota ini, permintaan hotel pun naik.",
+      "answer": "外国人客がこの町に宿泊するようになり、ホテルの需要が伸びた。",
+      "accepted": [
+        "がいこくじんきゃくがこのまちにしゅくはくするようになり、ほてるのじゅようがのびた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿泊する (しゅくはくする) = menginap; 需要 (じゅよう) = permintaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wilayah] では + [宿泊施設（しゅくはくしせつ／fasilitas penginapan）] への + 需要（じゅよう／permintaan） が + 高まる（たかまる／meningkat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿泊する",
+          "kana": "しゅくはくする",
+          "meaning": "menginap"
+        },
+        {
+          "kanji": "需要",
+          "kana": "じゅよう",
+          "meaning": "permintaan"
+        }
+      ]
+    },
+    {
+      "id": "b62-013",
+      "patternKey": "lesson-6",
+      "prompt": "Karena dia jujur, semua orang memercayainya.",
+      "answer": "彼は正直なので、みんなに信用されている。",
+      "accepted": [
+        "かれはしょうじきなので、みんなにしんようされている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 正直 (しょうじき) = jujur; 信用する (しんようする) = memercayai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + 信用（しんよう／kepercayaan）を + 失う（うしなう／kehilangan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "正直",
+          "kana": "しょうじき",
+          "meaning": "jujur"
+        },
+        {
+          "kanji": "信用する",
+          "kana": "しんようする",
+          "meaning": "memercayai"
+        }
+      ]
+    },
+    {
+      "id": "b62-014",
+      "patternKey": "lesson-6",
+      "prompt": "Saya percaya pada sahabat karib saya dan menaruh kepercayaan penuh padanya.",
+      "answer": "私は親友を信じ、心から信頼している。",
+      "accepted": [
+        "わたしはしんゆうをしんじ、こころからしんらいしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 親友 (しんゆう) = sahabat karib; 信頼する (しんらいする) = menaruh kepercayaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + 信用（しんよう／kepercayaan）を + 失う（うしなう／kehilangan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "親友",
+          "kana": "しんゆう",
+          "meaning": "sahabat karib"
+        },
+        {
+          "kanji": "信頼する",
+          "kana": "しんらいする",
+          "meaning": "menaruh kepercayaan"
+        }
+      ]
+    },
+    {
+      "id": "b62-015",
+      "patternKey": "lesson-7",
+      "prompt": "Jalan ini sempit dan terlebih lagi gelap. Oleh karena itu, berbahaya di malam hari.",
+      "answer": "この道は狭く、しかも暗い。したがって、夜は危ない。",
+      "accepted": [
+        "このみちはせまく、しかもくらい。したがって、よるはあぶない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: しかも = terlebih lagi; したがって = oleh karena itu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Informasi pertama]。しかも + [Informasi tambahan]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "しかも",
+          "kana": "しかも",
+          "meaning": "terlebih lagi"
+        },
+        {
+          "kanji": "したがって",
+          "kana": "したがって",
+          "meaning": "oleh karena itu"
+        }
+      ]
+    },
+    {
+      "id": "b62-016",
+      "patternKey": "lesson-7",
+      "prompt": "Itu tergantung pada situasi, dan terlebih lagi waktunya juga terbatas.",
+      "answer": "それは状況次第で、しかも時間も限られている。",
+      "accepted": [
+        "それはじょうきょうしだいで、しかもじかんもかぎられている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 次第 (しだい) = bergantung pada; しかも = terlebih lagi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Informasi pertama]。しかも + [Informasi tambahan]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "次第",
+          "kana": "しだい",
+          "meaning": "bergantung pada"
+        },
+        {
+          "kanji": "しかも",
+          "kana": "しかも",
+          "meaning": "terlebih lagi"
+        }
+      ]
+    }
+  ]
+}

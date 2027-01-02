@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 68,
+  "title": "Kosakata N3 10: Kehidupan, Hubungan, dan Lingkungan",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Hubungan sosial dan kerja sama",
+      "grammarIndex": 0,
+      "sourcePattern": "Hubungan sosial dan kerja sama"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Informasi, ketepatan waktu, dan parkir",
+      "grammarIndex": 1,
+      "sourcePattern": "Informasi, ketepatan waktu, dan parkir"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Tempat, kawasan, dan bumi",
+      "grammarIndex": 2,
+      "sourcePattern": "Tempat, kawasan, dan bumi"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Orang, keluarga, dan peran masyarakat",
+      "grammarIndex": 3,
+      "sourcePattern": "Orang, keluarga, dan peran masyarakat"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Informasi tambahan dan alasan",
+      "grammarIndex": 4,
+      "sourcePattern": "Informasi tambahan dan alasan"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Tindakan, gerakan, dan reaksi",
+      "grammarIndex": 5,
+      "sourcePattern": "Tindakan, gerakan, dan reaksi"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Perjalanan, kendaraan, dan barang bekas",
+      "grammarIndex": 6,
+      "sourcePattern": "Perjalanan, kendaraan, dan barang bekas"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Intensitas, kebiasaan, dan keinginan",
+      "grammarIndex": 7,
+      "sourcePattern": "Intensitas, kebiasaan, dan keinginan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b68-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dia bertanggung jawab atas rencana tim yang baru.",
+      "answer": "彼は新しいチームの計画を担当している。",
+      "accepted": [
+        "かれはあたらしいちーむのけいかくをたんとうしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チーム = tim; 担当する (たんとうする) = bertanggung jawab atas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Tugas] を + 担当する（たんとうする／menangani atau bertanggung jawab atas）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チーム",
+          "kana": "チーム",
+          "meaning": "tim"
+        },
+        {
+          "kanji": "担当する",
+          "kana": "たんとうする",
+          "meaning": "bertanggung jawab atas"
+        }
+      ]
+    },
+    {
+      "id": "b68-002",
+      "patternKey": "lesson-0",
+      "prompt": "Karena hubungan kami dekat, saya bisa mengandalkannya saat kesulitan.",
+      "answer": "彼とは仲がいいので、困ったときは頼ることができる。",
+      "accepted": [
+        "かれとはなかがいいので、こまったときはたよることができる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仲 (なか) = hubungan; 頼る (たよる) = mengandalkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Tugas] を + 担当する（たんとうする／menangani atau bertanggung jawab atas）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仲",
+          "kana": "なか",
+          "meaning": "hubungan"
+        },
+        {
+          "kanji": "頼る",
+          "kana": "たよる",
+          "meaning": "mengandalkan"
+        }
+      ]
+    },
+    {
+      "id": "b68-003",
+      "patternKey": "lesson-1",
+      "prompt": "Karena datang terlambat, dia tidak begitu paham isi penjelasannya.",
+      "answer": "遅刻したので、説明の内容がよくわからなかった。",
+      "accepted": [
+        "ちこくしたので、せつめいのないようがよくわからなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 遅刻する (ちこくする) = datang terlambat; 内容 (ないよう) = isi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Dokumen] の + 内容（ないよう／isi; rincian）を + 確認する（かくにんする／memeriksa; mengonfirmasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "遅刻する",
+          "kana": "ちこくする",
+          "meaning": "datang terlambat"
+        },
+        {
+          "kanji": "内容",
+          "kana": "ないよう",
+          "meaning": "isi"
+        }
+      ]
+    },
+    {
+      "id": "b68-004",
+      "patternKey": "lesson-1",
+      "prompt": "Sebelum memarkir kendaraan, bacalah isi petunjuknya.",
+      "answer": "駐車する前に、案内の内容を読んでください。",
+      "accepted": [
+        "ちゅうしゃするまえに、あんないのないようをよんでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駐車する (ちゅうしゃする) = memarkir; 内容 (ないよう) = isi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Dokumen] の + 内容（ないよう／isi; rincian）を + 確認する（かくにんする／memeriksa; mengonfirmasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駐車する",
+          "kana": "ちゅうしゃする",
+          "meaning": "memarkir"
+        },
+        {
+          "kanji": "内容",
+          "kana": "ないよう",
+          "meaning": "isi"
+        }
+      ]
+    },
+    {
+      "id": "b68-005",
+      "patternKey": "lesson-2",
+      "prompt": "Di bawah tanah kawasan itu ada pusat perbelanjaan yang besar.",
+      "answer": "その地区の地下には大きな商店街がある。",
+      "accepted": [
+        "そのちくのちかにはおおきなしょうてんがいがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地下 (ちか) = bawah tanah; 地区 (ちく) = kawasan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat] の + 地下（ちか／bagian bawah tanah）に + [Benda/tempat] が + ある（ada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地下",
+          "kana": "ちか",
+          "meaning": "bawah tanah"
+        },
+        {
+          "kanji": "地区",
+          "kana": "ちく",
+          "meaning": "kawasan"
+        }
+      ]
+    },
+    {
+      "id": "b68-006",
+      "patternKey": "lesson-2",
+      "prompt": "Di kawasan kecil di daerah itu masih tersisa kuil tua.",
+      "answer": "地方の小さな地区に古い神社が残っている。",
+      "accepted": [
+        "ちほうのちいさなちくにふるいじんじゃがのこっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地方 (ちほう) = daerah; 地区 (ちく) = kawasan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat] の + 地下（ちか／bagian bawah tanah）に + [Benda/tempat] が + ある（ada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地方",
+          "kana": "ちほう",
+          "meaning": "daerah"
+        },
+        {
+          "kanji": "地区",
+          "kana": "ちく",
+          "meaning": "kawasan"
+        }
+      ]
+    },
+    {
+      "id": "b68-007",
+      "patternKey": "lesson-3",
+      "prompt": "Ayah saya bekerja di kantor gubernur prefektur.",
+      "answer": "私の父親は知事の事務所で働いている。",
+      "accepted": [
+        "わたしのちちおやはちじのじむしょではたらいている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父親 (ちちおや) = ayah; 知事 (ちじ) = gubernur prefektur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 父親（ちちおや／ayah）に + なる（menjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父親",
+          "kana": "ちちおや",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "知事",
+          "kana": "ちじ",
+          "meaning": "gubernur prefektur"
+        }
+      ]
+    },
+    {
+      "id": "b68-008",
+      "patternKey": "lesson-3",
+      "prompt": "Gubernur itu berbicara tentang peran seorang ayah.",
+      "answer": "知事は父親の役割について話した。",
+      "accepted": [
+        "ちじはちちおやのやくわりについてはなした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 知事 (ちじ) = gubernur prefektur; 父親 (ちちおや) = ayah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 父親（ちちおや／ayah）に + なる（menjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "知事",
+          "kana": "ちじ",
+          "meaning": "gubernur prefektur"
+        },
+        {
+          "kanji": "父親",
+          "kana": "ちちおや",
+          "meaning": "ayah"
+        }
+      ]
+    },
+    {
+      "id": "b68-009",
+      "patternKey": "lesson-4",
+      "prompt": "Besok libur. Selain itu, jangan lupa pekerjaan rumah. Alasannya karena akan diperiksa hari Senin.",
+      "answer": "明日は休みです。なお、宿題を忘れないでください。なぜなら、月曜日に確認するからです。",
+      "accepted": [
+        "あしたはやすみです。なお、しゅくだいをわすれないでください。なぜなら、げつようびにかくにんするからです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: なお = selain itu; なぜなら = alasannya adalah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pernyataan/hasil]。なぜなら + [Alasan] + からだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "なお",
+          "kana": "なお",
+          "meaning": "selain itu"
+        },
+        {
+          "kanji": "なぜなら",
+          "kana": "なぜなら",
+          "meaning": "alasannya adalah"
+        }
+      ]
+    },
+    {
+      "id": "b68-010",
+      "patternKey": "lesson-4",
+      "prompt": "Jangan khawatir. Alasannya karena saya akan mengatasi masalah itu.",
+      "answer": "心配しないでください。なぜなら、私が何とかするからです。",
+      "accepted": [
+        "しんぱいしないでください。なぜなら、わたしがなんとかするからです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: なぜなら = alasannya adalah; 何とかする (なんとかする) = mengatasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pernyataan/hasil]。なぜなら + [Alasan] + からだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "なぜなら",
+          "kana": "なぜなら",
+          "meaning": "alasannya adalah"
+        },
+        {
+          "kanji": "何とかする",
+          "kana": "なんとかする",
+          "meaning": "mengatasi"
+        }
+      ]
+    },
+    {
+      "id": "b68-011",
+      "patternKey": "lesson-5",
+      "prompt": "Dia diam-diam menggenggam tangan ibunya dengan erat.",
+      "answer": "彼は黙って母の手をしっかり掴んだ。",
+      "accepted": [
+        "かれはだまってははのてをしっかりつかんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 黙る (だまる) = diam; 掴む (つかむ) = menggenggam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Pembicaraan/penjelasan] を + 黙って（だまって／tanpa berbicara）+ 聞く（きく／mendengarkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "黙る",
+          "kana": "だまる",
+          "meaning": "diam"
+        },
+        {
+          "kanji": "掴む",
+          "kana": "つかむ",
+          "meaning": "menggenggam"
+        }
+      ]
+    },
+    {
+      "id": "b68-012",
+      "patternKey": "lesson-5",
+      "prompt": "Dia melawan, tetapi akhirnya bergegas keluar dari kamar.",
+      "answer": "彼は抵抗したが、最後は部屋から飛び出した。",
+      "accepted": [
+        "かれはていこうしたが、さいごはへやからとびだした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 抵抗する (ていこうする) = melawan; 飛び出す (とびだす) = bergegas keluar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Pembicaraan/penjelasan] を + 黙って（だまって／tanpa berbicara）+ 聞く（きく／mendengarkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "抵抗する",
+          "kana": "ていこうする",
+          "meaning": "melawan"
+        },
+        {
+          "kanji": "飛び出す",
+          "kana": "とびだす",
+          "meaning": "bergegas keluar"
+        }
+      ]
+    },
+    {
+      "id": "b68-013",
+      "patternKey": "lesson-6",
+      "prompt": "Dia membeli truk bekas untuk pekerjaannya.",
+      "answer": "彼は仕事用に中古のトラックを買った。",
+      "accepted": [
+        "かれはしごとようにちゅうこのとらっくをかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 中古 (ちゅうこ) = barang bekas; トラック = truk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "中古（ちゅうこ／bekas） の + [Nama barang]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "中古",
+          "kana": "ちゅうこ",
+          "meaning": "barang bekas"
+        },
+        {
+          "kanji": "トラック",
+          "kana": "トラック",
+          "meaning": "truk"
+        }
+      ]
+    },
+    {
+      "id": "b68-014",
+      "patternKey": "lesson-6",
+      "prompt": "Di dalam terowongan ada truk besar yang berhenti.",
+      "answer": "トンネルの中で大きなトラックが止まっていた。",
+      "accepted": [
+        "とんねるのなかでおおきなとらっくがとまっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: トンネル = terowongan; トラック = truk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "中古（ちゅうこ／bekas） の + [Nama barang]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "トンネル",
+          "kana": "トンネル",
+          "meaning": "terowongan"
+        },
+        {
+          "kanji": "トラック",
+          "kana": "トラック",
+          "meaning": "truk"
+        }
+      ]
+    },
+    {
+      "id": "b68-015",
+      "patternKey": "lesson-7",
+      "prompt": "Sesibuk apa pun, dia tetap tekun dengan hobinya.",
+      "answer": "どんなに忙しくても、彼は趣味に熱中している。",
+      "accepted": [
+        "どんなにいそがしくても、かれはしゅみにねっちゅうしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: どんなに = seberapa pun; 熱中する (ねっちゅうする) = tekun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どんなに + [Kata sifat-い bentuk-く] + ても、[Kalimat utama]。 Contoh: 忙しい（いそがしい／sibuk）→ 忙しくても（いそがしくても／sekalipun sibuk）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "どんなに",
+          "kana": "どんなに",
+          "meaning": "seberapa pun"
+        },
+        {
+          "kanji": "熱中する",
+          "kana": "ねっちゅうする",
+          "meaning": "tekun"
+        }
+      ]
+    },
+    {
+      "id": "b68-016",
+      "patternKey": "lesson-7",
+      "prompt": "Jika punya keinginan lulus ujian, jangan bermalas-malasan dalam belajar.",
+      "answer": "試験に合格したいという願いがあるなら、勉強を怠けてはいけない。",
+      "accepted": [
+        "しけんにごうかくしたいというねがいがあるなら、べんきょうをなまけてはいけない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 願い (ねがい) = keinginan; 怠ける (なまける) = bermalas-malasan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どんなに + [Kata sifat-い bentuk-く] + ても、[Kalimat utama]。 Contoh: 忙しい（いそがしい／sibuk）→ 忙しくても（いそがしくても／sekalipun sibuk）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "願い",
+          "kana": "ねがい",
+          "meaning": "keinginan"
+        },
+        {
+          "kanji": "怠ける",
+          "kana": "なまける",
+          "meaning": "bermalas-malasan"
+        }
+      ]
+    }
+  ]
+}

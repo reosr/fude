@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 49,
+  "title": "Bahasa Hormat (Sonkeigo)",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "sonkeigo": 6,
+      "rerareru": 6,
+      "o-ni-narimasu": 6,
+      "tokubetsu": 6,
+      "o-kudasai": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "sonkeigo",
+      "label": "尊敬語 (sonkeigo)",
+      "grammarIndex": 0,
+      "sourcePattern": "尊敬語（そんけいご／sonkeigo）— fungsi dan pemilihan bentuk — Bahasa hormat untuk meninggikan tindakan orang lain"
+    },
+    {
+      "key": "rerareru",
+      "label": "Vれる／られる (pasif hormat)",
+      "grammarIndex": 1,
+      "sourcePattern": "Vれる／られる（bentuk pasif sebagai sonkeigo） — Melakukan V (oleh orang yang dihormati)"
+    },
+    {
+      "key": "o-ni-narimasu",
+      "label": "お／ご + Vます + になります",
+      "grammarIndex": 2,
+      "sourcePattern": "お／ご + Vます-stem + になります（sonkeigo produktif） — Melakukan V (bentuk hormat)"
+    },
+    {
+      "key": "tokubetsu",
+      "label": "Kata kerja hormat khusus",
+      "grammarIndex": 3,
+      "sourcePattern": "特別な尊敬語（kata kerja sonkeigo khusus） — Kata kerja khusus untuk meninggikan tindakan orang yang dihormati"
+    },
+    {
+      "key": "o-kudasai",
+      "label": "お／ご + Vます + ください",
+      "grammarIndex": 4,
+      "sourcePattern": "お／ご + Vます-stem + ください（permintaan sonkeigo） — Silakan lakukan V (permintaan yang sangat sopan)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b49-001",
+      "patternKey": "sonkeigo",
+      "prompt": "Direktur sedang berada di hotel.",
+      "answer": "社長はホテルにいらっしゃいます。",
+      "accepted": [
+        "しゃちょうはほてるにいらっしゃいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; ホテル = hotel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "尊敬語（そんけいご／sonkeigo）— fungsi dan pemilihan bentuk — Bahasa hormat untuk meninggikan tindakan orang lain. Pakai 尊敬語 untuk tindakan orang yang dihormati (guru, atasan, pelanggan, tamu). Pilih salah satu bentuk berikut sesuai kata kerja:1. bentuk pasif kehormatan dari kata kerja: Vれる／られる。2. お／ご + Vます-stem + になります。3. Kata kerja hormat khusus (いらっしゃる, 召し上がる, おっしゃる, dll.).4. Permintaan hormat: お／ご + Vます-stem + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        }
+      ]
+    },
+    {
+      "id": "b49-002",
+      "patternKey": "sonkeigo",
+      "prompt": "Guru menuliskan nama di papan tulis.",
+      "answer": "先生は黒板に名前をお書きになります。",
+      "accepted": [
+        "せんせいはこくばんになまえをおかきになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 黒板 (こくばん) = papan tulis; 名前 (なまえ) = nama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "尊敬語（そんけいご／sonkeigo）— fungsi dan pemilihan bentuk — Bahasa hormat untuk meninggikan tindakan orang lain. Pakai 尊敬語 untuk tindakan orang yang dihormati (guru, atasan, pelanggan, tamu). Pilih salah satu bentuk berikut sesuai kata kerja:1. bentuk pasif kehormatan dari kata kerja: Vれる／られる。2. お／ご + Vます-stem + になります。3. Kata kerja hormat khusus (いらっしゃる, 召し上がる, おっしゃる, dll.).4. Permintaan hormat: お／ご + Vます-stem + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "黒板",
+          "kana": "こくばん",
+          "meaning": "papan tulis"
+        },
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        }
+      ]
+    },
+    {
+      "id": "b49-003",
+      "patternKey": "sonkeigo",
+      "prompt": "Kepala bagian membaca dokumen itu.",
+      "answer": "部長は資料を読まれました。",
+      "accepted": [
+        "ぶちょうはしりょうをよまれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 資料 (しりょう) = dokumen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "尊敬語（そんけいご／sonkeigo）— fungsi dan pemilihan bentuk — Bahasa hormat untuk meninggikan tindakan orang lain. Pakai 尊敬語 untuk tindakan orang yang dihormati (guru, atasan, pelanggan, tamu). Pilih salah satu bentuk berikut sesuai kata kerja:1. bentuk pasif kehormatan dari kata kerja: Vれる／られる。2. お／ご + Vます-stem + になります。3. Kata kerja hormat khusus (いらっしゃる, 召し上がる, おっしゃる, dll.).4. Permintaan hormat: お／ご + Vます-stem + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "資料",
+          "kana": "しりょう",
+          "meaning": "dokumen"
+        }
+      ]
+    },
+    {
+      "id": "b49-004",
+      "patternKey": "sonkeigo",
+      "prompt": "Tamu mengisi nama di resepsionis.",
+      "answer": "お客様は受付でお名前をご記入になりました。",
+      "accepted": [
+        "おきゃくさまはうけつけでおなまえをごきにゅうになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = tamu; 受付 (うけつけ) = resepsionis; 名前 (なまえ) = nama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "尊敬語（そんけいご／sonkeigo）— fungsi dan pemilihan bentuk — Bahasa hormat untuk meninggikan tindakan orang lain. Pakai 尊敬語 untuk tindakan orang yang dihormati (guru, atasan, pelanggan, tamu). Pilih salah satu bentuk berikut sesuai kata kerja:1. bentuk pasif kehormatan dari kata kerja: Vれる／られる。2. お／ご + Vます-stem + になります。3. Kata kerja hormat khusus (いらっしゃる, 召し上がる, おっしゃる, dll.).4. Permintaan hormat: お／ご + Vます-stem + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "受付",
+          "kana": "うけつけ",
+          "meaning": "resepsionis"
+        },
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        }
+      ]
+    },
+    {
+      "id": "b49-005",
+      "patternKey": "sonkeigo",
+      "prompt": "Besok guru melakukan perjalanan dinas ke luar negeri.",
+      "answer": "先生は明日海外へ出張されます。",
+      "accepted": [
+        "せんせいはあすかいがいへしゅっちょうされます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 明日 (あす) = besok; 海外 (かいがい) = luar negeri; 出張 (しゅっちょう) = perjalanan dinas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "尊敬語（そんけいご／sonkeigo）— fungsi dan pemilihan bentuk — Bahasa hormat untuk meninggikan tindakan orang lain. Pakai 尊敬語 untuk tindakan orang yang dihormati (guru, atasan, pelanggan, tamu). Pilih salah satu bentuk berikut sesuai kata kerja:1. bentuk pasif kehormatan dari kata kerja: Vれる／られる。2. お／ご + Vます-stem + になります。3. Kata kerja hormat khusus (いらっしゃる, 召し上がる, おっしゃる, dll.).4. Permintaan hormat: お／ご + Vます-stem + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "明日",
+          "kana": "あす",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "出張",
+          "kana": "しゅっちょう",
+          "meaning": "perjalanan dinas"
+        }
+      ]
+    },
+    {
+      "id": "b49-006",
+      "patternKey": "sonkeigo",
+      "prompt": "Direktur mengatakan hal penting dalam rapat.",
+      "answer": "社長は会議で大切なことをおっしゃいました。",
+      "accepted": [
+        "しゃちょうはかいぎでたいせつなことをおっしゃいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; 会議 (かいぎ) = rapat; 大切 (たいせつ) = penting."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "尊敬語（そんけいご／sonkeigo）— fungsi dan pemilihan bentuk — Bahasa hormat untuk meninggikan tindakan orang lain. Pakai 尊敬語 untuk tindakan orang yang dihormati (guru, atasan, pelanggan, tamu). Pilih salah satu bentuk berikut sesuai kata kerja:1. bentuk pasif kehormatan dari kata kerja: Vれる／られる。2. お／ご + Vます-stem + になります。3. Kata kerja hormat khusus (いらっしゃる, 召し上がる, おっしゃる, dll.).4. Permintaan hormat: お／ご + Vます-stem + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "大切",
+          "kana": "たいせつ",
+          "meaning": "penting"
+        }
+      ]
+    },
+    {
+      "id": "b49-007",
+      "patternKey": "rerareru",
+      "prompt": "Kemarin guru mengajarkan kosakata baru.",
+      "answer": "先生は昨日新しい単語を教えられました。",
+      "accepted": [
+        "せんせいはきのうあたらしいたんごをおしえられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 昨日 (きのう) = kemarin; 単語 (たんご) = kosakata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vれる／られる（bentuk pasif sebagai sonkeigo） — Melakukan V (oleh orang yang dihormati). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris あ + れる (う → われる): 書く→書かれる、読む→読まれる、買う→買われる。Kelompok II: buang る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る→来られる（こられる）。Bentuk sopan: Vれる／られる + ます／ました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "単語",
+          "kana": "たんご",
+          "meaning": "kosakata"
+        }
+      ]
+    },
+    {
+      "id": "b49-008",
+      "patternKey": "rerareru",
+      "prompt": "Minggu depan kepala bagian berangkat ke Osaka.",
+      "answer": "部長は来週大阪へ行かれます。",
+      "accepted": [
+        "ぶちょうはらいしゅうおおさかへいかれます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 来週 (らいしゅう) = minggu depan; 大阪 (おおさか) = Osaka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vれる／られる（bentuk pasif sebagai sonkeigo） — Melakukan V (oleh orang yang dihormati). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris あ + れる (う → われる): 書く→書かれる、読む→読まれる、買う→買われる。Kelompok II: buang る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る→来られる（こられる）。Bentuk sopan: Vれる／られる + ます／ました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        }
+      ]
+    },
+    {
+      "id": "b49-009",
+      "patternKey": "rerareru",
+      "prompt": "Minggu lalu direktur menandatangani surat kontrak ini.",
+      "answer": "社長は先週この契約書に署名されました。",
+      "accepted": [
+        "しゃちょうはせんしゅうこのけいやくしょにしょめいされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; 先週 (せんしゅう) = minggu lalu; 契約書 (けいやくしょ) = surat kontrak; 署名 (しょめい) = tanda tangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vれる／られる（bentuk pasif sebagai sonkeigo） — Melakukan V (oleh orang yang dihormati). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris あ + れる (う → われる): 書く→書かれる、読む→読まれる、買う→買われる。Kelompok II: buang る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る→来られる（こられる）。Bentuk sopan: Vれる／られる + ます／ました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "契約書",
+          "kana": "けいやくしょ",
+          "meaning": "surat kontrak"
+        },
+        {
+          "kanji": "署名",
+          "kana": "しょめい",
+          "meaning": "tanda tangan"
+        }
+      ]
+    },
+    {
+      "id": "b49-010",
+      "patternKey": "rerareru",
+      "prompt": "Manajer seksi sekarang sedang menelepon.",
+      "answer": "課長は今電話を掛けられています。",
+      "accepted": [
+        "かちょうはいまでんわをかけられています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 課長 (かちょう) = manajer seksi; 電話 (でんわ) = telepon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vれる／られる（bentuk pasif sebagai sonkeigo） — Melakukan V (oleh orang yang dihormati). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris あ + れる (う → われる): 書く→書かれる、読む→読まれる、買う→買われる。Kelompok II: buang る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る→来られる（こられる）。Bentuk sopan: Vれる／られる + ます／ました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "課長",
+          "kana": "かちょう",
+          "meaning": "manajer seksi"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        }
+      ]
+    },
+    {
+      "id": "b49-011",
+      "patternKey": "rerareru",
+      "prompt": "Tamu meletakkan payungnya di pintu masuk.",
+      "answer": "お客様は入口で傘を置かれました。",
+      "accepted": [
+        "おきゃくさまはいろぐちでかさをおかれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = tamu; 入口 (いろぐち) = pintu masuk; 傘 (かさ) = payung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vれる／られる（bentuk pasif sebagai sonkeigo） — Melakukan V (oleh orang yang dihormati). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris あ + れる (う → われる): 書く→書かれる、読む→読まれる、買う→買われる。Kelompok II: buang る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る→来られる（こられる）。Bentuk sopan: Vれる／られる + ます／ました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "入口",
+          "kana": "いろぐち",
+          "meaning": "pintu masuk"
+        },
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        }
+      ]
+    },
+    {
+      "id": "b49-012",
+      "patternKey": "rerareru",
+      "prompt": "Bulan lalu guru menerbitkan sebuah buku baru.",
+      "answer": "先生は先月新しい本を出版されました。",
+      "accepted": [
+        "せんせいはせんげつあたらしいほんをしゅっぱんされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 先月 (せんげつ) = bulan lalu; 出版 (しゅっぱん) = penerbitan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vれる／られる（bentuk pasif sebagai sonkeigo） — Melakukan V (oleh orang yang dihormati). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris あ + れる (う → われる): 書く→書かれる、読む→読まれる、買う→買われる。Kelompok II: buang る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る→来られる（こられる）。Bentuk sopan: Vれる／られる + ます／ました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "先月",
+          "kana": "せんげつ",
+          "meaning": "bulan lalu"
+        },
+        {
+          "kanji": "出版",
+          "kana": "しゅっぱん",
+          "meaning": "penerbitan"
+        }
+      ]
+    },
+    {
+      "id": "b49-013",
+      "patternKey": "o-ni-narimasu",
+      "prompt": "Direktur menikmati golf setiap minggu.",
+      "answer": "社長は毎週ゴルフをお楽しみになります。",
+      "accepted": [
+        "しゃちょうはまいしゅうごるふをおたのしみになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; 毎週 (まいしゅう) = setiap minggu; ゴルフ = golf."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + になります（sonkeigo produktif） — Melakukan V (bentuk hormat). Kata kerja kelompok I/II: お + pangkal ます + になります。Contoh: 読みます→お読みになります; 帰ります→お帰りになります。Kata kerja Sino-Jepang berbasis する: ご + kata benda verbal + になります／なさいます (sesuaikan ungkapan lazim). Contoh: 利用します→ご利用になります。Negatif/lampau: になります berubah sesuai なる: お読みになりません／お読みになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "毎週",
+          "kana": "まいしゅう",
+          "meaning": "setiap minggu"
+        },
+        {
+          "kanji": "ゴルフ",
+          "kana": "ゴルフ",
+          "meaning": "golf"
+        }
+      ]
+    },
+    {
+      "id": "b49-014",
+      "patternKey": "o-ni-narimasu",
+      "prompt": "Guru meminjam buku di perpustakaan.",
+      "answer": "先生は図書館で本をお借りになりました。",
+      "accepted": [
+        "せんせいはとしょかんでほんをおかりになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 図書館 (としょかん) = perpustakaan; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + になります（sonkeigo produktif） — Melakukan V (bentuk hormat). Kata kerja kelompok I/II: お + pangkal ます + になります。Contoh: 読みます→お読みになります; 帰ります→お帰りになります。Kata kerja Sino-Jepang berbasis する: ご + kata benda verbal + になります／なさいます (sesuaikan ungkapan lazim). Contoh: 利用します→ご利用になります。Negatif/lampau: になります berubah sesuai なる: お読みになりません／お読みになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b49-015",
+      "patternKey": "o-ni-narimasu",
+      "prompt": "Tamu sedang menunggu di lobi.",
+      "answer": "お客様はロビーでお待ちになっています。",
+      "accepted": [
+        "おきゃくさまはろびーでおまちになっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = tamu; ロビー = lobi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + になります（sonkeigo produktif） — Melakukan V (bentuk hormat). Kata kerja kelompok I/II: お + pangkal ます + になります。Contoh: 読みます→お読みになります; 帰ります→お帰りになります。Kata kerja Sino-Jepang berbasis する: ご + kata benda verbal + になります／なさいます (sesuaikan ungkapan lazim). Contoh: 利用します→ご利用になります。Negatif/lampau: になります berubah sesuai なる: お読みになりません／お読みになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "ロビー",
+          "kana": "ロビー",
+          "meaning": "lobi"
+        }
+      ]
+    },
+    {
+      "id": "b49-016",
+      "patternKey": "o-ni-narimasu",
+      "prompt": "Kepala bagian memeriksa persiapan rapat.",
+      "answer": "部長は会議の準備をご確認になります。",
+      "accepted": [
+        "ぶちょうはかいぎのじゅんびをごかくにんになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 会議 (かいぎ) = rapat; 準備 (じゅんび) = persiapan; 確認 (かくにん) = pemeriksaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + になります（sonkeigo produktif） — Melakukan V (bentuk hormat). Kata kerja kelompok I/II: お + pangkal ます + になります。Contoh: 読みます→お読みになります; 帰ります→お帰りになります。Kata kerja Sino-Jepang berbasis する: ご + kata benda verbal + になります／なさいます (sesuaikan ungkapan lazim). Contoh: 利用します→ご利用になります。Negatif/lampau: になります berubah sesuai なる: お読みになりません／お読みになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "準備",
+          "kana": "じゅんび",
+          "meaning": "persiapan"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "pemeriksaan"
+        }
+      ]
+    },
+    {
+      "id": "b49-017",
+      "patternKey": "o-ni-narimasu",
+      "prompt": "Guru akan kembali pada pukul tiga sore.",
+      "answer": "先生は午後三時にお戻りになります。",
+      "accepted": [
+        "せんせいはごごさんじにおもどりになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 午後 (ごご) = sore; 三時 (さんじ) = pukul tiga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + になります（sonkeigo produktif） — Melakukan V (bentuk hormat). Kata kerja kelompok I/II: お + pangkal ます + になります。Contoh: 読みます→お読みになります; 帰ります→お帰りになります。Kata kerja Sino-Jepang berbasis する: ご + kata benda verbal + になります／なさいます (sesuaikan ungkapan lazim). Contoh: 利用します→ご利用になります。Negatif/lampau: になります berubah sesuai なる: お読みになりません／お読みになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "sore"
+        },
+        {
+          "kanji": "三時",
+          "kana": "さんじ",
+          "meaning": "pukul tiga"
+        }
+      ]
+    },
+    {
+      "id": "b49-018",
+      "patternKey": "o-ni-narimasu",
+      "prompt": "Bulan depan direktur hendak meninjau gedung kantor baru.",
+      "answer": "社長は来月新しい社屋をご視察になります。",
+      "accepted": [
+        "しゃちょうはらいげつあたらしいしゃおくをごしさつになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; 来月 (らいげつ) = bulan depan; 社屋 (しゃおく) = gedung kantor; 視察 (しさつ) = peninjauan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + になります（sonkeigo produktif） — Melakukan V (bentuk hormat). Kata kerja kelompok I/II: お + pangkal ます + になります。Contoh: 読みます→お読みになります; 帰ります→お帰りになります。Kata kerja Sino-Jepang berbasis する: ご + kata benda verbal + になります／なさいます (sesuaikan ungkapan lazim). Contoh: 利用します→ご利用になります。Negatif/lampau: になります berubah sesuai なる: お読みになりません／お読みになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "社屋",
+          "kana": "しゃおく",
+          "meaning": "gedung kantor"
+        },
+        {
+          "kanji": "視察",
+          "kana": "しさつ",
+          "meaning": "peninjauan"
+        }
+      ]
+    },
+    {
+      "id": "b49-019",
+      "patternKey": "tokubetsu",
+      "prompt": "Besok guru pergi ke Kyoto.",
+      "answer": "先生は明日京都へいらっしゃいます。",
+      "accepted": [
+        "せんせいはあしたきょうとへいらっしゃいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 明日 (あした) = besok; 京都 (きょうと) = Kyoto."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な尊敬語（kata kerja sonkeigo khusus） — Kata kerja khusus untuk meninggikan tindakan orang yang dihormati. 行く／来る／いる → いらっしゃいます／おいでになります。食べる／飲む → 召し上がります.言う → おっしゃいます。見る → ご覧になります。する → なさいます。知っている → ご存じです。寝る → お休みになります。Bentuk lampau/negatif dibentuk sesuai kata kerja hormatnya: いらっしゃいました／召し上がりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "京都",
+          "kana": "きょうと",
+          "meaning": "Kyoto"
+        }
+      ]
+    },
+    {
+      "id": "b49-020",
+      "patternKey": "tokubetsu",
+      "prompt": "Tamu makan masakan Prancis.",
+      "answer": "お客様はフランス料理を召し上がります。",
+      "accepted": [
+        "おきゃくさまはふらんすりょうりをめしあがります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = tamu; フランス料理 (フランスりょうり) = masakan Prancis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な尊敬語（kata kerja sonkeigo khusus） — Kata kerja khusus untuk meninggikan tindakan orang yang dihormati. 行く／来る／いる → いらっしゃいます／おいでになります。食べる／飲む → 召し上がります.言う → おっしゃいます。見る → ご覧になります。する → なさいます。知っている → ご存じです。寝る → お休みになります。Bentuk lampau/negatif dibentuk sesuai kata kerja hormatnya: いらっしゃいました／召し上がりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "フランス料理",
+          "kana": "フランスりょうり",
+          "meaning": "masakan Prancis"
+        }
+      ]
+    },
+    {
+      "id": "b49-021",
+      "patternKey": "tokubetsu",
+      "prompt": "Tadi kepala bagian mengatakan begitu lewat telepon.",
+      "answer": "部長はさっき電話でそうおっしゃいました。",
+      "accepted": [
+        "ぶちょうはさっきでんわでそうおっしゃいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 電話 (でんわ) = telepon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な尊敬語（kata kerja sonkeigo khusus） — Kata kerja khusus untuk meninggikan tindakan orang yang dihormati. 行く／来る／いる → いらっしゃいます／おいでになります。食べる／飲む → 召し上がります.言う → おっしゃいます。見る → ご覧になります。する → なさいます。知っている → ご存じです。寝る → お休みになります。Bentuk lampau/negatif dibentuk sesuai kata kerja hormatnya: いらっしゃいました／召し上がりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        }
+      ]
+    },
+    {
+      "id": "b49-022",
+      "patternKey": "tokubetsu",
+      "prompt": "Tamu sedang melihat bunga di taman.",
+      "answer": "お客様は庭の花をご覧になっています。",
+      "accepted": [
+        "おきゃくさまはにわのはなをごらんになっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = tamu; 庭 (にわ) = taman; 花 (はな) = bunga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な尊敬語（kata kerja sonkeigo khusus） — Kata kerja khusus untuk meninggikan tindakan orang yang dihormati. 行く／来る／いる → いらっしゃいます／おいでになります。食べる／飲む → 召し上がります.言う → おっしゃいます。見る → ご覧になります。する → なさいます。知っている → ご存じです。寝る → お休みになります。Bentuk lampau/negatif dibentuk sesuai kata kerja hormatnya: いらっしゃいました／召し上がりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "花",
+          "kana": "はな",
+          "meaning": "bunga"
+        }
+      ]
+    },
+    {
+      "id": "b49-023",
+      "patternKey": "tokubetsu",
+      "prompt": "Apakah guru mengetahui ceramah bulan depan?",
+      "answer": "先生は来月の講演会をご存じですか。",
+      "accepted": [
+        "せんせいはらいげつのこうえんかいをごぞんじですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 来月 (らいげつ) = bulan depan; 講演会 (こうえんかい) = ceramah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な尊敬語（kata kerja sonkeigo khusus） — Kata kerja khusus untuk meninggikan tindakan orang yang dihormati. 行く／来る／いる → いらっしゃいます／おいでになります。食べる／飲む → 召し上がります.言う → おっしゃいます。見る → ご覧になります。する → なさいます。知っている → ご存じです。寝る → お休みになります。Bentuk lampau/negatif dibentuk sesuai kata kerja hormatnya: いらっしゃいました／召し上がりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "講演会",
+          "kana": "こうえんかい",
+          "meaning": "ceramah"
+        }
+      ]
+    },
+    {
+      "id": "b49-024",
+      "patternKey": "tokubetsu",
+      "prompt": "Tadi malam kepala bagian tidur pukul sebelas.",
+      "answer": "部長は昨夜十一時にお休みになりました。",
+      "accepted": [
+        "ぶちょうはさくやじゅういちじにおやすみになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 昨夜 (さくや) = tadi malam; 十一時 (じゅういちじ) = pukul sebelas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "特別な尊敬語（kata kerja sonkeigo khusus） — Kata kerja khusus untuk meninggikan tindakan orang yang dihormati. 行く／来る／いる → いらっしゃいます／おいでになります。食べる／飲む → 召し上がります.言う → おっしゃいます。見る → ご覧になります。する → なさいます。知っている → ご存じです。寝る → お休みになります。Bentuk lampau/negatif dibentuk sesuai kata kerja hormatnya: いらっしゃいました／召し上がりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "昨夜",
+          "kana": "さくや",
+          "meaning": "tadi malam"
+        },
+        {
+          "kanji": "十一時",
+          "kana": "じゅういちじ",
+          "meaning": "pukul sebelas"
+        }
+      ]
+    },
+    {
+      "id": "b49-025",
+      "patternKey": "o-kudasai",
+      "prompt": "Silakan lepas sepatu di pintu masuk.",
+      "answer": "入口で靴をお脱ぎください。",
+      "accepted": [
+        "いりぐちでくつをおぬぎください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 入口 (いりぐち) = pintu masuk; 靴 (くつ) = sepatu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + ください（permintaan sonkeigo） — Silakan lakukan V (permintaan yang sangat sopan). Kata kerja: お + pangkal ます + ください。例: 待ちます→お待ちください。Kata benda verbal: ご + N + ください untuk ungkapan yang lazim.例: 確認→ご確認ください。Beberapa ungkapan memiliki bentuk khusus: ご覧ください、いらっしゃいませ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "入口",
+          "kana": "いりぐち",
+          "meaning": "pintu masuk"
+        },
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        }
+      ]
+    },
+    {
+      "id": "b49-026",
+      "patternKey": "o-kudasai",
+      "prompt": "Silakan isi alamat pada formulir ini.",
+      "answer": "この用紙に住所をご記入ください。",
+      "accepted": [
+        "このようしにじゅうしょをごきにゅうください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 用紙 (ようし) = formulir; 住所 (じゅうしょ) = alamat; 記入 (きにゅう) = pengisian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + ください（permintaan sonkeigo） — Silakan lakukan V (permintaan yang sangat sopan). Kata kerja: お + pangkal ます + ください。例: 待ちます→お待ちください。Kata benda verbal: ご + N + ください untuk ungkapan yang lazim.例: 確認→ご確認ください。Beberapa ungkapan memiliki bentuk khusus: ご覧ください、いらっしゃいませ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "用紙",
+          "kana": "ようし",
+          "meaning": "formulir"
+        },
+        {
+          "kanji": "住所",
+          "kana": "じゅうしょ",
+          "meaning": "alamat"
+        },
+        {
+          "kanji": "記入",
+          "kana": "きにゅう",
+          "meaning": "pengisian"
+        }
+      ]
+    },
+    {
+      "id": "b49-027",
+      "patternKey": "o-kudasai",
+      "prompt": "Silakan menghabiskan waktu dengan tenang di dalam gedung.",
+      "answer": "館内では静かにお過ごしください。",
+      "accepted": [
+        "かんないではしずかにおすごしください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 館内 (かんない) = di dalam gedung; 静か (しずか) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + ください（permintaan sonkeigo） — Silakan lakukan V (permintaan yang sangat sopan). Kata kerja: お + pangkal ます + ください。例: 待ちます→お待ちください。Kata benda verbal: ご + N + ください untuk ungkapan yang lazim.例: 確認→ご確認ください。Beberapa ungkapan memiliki bentuk khusus: ご覧ください、いらっしゃいませ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "館内",
+          "kana": "かんない",
+          "meaning": "di dalam gedung"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b49-028",
+      "patternKey": "o-kudasai",
+      "prompt": "Silakan ambil brosur di resepsionis.",
+      "answer": "受付でパンフレットをお受け取りください。",
+      "accepted": [
+        "うけつけでぱんふれっとをおうけとりください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 受付 (うけつけ) = resepsionis; パンフレット = brosur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + ください（permintaan sonkeigo） — Silakan lakukan V (permintaan yang sangat sopan). Kata kerja: お + pangkal ます + ください。例: 待ちます→お待ちください。Kata benda verbal: ご + N + ください untuk ungkapan yang lazim.例: 確認→ご確認ください。Beberapa ungkapan memiliki bentuk khusus: ご覧ください、いらっしゃいませ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "受付",
+          "kana": "うけつけ",
+          "meaning": "resepsionis"
+        },
+        {
+          "kanji": "パンフレット",
+          "kana": "パンフレット",
+          "meaning": "brosur"
+        }
+      ]
+    },
+    {
+      "id": "b49-029",
+      "patternKey": "o-kudasai",
+      "prompt": "Silakan duduk di kursi ini.",
+      "answer": "こちらの椅子にお掛けください。",
+      "accepted": [
+        "こちらのいすにおかけください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 椅子 (いす) = kursi; 掛けます (かけます) = duduk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + ください（permintaan sonkeigo） — Silakan lakukan V (permintaan yang sangat sopan). Kata kerja: お + pangkal ます + ください。例: 待ちます→お待ちください。Kata benda verbal: ご + N + ください untuk ungkapan yang lazim.例: 確認→ご確認ください。Beberapa ungkapan memiliki bentuk khusus: ご覧ください、いらっしゃいませ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "掛けます",
+          "kana": "かけます",
+          "meaning": "duduk"
+        }
+      ]
+    },
+    {
+      "id": "b49-030",
+      "patternKey": "o-kudasai",
+      "prompt": "Sebelum pulang, silakan mampir ke resepsionis.",
+      "answer": "お帰りの前にフロントへお寄りください。",
+      "accepted": [
+        "おかえりのまえにふろんとへおよりください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 帰り (かえり) = kepulangan; フロント = resepsionis; 寄ります (よります) = mampir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "お／ご + Vます-stem + ください（permintaan sonkeigo） — Silakan lakukan V (permintaan yang sangat sopan). Kata kerja: お + pangkal ます + ください。例: 待ちます→お待ちください。Kata benda verbal: ご + N + ください untuk ungkapan yang lazim.例: 確認→ご確認ください。Beberapa ungkapan memiliki bentuk khusus: ご覧ください、いらっしゃいませ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "帰り",
+          "kana": "かえり",
+          "meaning": "kepulangan"
+        },
+        {
+          "kanji": "フロント",
+          "kana": "フロント",
+          "meaning": "resepsionis"
+        },
+        {
+          "kanji": "寄ります",
+          "kana": "よります",
+          "meaning": "mampir"
+        }
+      ]
+    }
+  ]
+}

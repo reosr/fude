@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 1,
+  "title": "Perkenalan dan Identitas",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "kb1-wa-kb2": 5,
+      "bukan-janai": 5,
+      "desu-ka": 5,
+      "kb2-no-kb3": 5,
+      "mo": 5,
+      "sai": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "kb1-wa-kb2",
+      "label": "KB1 は KB2 です",
+      "grammarIndex": 0,
+      "sourcePattern": "KB1 は KB2 です — KB1 adalah KB2"
+    },
+    {
+      "key": "bukan-janai",
+      "label": "KB1 は KB2 じゃありません／ではありません",
+      "grammarIndex": 1,
+      "sourcePattern": "KB1 は KB2 じゃありません／ではありません — KB1 bukan KB2"
+    },
+    {
+      "key": "desu-ka",
+      "label": "KB1 は KB2 ですか",
+      "grammarIndex": 2,
+      "sourcePattern": "KB1 は KB2 ですか — Apakah KB1 adalah KB2?"
+    },
+    {
+      "key": "kb2-no-kb3",
+      "label": "KB1 は KB2 の KB3 です (asal)",
+      "grammarIndex": 3,
+      "sourcePattern": "KB1 は KB2 の KB3 です（所属） — KB1 adalah KB3 dari/di KB2"
+    },
+    {
+      "key": "mo",
+      "label": "KB1 も KB2 です",
+      "grammarIndex": 4,
+      "sourcePattern": "KB1 も KB2 です — KB1 juga KB2"
+    },
+    {
+      "key": "sai",
+      "label": "KB1 は angka + 歳です／何歳ですか",
+      "grammarIndex": 5,
+      "sourcePattern": "KB1 は angka + 歳です／何歳ですか — KB1 berumur ... tahun / Berapa umur KB1?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1-001",
+      "patternKey": "kb1-wa-kb2",
+      "prompt": "Saya orang Korea.",
+      "answer": "私は韓国人です。",
+      "accepted": [
+        "わたしはかんこくじんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 韓国人 (かんこくじん) = orang Korea."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 です — KB1 adalah KB2. [Topik (KB1)] + は + [identitas atau keterangan (KB2)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "韓国人",
+          "kana": "かんこくじん",
+          "meaning": "orang Korea"
+        }
+      ]
+    },
+    {
+      "id": "b1-002",
+      "patternKey": "kb1-wa-kb2",
+      "prompt": "Tn. Suzuki adalah pegawai bank.",
+      "answer": "鈴木さんは銀行員です。",
+      "accepted": [
+        "すずきさんはぎんこういんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鈴木さん (すずきさん) = Tn. Suzuki; 銀行員 (ぎんこういん) = pegawai bank."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 です — KB1 adalah KB2. [Topik (KB1)] + は + [identitas atau keterangan (KB2)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鈴木さん",
+          "kana": "すずきさん",
+          "meaning": "Tn. Suzuki"
+        },
+        {
+          "kanji": "銀行員",
+          "kana": "ぎんこういん",
+          "meaning": "pegawai bank"
+        }
+      ]
+    },
+    {
+      "id": "b1-003",
+      "patternKey": "kb1-wa-kb2",
+      "prompt": "Ibu saya perawat.",
+      "answer": "母は看護師です。",
+      "accepted": [
+        "はははかんごしです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 看護師 (かんごし) = perawat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 です — KB1 adalah KB2. [Topik (KB1)] + は + [identitas atau keterangan (KB2)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "看護師",
+          "kana": "かんごし",
+          "meaning": "perawat"
+        }
+      ]
+    },
+    {
+      "id": "b1-004",
+      "patternKey": "kb1-wa-kb2",
+      "prompt": "Tuan Chen adalah orang Tiongkok.",
+      "answer": "チェンさんは中国人です。",
+      "accepted": [
+        "ちぇんさんはちゅうごくじんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チェンさん = Tuan Chen; 中国人 (ちゅうごくじん) = orang Tiongkok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 です — KB1 adalah KB2. [Topik (KB1)] + は + [identitas atau keterangan (KB2)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チェンさん",
+          "kana": "チェンさん",
+          "meaning": "Tuan Chen"
+        },
+        {
+          "kanji": "中国人",
+          "kana": "ちゅうごくじん",
+          "meaning": "orang Tiongkok"
+        }
+      ]
+    },
+    {
+      "id": "b1-005",
+      "patternKey": "kb1-wa-kb2",
+      "prompt": "Adik laki-laki saya pelajar SMA.",
+      "answer": "弟は高校生です。",
+      "accepted": [
+        "おとうとはこうこうせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 高校生 (こうこうせい) = pelajar SMA."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 です — KB1 adalah KB2. [Topik (KB1)] + は + [identitas atau keterangan (KB2)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "高校生",
+          "kana": "こうこうせい",
+          "meaning": "pelajar SMA"
+        }
+      ]
+    },
+    {
+      "id": "b1-006",
+      "patternKey": "bukan-janai",
+      "prompt": "Saya bukan perawat.",
+      "answer": "私は看護師ではありません。",
+      "accepted": [
+        "わたしはかんごしではありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 看護師 (かんごし) = perawat; ではありません = bukan (formal)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 じゃありません／ではありません — KB1 bukan KB2. [Topik (KB1)] + は + [identitas yang disangkal (KB2)] + じゃありません。Versi lebih formal: [Topik (KB1)] + は + [KB2] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "看護師",
+          "kana": "かんごし",
+          "meaning": "perawat"
+        },
+        {
+          "kanji": "ではありません",
+          "kana": "ではありません",
+          "meaning": "bukan (formal)"
+        }
+      ]
+    },
+    {
+      "id": "b1-007",
+      "patternKey": "bukan-janai",
+      "prompt": "Tn. Tanaka bukan pelajar.",
+      "answer": "田中さんは学生じゃありません。",
+      "accepted": [
+        "たなかさんはがくせいじゃありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 田中さん (たなかさん) = Tn. Tanaka; 学生 (がくせい) = pelajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 じゃありません／ではありません — KB1 bukan KB2. [Topik (KB1)] + は + [identitas yang disangkal (KB2)] + じゃありません。Versi lebih formal: [Topik (KB1)] + は + [KB2] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "田中さん",
+          "kana": "たなかさん",
+          "meaning": "Tn. Tanaka"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "pelajar"
+        }
+      ]
+    },
+    {
+      "id": "b1-008",
+      "patternKey": "bukan-janai",
+      "prompt": "Ayah saya bukan orang Jepang.",
+      "answer": "父は日本人じゃありません。",
+      "accepted": [
+        "ちちはにほんじんじゃありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 日本人 (にほんじん) = orang Jepang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 じゃありません／ではありません — KB1 bukan KB2. [Topik (KB1)] + は + [identitas yang disangkal (KB2)] + じゃありません。Versi lebih formal: [Topik (KB1)] + は + [KB2] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "日本人",
+          "kana": "にほんじん",
+          "meaning": "orang Jepang"
+        }
+      ]
+    },
+    {
+      "id": "b1-009",
+      "patternKey": "bukan-janai",
+      "prompt": "Miller bukan orang Indonesia.",
+      "answer": "ミラーさんはインドネシア人じゃありません。",
+      "accepted": [
+        "みらーさんはいんどねしあじんじゃありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ミラーさん = Miller; インドネシア人 (インドネシアじん) = orang Indonesia."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 じゃありません／ではありません — KB1 bukan KB2. [Topik (KB1)] + は + [identitas yang disangkal (KB2)] + じゃありません。Versi lebih formal: [Topik (KB1)] + は + [KB2] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ミラーさん",
+          "kana": "ミラーさん",
+          "meaning": "Miller"
+        },
+        {
+          "kanji": "インドネシア人",
+          "kana": "インドネシアじん",
+          "meaning": "orang Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "b1-010",
+      "patternKey": "bukan-janai",
+      "prompt": "Saya bukan orang Korea.",
+      "answer": "私は韓国人じゃありません。",
+      "accepted": [
+        "わたしはかんこくじんじゃありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 韓国人 (かんこくじん) = orang Korea; じゃありません = bukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 じゃありません／ではありません — KB1 bukan KB2. [Topik (KB1)] + は + [identitas yang disangkal (KB2)] + じゃありません。Versi lebih formal: [Topik (KB1)] + は + [KB2] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "韓国人",
+          "kana": "かんこくじん",
+          "meaning": "orang Korea"
+        },
+        {
+          "kanji": "じゃありません",
+          "kana": "じゃありません",
+          "meaning": "bukan"
+        }
+      ]
+    },
+    {
+      "id": "b1-011",
+      "patternKey": "desu-ka",
+      "prompt": "Apakah Tuan Chen seorang dokter?",
+      "answer": "チェンさんは医者ですか。",
+      "accepted": [
+        "ちぇんさんはいしゃですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チェンさん = Tuan Chen; 医者 (いしゃ) = dokter."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 ですか — Apakah KB1 adalah KB2?. [Topik (KB1)] + は + [identitas yang ditanyakan (KB2)] + ですか。Jawaban: はい、そうです。／いいえ、そうじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チェンさん",
+          "kana": "チェンさん",
+          "meaning": "Tuan Chen"
+        },
+        {
+          "kanji": "医者",
+          "kana": "いしゃ",
+          "meaning": "dokter"
+        }
+      ]
+    },
+    {
+      "id": "b1-012",
+      "patternKey": "desu-ka",
+      "prompt": "Apakah kamu orang Jepang? — Ya.",
+      "answer": "あなたは日本人ですか。はい、そうです。",
+      "accepted": [
+        "あなたはにほんじんですか。はい、そうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: あなた = kamu; 日本人 (にほんじん) = orang Jepang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 ですか — Apakah KB1 adalah KB2?. [Topik (KB1)] + は + [identitas yang ditanyakan (KB2)] + ですか。Jawaban: はい、そうです。／いいえ、そうじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "あなた",
+          "kana": "あなた",
+          "meaning": "kamu"
+        },
+        {
+          "kanji": "日本人",
+          "kana": "にほんじん",
+          "meaning": "orang Jepang"
+        }
+      ]
+    },
+    {
+      "id": "b1-013",
+      "patternKey": "desu-ka",
+      "prompt": "Apakah Miller seorang perawat?",
+      "answer": "ミラーさんは看護師ですか。",
+      "accepted": [
+        "みらーさんはかんごしですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ミラーさん = Miller; 看護師 (かんごし) = perawat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 ですか — Apakah KB1 adalah KB2?. [Topik (KB1)] + は + [identitas yang ditanyakan (KB2)] + ですか。Jawaban: はい、そうです。／いいえ、そうじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ミラーさん",
+          "kana": "ミラーさん",
+          "meaning": "Miller"
+        },
+        {
+          "kanji": "看護師",
+          "kana": "かんごし",
+          "meaning": "perawat"
+        }
+      ]
+    },
+    {
+      "id": "b1-014",
+      "patternKey": "desu-ka",
+      "prompt": "Apakah ibu kamu seorang pegawai negeri?",
+      "answer": "お母さんは公務員ですか。",
+      "accepted": [
+        "おかあさんはこうむいんですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お母さん (おかあさん) = ibu (sapaan); 公務員 (こうむいん) = pegawai negeri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 ですか — Apakah KB1 adalah KB2?. [Topik (KB1)] + は + [identitas yang ditanyakan (KB2)] + ですか。Jawaban: はい、そうです。／いいえ、そうじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お母さん",
+          "kana": "おかあさん",
+          "meaning": "ibu (sapaan)"
+        },
+        {
+          "kanji": "公務員",
+          "kana": "こうむいん",
+          "meaning": "pegawai negeri"
+        }
+      ]
+    },
+    {
+      "id": "b1-015",
+      "patternKey": "desu-ka",
+      "prompt": "Apakah Santos seorang karyawan? — Bukan, dia bukan karyawan.",
+      "answer": "サントスさんは会社員ですか。いいえ、サントスさんは会社員ではありません。",
+      "accepted": [
+        "さんとすさんはかいしゃいんですか。いいえ、さんとすさんはかいしゃいんではありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: サントスさん = Santos; 会社員 (かいしゃいん) = karyawan perusahaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 ですか — Apakah KB1 adalah KB2?. [Topik (KB1)] + は + [identitas yang ditanyakan (KB2)] + ですか。Jawaban: はい、そうです。／いいえ、そうじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "サントスさん",
+          "kana": "サントスさん",
+          "meaning": "Santos"
+        },
+        {
+          "kanji": "会社員",
+          "kana": "かいしゃいん",
+          "meaning": "karyawan perusahaan"
+        }
+      ]
+    },
+    {
+      "id": "b1-016",
+      "patternKey": "kb2-no-kb3",
+      "prompt": "Ibu saya dosen di universitas Waseda.",
+      "answer": "母は早稲田大学の先生です。",
+      "accepted": [
+        "はははわせだだいがくのせんせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 早稲田大学 (わせだだいがく) = Universitas Waseda; 先生 (せんせい) = dosen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 の KB3 です（所属） — KB1 adalah KB3 dari/di KB2. [Topik/orang (KB1)] + は + [organisasi atau lembaga (KB2)] + の + [jabatan/status (KB3)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "早稲田大学",
+          "kana": "わせだだいがく",
+          "meaning": "Universitas Waseda"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "dosen"
+        }
+      ]
+    },
+    {
+      "id": "b1-017",
+      "patternKey": "kb2-no-kb3",
+      "prompt": "Tuan Suzuki adalah staf di sebuah perusahaan.",
+      "answer": "鈴木さんは会社の社員です。",
+      "accepted": [
+        "すずきさんはかいしゃのしゃいんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = perusahaan; 社員 (しゃいん) = staf/karyawan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 の KB3 です（所属） — KB1 adalah KB3 dari/di KB2. [Topik/orang (KB1)] + は + [organisasi atau lembaga (KB2)] + の + [jabatan/status (KB3)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "社員",
+          "kana": "しゃいん",
+          "meaning": "staf/karyawan"
+        }
+      ]
+    },
+    {
+      "id": "b1-018",
+      "patternKey": "kb2-no-kb3",
+      "prompt": "Saya mahasiswa fakultas teknik.",
+      "answer": "私は工学部の学生です。",
+      "accepted": [
+        "わたしはこうがくぶのがくせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 工学部 (こうがくぶ) = fakultas teknik; 学生 (がくせい) = mahasiswa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 の KB3 です（所属） — KB1 adalah KB3 dari/di KB2. [Topik/orang (KB1)] + は + [organisasi atau lembaga (KB2)] + の + [jabatan/status (KB3)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "工学部",
+          "kana": "こうがくぶ",
+          "meaning": "fakultas teknik"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "mahasiswa"
+        }
+      ]
+    },
+    {
+      "id": "b1-019",
+      "patternKey": "kb2-no-kb3",
+      "prompt": "Tn. Tanaka adalah karyawan toko.",
+      "answer": "田中さんは店の社員です。",
+      "accepted": [
+        "たなかさんはみせのしゃいんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 社員 (しゃいん) = karyawan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 の KB3 です（所属） — KB1 adalah KB3 dari/di KB2. [Topik/orang (KB1)] + は + [organisasi atau lembaga (KB2)] + の + [jabatan/status (KB3)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "社員",
+          "kana": "しゃいん",
+          "meaning": "karyawan"
+        }
+      ]
+    },
+    {
+      "id": "b1-020",
+      "patternKey": "kb2-no-kb3",
+      "prompt": "Kakak perempuan saya mahasiswa universitas di Jepang.",
+      "answer": "姉は日本の大学の学生です。",
+      "accepted": [
+        "あねはにほんのだいがくのがくせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 大学 (だいがく) = universitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 の KB3 です（所属） — KB1 adalah KB3 dari/di KB2. [Topik/orang (KB1)] + は + [organisasi atau lembaga (KB2)] + の + [jabatan/status (KB3)] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "universitas"
+        }
+      ]
+    },
+    {
+      "id": "b1-021",
+      "patternKey": "mo",
+      "prompt": "Kakak laki-laki saya juga orang Brasil.",
+      "answer": "兄もブラジル人です。",
+      "accepted": [
+        "あにもぶらじるじんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; ブラジル人 (ブラジルじん) = orang Brasil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 も KB2 です — KB1 juga KB2. Kalimat pertama: [KB1] + は + [KB2] + です。Kalimat berikutnya: [KB1 lain] + も + [KB2 yang sama] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "ブラジル人",
+          "kana": "ブラジルじん",
+          "meaning": "orang Brasil"
+        }
+      ]
+    },
+    {
+      "id": "b1-022",
+      "patternKey": "mo",
+      "prompt": "Istri Tn. Tanaka juga guru.",
+      "answer": "田中さんの奥さんも先生です。",
+      "accepted": [
+        "たなかさんのおくさんもせんせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 奥さん (おくさん) = istri (orang lain); 先生 (せんせい) = guru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 も KB2 です — KB1 juga KB2. Kalimat pertama: [KB1] + は + [KB2] + です。Kalimat berikutnya: [KB1 lain] + も + [KB2 yang sama] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "奥さん",
+          "kana": "おくさん",
+          "meaning": "istri (orang lain)"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        }
+      ]
+    },
+    {
+      "id": "b1-023",
+      "patternKey": "mo",
+      "prompt": "Adik laki-laki saya juga pelajar.",
+      "answer": "弟も学生です。",
+      "accepted": [
+        "おとうともがくせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 学生 (がくせい) = pelajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 も KB2 です — KB1 juga KB2. Kalimat pertama: [KB1] + は + [KB2] + です。Kalimat berikutnya: [KB1 lain] + も + [KB2 yang sama] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "pelajar"
+        }
+      ]
+    },
+    {
+      "id": "b1-024",
+      "patternKey": "mo",
+      "prompt": "Miller adalah dosen. Santos juga dosen.",
+      "answer": "ミラーさんは先生です。サントスさんも先生です。",
+      "accepted": [
+        "みらーさんはせんせいです。さんとすさんもせんせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = dosen; サントスさん = Santos."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 も KB2 です — KB1 juga KB2. Kalimat pertama: [KB1] + は + [KB2] + です。Kalimat berikutnya: [KB1 lain] + も + [KB2 yang sama] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "dosen"
+        },
+        {
+          "kanji": "サントスさん",
+          "kana": "サントスさん",
+          "meaning": "Santos"
+        }
+      ]
+    },
+    {
+      "id": "b1-025",
+      "patternKey": "mo",
+      "prompt": "Ayah saya juga pegawai negeri.",
+      "answer": "父も公務員です。",
+      "accepted": [
+        "ちちもこうむいんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 公務員 (こうむいん) = pegawai negeri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 も KB2 です — KB1 juga KB2. Kalimat pertama: [KB1] + は + [KB2] + です。Kalimat berikutnya: [KB1 lain] + も + [KB2 yang sama] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "公務員",
+          "kana": "こうむいん",
+          "meaning": "pegawai negeri"
+        }
+      ]
+    },
+    {
+      "id": "b1-026",
+      "patternKey": "sai",
+      "prompt": "Adik laki-laki saya berumur dua belas tahun.",
+      "answer": "弟は十二歳です。",
+      "accepted": [
+        "おとうとはじゅうにさいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 十二歳 (じゅうにさい) = dua belas tahun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は angka + 歳です／何歳ですか — KB1 berumur ... tahun / Berapa umur KB1?. Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。Ungkapan lebih halus: おいくつですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "十二歳",
+          "kana": "じゅうにさい",
+          "meaning": "dua belas tahun"
+        }
+      ]
+    },
+    {
+      "id": "b1-027",
+      "patternKey": "sai",
+      "prompt": "Berapa umur kakak perempuanmu?",
+      "answer": "姉は何歳ですか。",
+      "accepted": [
+        "あねはなんさいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 何歳 (なんさい) = berapa umur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は angka + 歳です／何歳ですか — KB1 berumur ... tahun / Berapa umur KB1?. Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。Ungkapan lebih halus: おいくつですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "何歳",
+          "kana": "なんさい",
+          "meaning": "berapa umur"
+        }
+      ]
+    },
+    {
+      "id": "b1-028",
+      "patternKey": "sai",
+      "prompt": "Kakek saya berumur tujuh puluh tahun.",
+      "answer": "祖父は七十歳です。",
+      "accepted": [
+        "そふはななじゅっさいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖父 (そふ) = kakek; 七十歳 (ななじゅっさい) = tujuh puluh tahun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は angka + 歳です／何歳ですか — KB1 berumur ... tahun / Berapa umur KB1?. Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。Ungkapan lebih halus: おいくつですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖父",
+          "kana": "そふ",
+          "meaning": "kakek"
+        },
+        {
+          "kanji": "七十歳",
+          "kana": "ななじゅっさい",
+          "meaning": "tujuh puluh tahun"
+        }
+      ]
+    },
+    {
+      "id": "b1-029",
+      "patternKey": "sai",
+      "prompt": "Berapa umur istri Tn. Tanaka?",
+      "answer": "田中さんの奥さんは何歳ですか。",
+      "accepted": [
+        "たなかさんのおくさんはなんさいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 奥さん (おくさん) = istri (orang lain); 何歳 (なんさい) = berapa umur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は angka + 歳です／何歳ですか — KB1 berumur ... tahun / Berapa umur KB1?. Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。Ungkapan lebih halus: おいくつですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "奥さん",
+          "kana": "おくさん",
+          "meaning": "istri (orang lain)"
+        },
+        {
+          "kanji": "何歳",
+          "kana": "なんさい",
+          "meaning": "berapa umur"
+        }
+      ]
+    },
+    {
+      "id": "b1-030",
+      "patternKey": "sai",
+      "prompt": "Anak itu berumur tiga tahun.",
+      "answer": "あの子は三歳です。",
+      "accepted": [
+        "あのこはさんさいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子 (こ) = anak; 三歳 (さんさい) = tiga tahun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は angka + 歳です／何歳ですか — KB1 berumur ... tahun / Berapa umur KB1?. Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。Ungkapan lebih halus: おいくつですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子",
+          "kana": "こ",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "三歳",
+          "kana": "さんさい",
+          "meaning": "tiga tahun"
+        }
+      ]
+    }
+  ]
+}

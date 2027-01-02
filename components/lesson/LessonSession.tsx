@@ -13,12 +13,14 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
+import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
   Check,
   CheckCircle2,
+  Languages,
   Lightbulb,
   RotateCcw,
   Trophy,
@@ -26,6 +28,7 @@ import {
   X,
   XCircle,
 } from "lucide-react";
+import { hasTranslationPracticeBank } from "@/lib/translation-practice-availability";
 import {
   GrammarInlineText,
   type GrammarColorSegment,
@@ -4752,6 +4755,9 @@ function PatternSession({
   onPlayVocab?: (entry: LearningVocabEntry) => void;
 }) {
   const bab = Number(babData.bab) || 1;
+  const translationPracticeHref = hasTranslationPracticeBank(bab)
+    ? "/latihan-terjemahan?bab=" + bab
+    : null;
   const patterns = babData.grammar ?? [];
   const totalPatterns = patterns.length;
 
@@ -5199,7 +5205,7 @@ function PatternSession({
         </div>
       </nav>
 
-      {(onExit || badge) && (
+      {(onExit || badge || translationPracticeHref) && (
         <div className="ls-exitrow">
           {onExit ? (
             <button type="button" className="ls-back" onClick={onExit}>
@@ -5208,11 +5214,21 @@ function PatternSession({
           ) : (
             <span />
           )}
-          {badge && (
-            <span className="ls-badge">
-              <BookOpen size={12} /> {badge}
-            </span>
-          )}
+          <div className="ls-exitrow__meta">
+            {translationPracticeHref && (
+              <Link
+                href={translationPracticeHref}
+                className="ls-badge ls-badge--link"
+              >
+                <Languages size={12} /> <span>Latihan terjemahan</span>
+              </Link>
+            )}
+            {badge && (
+              <span className="ls-badge">
+                <BookOpen size={12} /> {badge}
+              </span>
+            )}
+          </div>
         </div>
       )}
 

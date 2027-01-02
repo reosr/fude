@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 86,
+  "title": "Kosakata N3 28: Pariwisata, Penginapan, dan Perjalanan Wisata",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Tempat menginap, fasilitas, dan lama tinggal",
+      "grammarIndex": 0,
+      "sourcePattern": "Tempat menginap, fasilitas, dan lama tinggal"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Tamu dan informasi wisata",
+      "grammarIndex": 1,
+      "sourcePattern": "Tamu dan informasi wisata"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Objek wisata dan produk khas daerah",
+      "grammarIndex": 2,
+      "sourcePattern": "Objek wisata dan produk khas daerah"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Rencana perjalanan, perjalanan kelompok, dan masa tinggal",
+      "grammarIndex": 3,
+      "sourcePattern": "Rencana perjalanan, perjalanan kelompok, dan masa tinggal"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Ketersediaan kamar dan proses check-in",
+      "grammarIndex": 4,
+      "sourcePattern": "Ketersediaan kamar dan proses check-in"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Lama menginap dan biaya perjalanan",
+      "grammarIndex": 5,
+      "sourcePattern": "Lama menginap dan biaya perjalanan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b86-001",
+      "patternKey": "lesson-0",
+      "prompt": "Fasilitas penginapan itu populer untuk menginap bersama keluarga.",
+      "answer": "その宿泊施設は家族連れの宿泊に人気がある。",
+      "accepted": [
+        "そのしゅくはくしせつはかぞくづれのしゅくはくににんきがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿泊施設 (しゅくはくしせつ) = fasilitas penginapan; 宿泊 (しゅくはく) = menginap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [宿泊施設] に + 宿泊する（しゅくはくする／menginap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿泊施設",
+          "kana": "しゅくはくしせつ",
+          "meaning": "fasilitas penginapan"
+        },
+        {
+          "kanji": "宿泊",
+          "kana": "しゅくはく",
+          "meaning": "menginap"
+        }
+      ]
+    },
+    {
+      "id": "b86-002",
+      "patternKey": "lesson-0",
+      "prompt": "Penginapan sederhana itu memiliki dua kamar bergaya Barat.",
+      "answer": "その民宿には洋室が二つある。",
+      "accepted": [
+        "そのみんしゅくにはようしつがふたつある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 民宿 (みんしゅく) = penginapan sederhana; 洋室 (ようしつ) = kamar bergaya Barat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [宿泊施設] に + 宿泊する（しゅくはくする／menginap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "民宿",
+          "kana": "みんしゅく",
+          "meaning": "penginapan sederhana"
+        },
+        {
+          "kanji": "洋室",
+          "kana": "ようしつ",
+          "meaning": "kamar bergaya Barat"
+        }
+      ]
+    },
+    {
+      "id": "b86-003",
+      "patternKey": "lesson-0",
+      "prompt": "Kamar tamu di fasilitas penginapan itu luas dan menghadap ke laut.",
+      "answer": "宿泊施設の客室は広く、海に面している。",
+      "accepted": [
+        "しゅくはくしせつのきゃくしつはひろく、うみにめんしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 客室 (きゃくしつ) = kamar tamu; 宿泊施設 (しゅくはくしせつ) = fasilitas penginapan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [宿泊施設] に + 宿泊する（しゅくはくする／menginap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "客室",
+          "kana": "きゃくしつ",
+          "meaning": "kamar tamu"
+        },
+        {
+          "kanji": "宿泊施設",
+          "kana": "しゅくはくしせつ",
+          "meaning": "fasilitas penginapan"
+        }
+      ]
+    },
+    {
+      "id": "b86-004",
+      "patternKey": "lesson-1",
+      "prompt": "Para tamu penginapan mendapat peta di pusat informasi pariwisata.",
+      "answer": "宿泊客は観光案内所で地図をもらった。",
+      "accepted": [
+        "しゅくはくきゃくはかんこうあんないじょでちずをもらった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿泊客 (しゅくはくきゃく) = tamu penginapan; 観光案内所 (かんこうあんないじょ) = pusat informasi pariwisata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[観光客（かんこうきゃく／wisatawan）] は + [観光地（かんこうち／tempat wisata）] を + 訪れる（おとずれる／mengunjungi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿泊客",
+          "kana": "しゅくはくきゃく",
+          "meaning": "tamu penginapan"
+        },
+        {
+          "kanji": "観光案内所",
+          "kana": "かんこうあんないじょ",
+          "meaning": "pusat informasi pariwisata"
+        }
+      ]
+    },
+    {
+      "id": "b86-005",
+      "patternKey": "lesson-1",
+      "prompt": "Karena wisatawan bertambah, kegiatan wisata di daerah wisata ini juga ramai.",
+      "answer": "観光客が増えたことで、この観光地の観光も活発になった。",
+      "accepted": [
+        "かんこうきゃくがふえたことで、このかんこうちのかんこうもかっぱつになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 観光客 (かんこうきゃく) = wisatawan; 観光地 (かんこうち) = daerah wisata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[観光客（かんこうきゃく／wisatawan）] は + [観光地（かんこうち／tempat wisata）] を + 訪れる（おとずれる／mengunjungi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "観光客",
+          "kana": "かんこうきゃく",
+          "meaning": "wisatawan"
+        },
+        {
+          "kanji": "観光地",
+          "kana": "かんこうち",
+          "meaning": "daerah wisata"
+        }
+      ]
+    },
+    {
+      "id": "b86-006",
+      "patternKey": "lesson-2",
+      "prompt": "Dia mengunjungi tempat terkenal kecil di dekat objek wisata terkenal itu.",
+      "answer": "あの観光名所の近くにある小さな名所を訪ねた。",
+      "accepted": [
+        "あのかんこうめいしょのちかくにあるちいさなめいしょをたずねた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 観光名所 (かんこうめいしょ) = objek wisata terkenal; 名所 (めいしょ) = tempat terkenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + 地元（じもと／daerah setempat）の + 名物（めいぶつ／produk khas）を + 買う（かう／membeli）。／[Wisatawan] は + 土産店（みやげてん／toko suvenir）で + お土産（おみやげ／oleh-oleh）を + 選ぶ（えらぶ／memilih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "観光名所",
+          "kana": "かんこうめいしょ",
+          "meaning": "objek wisata terkenal"
+        },
+        {
+          "kanji": "名所",
+          "kana": "めいしょ",
+          "meaning": "tempat terkenal"
+        }
+      ]
+    },
+    {
+      "id": "b86-007",
+      "patternKey": "lesson-2",
+      "prompt": "Di toko suvenir, dia membeli kue khas daerah.",
+      "answer": "土産店で名物の菓子を買った。",
+      "accepted": [
+        "みやげてんでめいぶつのおかしをかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 名物 (めいぶつ) = produk khas daerah; 土産店 (みやげてん) = toko suvenir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + 地元（じもと／daerah setempat）の + 名物（めいぶつ／produk khas）を + 買う（かう／membeli）。／[Wisatawan] は + 土産店（みやげてん／toko suvenir）で + お土産（おみやげ／oleh-oleh）を + 選ぶ（えらぶ／memilih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "名物",
+          "kana": "めいぶつ",
+          "meaning": "produk khas daerah"
+        },
+        {
+          "kanji": "土産店",
+          "kana": "みやげてん",
+          "meaning": "toko suvenir"
+        }
+      ]
+    },
+    {
+      "id": "b86-008",
+      "patternKey": "lesson-2",
+      "prompt": "Di agen perjalanan, dia mendaftar perjalanan ke objek wisata terkenal.",
+      "answer": "旅行代理店で観光名所への旅行を申し込んだ。",
+      "accepted": [
+        "りょこうだいりてんでかんこうめいしょへのりょこうをもうしこんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行代理店 (りょこうだいりてん) = agen perjalanan; 観光名所 (かんこうめいしょ) = objek wisata terkenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + 地元（じもと／daerah setempat）の + 名物（めいぶつ／produk khas）を + 買う（かう／membeli）。／[Wisatawan] は + 土産店（みやげてん／toko suvenir）で + お土産（おみやげ／oleh-oleh）を + 選ぶ（えらぶ／memilih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行代理店",
+          "kana": "りょこうだいりてん",
+          "meaning": "agen perjalanan"
+        },
+        {
+          "kanji": "観光名所",
+          "kana": "かんこうめいしょ",
+          "meaning": "objek wisata terkenal"
+        }
+      ]
+    },
+    {
+      "id": "b86-009",
+      "patternKey": "lesson-3",
+      "prompt": "Agar masa tinggal di kota itu lebih lama, dia menyusun ulang jadwal perjalanan.",
+      "answer": "街での滞在を長くするため、旅行日程を組み直した。",
+      "accepted": [
+        "まちでのたいざいをながくするため、りょこうにっていをくみなおした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 滞在 (たいざい) = masa tinggal; 旅行日程 (りょこうにってい) = jadwal perjalanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [Tempat] に + [Durasi] + 滞在する（たいざいする／tinggal sementara）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "滞在",
+          "kana": "たいざい",
+          "meaning": "masa tinggal"
+        },
+        {
+          "kanji": "旅行日程",
+          "kana": "りょこうにってい",
+          "meaning": "jadwal perjalanan"
+        }
+      ]
+    },
+    {
+      "id": "b86-010",
+      "patternKey": "lesson-3",
+      "prompt": "Daripada perjalanan kelompok yang didampingi petugas pendamping, dia lebih suka perjalanan pribadi.",
+      "answer": "添乗員が付く団体旅行より、個人旅行の方が好きだ。",
+      "accepted": [
+        "てんじょういんがつくだんたいりょこうより、こじんりょこうのほうがすきだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 団体旅行 (だんたいりょこう) = perjalanan kelompok; 個人旅行 (こじんりょこう) = perjalanan pribadi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [Tempat] に + [Durasi] + 滞在する（たいざいする／tinggal sementara）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "団体旅行",
+          "kana": "だんたいりょこう",
+          "meaning": "perjalanan kelompok"
+        },
+        {
+          "kanji": "個人旅行",
+          "kana": "こじんりょこう",
+          "meaning": "perjalanan pribadi"
+        }
+      ]
+    },
+    {
+      "id": "b86-011",
+      "patternKey": "lesson-4",
+      "prompt": "Karena semua kamar penuh, dia menanyakan tarif menginap hotel lain.",
+      "answer": "満室だったので、別のホテルの宿泊料金を聞いた。",
+      "accepted": [
+        "まんしつだったので、べつのほてるのしゅくはくりょうきんをきいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 満室 (まんしつ) = semua kamar terisi; 宿泊料金 (しゅくはくりょうきん) = tarif menginap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [Penginapan] に + 空室（くうしつ／kamar kosong）が + あるか + 確認する（かくにんする／memeriksa）。／[Tamu] は + ホテル（hotel）で + チェックインする（melakukan check-in）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "満室",
+          "kana": "まんしつ",
+          "meaning": "semua kamar terisi"
+        },
+        {
+          "kanji": "宿泊料金",
+          "kana": "しゅくはくりょうきん",
+          "meaning": "tarif menginap"
+        }
+      ]
+    },
+    {
+      "id": "b86-012",
+      "patternKey": "lesson-4",
+      "prompt": "Setelah memastikan ada kamar kosong, dia check-in lalu check-out keesokan harinya.",
+      "answer": "空室があるか確かめてからチェックインし、翌日にチェックアウトした。",
+      "accepted": [
+        "くうしつがあるかたしかめてからちぇっくいんし、よくじつにちぇっくあうとした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 空室 (くうしつ) = kamar kosong; チェックアウト = check-out."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [Penginapan] に + 空室（くうしつ／kamar kosong）が + あるか + 確認する（かくにんする／memeriksa）。／[Tamu] は + ホテル（hotel）で + チェックインする（melakukan check-in）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "空室",
+          "kana": "くうしつ",
+          "meaning": "kamar kosong"
+        },
+        {
+          "kanji": "チェックアウト",
+          "kana": "チェックアウト",
+          "meaning": "check-out"
+        }
+      ]
+    },
+    {
+      "id": "b86-013",
+      "patternKey": "lesson-5",
+      "prompt": "Dengan menginap beberapa malam berturut-turut, biaya penginapan bisa lebih murah.",
+      "answer": "連泊することで宿泊費を安くできる。",
+      "accepted": [
+        "れんぱくすることでしゅくはくひをやすくできる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 連泊する (れんぱくする) = menginap beberapa malam; 宿泊費 (しゅくはくひ) = biaya penginapan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [Penginapan] に + 連泊する（れんぱくする／menginap beberapa malam berturut-turut）。／[Wisatawan] は + 旅行保険（りょこうほけん／asuransi perjalanan）に + 入る（はいる／mengikuti atau mendaftar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "連泊する",
+          "kana": "れんぱくする",
+          "meaning": "menginap beberapa malam"
+        },
+        {
+          "kanji": "宿泊費",
+          "kana": "しゅくはくひ",
+          "meaning": "biaya penginapan"
+        }
+      ]
+    },
+    {
+      "id": "b86-014",
+      "patternKey": "lesson-5",
+      "prompt": "Untuk menekan biaya perjalanan, dia memutuskan pergi pulang di hari yang sama.",
+      "answer": "旅費を抑えるため、日帰りで行くことにした。",
+      "accepted": [
+        "りょひをおさえるため、ひがえりでいくことにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅費 (りょひ) = biaya perjalanan; 日帰り (ひがえり) = perjalanan sehari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [Penginapan] に + 連泊する（れんぱくする／menginap beberapa malam berturut-turut）。／[Wisatawan] は + 旅行保険（りょこうほけん／asuransi perjalanan）に + 入る（はいる／mengikuti atau mendaftar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅費",
+          "kana": "りょひ",
+          "meaning": "biaya perjalanan"
+        },
+        {
+          "kanji": "日帰り",
+          "kana": "ひがえり",
+          "meaning": "perjalanan sehari"
+        }
+      ]
+    },
+    {
+      "id": "b86-015",
+      "patternKey": "lesson-5",
+      "prompt": "Sebelum berangkat, dia membayar biaya penginapan dan mengikuti asuransi perjalanan.",
+      "answer": "出発前に宿泊費を払い、旅行保険にも入った。",
+      "accepted": [
+        "しゅっぱつまえにしゅくはくひをはらい、りょこうほけんにもはいった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿泊費 (しゅくはくひ) = biaya penginapan; 旅行保険 (りょこうほけん) = asuransi perjalanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Wisatawan] は + [Penginapan] に + 連泊する（れんぱくする／menginap beberapa malam berturut-turut）。／[Wisatawan] は + 旅行保険（りょこうほけん／asuransi perjalanan）に + 入る（はいる／mengikuti atau mendaftar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿泊費",
+          "kana": "しゅくはくひ",
+          "meaning": "biaya penginapan"
+        },
+        {
+          "kanji": "旅行保険",
+          "kana": "りょこうほけん",
+          "meaning": "asuransi perjalanan"
+        }
+      ]
+    }
+  ]
+}

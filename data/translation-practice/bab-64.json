@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 64,
+  "title": "Kosakata N3 6: Aktivitas, Informasi, dan Perjalanan",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Transportasi dan komunikasi",
+      "grammarIndex": 0,
+      "sourcePattern": "Transportasi dan komunikasi"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Pekerjaan, peran, dan hubungan",
+      "grammarIndex": 1,
+      "sourcePattern": "Pekerjaan, peran, dan hubungan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Tempat, perjalanan, dan benda yang dibawa",
+      "grammarIndex": 2,
+      "sourcePattern": "Tempat, perjalanan, dan benda yang dibawa"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Proses, perubahan, dan penyelesaian",
+      "grammarIndex": 3,
+      "sourcePattern": "Proses, perubahan, dan penyelesaian"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Kegiatan rutin dan hubungan sosial",
+      "grammarIndex": 4,
+      "sourcePattern": "Kegiatan rutin dan hubungan sosial"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Perjalanan, tugas, dan ukuran waktu",
+      "grammarIndex": 5,
+      "sourcePattern": "Perjalanan, tugas, dan ukuran waktu"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Benda, informasi, dan kegiatan umum",
+      "grammarIndex": 6,
+      "sourcePattern": "Benda, informasi, dan kegiatan umum"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Perilaku, kemampuan, dan sifat",
+      "grammarIndex": 7,
+      "sourcePattern": "Perilaku, kemampuan, dan sifat"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b64-001",
+      "patternKey": "lesson-0",
+      "prompt": "Setiap pagi dia melintasi jalan itu untuk pergi ke sekolah.",
+      "answer": "彼は毎朝その道を通行して学校に通学している。",
+      "accepted": [
+        "かれはまいあさそのみちをつうこうしてがっこうにつうがくしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 通行する (つうこうする) = melintas; 通学する (つうがくする) = pergi ke sekolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Kendaraan/cara] で + 通学する（つうがくする／pergi-pulang ke sekolah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "通行する",
+          "kana": "つうこうする",
+          "meaning": "melintas"
+        },
+        {
+          "kanji": "通学する",
+          "kana": "つうがくする",
+          "meaning": "pergi ke sekolah"
+        }
+      ]
+    },
+    {
+      "id": "b64-002",
+      "patternKey": "lesson-0",
+      "prompt": "Saya berkomunikasi dengan keluarga lewat ponsel, lalu menunggu kereta cepat melintas.",
+      "answer": "携帯で家族と通信し、快速電車が通過するのを待った。",
+      "accepted": [
+        "けいたいでかぞくとつうしんし、かいそくでんしゃがつうかするのをまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 通信する (つうしんする) = berkomunikasi; 通過する (つうかする) = melewati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Kendaraan/cara] で + 通学する（つうがくする／pergi-pulang ke sekolah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "通信する",
+          "kana": "つうしんする",
+          "meaning": "berkomunikasi"
+        },
+        {
+          "kanji": "通過する",
+          "kana": "つうかする",
+          "meaning": "melewati"
+        }
+      ]
+    },
+    {
+      "id": "b64-003",
+      "patternKey": "lesson-1",
+      "prompt": "Kerja bertahun-tahun itu dinilai baik, dan rekan-rekan kerja ikut merayakannya.",
+      "answer": "長年の勤めを評価され、同僚たちが祝ってくれた。",
+      "accepted": [
+        "ながねんのつとめをひょうかされ、どうりょうたちがいわってくれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 勤め (つとめ) = pekerjaan; 同僚 (どうりょう) = rekan kerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 仕事（しごと／pekerjaan）に + 就く（つく／mulai bekerja atau menempati posisi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "勤め",
+          "kana": "つとめ",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "同僚",
+          "kana": "どうりょう",
+          "meaning": "rekan kerja"
+        }
+      ]
+    },
+    {
+      "id": "b64-004",
+      "patternKey": "lesson-1",
+      "prompt": "Dia mulai bekerja sebagai guru dan menjalankan tugasnya dengan serius.",
+      "answer": "彼は教師の仕事に就き、務めを真剣に果たしている。",
+      "accepted": [
+        "かれはきょうしのしごとにつき、つとめをしんけんにはたしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 就く (つく) = mulai bekerja; 務め (つとめ) = tugas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 仕事（しごと／pekerjaan）に + 就く（つく／mulai bekerja atau menempati posisi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "就く",
+          "kana": "つく",
+          "meaning": "mulai bekerja"
+        },
+        {
+          "kanji": "務め",
+          "kana": "つとめ",
+          "meaning": "tugas"
+        }
+      ]
+    },
+    {
+      "id": "b64-005",
+      "patternKey": "lesson-2",
+      "prompt": "Jalan raya menuju puncak gunung sedang diperbaiki.",
+      "answer": "山の頂上へ続く道路が工事中だ。",
+      "accepted": [
+        "やまのちょうじょうへつづくどうろがこうじちゅうだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 頂上 (ちょうじょう) = puncak; 道路 (どうろ) = jalan raya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "山（やま／gunung）の + 頂上（ちょうじょう／puncak）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "頂上",
+          "kana": "ちょうじょう",
+          "meaning": "puncak"
+        },
+        {
+          "kanji": "道路",
+          "kana": "どうろ",
+          "meaning": "jalan raya"
+        }
+      ]
+    },
+    {
+      "id": "b64-006",
+      "patternKey": "lesson-2",
+      "prompt": "Pada bungkusan itu ada gambar burung yang membentangkan sayap.",
+      "answer": "包みには翼を広げた鳥の絵が描いてある。",
+      "accepted": [
+        "つつみにはつばさをひろげたとりのえがかいてある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 包み (つつみ) = bungkusan; 翼 (つばさ) = sayap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "山（やま／gunung）の + 頂上（ちょうじょう／puncak）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "包み",
+          "kana": "つつみ",
+          "meaning": "bungkusan"
+        },
+        {
+          "kanji": "翼",
+          "kana": "つばさ",
+          "meaning": "sayap"
+        }
+      ]
+    },
+    {
+      "id": "b64-007",
+      "patternKey": "lesson-3",
+      "prompt": "Akhirnya kelanjutan drama itu akan ditayangkan.",
+      "answer": "遂にあのドラマの続きが放送される。",
+      "accepted": [
+        "ついにあのどらまのつづきがほうそうされる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 遂に (ついに) = akhirnya; 続き (つづき) = kelanjutan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Tindakan/pendirian] を + 最後（さいご／akhir）まで + 通す（とおす／mempertahankan atau menuntaskan sampai akhir）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "遂に",
+          "kana": "ついに",
+          "meaning": "akhirnya"
+        },
+        {
+          "kanji": "続き",
+          "kana": "つづき",
+          "meaning": "kelanjutan"
+        }
+      ]
+    },
+    {
+      "id": "b64-008",
+      "patternKey": "lesson-3",
+      "prompt": "Setelah kereta melewati stasiun, dia tetap mempertahankan pendapatnya sampai akhir.",
+      "answer": "電車が駅を通り過ぎた後、彼は最後まで自分の意見を通した。",
+      "accepted": [
+        "でんしゃがえきをとおりすぎたあと、かれはさいごまでじぶんのいけんをとおした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 通り過ぎる (とおりすぎる) = melewati; 通す (とおす) = mempertahankan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Tindakan/pendirian] を + 最後（さいご／akhir）まで + 通す（とおす／mempertahankan atau menuntaskan sampai akhir）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "通り過ぎる",
+          "kana": "とおりすぎる",
+          "meaning": "melewati"
+        },
+        {
+          "kanji": "通す",
+          "kana": "とおす",
+          "meaning": "mempertahankan"
+        }
+      ]
+    },
+    {
+      "id": "b64-009",
+      "patternKey": "lesson-4",
+      "prompt": "Pertemuan dengan teman lama mengubah hidupnya.",
+      "answer": "昔の友との出会いが彼の人生を変えた。",
+      "accepted": [
+        "むかしのともとのであいがかれのじんせいをかえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出会い (であい) = pertemuan; 友 (とも) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 友人（ゆうじん／teman）と + 付き合う（つきあう／bergaul atau menjalin hubungan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出会い",
+          "kana": "であい",
+          "meaning": "pertemuan"
+        },
+        {
+          "kanji": "友",
+          "kana": "とも",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b64-010",
+      "patternKey": "lesson-4",
+      "prompt": "Ke festival yang menjaga tradisi desa, dia membawa teman perjalanannya.",
+      "answer": "村の伝統を守る祭りに、彼は連れを連れて行った。",
+      "accepted": [
+        "むらのでんとうをまもるまつりに、かれはつれをつれていった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 伝統 (でんとう) = tradisi; 連れ (つれ) = teman seperjalanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 友人（ゆうじん／teman）と + 付き合う（つきあう／bergaul atau menjalin hubungan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "伝統",
+          "kana": "でんとう",
+          "meaning": "tradisi"
+        },
+        {
+          "kanji": "連れ",
+          "kana": "つれ",
+          "meaning": "teman seperjalanan"
+        }
+      ]
+    },
+    {
+      "id": "b64-011",
+      "patternKey": "lesson-5",
+      "prompt": "Kapal penghubung reguler berangkat dari halte itu.",
+      "answer": "定期の連絡船は、あの停留所から出る。",
+      "accepted": [
+        "ていきのれんらくせんは、あのていりゅうじょからでる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 定期 (ていき) = berkala; 停留所 (ていりゅうじょ) = halte."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 定期券（ていきけん／tiket langganan）を + 買う（かう／membeli）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "定期",
+          "kana": "ていき",
+          "meaning": "berkala"
+        },
+        {
+          "kanji": "停留所",
+          "kana": "ていりゅうじょ",
+          "meaning": "halte"
+        }
+      ]
+    },
+    {
+      "id": "b64-012",
+      "patternKey": "lesson-5",
+      "prompt": "Cuacanya buruk, tetapi dia begadang menyelesaikan persiapan.",
+      "answer": "天候が悪かったが、彼は徹夜して準備を終えた。",
+      "accepted": [
+        "てんこうがわるかったが、かれはてつやしてじゅんびをおえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 天候 (てんこう) = cuaca; 徹夜する (てつやする) = begadang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 定期券（ていきけん／tiket langganan）を + 買う（かう／membeli）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "天候",
+          "kana": "てんこう",
+          "meaning": "cuaca"
+        },
+        {
+          "kanji": "徹夜する",
+          "kana": "てつやする",
+          "meaning": "begadang"
+        }
+      ]
+    },
+    {
+      "id": "b64-013",
+      "patternKey": "lesson-6",
+      "prompt": "Saya menerima surat elektronik lalu langsung pergi ke tempat pemungutan suara untuk memilih.",
+      "answer": "電子メールを受け取り、その足で投票所へ投票しに行った。",
+      "accepted": [
+        "でんしめーるをうけとり、そのあしでとうひょうじょへとうひょうしにいった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電子 (でんし) = elektronik; 投票する (とうひょうする) = memilih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Dokumen] を + 電子メール（でんしメール／email）で + 送る（おくる／mengirim）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電子",
+          "kana": "でんし",
+          "meaning": "elektronik"
+        },
+        {
+          "kanji": "投票する",
+          "kana": "とうひょうする",
+          "meaning": "memilih"
+        }
+      ]
+    },
+    {
+      "id": "b64-014",
+      "patternKey": "lesson-6",
+      "prompt": "Untuk memilih, dia berjalan ke sekolah di seberang jalan raya.",
+      "answer": "投票するため、彼は道路の向こうの学校へ歩いた。",
+      "accepted": [
+        "とうひょうするため、かれはどうろのむこうのがっこうへあるいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道路 (どうろ) = jalan raya; 投票する (とうひょうする) = memilih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Dokumen] を + 電子メール（でんしメール／email）で + 送る（おくる／mengirim）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道路",
+          "kana": "どうろ",
+          "meaning": "jalan raya"
+        },
+        {
+          "kanji": "投票する",
+          "kana": "とうひょうする",
+          "meaning": "memilih"
+        }
+      ]
+    },
+    {
+      "id": "b64-015",
+      "patternKey": "lesson-7",
+      "prompt": "Olahraga yang memberi beban secukupnya pada tubuh cocok untuk kesehatan.",
+      "answer": "体に適度な負担をかける運動が健康に適している。",
+      "accepted": [
+        "からだにてきどなふたんをかけるうんどうがけんこうにてきしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 適度 (てきど) = secukupnya; 適する (てきする) = cocok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "目的（もくてき／tujuan）に + 適する（てきする／cocok atau sesuai）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "適度",
+          "kana": "てきど",
+          "meaning": "secukupnya"
+        },
+        {
+          "kanji": "適する",
+          "kana": "てきする",
+          "meaning": "cocok"
+        }
+      ]
+    },
+    {
+      "id": "b64-016",
+      "patternKey": "lesson-7",
+      "prompt": "Dia menjadi mandiri dan menemukan cara memasak yang khas.",
+      "answer": "彼は独立して、独特の料理法を考え出した。",
+      "accepted": [
+        "かれはどくりつして、どくとくのりょうりほうをかんがえだした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 独立する (どくりつする) = menjadi mandiri; 独特 (どくとく) = khas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "目的（もくてき／tujuan）に + 適する（てきする／cocok atau sesuai）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "独立する",
+          "kana": "どくりつする",
+          "meaning": "menjadi mandiri"
+        },
+        {
+          "kanji": "独特",
+          "kana": "どくとく",
+          "meaning": "khas"
+        }
+      ]
+    }
+  ]
+}

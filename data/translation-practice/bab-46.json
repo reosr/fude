@@ -1,0 +1,1165 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 46,
+  "title": "Tahapan Tindakan, Baru Saja, dan Dugaan Kuat",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "tokoro": 6,
+      "bakari": 6,
+      "hazu": 6,
+      "hazu-ga-arimasen": 6,
+      "wake": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "tokoro",
+      "label": "V辞書形／ている／た + ところです",
+      "grammarIndex": 0,
+      "sourcePattern": "V辞書形／Vている／Vた + ところです — Tepat akan / sedang / baru saja melakukan V"
+    },
+    {
+      "key": "bakari",
+      "label": "Vた + ばかりです",
+      "grammarIndex": 1,
+      "sourcePattern": "Vた + ばかりです — Baru saja melakukan V"
+    },
+    {
+      "key": "hazu",
+      "label": "普通形 + はずです",
+      "grammarIndex": 2,
+      "sourcePattern": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada"
+    },
+    {
+      "key": "hazu-ga-arimasen",
+      "label": "普通形 + はずがありません",
+      "grammarIndex": 3,
+      "sourcePattern": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin ..."
+    },
+    {
+      "key": "wake",
+      "label": "普通形 + わけです／わけではありません",
+      "grammarIndex": 4,
+      "sourcePattern": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b46-001",
+      "patternKey": "tokoro",
+      "prompt": "Tepat sekarang kelas akan segera berakhir.",
+      "answer": "ちょうど今、授業が終わるところです。",
+      "accepted": [
+        "ちょうどいま、じゅぎょうがおわるところです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今 (いま) = sekarang; 授業 (じゅぎょう) = kelas; 終わります (おわります) = berakhir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形／Vている／Vた + ところです — Tepat akan / sedang / baru saja melakukan V. V辞書形 + ところです: tepat akan mulai melakukan V (belum mulai).Vている + ところです: sedang berada di tengah proses V.Vた + ところです: baru saja selesai melakukan V.Perhatikan bentuk kata kerja sebelum ところです; bentuk tersebut menentukan tahap waktunya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "授業",
+          "kana": "じゅぎょう",
+          "meaning": "kelas"
+        },
+        {
+          "kanji": "終わります",
+          "kana": "おわります",
+          "meaning": "berakhir"
+        }
+      ]
+    },
+    {
+      "id": "b46-002",
+      "patternKey": "tokoro",
+      "prompt": "Adik laki-laki saya sekarang sedang mengerjakan PR di kamar.",
+      "answer": "弟は今、部屋で宿題をしているところです。",
+      "accepted": [
+        "おとうとはいま、へやでしゅくだいをしているところです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 部屋 (へや) = kamar; 宿題 (しゅくだい) = pekerjaan rumah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形／Vている／Vた + ところです — Tepat akan / sedang / baru saja melakukan V. V辞書形 + ところです: tepat akan mulai melakukan V (belum mulai).Vている + ところです: sedang berada di tengah proses V.Vた + ところです: baru saja selesai melakukan V.Perhatikan bentuk kata kerja sebelum ところです; bentuk tersebut menentukan tahap waktunya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "pekerjaan rumah"
+        }
+      ]
+    },
+    {
+      "id": "b46-003",
+      "patternKey": "tokoro",
+      "prompt": "Sekarang saya hendak berangkat menuju stasiun.",
+      "answer": "これから駅へ向かうところです。",
+      "accepted": [
+        "これからえきへむかうところです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 向かいます (むかいます) = menuju."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形／Vている／Vた + ところです — Tepat akan / sedang / baru saja melakukan V. V辞書形 + ところです: tepat akan mulai melakukan V (belum mulai).Vている + ところです: sedang berada di tengah proses V.Vた + ところです: baru saja selesai melakukan V.Perhatikan bentuk kata kerja sebelum ところです; bentuk tersebut menentukan tahap waktunya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "向かいます",
+          "kana": "むかいます",
+          "meaning": "menuju"
+        }
+      ]
+    },
+    {
+      "id": "b46-004",
+      "patternKey": "tokoro",
+      "prompt": "Ibu sekarang baru saja pergi berbelanja.",
+      "answer": "母は今、買い物に出かけたところです。",
+      "accepted": [
+        "はははいま、かいものにでかけたところです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 買い物 (かいもの) = belanja; 出かけます (でかけます) = pergi keluar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形／Vている／Vた + ところです — Tepat akan / sedang / baru saja melakukan V. V辞書形 + ところです: tepat akan mulai melakukan V (belum mulai).Vている + ところです: sedang berada di tengah proses V.Vた + ところです: baru saja selesai melakukan V.Perhatikan bentuk kata kerja sebelum ところです; bentuk tersebut menentukan tahap waktunya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "買い物",
+          "kana": "かいもの",
+          "meaning": "belanja"
+        },
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "pergi keluar"
+        }
+      ]
+    },
+    {
+      "id": "b46-005",
+      "patternKey": "tokoro",
+      "prompt": "Baru saja paket kiriman tiba.",
+      "answer": "たった今、宅配便が届いたところです。",
+      "accepted": [
+        "たったいま、たくはいびんがとどいたところです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宅配便 (たくはいびん) = paket kiriman; 届きます (とどきます) = tiba."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形／Vている／Vた + ところです — Tepat akan / sedang / baru saja melakukan V. V辞書形 + ところです: tepat akan mulai melakukan V (belum mulai).Vている + ところです: sedang berada di tengah proses V.Vた + ところです: baru saja selesai melakukan V.Perhatikan bentuk kata kerja sebelum ところです; bentuk tersebut menentukan tahap waktunya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宅配便",
+          "kana": "たくはいびん",
+          "meaning": "paket kiriman"
+        },
+        {
+          "kanji": "届きます",
+          "kana": "とどきます",
+          "meaning": "tiba"
+        }
+      ]
+    },
+    {
+      "id": "b46-006",
+      "patternKey": "tokoro",
+      "prompt": "Saya sedang mandi sekarang.",
+      "answer": "ちょうどシャワーを浴びているところです。",
+      "accepted": [
+        "ちょうどしゃわーをあびているところです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: シャワー = shower; 浴びます (あびます) = mandi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形／Vている／Vた + ところです — Tepat akan / sedang / baru saja melakukan V. V辞書形 + ところです: tepat akan mulai melakukan V (belum mulai).Vている + ところです: sedang berada di tengah proses V.Vた + ところです: baru saja selesai melakukan V.Perhatikan bentuk kata kerja sebelum ところです; bentuk tersebut menentukan tahap waktunya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "シャワー",
+          "kana": "シャワー",
+          "meaning": "shower"
+        },
+        {
+          "kanji": "浴びます",
+          "kana": "あびます",
+          "meaning": "mandi"
+        }
+      ]
+    },
+    {
+      "id": "b46-007",
+      "patternKey": "bakari",
+      "prompt": "Minggu lalu saya baru saja membeli komputer baru.",
+      "answer": "先週、新しいパソコンを買ったばかりです。",
+      "accepted": [
+        "せんしゅう、あたらしいぱそこんをかったばかりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; 新しい (あたらしい) = baru; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた + ばかりです — Baru saja melakukan V. Pola dasar: kata kerja bentuk た + ばかりです。Sebelum kata benda: Vたばかりの + N (misalnya 来たばかりの人 = orang yang baru datang)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "新しい",
+          "kana": "あたらしい",
+          "meaning": "baru"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b46-008",
+      "patternKey": "bakari",
+      "prompt": "Saya baru saja mulai pekerjaan ini, jadi belum terbiasa.",
+      "answer": "この仕事を始めたばかりで、まだ慣れていません。",
+      "accepted": [
+        "このしごとをはじめたばかりで、まだなれていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 始めます (はじめます) = memulai; 慣れます (なれます) = terbiasa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた + ばかりです — Baru saja melakukan V. Pola dasar: kata kerja bentuk た + ばかりです。Sebelum kata benda: Vたばかりの + N (misalnya 来たばかりの人 = orang yang baru datang)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "始めます",
+          "kana": "はじめます",
+          "meaning": "memulai"
+        },
+        {
+          "kanji": "慣れます",
+          "kana": "なれます",
+          "meaning": "terbiasa"
+        }
+      ]
+    },
+    {
+      "id": "b46-009",
+      "patternKey": "bakari",
+      "prompt": "Karena baru saja makan camilan, sekarang saya tidak ingin makan apa-apa.",
+      "answer": "さっきおやつを食べたばかりなので、今は何もいりません。",
+      "accepted": [
+        "さっきおやつをたべたばかりなので、いまはなにもいりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: おやつ = camilan; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた + ばかりです — Baru saja melakukan V. Pola dasar: kata kerja bentuk た + ばかりです。Sebelum kata benda: Vたばかりの + N (misalnya 来たばかりの人 = orang yang baru datang)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "おやつ",
+          "kana": "おやつ",
+          "meaning": "camilan"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b46-010",
+      "patternKey": "bakari",
+      "prompt": "Adik laki-laki saya memelihara anak anjing yang baru lahir tahun lalu.",
+      "answer": "弟は去年生まれたばかりの子犬を飼っています。",
+      "accepted": [
+        "おとうとはきょねんうまれたばかりのこいぬをかっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 去年 (きょねん) = tahun lalu; 子犬 (こいぬ) = anak anjing."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた + ばかりです — Baru saja melakukan V. Pola dasar: kata kerja bentuk た + ばかりです。Sebelum kata benda: Vたばかりの + N (misalnya 来たばかりの人 = orang yang baru datang)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "去年",
+          "kana": "きょねん",
+          "meaning": "tahun lalu"
+        },
+        {
+          "kanji": "子犬",
+          "kana": "こいぬ",
+          "meaning": "anak anjing"
+        }
+      ]
+    },
+    {
+      "id": "b46-011",
+      "patternKey": "bakari",
+      "prompt": "Karena baru saja pindah, saya belum punya perabot.",
+      "answer": "引っ越したばかりなので、まだ家具がありません。",
+      "accepted": [
+        "ひっこしたばかりなので、まだかぐがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引っ越します (ひっこします) = pindah; 家具 (かぐ) = perabot."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた + ばかりです — Baru saja melakukan V. Pola dasar: kata kerja bentuk た + ばかりです。Sebelum kata benda: Vたばかりの + N (misalnya 来たばかりの人 = orang yang baru datang)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引っ越します",
+          "kana": "ひっこします",
+          "meaning": "pindah"
+        },
+        {
+          "kanji": "家具",
+          "kana": "かぐ",
+          "meaning": "perabot"
+        }
+      ]
+    },
+    {
+      "id": "b46-012",
+      "patternKey": "bakari",
+      "prompt": "Padahal baru saja membeli ponsel baru, sudah rusak.",
+      "answer": "新しい携帯を買ったばかりなのに、もう壊れました。",
+      "accepted": [
+        "あたらしいけいたいをかったばかりなのに、もうこわれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 携帯 (けいたい) = ponsel; 買います (かいます) = membeli; 壊れます (こわれます) = rusak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた + ばかりです — Baru saja melakukan V. Pola dasar: kata kerja bentuk た + ばかりです。Sebelum kata benda: Vたばかりの + N (misalnya 来たばかりの人 = orang yang baru datang)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        },
+        {
+          "kanji": "壊れます",
+          "kana": "こわれます",
+          "meaning": "rusak"
+        }
+      ]
+    },
+    {
+      "id": "b46-013",
+      "patternKey": "hazu",
+      "prompt": "Dia seharusnya datang ke rapat hari ini.",
+      "answer": "彼女は今日の会議に来るはずです。",
+      "accepted": [
+        "かのじょはきょうのかいぎにくるはずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼女 (かのじょ) = dia perempuan; 今日 (きょう) = hari ini; 会議 (かいぎ) = rapat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada. Kata kerja: bentuk biasa + はずです。[KS-i]: bentuk biasa + はずです。[KS-na]: bentuk biasa + な + はずです。Kata benda: kata benda + の + はずです。Negatif: Vないはず／Adjくないはず／[KS-na]ではないはず／Nではないはず。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼女",
+          "kana": "かのじょ",
+          "meaning": "dia perempuan"
+        },
+        {
+          "kanji": "今日",
+          "kana": "きょう",
+          "meaning": "hari ini"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        }
+      ]
+    },
+    {
+      "id": "b46-014",
+      "patternKey": "hazu",
+      "prompt": "Hotel ini seharusnya dekat dari stasiun.",
+      "answer": "このホテルは駅から近いはずです。",
+      "accepted": [
+        "このほてるはえきからちかいはずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ホテル = hotel; 駅 (えき) = stasiun; 近い (ちかい) = dekat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada. Kata kerja: bentuk biasa + はずです。[KS-i]: bentuk biasa + はずです。[KS-na]: bentuk biasa + な + はずです。Kata benda: kata benda + の + はずです。Negatif: Vないはず／Adjくないはず／[KS-na]ではないはず／Nではないはず。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "近い",
+          "kana": "ちかい",
+          "meaning": "dekat"
+        }
+      ]
+    },
+    {
+      "id": "b46-015",
+      "patternKey": "hazu",
+      "prompt": "Barang semurah itu seharusnya kualitasnya buruk.",
+      "answer": "そんなに安い商品は品質が悪いはずです。",
+      "accepted": [
+        "そんなにやすいしょうひんはひんしつがわるいはずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 安い (やすい) = murah; 商品 (しょうひん) = barang; 品質 (ひんしつ) = kualitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada. Kata kerja: bentuk biasa + はずです。[KS-i]: bentuk biasa + はずです。[KS-na]: bentuk biasa + な + はずです。Kata benda: kata benda + の + はずです。Negatif: Vないはず／Adjくないはず／[KS-na]ではないはず／Nではないはず。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "安い",
+          "kana": "やすい",
+          "meaning": "murah"
+        },
+        {
+          "kanji": "商品",
+          "kana": "しょうひん",
+          "meaning": "barang"
+        },
+        {
+          "kanji": "品質",
+          "kana": "ひんしつ",
+          "meaning": "kualitas"
+        }
+      ]
+    },
+    {
+      "id": "b46-016",
+      "patternKey": "hazu",
+      "prompt": "Dia seharusnya menepati janji.",
+      "answer": "彼は約束を守るはずです。",
+      "accepted": [
+        "かれはやくそくをまもるはずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 約束 (やくそく) = janji; 守ります (まもります) = menepati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada. Kata kerja: bentuk biasa + はずです。[KS-i]: bentuk biasa + はずです。[KS-na]: bentuk biasa + な + はずです。Kata benda: kata benda + の + はずです。Negatif: Vないはず／Adjくないはず／[KS-na]ではないはず／Nではないはず。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "約束",
+          "kana": "やくそく",
+          "meaning": "janji"
+        },
+        {
+          "kanji": "守ります",
+          "kana": "まもります",
+          "meaning": "menepati"
+        }
+      ]
+    },
+    {
+      "id": "b46-017",
+      "patternKey": "hazu",
+      "prompt": "Kalau minum obat ini, seharusnya cepat sembuh.",
+      "answer": "この薬を飲めば、すぐ元気になるはずです。",
+      "accepted": [
+        "このくすりをのめば、すぐげんきになるはずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; 飲みます (のみます) = minum; 元気 (げんき) = sehat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada. Kata kerja: bentuk biasa + はずです。[KS-i]: bentuk biasa + はずです。[KS-na]: bentuk biasa + な + はずです。Kata benda: kata benda + の + はずです。Negatif: Vないはず／Adjくないはず／[KS-na]ではないはず／Nではないはず。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        },
+        {
+          "kanji": "元気",
+          "kana": "げんき",
+          "meaning": "sehat"
+        }
+      ]
+    },
+    {
+      "id": "b46-018",
+      "patternKey": "hazu",
+      "prompt": "Kunci ruang rapat seharusnya ada di resepsionis.",
+      "answer": "会議室の鍵は受付にあるはずです。",
+      "accepted": [
+        "かいぎしつのかぎはうけつけにあるはずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議室 (かいぎしつ) = ruang rapat; 鍵 (かぎ) = kunci; 受付 (うけつけ) = resepsionis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada. Kata kerja: bentuk biasa + はずです。[KS-i]: bentuk biasa + はずです。[KS-na]: bentuk biasa + な + はずです。Kata benda: kata benda + の + はずです。Negatif: Vないはず／Adjくないはず／[KS-na]ではないはず／Nではないはず。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        },
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "受付",
+          "kana": "うけつけ",
+          "meaning": "resepsionis"
+        }
+      ]
+    },
+    {
+      "id": "b46-019",
+      "patternKey": "hazu-ga-arimasen",
+      "prompt": "Tidak mungkin dia yang sudah berlatih keras kalah.",
+      "answer": "あんなに練習した彼が負けるはずがありません。",
+      "accepted": [
+        "あんなにれんしゅうしたかれがまけるはずがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 練習 (れんしゅう) = latihan; 彼 (かれ) = dia laki-laki; 負けます (まけます) = kalah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin .... Kata kerja: bentuk biasa + はずがありません。[KS-i]: bentuk biasa + はずがありません。[KS-na]: な + はずがありません。Kata benda: の + はずがありません。Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "練習",
+          "kana": "れんしゅう",
+          "meaning": "latihan"
+        },
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "負けます",
+          "kana": "まけます",
+          "meaning": "kalah"
+        }
+      ]
+    },
+    {
+      "id": "b46-020",
+      "patternKey": "hazu-ga-arimasen",
+      "prompt": "Tidak mungkin soal ini sulit.",
+      "answer": "この問題が難しいはずがありません。",
+      "accepted": [
+        "このもんだいがむずかしいはずがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 問題 (もんだい) = soal; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin .... Kata kerja: bentuk biasa + はずがありません。[KS-i]: bentuk biasa + はずがありません。[KS-na]: な + はずがありません。Kata benda: の + はずがありません。Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "soal"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b46-021",
+      "patternKey": "hazu-ga-arimasen",
+      "prompt": "Tidak mungkin perusahaan ternama punya gaji semurah itu.",
+      "answer": "有名な会社がそんな安い給料のはずがありません。",
+      "accepted": [
+        "ゆうめいなかいしゃがそんなやすいきゅうりょうのはずがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 有名 (ゆうめい) = ternama; 会社 (かいしゃ) = perusahaan; 給料 (きゅうりょう) = gaji."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin .... Kata kerja: bentuk biasa + はずがありません。[KS-i]: bentuk biasa + はずがありません。[KS-na]: な + はずがありません。Kata benda: の + はずがありません。Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "ternama"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "給料",
+          "kana": "きゅうりょう",
+          "meaning": "gaji"
+        }
+      ]
+    },
+    {
+      "id": "b46-022",
+      "patternKey": "hazu-ga-arimasen",
+      "prompt": "Tidak mungkin dia melupakan urusan sepenting itu.",
+      "answer": "彼女がそんな大切な用事を忘れるはずがありません。",
+      "accepted": [
+        "かのじょがそんなたいせつなようじをわすれるはずがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼女 (かのじょ) = dia perempuan; 大切 (たいせつ) = penting; 用事 (ようじ) = urusan; 忘れます (わすれます) = melupakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin .... Kata kerja: bentuk biasa + はずがありません。[KS-i]: bentuk biasa + はずがありません。[KS-na]: な + はずがありません。Kata benda: の + はずがありません。Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼女",
+          "kana": "かのじょ",
+          "meaning": "dia perempuan"
+        },
+        {
+          "kanji": "大切",
+          "kana": "たいせつ",
+          "meaning": "penting"
+        },
+        {
+          "kanji": "用事",
+          "kana": "ようじ",
+          "meaning": "urusan"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "melupakan"
+        }
+      ]
+    },
+    {
+      "id": "b46-023",
+      "patternKey": "hazu-ga-arimasen",
+      "prompt": "Tidak mungkin mahasiswa yang belajar setiap hari gagal dalam ujian.",
+      "answer": "毎日勉強している学生が試験に落ちるはずがありません。",
+      "accepted": [
+        "まいにちべんきょうしているがくせいがしけんにおちるはずがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎日 (まいにち) = setiap hari; 勉強 (べんきょう) = belajar; 学生 (がくせい) = mahasiswa; 試験 (しけん) = ujian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin .... Kata kerja: bentuk biasa + はずがありません。[KS-i]: bentuk biasa + はずがありません。[KS-na]: な + はずがありません。Kata benda: の + はずがありません。Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "mahasiswa"
+        },
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        }
+      ]
+    },
+    {
+      "id": "b46-024",
+      "patternKey": "hazu-ga-arimasen",
+      "prompt": "Tidak mungkin peta ini salah.",
+      "answer": "この地図が間違っているはずがありません。",
+      "accepted": [
+        "このちずがまちがっているはずがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地図 (ちず) = peta; 間違い (まちがい) = kesalahan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin .... Kata kerja: bentuk biasa + はずがありません。[KS-i]: bentuk biasa + はずがありません。[KS-na]: な + はずがありません。Kata benda: の + はずがありません。Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "間違い",
+          "kana": "まちがい",
+          "meaning": "kesalahan"
+        }
+      ]
+    },
+    {
+      "id": "b46-025",
+      "patternKey": "wake",
+      "prompt": "Ternyata dia sudah tiga tahun hidup sendiri. Pantas saja jago memasak.",
+      "answer": "彼は三年間一人で暮らしているんですね。料理が得意なわけです。",
+      "accepted": [
+        "かれはさんねんかんひとりでくらしているんですね。りょうりがとくいなわけです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 三年間 (さんねんかん) = tiga tahun; 一人 (ひとり) = sendiri; 得意 (とくい) = jago."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti .... Kesimpulan: V／[KS-i] bentuk biasa + わけです; [KS-na] + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. Penyangkalan sebagian: bentuk biasa + わけではありません; untuk [KS-na]/kata benda gunakan なわけではありません／というわけではありません sesuai susunan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "三年間",
+          "kana": "さんねんかん",
+          "meaning": "tiga tahun"
+        },
+        {
+          "kanji": "一人",
+          "kana": "ひとり",
+          "meaning": "sendiri"
+        },
+        {
+          "kanji": "得意",
+          "kana": "とくい",
+          "meaning": "jago"
+        }
+      ]
+    },
+    {
+      "id": "b46-026",
+      "patternKey": "wake",
+      "prompt": "Ternyata restoran ini selalu antre. Pantas saja populer.",
+      "answer": "この店はいつも行列ができていますね。人気があるわけです。",
+      "accepted": [
+        "このみせはいつもぎょうれつができていますね。にんきがあるわけです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = restoran; 行列 (ぎょうれつ) = antrean; 人気 (にんき) = kepopuleran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti .... Kesimpulan: V／[KS-i] bentuk biasa + わけです; [KS-na] + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. Penyangkalan sebagian: bentuk biasa + わけではありません; untuk [KS-na]/kata benda gunakan なわけではありません／というわけではありません sesuai susunan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "行列",
+          "kana": "ぎょうれつ",
+          "meaning": "antrean"
+        },
+        {
+          "kanji": "人気",
+          "kana": "にんき",
+          "meaning": "kepopuleran"
+        }
+      ]
+    },
+    {
+      "id": "b46-027",
+      "patternKey": "wake",
+      "prompt": "Dia terlambat karena kereta berhenti akibat kecelakaan.",
+      "answer": "彼が遅刻したのは、電車が事故で止まったわけです。",
+      "accepted": [
+        "かれがちこくしたのは、でんしゃがじこでとまったわけです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 遅刻 (ちこく) = terlambat; 電車 (でんしゃ) = kereta; 事故 (じこ) = kecelakaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti .... Kesimpulan: V／[KS-i] bentuk biasa + わけです; [KS-na] + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. Penyangkalan sebagian: bentuk biasa + わけではありません; untuk [KS-na]/kata benda gunakan なわけではありません／というわけではありません sesuai susunan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "遅刻",
+          "kana": "ちこく",
+          "meaning": "terlambat"
+        },
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "事故",
+          "kana": "じこ",
+          "meaning": "kecelakaan"
+        }
+      ]
+    },
+    {
+      "id": "b46-028",
+      "patternKey": "wake",
+      "prompt": "Mahal bukan berarti kualitasnya bagus.",
+      "answer": "値段が高いからといって、品質がいいわけではありません。",
+      "accepted": [
+        "ねだんがたかいからといって、ひんしつがいいわけではありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 値段 (ねだん) = harga; 高い (たかい) = mahal; 品質 (ひんしつ) = kualitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti .... Kesimpulan: V／[KS-i] bentuk biasa + わけです; [KS-na] + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. Penyangkalan sebagian: bentuk biasa + わけではありません; untuk [KS-na]/kata benda gunakan なわけではありません／というわけではありません sesuai susunan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "品質",
+          "kana": "ひんしつ",
+          "meaning": "kualitas"
+        }
+      ]
+    },
+    {
+      "id": "b46-029",
+      "patternKey": "wake",
+      "prompt": "Bisa berbicara bahasa Jepang bukan berarti bisa menulis kanji.",
+      "answer": "日本語が話せるからといって、漢字が書けるわけではありません。",
+      "accepted": [
+        "にほんごがはなせるからといって、かんじがかけるわけではありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 漢字 (かんじ) = kanji; 書けます (かけます) = bisa menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti .... Kesimpulan: V／[KS-i] bentuk biasa + わけです; [KS-na] + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. Penyangkalan sebagian: bentuk biasa + わけではありません; untuk [KS-na]/kata benda gunakan なわけではありません／というわけではありません sesuai susunan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "漢字",
+          "kana": "かんじ",
+          "meaning": "kanji"
+        },
+        {
+          "kanji": "書けます",
+          "kana": "かけます",
+          "meaning": "bisa menulis"
+        }
+      ]
+    },
+    {
+      "id": "b46-030",
+      "patternKey": "wake",
+      "prompt": "Ternyata dia mendapatkan hadiah dalam lomba. Pantas saja sangat senang.",
+      "answer": "彼はコンテストで賞をもらったんですね。大喜びなわけです。",
+      "accepted": [
+        "かれはこんてすとでしょうをもらったんですね。おおよろこびなわけです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コンテスト = lomba; 賞 (しょう) = hadiah; 大喜び (おおよろこび) = sangat senang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti .... Kesimpulan: V／[KS-i] bentuk biasa + わけです; [KS-na] + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. Penyangkalan sebagian: bentuk biasa + わけではありません; untuk [KS-na]/kata benda gunakan なわけではありません／というわけではありません sesuai susunan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コンテスト",
+          "kana": "コンテスト",
+          "meaning": "lomba"
+        },
+        {
+          "kanji": "賞",
+          "kana": "しょう",
+          "meaning": "hadiah"
+        },
+        {
+          "kanji": "大喜び",
+          "kana": "おおよろこび",
+          "meaning": "sangat senang"
+        }
+      ]
+    }
+  ]
+}

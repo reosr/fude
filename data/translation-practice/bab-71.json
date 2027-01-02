@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 71,
+  "title": "Kosakata N3 13: Tubuh, Lingkungan, dan Hubungan Sosial",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 3,
+      "lesson-4": 2,
+      "lesson-5": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Tubuh dan kesehatan",
+      "grammarIndex": 0,
+      "sourcePattern": "Tubuh dan kesehatan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Pertanian dan kehidupan pedesaan",
+      "grammarIndex": 1,
+      "sourcePattern": "Pertanian dan kehidupan pedesaan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Alam, lingkungan, dan perubahan",
+      "grammarIndex": 2,
+      "sourcePattern": "Alam, lingkungan, dan perubahan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Tindakan, pekerjaan, dan pengelolaan benda",
+      "grammarIndex": 3,
+      "sourcePattern": "Tindakan, pekerjaan, dan pengelolaan benda"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Perasaan, sikap, dan hubungan",
+      "grammarIndex": 4,
+      "sourcePattern": "Perasaan, sikap, dan hubungan"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Komunikasi, perdebatan, dan tren",
+      "grammarIndex": 5,
+      "sourcePattern": "Komunikasi, perdebatan, dan tren"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b71-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dokter mengoperasi jantung pasien.",
+      "answer": "医者は患者の心臓を手術した。",
+      "accepted": [
+        "いしゃはかんじゃのしんぞうをしゅじゅつした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 心臓 (しんぞう) = jantung; 手術する (しゅじゅつする) = melakukan operasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/tenaga medis] は + [Pasien] を + 手術する（しゅじゅつする／melakukan operasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "心臓",
+          "kana": "しんぞう",
+          "meaning": "jantung"
+        },
+        {
+          "kanji": "手術する",
+          "kana": "しゅじゅつする",
+          "meaning": "melakukan operasi"
+        }
+      ]
+    },
+    {
+      "id": "b71-002",
+      "patternKey": "lesson-0",
+      "prompt": "Setelah jatuh, tulang di dadanya terasa sakit.",
+      "answer": "転んでから、胸の骨が痛む。",
+      "accepted": [
+        "ころんでから、むねのほねがいたむ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 胸 (むね) = dada; 骨 (ほね) = tulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/tenaga medis] は + [Pasien] を + 手術する（しゅじゅつする／melakukan operasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "胸",
+          "kana": "むね",
+          "meaning": "dada"
+        },
+        {
+          "kanji": "骨",
+          "kana": "ほね",
+          "meaning": "tulang"
+        }
+      ]
+    },
+    {
+      "id": "b71-003",
+      "patternKey": "lesson-0",
+      "prompt": "Sebelum operasi perutnya, dia merasa gugup.",
+      "answer": "腹の手術をする前に、彼は緊張していた。",
+      "accepted": [
+        "はらのしゅじゅつをするまえに、かれはきんちょうしていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 腹 (はら) = perut; 手術する (しゅじゅつする) = melakukan operasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/tenaga medis] は + [Pasien] を + 手術する（しゅじゅつする／melakukan operasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "腹",
+          "kana": "はら",
+          "meaning": "perut"
+        },
+        {
+          "kanji": "手術する",
+          "kana": "しゅじゅつする",
+          "meaning": "melakukan operasi"
+        }
+      ]
+    },
+    {
+      "id": "b71-004",
+      "patternKey": "lesson-1",
+      "prompt": "Keluarga petani itu memiliki ladang yang luas di padang.",
+      "answer": "あの農家は原に広い畑を持っている。",
+      "accepted": [
+        "あののうかははらにひろいはたけをもっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 農家 (のうか) = keluarga petani; 原 (はら) = padang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 農家（のうか／keluarga atau usaha pertanian）を + 継ぐ（つぐ／meneruskan atau mewarisi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "農家",
+          "kana": "のうか",
+          "meaning": "keluarga petani"
+        },
+        {
+          "kanji": "原",
+          "kana": "はら",
+          "meaning": "padang"
+        }
+      ]
+    },
+    {
+      "id": "b71-005",
+      "patternKey": "lesson-1",
+      "prompt": "Para petani mengunjungi keluarga petani itu lalu mendengarkan ceritanya.",
+      "answer": "農民たちは農家を訪ねて話を聞いた。",
+      "accepted": [
+        "のうみんたちはのうかをたずねてはなしをきいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 農民 (のうみん) = petani; 農家 (のうか) = keluarga petani."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 農家（のうか／keluarga atau usaha pertanian）を + 継ぐ（つぐ／meneruskan atau mewarisi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "農民",
+          "kana": "のうみん",
+          "meaning": "petani"
+        },
+        {
+          "kanji": "農家",
+          "kana": "のうか",
+          "meaning": "keluarga petani"
+        }
+      ]
+    },
+    {
+      "id": "b71-006",
+      "patternKey": "lesson-2",
+      "prompt": "Di tepi teluk, abu gunung berapi menumpuk.",
+      "answer": "湾の岸に火山の灰が積もった。",
+      "accepted": [
+        "わんのきしにかざんのはいがつもった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 湾 (わん) = teluk; 灰 (はい) = abu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "湾（わん／teluk）の + 景色（けしき／pemandangan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "湾",
+          "kana": "わん",
+          "meaning": "teluk"
+        },
+        {
+          "kanji": "灰",
+          "kana": "はい",
+          "meaning": "abu"
+        }
+      ]
+    },
+    {
+      "id": "b71-007",
+      "patternKey": "lesson-2",
+      "prompt": "Nyala api membesar dan kayu-kayu terbakar hebat.",
+      "answer": "炎が上がり、木が激しく燃えている。",
+      "accepted": [
+        "ほのおがあがり、きがはげしくもえている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 炎 (ほのお) = nyala api; 燃える (もえる) = terbakar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "湾（わん／teluk）の + 景色（けしき／pemandangan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "炎",
+          "kana": "ほのお",
+          "meaning": "nyala api"
+        },
+        {
+          "kanji": "燃える",
+          "kana": "もえる",
+          "meaning": "terbakar"
+        }
+      ]
+    },
+    {
+      "id": "b71-008",
+      "patternKey": "lesson-2",
+      "prompt": "Debu menempel pada bulu burung.",
+      "answer": "鳥の羽に埃がついた。",
+      "accepted": [
+        "とりのはねにほこりがついた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 羽 (はね) = bulu; 埃 (ほこり) = debu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "湾（わん／teluk）の + 景色（けしき／pemandangan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "羽",
+          "kana": "はね",
+          "meaning": "bulu"
+        },
+        {
+          "kanji": "埃",
+          "kana": "ほこり",
+          "meaning": "debu"
+        }
+      ]
+    },
+    {
+      "id": "b71-009",
+      "patternKey": "lesson-3",
+      "prompt": "Setelah menyisakan sedikit makanan, dia mengantar nenek dengan mobil.",
+      "answer": "食事を少し残したあと、祖母を車に乗せて送った。",
+      "accepted": [
+        "しょくじをすこしのこしたあと、そぼをくるまにのせておくった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 残す (のこす) = menyisakan; 乗せる (のせる) = membawa penumpang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 料理（りょうり／masakan）を + 残す（のこす／menyisakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "残す",
+          "kana": "のこす",
+          "meaning": "menyisakan"
+        },
+        {
+          "kanji": "乗せる",
+          "kana": "のせる",
+          "meaning": "membawa penumpang"
+        }
+      ]
+    },
+    {
+      "id": "b71-010",
+      "patternKey": "lesson-3",
+      "prompt": "Dia menopang atap dengan tiang lalu memasang kain di dinding.",
+      "answer": "柱で屋根を支え、壁に布を張った。",
+      "accepted": [
+        "はしらでやねをささえ、かべにぬのをはった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 支える (ささえる) = menopang; 張る (はる) = memasang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 料理（りょうり／masakan）を + 残す（のこす／menyisakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "支える",
+          "kana": "ささえる",
+          "meaning": "menopang"
+        },
+        {
+          "kanji": "張る",
+          "kana": "はる",
+          "meaning": "memasang"
+        }
+      ]
+    },
+    {
+      "id": "b71-011",
+      "patternKey": "lesson-3",
+      "prompt": "Dia merobek kertas, membaginya menjadi dua, lalu tanpa sengaja memecahkan mangkuk.",
+      "answer": "紙を破って二つに分け、誤って茶碗を割った。",
+      "accepted": [
+        "かみをやぶってふたつにわけ、あやまってちゃわんをわった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 破る (やぶる) = merobek; 割る (わる) = memecahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 料理（りょうり／masakan）を + 残す（のこす／menyisakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "破る",
+          "kana": "やぶる",
+          "meaning": "merobek"
+        },
+        {
+          "kanji": "割る",
+          "kana": "わる",
+          "meaning": "memecahkan"
+        }
+      ]
+    },
+    {
+      "id": "b71-012",
+      "patternKey": "lesson-4",
+      "prompt": "Mendengar kabar yang menggembirakan, ibu tersenyum dengan perasaan senang.",
+      "answer": "喜びの知らせに、愉快な気持ちで母は微笑んだ。",
+      "accepted": [
+        "よろこびのしらせに、ゆかいなきもちではははほほえんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 喜び (よろこび) = kegembiraan; 微笑む (ほほえむ) = tersenyum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Pihak/hal yang ditanggapi] に + 優しく（やさしく／dengan lembut）+ 微笑む（ほほえむ／tersenyum）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "喜び",
+          "kana": "よろこび",
+          "meaning": "kegembiraan"
+        },
+        {
+          "kanji": "微笑む",
+          "kana": "ほほえむ",
+          "meaning": "tersenyum"
+        }
+      ]
+    },
+    {
+      "id": "b71-013",
+      "patternKey": "lesson-4",
+      "prompt": "Bahkan setelah perpisahan yang lama, dia tidak kehilangan kebanggaannya.",
+      "answer": "長い別れの後でも、彼は誇りを失わなかった。",
+      "accepted": [
+        "ながいわかれのあとでも、かれはほこりをうしなわなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 別れ (わかれ) = perpisahan; 誇り (ほこり) = kebanggaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Pihak/hal yang ditanggapi] に + 優しく（やさしく／dengan lembut）+ 微笑む（ほほえむ／tersenyum）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "別れ",
+          "kana": "わかれ",
+          "meaning": "perpisahan"
+        },
+        {
+          "kanji": "誇り",
+          "kana": "ほこり",
+          "meaning": "kebanggaan"
+        }
+      ]
+    },
+    {
+      "id": "b71-014",
+      "patternKey": "lesson-5",
+      "prompt": "Karena saling mengucapkan hinaan, keduanya berdebat lama.",
+      "answer": "悪口を言い合って、二人は長く論争した。",
+      "accepted": [
+        "わるくちをいいあって、ふたりはながくろんそうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 悪口 (わるくち) = hinaan; 論争する (ろんそうする) = berdebat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Orang yang dibicarakan] の + 悪口（わるくち／hinaan atau keburukan seseorang）を + 言う（いう／mengatakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "悪口",
+          "kana": "わるくち",
+          "meaning": "hinaan"
+        },
+        {
+          "kanji": "論争する",
+          "kana": "ろんそうする",
+          "meaning": "berdebat"
+        }
+      ]
+    },
+    {
+      "id": "b71-015",
+      "patternKey": "lesson-5",
+      "prompt": "Ketika pakaian baru menjadi populer, para pelanggan berdebat tentang baik buruknya.",
+      "answer": "新しい服が流行すると、客たちがその良し悪しで論争した。",
+      "accepted": [
+        "あたらしいふくがりゅうこうすると、きゃくたちがそのよしあしでろんそうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 流行する (りゅうこうする) = menjadi populer; 論争する (ろんそうする) = berdebat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Orang yang dibicarakan] の + 悪口（わるくち／hinaan atau keburukan seseorang）を + 言う（いう／mengatakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "流行する",
+          "kana": "りゅうこうする",
+          "meaning": "menjadi populer"
+        },
+        {
+          "kanji": "論争する",
+          "kana": "ろんそうする",
+          "meaning": "berdebat"
+        }
+      ]
+    }
+  ]
+}

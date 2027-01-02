@@ -1,0 +1,1155 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 34,
+  "title": "Cara, Urutan, dan Kondisi Tanpa Melakukan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "toori-ni": 6,
+      "ato-de": 6,
+      "te-houhou": 6,
+      "naide": 6,
+      "toori-ni-ruikei": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "toori-ni",
+      "label": "Vた形／Nの + とおりに",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti ..."
+    },
+    {
+      "key": "ato-de",
+      "label": "Vた形／Nの + あとで",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N"
+    },
+    {
+      "key": "te-houhou",
+      "label": "Vて + V2（cara／keadaan）",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1"
+    },
+    {
+      "key": "naide",
+      "label": "Vないで + V2",
+      "grammarIndex": 3,
+      "sourcePattern": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1"
+    },
+    {
+      "key": "toori-ni-ruikei",
+      "label": "V辞書形／Vてある + とおりに",
+      "grammarIndex": 4,
+      "sourcePattern": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b34-001",
+      "patternKey": "toori-ni",
+      "prompt": "Tolong isi formulir sesuai penjelasan petugas.",
+      "answer": "係の人の説明のとおりに、用紙に記入してください。",
+      "accepted": [
+        "かかりのひとのせつめいのとおりに、ようしにきにゅうしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 係 (かかり) = petugas; 説明 (せつめい) = penjelasan; 用紙 (ようし) = formulir; 記入 (きにゅう) = mengisi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti .... Kata kerja bentuk た + とおりに + tindakan utama。Kata benda + の + とおりに + tindakan utama。Contoh: 先生が言ったとおりに; 説明書のとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "係",
+          "kana": "かかり",
+          "meaning": "petugas"
+        },
+        {
+          "kanji": "説明",
+          "kana": "せつめい",
+          "meaning": "penjelasan"
+        },
+        {
+          "kanji": "用紙",
+          "kana": "ようし",
+          "meaning": "formulir"
+        },
+        {
+          "kanji": "記入",
+          "kana": "きにゅう",
+          "meaning": "mengisi"
+        }
+      ]
+    },
+    {
+      "id": "b34-002",
+      "patternKey": "toori-ni",
+      "prompt": "Saya membuat kue sesuai resep nenek.",
+      "answer": "祖母のレシピのとおりに、ケーキを作りました。",
+      "accepted": [
+        "そぼのれしぴのとおりに、けーきをつくりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖母 (そぼ) = nenek; 作ります (つくります) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti .... Kata kerja bentuk た + とおりに + tindakan utama。Kata benda + の + とおりに + tindakan utama。Contoh: 先生が言ったとおりに; 説明書のとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖母",
+          "kana": "そぼ",
+          "meaning": "nenek"
+        },
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        }
+      ]
+    },
+    {
+      "id": "b34-003",
+      "patternKey": "toori-ni",
+      "prompt": "Sesuai jadwal, bus tiba jam enam.",
+      "answer": "時刻表のとおりに、バスは六時に来ました。",
+      "accepted": [
+        "じこくひょうのとおりに、ばすはろくじにきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時刻表 (じこくひょう) = jadwal keberangkatan; 六時 (ろくじ) = jam enam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti .... Kata kerja bentuk た + とおりに + tindakan utama。Kata benda + の + とおりに + tindakan utama。Contoh: 先生が言ったとおりに; 説明書のとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時刻表",
+          "kana": "じこくひょう",
+          "meaning": "jadwal keberangkatan"
+        },
+        {
+          "kanji": "六時",
+          "kana": "ろくじ",
+          "meaning": "jam enam"
+        }
+      ]
+    },
+    {
+      "id": "b34-004",
+      "patternKey": "toori-ni",
+      "prompt": "Tolong lipat baju sesuai yang diajarkan ibu.",
+      "answer": "母が教えたとおりに、服を折ってください。",
+      "accepted": [
+        "ははがおしえたとおりに、ふくをおってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 服 (ふく) = baju; 折ります (おります) = melipat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti .... Kata kerja bentuk た + とおりに + tindakan utama。Kata benda + の + とおりに + tindakan utama。Contoh: 先生が言ったとおりに; 説明書のとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "服",
+          "kana": "ふく",
+          "meaning": "baju"
+        },
+        {
+          "kanji": "折ります",
+          "kana": "おります",
+          "meaning": "melipat"
+        }
+      ]
+    },
+    {
+      "id": "b34-005",
+      "patternKey": "toori-ni",
+      "prompt": "Tolong susun kursi sesuai gambar yang saya tunjukkan.",
+      "answer": "私が見せた図のとおりに、椅子を並べてください。",
+      "accepted": [
+        "わたしがみせたずのとおりに、いすをならべてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図 (ず) = gambar; 椅子 (いす) = kursi; 並べます (ならべます) = menyusun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti .... Kata kerja bentuk た + とおりに + tindakan utama。Kata benda + の + とおりに + tindakan utama。Contoh: 先生が言ったとおりに; 説明書のとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図",
+          "kana": "ず",
+          "meaning": "gambar"
+        },
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "並べます",
+          "kana": "ならべます",
+          "meaning": "menyusun"
+        }
+      ]
+    },
+    {
+      "id": "b34-006",
+      "patternKey": "toori-ni",
+      "prompt": "Saya meminum obat ini sesuai yang tertulis di kotak.",
+      "answer": "箱に書かれたとおりに、この薬を飲みました。",
+      "accepted": [
+        "はこにかかれたとおりに、このくすりをのみました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 箱 (はこ) = kotak; 薬 (くすり) = obat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti .... Kata kerja bentuk た + とおりに + tindakan utama。Kata benda + の + とおりに + tindakan utama。Contoh: 先生が言ったとおりに; 説明書のとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "箱",
+          "kana": "はこ",
+          "meaning": "kotak"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        }
+      ]
+    },
+    {
+      "id": "b34-007",
+      "patternKey": "ato-de",
+      "prompt": "Setelah makan siang, kami berdiskusi tentang proyek.",
+      "answer": "昼ご飯を食べたあとで、プロジェクトについて話し合いました。",
+      "accepted": [
+        "ひるごはんをたべたあとで、ぷろじぇくとについてはなしあいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昼ご飯 (ひるごはん) = makan siang; 話し合います (はなしあいます) = berdiskusi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N. Kata kerja bentuk た + あとで + tindakan berikutnya。Kata benda + の + あとで + tindakan berikutnya。Contoh: ご飯を食べたあとで; 仕事のあとで。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昼ご飯",
+          "kana": "ひるごはん",
+          "meaning": "makan siang"
+        },
+        {
+          "kanji": "話し合います",
+          "kana": "はなしあいます",
+          "meaning": "berdiskusi"
+        }
+      ]
+    },
+    {
+      "id": "b34-008",
+      "patternKey": "ato-de",
+      "prompt": "Setelah pulang sekolah, saya berlatih piano.",
+      "answer": "学校から帰ったあとで、ピアノを練習しました。",
+      "accepted": [
+        "がっこうからかえったあとで、ぴあのをれんしゅうしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 帰ります (かえります) = pulang; ピアノ = piano."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N. Kata kerja bentuk た + あとで + tindakan berikutnya。Kata benda + の + あとで + tindakan berikutnya。Contoh: ご飯を食べたあとで; 仕事のあとで。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        }
+      ]
+    },
+    {
+      "id": "b34-009",
+      "patternKey": "ato-de",
+      "prompt": "Setelah film berakhir, kami pergi makan malam.",
+      "answer": "映画が終わったあとで、晩ご飯を食べに行きました。",
+      "accepted": [
+        "えいががおわったあとで、ばんごはんをたべにいきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; 終わります (おわります) = berakhir; 晩ご飯 (ばんごはん) = makan malam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N. Kata kerja bentuk た + あとで + tindakan berikutnya。Kata benda + の + あとで + tindakan berikutnya。Contoh: ご飯を食べたあとで; 仕事のあとで。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "終わります",
+          "kana": "おわります",
+          "meaning": "berakhir"
+        },
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        }
+      ]
+    },
+    {
+      "id": "b34-010",
+      "patternKey": "ato-de",
+      "prompt": "Setelah pekerjaan selesai, saya berencana berenang.",
+      "answer": "仕事のあとで、プールへ泳ぎに行くつもりです。",
+      "accepted": [
+        "しごとのあとで、ぷーるへおよぎにいくつもりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 泳ぎます (およぎます) = berenang; つもり = berencana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N. Kata kerja bentuk た + あとで + tindakan berikutnya。Kata benda + の + あとで + tindakan berikutnya。Contoh: ご飯を食べたあとで; 仕事のあとで。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "泳ぎます",
+          "kana": "およぎます",
+          "meaning": "berenang"
+        },
+        {
+          "kanji": "つもり",
+          "kana": "つもり",
+          "meaning": "berencana"
+        }
+      ]
+    },
+    {
+      "id": "b34-011",
+      "patternKey": "ato-de",
+      "prompt": "Setelah meminum obat, saya langsung tidur.",
+      "answer": "薬を飲んだあとで、すぐ寝ました。",
+      "accepted": [
+        "くすりをのんだあとで、すぐねました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; すぐ = langsung/segera."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N. Kata kerja bentuk た + あとで + tindakan berikutnya。Kata benda + の + あとで + tindakan berikutnya。Contoh: ご飯を食べたあとで; 仕事のあとで。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "すぐ",
+          "kana": "すぐ",
+          "meaning": "langsung/segera"
+        }
+      ]
+    },
+    {
+      "id": "b34-012",
+      "patternKey": "ato-de",
+      "prompt": "Setelah rapat pagi, direktur mengunjungi pabrik.",
+      "answer": "朝の会議のあとで、社長は工場を訪ねました。",
+      "accepted": [
+        "あさのかいぎのあとで、しゃちょうはこうじょうをおとずねました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議 (かいぎ) = rapat; 社長 (しゃちょう) = direktur; 工場 (こうじょう) = pabrik; 訪ねます (おとずねます) = mengunjungi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vた形／Nの + あとで — Setelah V / setelah N. Kata kerja bentuk た + あとで + tindakan berikutnya。Kata benda + の + あとで + tindakan berikutnya。Contoh: ご飯を食べたあとで; 仕事のあとで。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "工場",
+          "kana": "こうじょう",
+          "meaning": "pabrik"
+        },
+        {
+          "kanji": "訪ねます",
+          "kana": "おとずねます",
+          "meaning": "mengunjungi"
+        }
+      ]
+    },
+    {
+      "id": "b34-013",
+      "patternKey": "te-houhou",
+      "prompt": "Tolong buka kaleng ini dengan memakai gunting.",
+      "answer": "はさみを使って、この缶を開けてください。",
+      "accepted": [
+        "はさみをつかって、このかんをあけてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: はさみ = gunting; 缶 (かん) = kaleng; 開けます (あけます) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1. Kata kerja pertama bentuk て + kata kerja kedua。V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2.Contoh: はしを使って食べます／めがねをかけて本を読みます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "はさみ",
+          "kana": "はさみ",
+          "meaning": "gunting"
+        },
+        {
+          "kanji": "缶",
+          "kana": "かん",
+          "meaning": "kaleng"
+        },
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "membuka"
+        }
+      ]
+    },
+    {
+      "id": "b34-014",
+      "patternKey": "te-houhou",
+      "prompt": "Ibu memasak sambil mendengarkan radio.",
+      "answer": "母はラジオを聞いて、料理を作っています。",
+      "accepted": [
+        "はははらじおをきいて、りょうりをつくっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ラジオ = radio; 料理 (りょうり) = masakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1. Kata kerja pertama bentuk て + kata kerja kedua。V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2.Contoh: はしを使って食べます／めがねをかけて本を読みます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ラジオ",
+          "kana": "ラジオ",
+          "meaning": "radio"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        }
+      ]
+    },
+    {
+      "id": "b34-015",
+      "patternKey": "te-houhou",
+      "prompt": "Saya pergi ke sekolah dengan naik bus.",
+      "answer": "バスに乗って、学校へ行きます。",
+      "accepted": [
+        "ばすにのって、がっこうへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 乗ります (のります) = naik; 学校 (がっこう) = sekolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1. Kata kerja pertama bentuk て + kata kerja kedua。V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2.Contoh: はしを使って食べます／めがねをかけて本を読みます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "naik"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        }
+      ]
+    },
+    {
+      "id": "b34-016",
+      "patternKey": "te-houhou",
+      "prompt": "Ibu menggendong bayi sambil bernyanyi.",
+      "answer": "赤ちゃんを抱いて、歌を歌っていました。",
+      "accepted": [
+        "あかちゃんをだいて、うたをうたっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 赤ちゃん (あかちゃん) = bayi; 抱きます (だきます) = menggendong; 歌います (うたいます) = bernyanyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1. Kata kerja pertama bentuk て + kata kerja kedua。V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2.Contoh: はしを使って食べます／めがねをかけて本を読みます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "赤ちゃん",
+          "kana": "あかちゃん",
+          "meaning": "bayi"
+        },
+        {
+          "kanji": "抱きます",
+          "kana": "だきます",
+          "meaning": "menggendong"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "bernyanyi"
+        }
+      ]
+    },
+    {
+      "id": "b34-017",
+      "patternKey": "te-houhou",
+      "prompt": "Saya mencari alamat dengan membuka peta di ponsel.",
+      "answer": "携帯で地図を開いて、住所を探しました。",
+      "accepted": [
+        "けいたいでちずをひらいて、じゅうしょをさがしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 携帯 (けいたい) = ponsel; 地図 (ちず) = peta; 住所 (じゅうしょ) = alamat; 探します (さがします) = mencari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1. Kata kerja pertama bentuk て + kata kerja kedua。V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2.Contoh: はしを使って食べます／めがねをかけて本を読みます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "住所",
+          "kana": "じゅうしょ",
+          "meaning": "alamat"
+        },
+        {
+          "kanji": "探します",
+          "kana": "さがします",
+          "meaning": "mencari"
+        }
+      ]
+    },
+    {
+      "id": "b34-018",
+      "patternKey": "te-houhou",
+      "prompt": "Saya memakai mantel lalu keluar rumah.",
+      "answer": "コートを着て、外へ出ました。",
+      "accepted": [
+        "こーとをきて、そとへでました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コート = mantel; 着ます (きます) = memakai; 外 (そと) = luar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて、V2（cara／keadaan saat melakukan tindakan） — Melakukan V2 dengan cara/dalam keadaan V1. Kata kerja pertama bentuk て + kata kerja kedua。V1て + V2: V1 menerangkan cara, alat, atau keadaan yang menyertai V2.Contoh: はしを使って食べます／めがねをかけて本を読みます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コート",
+          "kana": "コート",
+          "meaning": "mantel"
+        },
+        {
+          "kanji": "着ます",
+          "kana": "きます",
+          "meaning": "memakai"
+        },
+        {
+          "kanji": "外",
+          "kana": "そと",
+          "meaning": "luar"
+        }
+      ]
+    },
+    {
+      "id": "b34-019",
+      "patternKey": "naide",
+      "prompt": "Dia meninggalkan rumah tanpa mengunci pintu.",
+      "answer": "彼は鍵をかけないで、家を出ました。",
+      "accepted": [
+        "かれはかぎをかけないで、いえをでました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍵 (かぎ) = kunci; かけます = mengunci; 家 (いえ) = rumah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1. Kata kerja bentuk ない (hapus い) + で + tindakan utama。Contoh: 食べない → 食べないで; 行かない → 行かないで; しない → しないで; 来ない → 来ないで。Subjek yang sama biasanya melakukan V2 tanpa melakukan V1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "かけます",
+          "kana": "かけます",
+          "meaning": "mengunci"
+        },
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        }
+      ]
+    },
+    {
+      "id": "b34-020",
+      "patternKey": "naide",
+      "prompt": "Saya menyelesaikan soal tanpa melihat buku.",
+      "answer": "本を見ないで、問題を解きました。",
+      "accepted": [
+        "ほんをみないで、もんだいをときました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; 問題 (もんだい) = soal; 解きます (ときます) = menyelesaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1. Kata kerja bentuk ない (hapus い) + で + tindakan utama。Contoh: 食べない → 食べないで; 行かない → 行かないで; しない → しないで; 来ない → 来ないで。Subjek yang sama biasanya melakukan V2 tanpa melakukan V1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "soal"
+        },
+        {
+          "kanji": "解きます",
+          "kana": "ときます",
+          "meaning": "menyelesaikan"
+        }
+      ]
+    },
+    {
+      "id": "b34-021",
+      "patternKey": "naide",
+      "prompt": "Anak itu tidur tanpa menggosok gigi.",
+      "answer": "あの子は歯を磨かないで、寝てしまいました。",
+      "accepted": [
+        "あのこははをみがかないで、ねてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 歯 (は) = gigi; 磨きます (みがきます) = menggosok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1. Kata kerja bentuk ない (hapus い) + で + tindakan utama。Contoh: 食べない → 食べないで; 行かない → 行かないで; しない → しないで; 来ない → 来ないで。Subjek yang sama biasanya melakukan V2 tanpa melakukan V1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "歯",
+          "kana": "は",
+          "meaning": "gigi"
+        },
+        {
+          "kanji": "磨きます",
+          "kana": "みがきます",
+          "meaning": "menggosok"
+        }
+      ]
+    },
+    {
+      "id": "b34-022",
+      "patternKey": "naide",
+      "prompt": "Saya makan siang tanpa mencuci tangan.",
+      "answer": "手を洗わないで、昼ご飯を食べました。",
+      "accepted": [
+        "てをあらわないで、ひるごはんをたべました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手 (て) = tangan; 洗います (あらいます) = mencuci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1. Kata kerja bentuk ない (hapus い) + で + tindakan utama。Contoh: 食べない → 食べないで; 行かない → 行かないで; しない → しないで; 来ない → 来ないで。Subjek yang sama biasanya melakukan V2 tanpa melakukan V1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手",
+          "kana": "て",
+          "meaning": "tangan"
+        },
+        {
+          "kanji": "洗います",
+          "kana": "あらいます",
+          "meaning": "mencuci"
+        }
+      ]
+    },
+    {
+      "id": "b34-023",
+      "patternKey": "naide",
+      "prompt": "Dia keluar ruangan tanpa mematikan AC.",
+      "answer": "彼はエアコンを消さないで、部屋を出ました。",
+      "accepted": [
+        "かれはえあこんをけさないで、へやをでました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エアコン = AC; 消します (けします) = mematikan; 部屋 (へや) = ruangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1. Kata kerja bentuk ない (hapus い) + で + tindakan utama。Contoh: 食べない → 食べないで; 行かない → 行かないで; しない → しないで; 来ない → 来ないで。Subjek yang sama biasanya melakukan V2 tanpa melakukan V1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "AC"
+        },
+        {
+          "kanji": "消します",
+          "kana": "けします",
+          "meaning": "mematikan"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "ruangan"
+        }
+      ]
+    },
+    {
+      "id": "b34-024",
+      "patternKey": "naide",
+      "prompt": "Dia menjawab tanpa berpikir lama.",
+      "answer": "彼は長く考えないで、答えました。",
+      "accepted": [
+        "かれはながくかんがえないで、こたえました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 長く (ながく) = lama; 考えます (かんがえます) = berpikir; 答えます (こたえます) = menjawab."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Vないで、V2 — Melakukan V2 tanpa melakukan V1. Kata kerja bentuk ない (hapus い) + で + tindakan utama。Contoh: 食べない → 食べないで; 行かない → 行かないで; しない → しないで; 来ない → 来ないで。Subjek yang sama biasanya melakukan V2 tanpa melakukan V1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "長く",
+          "kana": "ながく",
+          "meaning": "lama"
+        },
+        {
+          "kanji": "考えます",
+          "kana": "かんがえます",
+          "meaning": "berpikir"
+        },
+        {
+          "kanji": "答えます",
+          "kana": "こたえます",
+          "meaning": "menjawab"
+        }
+      ]
+    },
+    {
+      "id": "b34-025",
+      "patternKey": "toori-ni-ruikei",
+      "prompt": "Saya menggunakan komputer sesuai yang diajarkan senior.",
+      "answer": "先輩が教えるとおりに、パソコンを使っています。",
+      "accepted": [
+        "せんぱいがおしえるとおりに、ぱそこんをつかっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先輩 (せんぱい) = senior; 教えます (おしえます) = mengajarkan; パソコン = komputer."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis. Kata kerja bentuk kamus + とおりに。Kata kerja bentuk てある + とおりに。Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "mengajarkan"
+        },
+        {
+          "kanji": "パソコン",
+          "kana": "パソコン",
+          "meaning": "komputer"
+        }
+      ]
+    },
+    {
+      "id": "b34-026",
+      "patternKey": "toori-ni-ruikei",
+      "prompt": "Saya berolahraga setiap pagi sesuai yang dikatakan dokter.",
+      "answer": "医者が言うとおりに、毎朝運動しています。",
+      "accepted": [
+        "いしゃがいうとおりに、まいあさうんどうしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 医者 (いしゃ) = dokter; 毎朝 (まいあさ) = setiap pagi; 運動 (うんどう) = olahraga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis. Kata kerja bentuk kamus + とおりに。Kata kerja bentuk てある + とおりに。Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "医者",
+          "kana": "いしゃ",
+          "meaning": "dokter"
+        },
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "運動",
+          "kana": "うんどう",
+          "meaning": "olahraga"
+        }
+      ]
+    },
+    {
+      "id": "b34-027",
+      "patternKey": "toori-ni-ruikei",
+      "prompt": "Tolong nyanyikan lagu ini sesuai yang tertulis di lirik.",
+      "answer": "歌詞に書いてあるとおりに、この歌を歌ってください。",
+      "accepted": [
+        "かしにかいてあるとおりに、このうたをうたってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 歌詞 (かし) = lirik; 歌 (うた) = lagu; 歌います (うたいます) = menyanyikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis. Kata kerja bentuk kamus + とおりに。Kata kerja bentuk てある + とおりに。Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "歌詞",
+          "kana": "かし",
+          "meaning": "lirik"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "menyanyikan"
+        }
+      ]
+    },
+    {
+      "id": "b34-028",
+      "patternKey": "toori-ni-ruikei",
+      "prompt": "Tolong ikuti urutan sesuai yang tertulis di papan pengumuman.",
+      "answer": "掲示板に書いてあるとおりに、順番を守ってください。",
+      "accepted": [
+        "けいじばんにかいてあるとおりに、じゅんばんをまもってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 掲示板 (けいじばん) = papan pengumuman; 順番 (じゅんばん) = urutan; 守ります (まもります) = menaati/menjaga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis. Kata kerja bentuk kamus + とおりに。Kata kerja bentuk てある + とおりに。Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "掲示板",
+          "kana": "けいじばん",
+          "meaning": "papan pengumuman"
+        },
+        {
+          "kanji": "順番",
+          "kana": "じゅんばん",
+          "meaning": "urutan"
+        },
+        {
+          "kanji": "守ります",
+          "kana": "まもります",
+          "meaning": "menaati/menjaga"
+        }
+      ]
+    },
+    {
+      "id": "b34-029",
+      "patternKey": "toori-ni-ruikei",
+      "prompt": "Tolong masukkan angka sesuai yang tertulis di layar.",
+      "answer": "画面に書いてあるとおりに、数字を入れてください。",
+      "accepted": [
+        "がめんにかいてあるとおりに、すうじをいれてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 画面 (がめん) = layar; 数字 (すうじ) = angka; 入れます (いれます) = memasukkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis. Kata kerja bentuk kamus + とおりに。Kata kerja bentuk てある + とおりに。Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "画面",
+          "kana": "がめん",
+          "meaning": "layar"
+        },
+        {
+          "kanji": "数字",
+          "kana": "すうじ",
+          "meaning": "angka"
+        },
+        {
+          "kanji": "入れます",
+          "kana": "いれます",
+          "meaning": "memasukkan"
+        }
+      ]
+    },
+    {
+      "id": "b34-030",
+      "patternKey": "toori-ni-ruikei",
+      "prompt": "Saya bermain gitar sesuai yang diajarkan kakak perempuan.",
+      "answer": "姉が教えるとおりに、ギターを弾いています。",
+      "accepted": [
+        "あねがおしえるとおりに、ぎたーをひいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; ギター = gitar; 弾きます (ひきます) = memainkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis. Kata kerja bentuk kamus + とおりに。Kata kerja bentuk てある + とおりに。Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "ギター",
+          "kana": "ギター",
+          "meaning": "gitar"
+        },
+        {
+          "kanji": "弾きます",
+          "kana": "ひきます",
+          "meaning": "memainkan"
+        }
+      ]
+    }
+  ]
+}

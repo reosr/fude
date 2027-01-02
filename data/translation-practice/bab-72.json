@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 72,
+  "title": "Kosakata N3 14: Perdagangan, Pembayaran, dan Layanan",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 3,
+      "lesson-2": 3,
+      "lesson-3": 3,
+      "lesson-4": 2,
+      "lesson-5": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Tarif, biaya layanan, dan transaksi",
+      "grammarIndex": 0,
+      "sourcePattern": "Tarif, biaya layanan, dan transaksi"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Tagihan, kontrak, dan kualitas layanan",
+      "grammarIndex": 1,
+      "sourcePattern": "Tagihan, kontrak, dan kualitas layanan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Pembelian, pengiriman, dan pengembalian",
+      "grammarIndex": 2,
+      "sourcePattern": "Pembelian, pengiriman, dan pengembalian"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Permohonan dan administrasi",
+      "grammarIndex": 3,
+      "sourcePattern": "Permohonan dan administrasi"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Transfer dan transaksi",
+      "grammarIndex": 4,
+      "sourcePattern": "Transfer dan transaksi"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Penghentian dan pengelolaan kegiatan",
+      "grammarIndex": 5,
+      "sourcePattern": "Penghentian dan pengelolaan kegiatan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b72-001",
+      "patternKey": "lesson-0",
+      "prompt": "Selain tarif, dikenakan biaya layanan tambahan.",
+      "answer": "料金のほかに、手数料がかかる。",
+      "accepted": [
+        "りょうきんのほかに、てすうりょうがかかる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料金 (りょうきん) = tarif; 手数料 (てすうりょう) = biaya layanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Layanan/fasilitas] の + 料金（りょうきん／tarif） が + かかる（memerlukan biaya）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料金",
+          "kana": "りょうきん",
+          "meaning": "tarif"
+        },
+        {
+          "kanji": "手数料",
+          "kana": "てすうりょう",
+          "meaning": "biaya layanan"
+        }
+      ]
+    },
+    {
+      "id": "b72-002",
+      "patternKey": "lesson-0",
+      "prompt": "Dia membayar harga barang lalu mencatat pengeluarannya.",
+      "answer": "品物の代金を払い、その支出を記録した。",
+      "accepted": [
+        "しなもののだいきんをはらい、そのししゅつをきろくした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 代金 (だいきん) = harga barang; 支出 (ししゅつ) = pengeluaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Layanan/fasilitas] の + 料金（りょうきん／tarif） が + かかる（memerlukan biaya）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "代金",
+          "kana": "だいきん",
+          "meaning": "harga barang"
+        },
+        {
+          "kanji": "支出",
+          "kana": "ししゅつ",
+          "meaning": "pengeluaran"
+        }
+      ]
+    },
+    {
+      "id": "b72-003",
+      "patternKey": "lesson-0",
+      "prompt": "Dia memastikan saldo rekening banknya.",
+      "answer": "彼は銀行の口座の残高を確かめた。",
+      "accepted": [
+        "かれはぎんこうのこうざのざんだかをたしかめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 口座 (こうざ) = rekening; 残高 (ざんだか) = saldo."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Layanan/fasilitas] の + 料金（りょうきん／tarif） が + かかる（memerlukan biaya）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "口座",
+          "kana": "こうざ",
+          "meaning": "rekening"
+        },
+        {
+          "kanji": "残高",
+          "kana": "ざんだか",
+          "meaning": "saldo"
+        }
+      ]
+    },
+    {
+      "id": "b72-004",
+      "patternKey": "lesson-1",
+      "prompt": "Perusahaan mengirim tagihan sesuai isi kontrak.",
+      "answer": "会社は契約の内容に沿って請求書を送った。",
+      "accepted": [
+        "かいしゃはけいやくのないようにそってせいきゅうしょをおくった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 契約 (けいやく) = kontrak; 請求 (せいきゅう) = tagihan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyedia layanan] は + [Pengguna] に + 料金（りょうきん／tarif）を + 請求する（せいきゅうする／menagih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "契約",
+          "kana": "けいやく",
+          "meaning": "kontrak"
+        },
+        {
+          "kanji": "請求",
+          "kana": "せいきゅう",
+          "meaning": "tagihan"
+        }
+      ]
+    },
+    {
+      "id": "b72-005",
+      "patternKey": "lesson-1",
+      "prompt": "Karena kualitasnya bagus, persediaan di toko cepat berkurang.",
+      "answer": "品質がいいので、店の在庫がすぐに減った。",
+      "accepted": [
+        "ひんしつがいいので、みせのざいこがすぐにへった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 品質 (ひんしつ) = kualitas; 在庫 (ざいこ) = persediaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyedia layanan] は + [Pengguna] に + 料金（りょうきん／tarif）を + 請求する（せいきゅうする／menagih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "品質",
+          "kana": "ひんしつ",
+          "meaning": "kualitas"
+        },
+        {
+          "kanji": "在庫",
+          "kana": "ざいこ",
+          "meaning": "persediaan"
+        }
+      ]
+    },
+    {
+      "id": "b72-006",
+      "patternKey": "lesson-1",
+      "prompt": "Toko-toko mengiklankan produk baru dan bersaing ketat.",
+      "answer": "店は新製品を宣伝し、激しく競争している。",
+      "accepted": [
+        "みせはしんせいひんをせんでんし、はげしくきょうそうしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宣伝する (せんでんする) = mengiklankan; 競争する (きょうそうする) = bersaing."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyedia layanan] は + [Pengguna] に + 料金（りょうきん／tarif）を + 請求する（せいきゅうする／menagih）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宣伝する",
+          "kana": "せんでんする",
+          "meaning": "mengiklankan"
+        },
+        {
+          "kanji": "競争する",
+          "kana": "きょうそうする",
+          "meaning": "bersaing"
+        }
+      ]
+    },
+    {
+      "id": "b72-007",
+      "patternKey": "lesson-2",
+      "prompt": "Jika membeli barang lewat internet, barang dikirim pada hari berikutnya.",
+      "answer": "ネットで商品を購入すると、翌日に発送される。",
+      "accepted": [
+        "ねっとでしょうひんをこうにゅうすると、よくじつにはっそうされる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 購入する (こうにゅうする) = membeli; 発送する (はっそうする) = mengirim barang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pembeli] は + 品物（しょうひん／produk atau barang dagangan）を + 購入する（こうにゅうする／membeli）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "購入する",
+          "kana": "こうにゅうする",
+          "meaning": "membeli"
+        },
+        {
+          "kanji": "発送する",
+          "kana": "はっそうする",
+          "meaning": "mengirim barang"
+        }
+      ]
+    },
+    {
+      "id": "b72-008",
+      "patternKey": "lesson-2",
+      "prompt": "Setelah mengembalikan barang yang rusak, uangnya dikembalikan.",
+      "answer": "壊れた商品を返品したら、代金が返金された。",
+      "accepted": [
+        "こわれたしょうひんをへんぴんしたら、だいきんがへんきんされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 返品する (へんぴんする) = mengembalikan barang; 返金する (へんきんする) = mengembalikan uang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pembeli] は + 品物（しょうひん／produk atau barang dagangan）を + 購入する（こうにゅうする／membeli）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "返品する",
+          "kana": "へんぴんする",
+          "meaning": "mengembalikan barang"
+        },
+        {
+          "kanji": "返金する",
+          "kana": "へんきんする",
+          "meaning": "mengembalikan uang"
+        }
+      ]
+    },
+    {
+      "id": "b72-009",
+      "patternKey": "lesson-2",
+      "prompt": "Sebelum mengembalikan buku yang dipinjam dari perpustakaan, dia membeli buku yang sama.",
+      "answer": "図書館で借りた本を返却する前に、同じ本を購入した。",
+      "accepted": [
+        "としょかんでかりたほんをへんきゃくするまえに、おなじほんをこうにゅうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 返却する (へんきゃくする) = mengembalikan pinjaman; 購入する (こうにゅうする) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pembeli] は + 品物（しょうひん／produk atau barang dagangan）を + 購入する（こうにゅうする／membeli）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "返却する",
+          "kana": "へんきゃくする",
+          "meaning": "mengembalikan pinjaman"
+        },
+        {
+          "kanji": "購入する",
+          "kana": "こうにゅうする",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b72-010",
+      "patternKey": "lesson-3",
+      "prompt": "Ketika dia mengajukan permohonan paspor, loket langsung menerimanya.",
+      "answer": "彼がパスポートの申請を出すと、窓口がすぐ受け付けた。",
+      "accepted": [
+        "かれがぱすぽーとのしんせいをだすと、まどぐちがすぐうけつけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 申請する (しんせいする) = mengajukan permohonan; 受け付ける (うけつける) = menerima permohonan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Loket/lembaga] は + [Permohonan/dokumen] を + 受け付ける（うけつける／menerima atau melayani）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "申請する",
+          "kana": "しんせいする",
+          "meaning": "mengajukan permohonan"
+        },
+        {
+          "kanji": "受け付ける",
+          "kana": "うけつける",
+          "meaning": "menerima permohonan"
+        }
+      ]
+    },
+    {
+      "id": "b72-011",
+      "patternKey": "lesson-3",
+      "prompt": "Dia melaporkan perubahan alamat lalu memperbarui kartunya.",
+      "answer": "住所の変更を届け出て、カードを更新した。",
+      "accepted": [
+        "じゅうしょのへんこうをとどけでて、かーどをこうしんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 届け出る (とどけでる) = melaporkan; 更新する (こうしんする) = memperbarui."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Loket/lembaga] は + [Permohonan/dokumen] を + 受け付ける（うけつける／menerima atau melayani）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "届け出る",
+          "kana": "とどけでる",
+          "meaning": "melaporkan"
+        },
+        {
+          "kanji": "更新する",
+          "kana": "こうしんする",
+          "meaning": "memperbarui"
+        }
+      ]
+    },
+    {
+      "id": "b72-012",
+      "patternKey": "lesson-3",
+      "prompt": "Dia membatalkan reservasi lalu mengakhiri kontraknya.",
+      "answer": "彼は予約を取り消し、契約を解約した。",
+      "accepted": [
+        "かれはよやくをとりけし、けいやくをかいやくした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 取り消す (とりけす) = membatalkan; 解約する (かいやくする) = mengakhiri kontrak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Loket/lembaga] は + [Permohonan/dokumen] を + 受け付ける（うけつける／menerima atau melayani）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "取り消す",
+          "kana": "とりけす",
+          "meaning": "membatalkan"
+        },
+        {
+          "kanji": "解約する",
+          "kana": "かいやくする",
+          "meaning": "mengakhiri kontrak"
+        }
+      ]
+    },
+    {
+      "id": "b72-013",
+      "patternKey": "lesson-4",
+      "prompt": "Untuk transaksi itu, dia mentransfer uang ke rekening toko.",
+      "answer": "その取引のために、店の口座にお金を振り込んだ。",
+      "accepted": [
+        "そのとりひきのために、みせのこうざにおかねをふりこんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 取引 (とりひき) = transaksi; 振り込む (ふりこむ) = mentransfer."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengirim] は + 指定口座（していこうざ／rekening yang ditentukan）に + [Uang/biaya] を + 振り込む（ふりこむ／mentransfer）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "取引",
+          "kana": "とりひき",
+          "meaning": "transaksi"
+        },
+        {
+          "kanji": "振り込む",
+          "kana": "ふりこむ",
+          "meaning": "mentransfer"
+        }
+      ]
+    },
+    {
+      "id": "b72-014",
+      "patternKey": "lesson-4",
+      "prompt": "Biaya bulanan didebit dari rekening, sedangkan uang sewa ditransfer sendiri.",
+      "answer": "毎月の料金は口座から引き落とされ、家賃は自分で振り込む。",
+      "accepted": [
+        "まいつきのりょうきんはこうざからひきおとされ、やちんはじぶんでふりこむ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引き落とす (ひきおとす) = mendebit; 振り込む (ふりこむ) = mentransfer."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengirim] は + 指定口座（していこうざ／rekening yang ditentukan）に + [Uang/biaya] を + 振り込む（ふりこむ／mentransfer）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引き落とす",
+          "kana": "ひきおとす",
+          "meaning": "mendebit"
+        },
+        {
+          "kanji": "振り込む",
+          "kana": "ふりこむ",
+          "meaning": "mentransfer"
+        }
+      ]
+    },
+    {
+      "id": "b72-015",
+      "patternKey": "lesson-5",
+      "prompt": "Karena hujan, penyelenggara mengamankan tempat, tetapi membatalkan acaranya.",
+      "answer": "雨のため、主催者は会場を確保したが、イベントを中止した。",
+      "accepted": [
+        "あめのため、しゅさいしゃはかいじょうをかくほしたが、いべんとをちゅうしした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 確保する (かくほする) = mengamankan; 中止する (ちゅうしする) = membatalkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyelenggara] は + [Acara/kegiatan] を + 中止する（ちゅうしする／membatalkan atau menghentikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "確保する",
+          "kana": "かくほする",
+          "meaning": "mengamankan"
+        },
+        {
+          "kanji": "中止する",
+          "kana": "ちゅうしする",
+          "meaning": "membatalkan"
+        }
+      ]
+    },
+    {
+      "id": "b72-016",
+      "patternKey": "lesson-5",
+      "prompt": "Dia berhenti memboroskan uang lalu memulai kembali pekerjaannya.",
+      "answer": "彼はお金を浪費するのをやめ、仕事を再開した。",
+      "accepted": [
+        "かれはおかねをろうひするのをやめ、しごとをさいかいした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 浪費する (ろうひする) = memboroskan; 再開する (さいかいする) = memulai kembali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyelenggara] は + [Acara/kegiatan] を + 中止する（ちゅうしする／membatalkan atau menghentikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "浪費する",
+          "kana": "ろうひする",
+          "meaning": "memboroskan"
+        },
+        {
+          "kanji": "再開する",
+          "kana": "さいかいする",
+          "meaning": "memulai kembali"
+        }
+      ]
+    }
+  ]
+}

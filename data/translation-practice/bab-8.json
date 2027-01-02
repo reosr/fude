@@ -1,0 +1,1668 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 8,
+  "title": "Sifat dan Deskripsi",
+  "summary": {
+    "questionCount": 45,
+    "byPattern": {
+      "adj-positif": 5,
+      "adj-negatif": 5,
+      "adj-noun": 5,
+      "totemo-amari": 5,
+      "dou-desu-ka": 5,
+      "donna": 5,
+      "ga-tetapi": 5,
+      "soshite": 5,
+      "dore-dono": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "adj-positif",
+      "label": "N は い-adj／な-adj です",
+      "grammarIndex": 0,
+      "sourcePattern": "N は い-adj／な-adj です（predikat positif） — N bersifat ..."
+    },
+    {
+      "key": "adj-negatif",
+      "label": "い-adj くないです／な-adj じゃありません",
+      "grammarIndex": 1,
+      "sourcePattern": "い-adj くないです／な-adj じゃありません（negatif） — Tidak ..."
+    },
+    {
+      "key": "adj-noun",
+      "label": "い-adj + N／な-adj + な + N",
+      "grammarIndex": 2,
+      "sourcePattern": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang ..."
+    },
+    {
+      "key": "totemo-amari",
+      "label": "とても／あまり + adj",
+      "grammarIndex": 3,
+      "sourcePattern": "Ungkapan pendukung: とても／あまり + adj — Sangat ... / Tidak terlalu ..."
+    },
+    {
+      "key": "dou-desu-ka",
+      "label": "N は どうですか",
+      "grammarIndex": 4,
+      "sourcePattern": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?"
+    },
+    {
+      "key": "donna",
+      "label": "KB1 は どんな KB2 ですか",
+      "grammarIndex": 5,
+      "sourcePattern": "KB1 は どんな KB2 ですか（menanyakan jenis atau karakteristik） — KB1 itu KB2 yang seperti apa? / Seperti apa ...?"
+    },
+    {
+      "key": "ga-tetapi",
+      "label": "S1 が、S2（tetapi）",
+      "grammarIndex": 6,
+      "sourcePattern": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi ..."
+    },
+    {
+      "key": "soshite",
+      "label": "そして",
+      "grammarIndex": 7,
+      "sourcePattern": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian"
+    },
+    {
+      "key": "dore-dono",
+      "label": "どれですか／どの + N ですか",
+      "grammarIndex": 8,
+      "sourcePattern": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b8-001",
+      "patternKey": "adj-positif",
+      "prompt": "Sekolah saya bersih.",
+      "answer": "私の学校はきれいです。",
+      "accepted": [
+        "わたしのがっこうはきれいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は い-adj／な-adj です（predikat positif） — N bersifat .... [Topik] + は + [[KS-i]] + です。[Topik] + は + [[KS-na]] + です。Contoh: 高いです／静かです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b8-002",
+      "patternKey": "adj-positif",
+      "prompt": "Kamar saya sempit.",
+      "answer": "私の部屋は狭いです。",
+      "accepted": [
+        "わたしのへやはせまいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 狭い (せまい) = sempit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は い-adj／な-adj です（predikat positif） — N bersifat .... [Topik] + は + [[KS-i]] + です。[Topik] + は + [[KS-na]] + です。Contoh: 高いです／静かです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "狭い",
+          "kana": "せまい",
+          "meaning": "sempit"
+        }
+      ]
+    },
+    {
+      "id": "b8-003",
+      "patternKey": "adj-positif",
+      "prompt": "Kota ini tua.",
+      "answer": "この町は古いです。",
+      "accepted": [
+        "このまちはふるいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 古い (ふるい) = tua/lama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は い-adj／な-adj です（predikat positif） — N bersifat .... [Topik] + は + [[KS-i]] + です。[Topik] + は + [[KS-na]] + です。Contoh: 高いです／静かです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "古い",
+          "kana": "ふるい",
+          "meaning": "tua/lama"
+        }
+      ]
+    },
+    {
+      "id": "b8-004",
+      "patternKey": "adj-positif",
+      "prompt": "Restoran itu terkenal.",
+      "answer": "あのレストランは有名です。",
+      "accepted": [
+        "あのれすとらんはゆうめいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 有名 (ゆうめい) = terkenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は い-adj／な-adj です（predikat positif） — N bersifat .... [Topik] + は + [[KS-i]] + です。[Topik] + は + [[KS-na]] + です。Contoh: 高いです／静かです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "terkenal"
+        }
+      ]
+    },
+    {
+      "id": "b8-005",
+      "patternKey": "adj-positif",
+      "prompt": "Bulan ini sibuk.",
+      "answer": "今月は忙しいです。",
+      "accepted": [
+        "こんげつはいそがしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今月 (こんげつ) = bulan ini; 忙しい (いそがしい) = sibuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は い-adj／な-adj です（predikat positif） — N bersifat .... [Topik] + は + [[KS-i]] + です。[Topik] + は + [[KS-na]] + です。Contoh: 高いです／静かです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今月",
+          "kana": "こんげつ",
+          "meaning": "bulan ini"
+        },
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        }
+      ]
+    },
+    {
+      "id": "b8-006",
+      "patternKey": "adj-negatif",
+      "prompt": "Kopi ini tidak panas.",
+      "answer": "このコーヒーは熱くないです。",
+      "accepted": [
+        "このこーひーはあつくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コーヒー = kopi; 熱い (あつい) = panas (benda)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj くないです／な-adj じゃありません（negatif） — Tidak .... [KS-i]: [[KS-i] tanpa い terakhir] + くないです。[KS-na]: [[KS-na]] + じゃありません。Pengecualian: いい → よくないです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "熱い",
+          "kana": "あつい",
+          "meaning": "panas (benda)"
+        }
+      ]
+    },
+    {
+      "id": "b8-007",
+      "patternKey": "adj-negatif",
+      "prompt": "Jalan ini tidak luas.",
+      "answer": "この道は広くないです。",
+      "accepted": [
+        "このみちはひろくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalan; 広い (ひろい) = luas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj くないです／な-adj じゃありません（negatif） — Tidak .... [KS-i]: [[KS-i] tanpa い terakhir] + くないです。[KS-na]: [[KS-na]] + じゃありません。Pengecualian: いい → よくないです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "広い",
+          "kana": "ひろい",
+          "meaning": "luas"
+        }
+      ]
+    },
+    {
+      "id": "b8-008",
+      "patternKey": "adj-negatif",
+      "prompt": "Dia tidak sibuk.",
+      "answer": "彼は忙しくないです。",
+      "accepted": [
+        "かれはいそがしくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 忙しい (いそがしい) = sibuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj くないです／な-adj じゃありません（negatif） — Tidak .... [KS-i]: [[KS-i] tanpa い terakhir] + くないです。[KS-na]: [[KS-na]] + じゃありません。Pengecualian: いい → よくないです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        }
+      ]
+    },
+    {
+      "id": "b8-009",
+      "patternKey": "adj-negatif",
+      "prompt": "Dia tidak tampan.",
+      "answer": "彼はハンサムじゃありません。",
+      "accepted": [
+        "かれははんさむじゃありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ハンサム = tampan; じゃありません = tidak (bentuk negatif)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj くないです／な-adj じゃありません（negatif） — Tidak .... [KS-i]: [[KS-i] tanpa い terakhir] + くないです。[KS-na]: [[KS-na]] + じゃありません。Pengecualian: いい → よくないです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ハンサム",
+          "kana": "ハンサム",
+          "meaning": "tampan"
+        },
+        {
+          "kanji": "じゃありません",
+          "kana": "じゃありません",
+          "meaning": "tidak (bentuk negatif)"
+        }
+      ]
+    },
+    {
+      "id": "b8-010",
+      "patternKey": "adj-negatif",
+      "prompt": "Ujian ini tidak sulit.",
+      "answer": "このテストは難しくないです。",
+      "accepted": [
+        "このてすとはむずかしくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: テスト = ujian; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj くないです／な-adj じゃありません（negatif） — Tidak .... [KS-i]: [[KS-i] tanpa い terakhir] + くないです。[KS-na]: [[KS-na]] + じゃありません。Pengecualian: いい → よくないです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "テスト",
+          "kana": "テスト",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b8-011",
+      "patternKey": "adj-noun",
+      "prompt": "Ini kamera yang mahal.",
+      "answer": "これは高いカメラです。",
+      "accepted": [
+        "これはたかいかめらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高い (たかい) = mahal/tinggi; カメラ = kamera."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang .... [KS-i]: [[KS-i]] + [kata benda]。[KS-na]: [[KS-na]] + な + [kata benda]。Kalimat: [frasa kata sifat + N] + は + ... + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal/tinggi"
+        },
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        }
+      ]
+    },
+    {
+      "id": "b8-012",
+      "patternKey": "adj-noun",
+      "prompt": "Itu kuil yang tua.",
+      "answer": "あれは古いお寺です。",
+      "accepted": [
+        "あれはふるいおてらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 古い (ふるい) = tua; お寺 (おてら) = kuil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang .... [KS-i]: [[KS-i]] + [kata benda]。[KS-na]: [[KS-na]] + な + [kata benda]。Kalimat: [frasa kata sifat + N] + は + ... + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "古い",
+          "kana": "ふるい",
+          "meaning": "tua"
+        },
+        {
+          "kanji": "お寺",
+          "kana": "おてら",
+          "meaning": "kuil"
+        }
+      ]
+    },
+    {
+      "id": "b8-013",
+      "patternKey": "adj-noun",
+      "prompt": "Ini jalanan yang ramai.",
+      "answer": "これはにぎやかな道です。",
+      "accepted": [
+        "これはにぎやかなみちです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: にぎやか = ramai; 道 (みち) = jalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang .... [KS-i]: [[KS-i]] + [kata benda]。[KS-na]: [[KS-na]] + な + [kata benda]。Kalimat: [frasa kata sifat + N] + は + ... + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "ramai"
+        },
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        }
+      ]
+    },
+    {
+      "id": "b8-014",
+      "patternKey": "adj-noun",
+      "prompt": "Itu gedung yang bersih.",
+      "answer": "あれはきれいな建物です。",
+      "accepted": [
+        "あれはきれいなたてものです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: きれい = bersih; 建物 (たてもの) = gedung/bangunan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang .... [KS-i]: [[KS-i]] + [kata benda]。[KS-na]: [[KS-na]] + な + [kata benda]。Kalimat: [frasa kata sifat + N] + は + ... + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        },
+        {
+          "kanji": "建物",
+          "kana": "たてもの",
+          "meaning": "gedung/bangunan"
+        }
+      ]
+    },
+    {
+      "id": "b8-015",
+      "patternKey": "adj-noun",
+      "prompt": "Itu orang yang baik hati.",
+      "answer": "あれは親切な人です。",
+      "accepted": [
+        "あれはしんせつなひとです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 親切 (しんせつ) = baik hati; 人 (ひと) = orang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang .... [KS-i]: [[KS-i]] + [kata benda]。[KS-na]: [[KS-na]] + な + [kata benda]。Kalimat: [frasa kata sifat + N] + は + ... + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "親切",
+          "kana": "しんせつ",
+          "meaning": "baik hati"
+        },
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        }
+      ]
+    },
+    {
+      "id": "b8-016",
+      "patternKey": "totemo-amari",
+      "prompt": "Kota Kyoto sangat indah.",
+      "answer": "京都の町はとてもすてきです。",
+      "accepted": [
+        "きょうとのまちはとてもすてきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 京都 (きょうと) = Kyoto; すてき = indah/bagus; とても = sangat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: とても／あまり + adj — Sangat ... / Tidak terlalu .... Sangat: とても + [kata sifat positif] + です。Tidak terlalu: あまり + [kata sifat negatif]。Letakkan kata keterangan sebelum kata sifat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "京都",
+          "kana": "きょうと",
+          "meaning": "Kyoto"
+        },
+        {
+          "kanji": "すてき",
+          "kana": "すてき",
+          "meaning": "indah/bagus"
+        },
+        {
+          "kanji": "とても",
+          "kana": "とても",
+          "meaning": "sangat"
+        }
+      ]
+    },
+    {
+      "id": "b8-017",
+      "patternKey": "totemo-amari",
+      "prompt": "Rumah ini sangat besar.",
+      "answer": "この家はとても大きいです。",
+      "accepted": [
+        "このいえはとてもおおきいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家 (いえ) = rumah; 大きい (おおきい) = besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: とても／あまり + adj — Sangat ... / Tidak terlalu .... Sangat: とても + [kata sifat positif] + です。Tidak terlalu: あまり + [kata sifat negatif]。Letakkan kata keterangan sebelum kata sifat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "大きい",
+          "kana": "おおきい",
+          "meaning": "besar"
+        }
+      ]
+    },
+    {
+      "id": "b8-018",
+      "patternKey": "totemo-amari",
+      "prompt": "Sekolah ini tidak terlalu jauh.",
+      "answer": "この学校はあまり遠くないです。",
+      "accepted": [
+        "このがっこうはあまりとおくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; 遠い (とおい) = jauh; あまり = tidak terlalu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: とても／あまり + adj — Sangat ... / Tidak terlalu .... Sangat: とても + [kata sifat positif] + です。Tidak terlalu: あまり + [kata sifat negatif]。Letakkan kata keterangan sebelum kata sifat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "遠い",
+          "kana": "とおい",
+          "meaning": "jauh"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "tidak terlalu"
+        }
+      ]
+    },
+    {
+      "id": "b8-019",
+      "patternKey": "totemo-amari",
+      "prompt": "Film itu sangat menarik.",
+      "answer": "あの映画はとてもおもしろいです。",
+      "accepted": [
+        "あのえいがはとてもおもしろいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; おもしろい = menarik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: とても／あまり + adj — Sangat ... / Tidak terlalu .... Sangat: とても + [kata sifat positif] + です。Tidak terlalu: あまり + [kata sifat negatif]。Letakkan kata keterangan sebelum kata sifat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "おもしろい",
+          "kana": "おもしろい",
+          "meaning": "menarik"
+        }
+      ]
+    },
+    {
+      "id": "b8-020",
+      "patternKey": "totemo-amari",
+      "prompt": "Restoran ini tidak terlalu mahal.",
+      "answer": "このレストランはあまり高くないです。",
+      "accepted": [
+        "このれすとらんはあまりたかくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 高い (たかい) = mahal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: とても／あまり + adj — Sangat ... / Tidak terlalu .... Sangat: とても + [kata sifat positif] + です。Tidak terlalu: あまり + [kata sifat negatif]。Letakkan kata keterangan sebelum kata sifat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        }
+      ]
+    },
+    {
+      "id": "b8-021",
+      "patternKey": "dou-desu-ka",
+      "prompt": "Bagaimana asrama ini? — Sangat bersih.",
+      "answer": "この寮はどうですか。とてもきれいです。",
+      "accepted": [
+        "このりょうはどうですか。とてもきれいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寮 (りょう) = asrama; どう = bagaimana; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?. [Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。Jawaban: [topik] + は + [[KS-i]／[KS-na]] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寮",
+          "kana": "りょう",
+          "meaning": "asrama"
+        },
+        {
+          "kanji": "どう",
+          "kana": "どう",
+          "meaning": "bagaimana"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b8-022",
+      "patternKey": "dou-desu-ka",
+      "prompt": "Bagaimana buku ini? — Sangat bagus.",
+      "answer": "この本はどうですか。とてもいいです。",
+      "accepted": [
+        "このほんはどうですか。とてもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; いい = bagus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?. [Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。Jawaban: [topik] + は + [[KS-i]／[KS-na]] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        }
+      ]
+    },
+    {
+      "id": "b8-023",
+      "patternKey": "dou-desu-ka",
+      "prompt": "Bagaimana kamar itu? — Cukup luas.",
+      "answer": "あの部屋はどうですか。少し広いです。",
+      "accepted": [
+        "あのへやはどうですか。すこしひろいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 少し (すこし) = cukup/sedikit; 広い (ひろい) = luas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?. [Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。Jawaban: [topik] + は + [[KS-i]／[KS-na]] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "cukup/sedikit"
+        },
+        {
+          "kanji": "広い",
+          "kana": "ひろい",
+          "meaning": "luas"
+        }
+      ]
+    },
+    {
+      "id": "b8-024",
+      "patternKey": "dou-desu-ka",
+      "prompt": "Bagaimana tempat ini? — Sangat tenang.",
+      "answer": "この所はどうですか。とても静かです。",
+      "accepted": [
+        "このところはどうですか。とてもしずかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 所 (ところ) = tempat; 静か (しずか) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?. [Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。Jawaban: [topik] + は + [[KS-i]／[KS-na]] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "所",
+          "kana": "ところ",
+          "meaning": "tempat"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b8-025",
+      "patternKey": "dou-desu-ka",
+      "prompt": "Bagaimana pekerjaan di kantor? — Sangat sibuk.",
+      "answer": "会社の仕事はどうですか。とても忙しいです。",
+      "accepted": [
+        "かいしゃのしごとはどうですか。とてもいそがしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = kantor/perusahaan; 仕事 (しごと) = pekerjaan; 忙しい (いそがしい) = sibuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?. [Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。Jawaban: [topik] + は + [[KS-i]／[KS-na]] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor/perusahaan"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        }
+      ]
+    },
+    {
+      "id": "b8-026",
+      "patternKey": "donna",
+      "prompt": "Perpustakaan itu perpustakaan yang seperti apa? — Perpustakaan yang luas.",
+      "answer": "あの図書館はどんな図書館ですか。広い図書館です。",
+      "accepted": [
+        "あのとしょかんはどんなとしょかんですか。ひろいとしょかんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; どんな = seperti apa; 広い (ひろい) = luas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は どんな KB2 ですか（menanyakan jenis atau karakteristik） — KB1 itu KB2 yang seperti apa? / Seperti apa ...?. [Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。Jawaban: [topik] + は + [[KS-i] + N／[KS-na] + な + N] + です。どんな harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "どんな",
+          "kana": "どんな",
+          "meaning": "seperti apa"
+        },
+        {
+          "kanji": "広い",
+          "kana": "ひろい",
+          "meaning": "luas"
+        }
+      ]
+    },
+    {
+      "id": "b8-027",
+      "patternKey": "donna",
+      "prompt": "Teman saya orang yang seperti apa? — Orang yang lembut.",
+      "answer": "友達はどんな人ですか。優しい人です。",
+      "accepted": [
+        "ともだちはどんなひとですか。やさしいひとです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 人 (ひと) = orang; 優しい (やさしい) = lembut/baik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は どんな KB2 ですか（menanyakan jenis atau karakteristik） — KB1 itu KB2 yang seperti apa? / Seperti apa ...?. [Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。Jawaban: [topik] + は + [[KS-i] + N／[KS-na] + な + N] + です。どんな harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        },
+        {
+          "kanji": "優しい",
+          "kana": "やさしい",
+          "meaning": "lembut/baik"
+        }
+      ]
+    },
+    {
+      "id": "b8-028",
+      "patternKey": "donna",
+      "prompt": "Restoran itu restoran yang seperti apa? — Restoran yang terkenal.",
+      "answer": "あのレストランはどんなレストランですか。有名なレストランです。",
+      "accepted": [
+        "あのれすとらんはどんなれすとらんですか。ゆうめいなれすとらんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 有名 (ゆうめい) = terkenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は どんな KB2 ですか（menanyakan jenis atau karakteristik） — KB1 itu KB2 yang seperti apa? / Seperti apa ...?. [Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。Jawaban: [topik] + は + [[KS-i] + N／[KS-na] + な + N] + です。どんな harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "terkenal"
+        }
+      ]
+    },
+    {
+      "id": "b8-029",
+      "patternKey": "donna",
+      "prompt": "Buku ini buku yang seperti apa? — Buku yang sulit.",
+      "answer": "この本はどんな本ですか。難しい本です。",
+      "accepted": [
+        "このほんはどんなほんですか。むずかしいほんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は どんな KB2 ですか（menanyakan jenis atau karakteristik） — KB1 itu KB2 yang seperti apa? / Seperti apa ...?. [Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。Jawaban: [topik] + は + [[KS-i] + N／[KS-na] + な + N] + です。どんな harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b8-030",
+      "patternKey": "donna",
+      "prompt": "Sekolah itu sekolah yang seperti apa? — Sekolah yang bagus.",
+      "answer": "あの学校はどんな学校ですか。いい学校です。",
+      "accepted": [
+        "あのがっこうはどんながっこうですか。いいがっこうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; いい = bagus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は どんな KB2 ですか（menanyakan jenis atau karakteristik） — KB1 itu KB2 yang seperti apa? / Seperti apa ...?. [Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。Jawaban: [topik] + は + [[KS-i] + N／[KS-na] + な + N] + です。どんな harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        }
+      ]
+    },
+    {
+      "id": "b8-031",
+      "patternKey": "ga-tetapi",
+      "prompt": "Kota ini tua, tetapi sangat bersih.",
+      "answer": "この町は古いですが、とてもきれいです。",
+      "accepted": [
+        "このまちはふるいですが、とてもきれいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 古い (ふるい) = tua; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi .... [Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "古い",
+          "kana": "ふるい",
+          "meaning": "tua"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b8-032",
+      "patternKey": "ga-tetapi",
+      "prompt": "Masakan itu mahal, tetapi tidak enak.",
+      "answer": "あの料理は高いですが、おいしくないです。",
+      "accepted": [
+        "あのりょうりはたかいですが、おいしくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料理 (りょうり) = masakan; 高い (たかい) = mahal; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi .... [Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b8-033",
+      "patternKey": "ga-tetapi",
+      "prompt": "Dia sibuk, tetapi selalu sehat.",
+      "answer": "彼は忙しいですが、いつも元気です。",
+      "accepted": [
+        "かれはいそがしいですが、いつもげんきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 忙しい (いそがしい) = sibuk; いつも = selalu; 元気 (げんき) = sehat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi .... [Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        },
+        {
+          "kanji": "いつも",
+          "kana": "いつも",
+          "meaning": "selalu"
+        },
+        {
+          "kanji": "元気",
+          "kana": "げんき",
+          "meaning": "sehat"
+        }
+      ]
+    },
+    {
+      "id": "b8-034",
+      "patternKey": "ga-tetapi",
+      "prompt": "Apartemen itu luas, tetapi agak mahal.",
+      "answer": "あのアパートは広いですが、少し高いです。",
+      "accepted": [
+        "あのあぱーとはひろいですが、すこしたかいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: アパート = apartemen; 広い (ひろい) = luas; 少し (すこし) = agak/sedikit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi .... [Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "アパート",
+          "kana": "アパート",
+          "meaning": "apartemen"
+        },
+        {
+          "kanji": "広い",
+          "kana": "ひろい",
+          "meaning": "luas"
+        },
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "agak/sedikit"
+        }
+      ]
+    },
+    {
+      "id": "b8-035",
+      "patternKey": "ga-tetapi",
+      "prompt": "Anjing itu kecil, tetapi kuat.",
+      "answer": "あの犬は小さいですが、強いです。",
+      "accepted": [
+        "あのいぬはちいさいですが、つよいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 犬 (いぬ) = anjing; 小さい (ちいさい) = kecil; 強い (つよい) = kuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi .... [Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "強い",
+          "kana": "つよい",
+          "meaning": "kuat"
+        }
+      ]
+    },
+    {
+      "id": "b8-036",
+      "patternKey": "soshite",
+      "prompt": "Kakak perempuan saya cantik. Selain itu, dia pandai memasak.",
+      "answer": "姉はきれいです。そして、料理が上手です。",
+      "accepted": [
+        "あねはきれいです。そして、りょうりがじょうずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; きれい = cantik; そして = selain itu/dan; 料理 (りょうり) = masakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian. [Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "cantik"
+        },
+        {
+          "kanji": "そして",
+          "kana": "そして",
+          "meaning": "selain itu/dan"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        }
+      ]
+    },
+    {
+      "id": "b8-037",
+      "patternKey": "soshite",
+      "prompt": "Restoran itu dekat. Selain itu, harganya murah.",
+      "answer": "あのレストランは近いです。そして、安いです。",
+      "accepted": [
+        "あのれすとらんはちかいです。そして、やすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 近い (ちかい) = dekat; 安い (やすい) = murah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian. [Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "近い",
+          "kana": "ちかい",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "安い",
+          "kana": "やすい",
+          "meaning": "murah"
+        }
+      ]
+    },
+    {
+      "id": "b8-038",
+      "patternKey": "soshite",
+      "prompt": "Kota ini sepi. Selain itu, udaranya bersih.",
+      "answer": "この町は静かです。そして、空気がきれいです。",
+      "accepted": [
+        "このまちはしずかです。そして、くうきがきれいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 静か (しずか) = tenang/sepi; 空気 (くうき) = udara; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian. [Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang/sepi"
+        },
+        {
+          "kanji": "空気",
+          "kana": "くうき",
+          "meaning": "udara"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b8-039",
+      "patternKey": "soshite",
+      "prompt": "Film itu menarik. Selain itu, sangat terkenal.",
+      "answer": "あの映画はおもしろいです。そして、とても有名です。",
+      "accepted": [
+        "あのえいがはおもしろいです。そして、とてもゆうめいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; おもしろい = menarik; 有名 (ゆうめい) = terkenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian. [Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "おもしろい",
+          "kana": "おもしろい",
+          "meaning": "menarik"
+        },
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "terkenal"
+        }
+      ]
+    },
+    {
+      "id": "b8-040",
+      "patternKey": "soshite",
+      "prompt": "Sekolah ini bagus. Selain itu, gurunya baik hati.",
+      "answer": "この学校はいいです。そして、先生が親切です。",
+      "accepted": [
+        "このがっこうはいいです。そして、せんせいがしんせつです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; 先生 (せんせい) = guru; 親切 (しんせつ) = baik hati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian. [Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "親切",
+          "kana": "しんせつ",
+          "meaning": "baik hati"
+        }
+      ]
+    },
+    {
+      "id": "b8-041",
+      "patternKey": "dore-dono",
+      "prompt": "Kunci saya yang mana? — Kunci merah itu.",
+      "answer": "私の鍵はどれですか。あの赤い鍵です。",
+      "accepted": [
+        "わたしのかぎはどれですか。あのあかいかぎです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍵 (かぎ) = kunci; どれ = yang mana; 赤い (あかい) = merah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?. Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。どれ dapat berdiri sendiri; どの wajib diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "どれ",
+          "kana": "どれ",
+          "meaning": "yang mana"
+        },
+        {
+          "kanji": "赤い",
+          "kana": "あかい",
+          "meaning": "merah"
+        }
+      ]
+    },
+    {
+      "id": "b8-042",
+      "patternKey": "dore-dono",
+      "prompt": "Pena Tanaka yang mana? — Pena biru ini.",
+      "answer": "田中さんのペンはどれですか。この青いペンです。",
+      "accepted": [
+        "たなかさんのぺんはどれですか。このあおいぺんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ペン = pena; 青い (あおい) = biru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?. Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。どれ dapat berdiri sendiri; どの wajib diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ペン",
+          "kana": "ペン",
+          "meaning": "pena"
+        },
+        {
+          "kanji": "青い",
+          "kana": "あおい",
+          "meaning": "biru"
+        }
+      ]
+    },
+    {
+      "id": "b8-043",
+      "patternKey": "dore-dono",
+      "prompt": "Tas yang mana milikmu? — Tas hitam ini.",
+      "answer": "どのかばんがあなたのですか。この黒いかばんです。",
+      "accepted": [
+        "どのかばんがあなたのですか。このくろいかばんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: かばん = tas; どの = yang mana; 黒い (くろい) = hitam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?. Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。どれ dapat berdiri sendiri; どの wajib diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "かばん",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "どの",
+          "kana": "どの",
+          "meaning": "yang mana"
+        },
+        {
+          "kanji": "黒い",
+          "kana": "くろい",
+          "meaning": "hitam"
+        }
+      ]
+    },
+    {
+      "id": "b8-044",
+      "patternKey": "dore-dono",
+      "prompt": "Kamus pak guru yang mana? — Kamus yang tebal itu.",
+      "answer": "先生の辞書はどれですか。あの厚い辞書です。",
+      "accepted": [
+        "せんせいのじしょはどれですか。あのあついじしょです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 辞書 (じしょ) = kamus; 厚い (あつい) = tebal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?. Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。どれ dapat berdiri sendiri; どの wajib diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "厚い",
+          "kana": "あつい",
+          "meaning": "tebal"
+        }
+      ]
+    },
+    {
+      "id": "b8-045",
+      "patternKey": "dore-dono",
+      "prompt": "Buku yang mana milik adik perempuan saya? — Buku yang kecil itu.",
+      "answer": "どの本が妹のですか。あの小さい本です。",
+      "accepted": [
+        "どのほんがいもうとのですか。あのちいさいほんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; 妹 (いもうと) = adik perempuan; 小さい (ちいさい) = kecil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?. Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。どれ dapat berdiri sendiri; どの wajib diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        }
+      ]
+    }
+  ]
+}

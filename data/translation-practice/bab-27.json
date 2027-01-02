@@ -1,0 +1,1118 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 27,
+  "title": "Bentuk Potensial",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "kanoukei": 8,
+      "miemasu-kikoemasu": 8,
+      "dekimasu": 7,
+      "shika": 7
+    }
+  },
+  "patterns": [
+    {
+      "key": "kanoukei",
+      "label": "可能形",
+      "grammarIndex": 0,
+      "sourcePattern": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V"
+    },
+    {
+      "key": "miemasu-kikoemasu",
+      "label": "N が 見えます／聞こえます",
+      "grammarIndex": 1,
+      "sourcePattern": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar"
+    },
+    {
+      "key": "dekimasu",
+      "label": "N が できます（dibangun／selesai）",
+      "grammarIndex": 2,
+      "sourcePattern": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun"
+    },
+    {
+      "key": "shika",
+      "label": "N しか + bentuk negatif",
+      "grammarIndex": 3,
+      "sourcePattern": "N しか + bentuk negatif — Hanya N / tidak ada selain N"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b27-001",
+      "patternKey": "kanoukei",
+      "prompt": "Dia bisa memainkan gitar.",
+      "answer": "彼はギターが弾けます。",
+      "accepted": [
+        "かれはぎたーがひけます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ギター = gitar; 弾けます (ひけます) = bisa memainkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ギター",
+          "kana": "ギター",
+          "meaning": "gitar"
+        },
+        {
+          "kanji": "弾けます",
+          "kana": "ひけます",
+          "meaning": "bisa memainkan"
+        }
+      ]
+    },
+    {
+      "id": "b27-002",
+      "patternKey": "kanoukei",
+      "prompt": "Saya tidak bisa minum obat pahit.",
+      "answer": "私は苦い薬が飲めません。",
+      "accepted": [
+        "わたしはにがいくすりがのめません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 苦い (にがい) = pahit; 薬 (くすり) = obat; 飲めます (のめます) = bisa minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "苦い",
+          "kana": "にがい",
+          "meaning": "pahit"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "飲めます",
+          "kana": "のめます",
+          "meaning": "bisa minum"
+        }
+      ]
+    },
+    {
+      "id": "b27-003",
+      "patternKey": "kanoukei",
+      "prompt": "Apakah kamu bisa menyelesaikan ini sendirian?",
+      "answer": "これ一人でできますか。",
+      "accepted": [
+        "これひとりでできますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一人 (ひとり) = sendiri; できます = bisa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一人",
+          "kana": "ひとり",
+          "meaning": "sendiri"
+        },
+        {
+          "kanji": "できます",
+          "kana": "できます",
+          "meaning": "bisa"
+        }
+      ]
+    },
+    {
+      "id": "b27-004",
+      "patternKey": "kanoukei",
+      "prompt": "Di perpustakaan ini saya bisa meminjam sampai sepuluh buku.",
+      "answer": "この図書館では本を十冊まで借りられます。",
+      "accepted": [
+        "このとしょかんではほんをじゅっさつまでかりられます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 十冊 (じゅっさつ) = sepuluh buku; 借りられます (かりられます) = bisa meminjam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "十冊",
+          "kana": "じゅっさつ",
+          "meaning": "sepuluh buku"
+        },
+        {
+          "kanji": "借りられます",
+          "kana": "かりられます",
+          "meaning": "bisa meminjam"
+        }
+      ]
+    },
+    {
+      "id": "b27-005",
+      "patternKey": "kanoukei",
+      "prompt": "Saya bisa membuat kue.",
+      "answer": "ケーキが作れます。",
+      "accepted": [
+        "けーきがつくれます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ケーキ = kue; 作れます (つくれます) = bisa membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "作れます",
+          "kana": "つくれます",
+          "meaning": "bisa membuat"
+        }
+      ]
+    },
+    {
+      "id": "b27-006",
+      "patternKey": "kanoukei",
+      "prompt": "Karena kakinya cedera, dia tidak bisa berlari.",
+      "answer": "足を怪我したので、彼は走れません。",
+      "accepted": [
+        "あしをけがしたので、かれははしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 足 (あし) = kaki; 怪我 (けが) = cedera; 走れます (はしれます) = bisa berlari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "足",
+          "kana": "あし",
+          "meaning": "kaki"
+        },
+        {
+          "kanji": "怪我",
+          "kana": "けが",
+          "meaning": "cedera"
+        },
+        {
+          "kanji": "走れます",
+          "kana": "はしれます",
+          "meaning": "bisa berlari"
+        }
+      ]
+    },
+    {
+      "id": "b27-007",
+      "patternKey": "kanoukei",
+      "prompt": "Di taman ini kita bisa bermain bersama anak-anak.",
+      "answer": "この公園では子どもと一緒に遊べます。",
+      "accepted": [
+        "このこうえんではこどもといっしょにあそべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; 一緒に (いっしょに) = bersama; 遊べます (あそべます) = bisa bermain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "一緒に",
+          "kana": "いっしょに",
+          "meaning": "bersama"
+        },
+        {
+          "kanji": "遊べます",
+          "kana": "あそべます",
+          "meaning": "bisa bermain"
+        }
+      ]
+    },
+    {
+      "id": "b27-008",
+      "patternKey": "kanoukei",
+      "prompt": "Kemarin saya bisa tidur nyenyak.",
+      "answer": "昨日はぐっすり寝られました。",
+      "accepted": [
+        "きのうはぐっすりねられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ぐっすり = nyenyak; 寝られます (ねられます) = bisa tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "可能形（かのうけい／bentuk potensial）: cara membentuk dari kata kerja — Bisa/dapat melakukan V. Kelompok I (五段動詞): ubah bunyi akhir baris う ke baris え + る。• かきます → かける (書く → 書ける)• およぎます → およげる (泳ぐ → 泳げる)• はなします → はなせる (話す → 話せる)• まちます → まてる (待つ → 待てる)• のみます → のめる (飲む → 飲める)• あそびます → あそべる (遊ぶ → 遊べる)• しにます → しねる (死ぬ → 死ねる)• かえります → かえれる (帰る → 帰れる)Kelompok II (一段動詞): hilangkan る + られる。食べる → 食べられる／見る → 見られる。Kelompok III (不規則): する → できる; 来る（くる）→ 来られる（こられる）。Setelah menjadi bentuk potensial, kata kerja berperilaku seperti kata kerja kelompok II: bentuk sopan dibuat dengan mengganti る menjadi ます (書けます／食べられます／できます)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ぐっすり",
+          "kana": "ぐっすり",
+          "meaning": "nyenyak"
+        },
+        {
+          "kanji": "寝られます",
+          "kana": "ねられます",
+          "meaning": "bisa tidur"
+        }
+      ]
+    },
+    {
+      "id": "b27-009",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Dari kamar saya, gunung itu terlihat.",
+      "answer": "私の部屋からあの山が見えます。",
+      "accepted": [
+        "わたしのへやからあのやまがみえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 山 (やま) = gunung; 見えます (みえます) = terlihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "山",
+          "kana": "やま",
+          "meaning": "gunung"
+        },
+        {
+          "kanji": "見えます",
+          "kana": "みえます",
+          "meaning": "terlihat"
+        }
+      ]
+    },
+    {
+      "id": "b27-010",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Di langit malam, bintang-bintang terlihat indah.",
+      "answer": "夜空に星がきれいに見えます。",
+      "accepted": [
+        "よぞらにほしがきれいにみえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜空 (よぞら) = langit malam; 星 (ほし) = bintang; きれい = indah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜空",
+          "kana": "よぞら",
+          "meaning": "langit malam"
+        },
+        {
+          "kanji": "星",
+          "kana": "ほし",
+          "meaning": "bintang"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "indah"
+        }
+      ]
+    },
+    {
+      "id": "b27-011",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Dari dapur terdengar suara TV.",
+      "answer": "台所からテレビの音が聞こえます。",
+      "accepted": [
+        "だいどころからてれびのおとがきこえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 台所 (だいどころ) = dapur; 音 (おと) = suara/bunyi; 聞こえます (きこえます) = terdengar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "音",
+          "kana": "おと",
+          "meaning": "suara/bunyi"
+        },
+        {
+          "kanji": "聞こえます",
+          "kana": "きこえます",
+          "meaning": "terdengar"
+        }
+      ]
+    },
+    {
+      "id": "b27-012",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Dari luar terdengar suara hujan dengan pelan.",
+      "answer": "外から雨の音が静かに聞こえます。",
+      "accepted": [
+        "そとからあめのおとがしずかにきこえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 外 (そと) = luar; 雨 (あめ) = hujan; 静か (しずか) = pelan/tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "外",
+          "kana": "そと",
+          "meaning": "luar"
+        },
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "pelan/tenang"
+        }
+      ]
+    },
+    {
+      "id": "b27-013",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Dari beranda terlihat ombak laut.",
+      "answer": "ベランダから海の波が見えます。",
+      "accepted": [
+        "べらんだからうみのなみがみえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ベランダ = beranda; 海 (うみ) = laut; 波 (なみ) = ombak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ベランダ",
+          "kana": "ベランダ",
+          "meaning": "beranda"
+        },
+        {
+          "kanji": "海",
+          "kana": "うみ",
+          "meaning": "laut"
+        },
+        {
+          "kanji": "波",
+          "kana": "なみ",
+          "meaning": "ombak"
+        }
+      ]
+    },
+    {
+      "id": "b27-014",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Dari jauh terdengar suara kembang api.",
+      "answer": "遠くから花火の音が聞こえます。",
+      "accepted": [
+        "とおくからはなびのおとがきこえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 遠く (とおく) = jauh; 花火 (はなび) = kembang api."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "遠く",
+          "kana": "とおく",
+          "meaning": "jauh"
+        },
+        {
+          "kanji": "花火",
+          "kana": "はなび",
+          "meaning": "kembang api"
+        }
+      ]
+    },
+    {
+      "id": "b27-015",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Karena kabut tebal, pemandangan gunung tidak terlihat.",
+      "answer": "霧が濃いので、山の景色が見えません。",
+      "accepted": [
+        "きりがこいので、やまのけしきがみえません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 霧 (きり) = kabut; 濃い (こい) = tebal; 景色 (けしき) = pemandangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "霧",
+          "kana": "きり",
+          "meaning": "kabut"
+        },
+        {
+          "kanji": "濃い",
+          "kana": "こい",
+          "meaning": "tebal"
+        },
+        {
+          "kanji": "景色",
+          "kana": "けしき",
+          "meaning": "pemandangan"
+        }
+      ]
+    },
+    {
+      "id": "b27-016",
+      "patternKey": "miemasu-kikoemasu",
+      "prompt": "Apakah suara saya terdengar jelas?",
+      "answer": "私の声がはっきり聞こえますか。",
+      "accepted": [
+        "わたしのこえがはっきりきこえますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 声 (こえ) = suara; はっきり = jelas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 見えます／聞こえます（terlihat／terdengar secara alami） — N terlihat / N terdengar. Objek/hal yang tertangkap indra + が + 見えます／聞こえます。Tempat atau sumber dapat ditandai から／に／で sesuai makna. 見える = terlihat; 聞こえる = terdengar."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "声",
+          "kana": "こえ",
+          "meaning": "suara"
+        },
+        {
+          "kanji": "はっきり",
+          "kana": "はっきり",
+          "meaning": "jelas"
+        }
+      ]
+    },
+    {
+      "id": "b27-017",
+      "patternKey": "dekimasu",
+      "prompt": "Di kantor pusat telah dibuat ruang rapat besar.",
+      "answer": "本社に大きい会議室ができました。",
+      "accepted": [
+        "ほんしゃにおおきいかいぎしつができました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本社 (ほんしゃ) = kantor pusat; 会議室 (かいぎしつ) = ruang rapat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun. Tempat + に + benda/fasilitas baru + が + できます／できました。Untuk sesuatu yang baru dibentuk/dibuat, できます adalah kata kerja; jangan tertukar dengan Nができます yang berarti “mampu melakukan” pada konteks lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本社",
+          "kana": "ほんしゃ",
+          "meaning": "kantor pusat"
+        },
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        }
+      ]
+    },
+    {
+      "id": "b27-018",
+      "patternKey": "dekimasu",
+      "prompt": "Di lantai dua gedung itu akan dibuka toko buku.",
+      "answer": "あのビルの二階に本屋ができます。",
+      "accepted": [
+        "あのびるのにかいにほんやができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ビル = gedung; 二階 (にかい) = lantai dua; 本屋 (ほんや) = toko buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun. Tempat + に + benda/fasilitas baru + が + できます／できました。Untuk sesuatu yang baru dibentuk/dibuat, できます adalah kata kerja; jangan tertukar dengan Nができます yang berarti “mampu melakukan” pada konteks lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ビル",
+          "kana": "ビル",
+          "meaning": "gedung"
+        },
+        {
+          "kanji": "二階",
+          "kana": "にかい",
+          "meaning": "lantai dua"
+        },
+        {
+          "kanji": "本屋",
+          "kana": "ほんや",
+          "meaning": "toko buku"
+        }
+      ]
+    },
+    {
+      "id": "b27-019",
+      "patternKey": "dekimasu",
+      "prompt": "Di belakang rumah telah dibuat taman kecil.",
+      "answer": "家の後ろに小さい公園ができました。",
+      "accepted": [
+        "いえのうしろにちいさいこうえんができました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 後ろ (うしろ) = belakang; 公園 (こうえん) = taman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun. Tempat + に + benda/fasilitas baru + が + できます／できました。Untuk sesuatu yang baru dibentuk/dibuat, できます adalah kata kerja; jangan tertukar dengan Nができます yang berarti “mampu melakukan” pada konteks lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "後ろ",
+          "kana": "うしろ",
+          "meaning": "belakang"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        }
+      ]
+    },
+    {
+      "id": "b27-020",
+      "patternKey": "dekimasu",
+      "prompt": "Di desa nenek telah dibuat jalan baru.",
+      "answer": "祖母の村に新しい道ができました。",
+      "accepted": [
+        "そぼのむらにあたらしいみちができました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖母 (そぼ) = nenek; 村 (むら) = desa; 道 (みち) = jalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun. Tempat + に + benda/fasilitas baru + が + できます／できました。Untuk sesuatu yang baru dibentuk/dibuat, できます adalah kata kerja; jangan tertukar dengan Nができます yang berarti “mampu melakukan” pada konteks lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖母",
+          "kana": "そぼ",
+          "meaning": "nenek"
+        },
+        {
+          "kanji": "村",
+          "kana": "むら",
+          "meaning": "desa"
+        },
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        }
+      ]
+    },
+    {
+      "id": "b27-021",
+      "patternKey": "dekimasu",
+      "prompt": "Buku baru saya selesai bulan lalu.",
+      "answer": "私の新しい本が先月できました。",
+      "accepted": [
+        "わたしのあたらしいほんがせんげつできました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先月 (せんげつ) = bulan lalu; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun. Tempat + に + benda/fasilitas baru + が + できます／できました。Untuk sesuatu yang baru dibentuk/dibuat, できます adalah kata kerja; jangan tertukar dengan Nができます yang berarti “mampu melakukan” pada konteks lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先月",
+          "kana": "せんげつ",
+          "meaning": "bulan lalu"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b27-022",
+      "patternKey": "dekimasu",
+      "prompt": "Rencana proyek akhirnya selesai juga.",
+      "answer": "プロジェクトの計画がやっとできました。",
+      "accepted": [
+        "ぷろじぇくとのけいかくがやっとできました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: プロジェクト = proyek; 計画 (けいかく) = rencana; やっと = akhirnya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun. Tempat + に + benda/fasilitas baru + が + できます／できました。Untuk sesuatu yang baru dibentuk/dibuat, できます adalah kata kerja; jangan tertukar dengan Nができます yang berarti “mampu melakukan” pada konteks lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "プロジェクト",
+          "kana": "プロジェクト",
+          "meaning": "proyek"
+        },
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "やっと",
+          "kana": "やっと",
+          "meaning": "akhirnya"
+        }
+      ]
+    },
+    {
+      "id": "b27-023",
+      "patternKey": "dekimasu",
+      "prompt": "Di lantai atas pusat perbelanjaan akan dibuat tempat bermain.",
+      "answer": "ショッピングセンターの上に遊び場ができます。",
+      "accepted": [
+        "しょっぴんぐせんたーのうえにあそびばができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ショッピングセンター = pusat perbelanjaan; 上 (うえ) = atas; 遊び場 (あそびば) = tempat bermain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が できます（sesuatu selesai／terbentuk／dibangun） — N selesai dibuat / terbentuk / dibangun. Tempat + に + benda/fasilitas baru + が + できます／できました。Untuk sesuatu yang baru dibentuk/dibuat, できます adalah kata kerja; jangan tertukar dengan Nができます yang berarti “mampu melakukan” pada konteks lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ショッピングセンター",
+          "kana": "ショッピングセンター",
+          "meaning": "pusat perbelanjaan"
+        },
+        {
+          "kanji": "上",
+          "kana": "うえ",
+          "meaning": "atas"
+        },
+        {
+          "kanji": "遊び場",
+          "kana": "あそびば",
+          "meaning": "tempat bermain"
+        }
+      ]
+    },
+    {
+      "id": "b27-024",
+      "patternKey": "shika",
+      "prompt": "Saya hanya punya dua adik perempuan.",
+      "answer": "私には妹が二人しかいません。",
+      "accepted": [
+        "わたしにはいもうとがふたりしかいません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 二人 (ふたり) = dua orang; しか = hanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N しか + bentuk negatif — Hanya N / tidak ada selain N. Kata benda／jumlah + しか + predikat bentuk negatif。しか dapat melekat pada nomina, bilangan, atau unsur yang dibatasi. Predikat sesudahnya wajib negatif, misalnya ありません／いません／できません／分かりません."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "二人",
+          "kana": "ふたり",
+          "meaning": "dua orang"
+        },
+        {
+          "kanji": "しか",
+          "kana": "しか",
+          "meaning": "hanya"
+        }
+      ]
+    },
+    {
+      "id": "b27-025",
+      "patternKey": "shika",
+      "prompt": "Kemarin saya hanya bisa tidur tiga jam.",
+      "answer": "昨日は三時間しか寝られませんでした。",
+      "accepted": [
+        "きのうはさんじかんしかねられませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 三時間 (さんじかん) = tiga jam; 寝られます (ねられます) = bisa tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N しか + bentuk negatif — Hanya N / tidak ada selain N. Kata benda／jumlah + しか + predikat bentuk negatif。しか dapat melekat pada nomina, bilangan, atau unsur yang dibatasi. Predikat sesudahnya wajib negatif, misalnya ありません／いません／できません／分かりません."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "三時間",
+          "kana": "さんじかん",
+          "meaning": "tiga jam"
+        },
+        {
+          "kanji": "寝られます",
+          "kana": "ねられます",
+          "meaning": "bisa tidur"
+        }
+      ]
+    },
+    {
+      "id": "b27-026",
+      "patternKey": "shika",
+      "prompt": "Di dompet hanya ada kartu identitas.",
+      "answer": "財布には身分証しか入っていません。",
+      "accepted": [
+        "さいふにはみぶんしょうしかはいっていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 財布 (さいふ) = dompet; 身分証 (みぶんしょう) = kartu identitas; 入っています (はいっています) = berisi/ada."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N しか + bentuk negatif — Hanya N / tidak ada selain N. Kata benda／jumlah + しか + predikat bentuk negatif。しか dapat melekat pada nomina, bilangan, atau unsur yang dibatasi. Predikat sesudahnya wajib negatif, misalnya ありません／いません／できません／分かりません."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "財布",
+          "kana": "さいふ",
+          "meaning": "dompet"
+        },
+        {
+          "kanji": "身分証",
+          "kana": "みぶんしょう",
+          "meaning": "kartu identitas"
+        },
+        {
+          "kanji": "入っています",
+          "kana": "はいっています",
+          "meaning": "berisi/ada"
+        }
+      ]
+    },
+    {
+      "id": "b27-027",
+      "patternKey": "shika",
+      "prompt": "Restoran itu hanya bisa membayar dengan tunai.",
+      "answer": "あの店では現金しか使えません。",
+      "accepted": [
+        "あのみせではげんきんしかつかえません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko/restoran; 現金 (げんきん) = tunai; 使えます (つかえます) = bisa digunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N しか + bentuk negatif — Hanya N / tidak ada selain N. Kata benda／jumlah + しか + predikat bentuk negatif。しか dapat melekat pada nomina, bilangan, atau unsur yang dibatasi. Predikat sesudahnya wajib negatif, misalnya ありません／いません／できません／分かりません."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko/restoran"
+        },
+        {
+          "kanji": "現金",
+          "kana": "げんきん",
+          "meaning": "tunai"
+        },
+        {
+          "kanji": "使えます",
+          "kana": "つかえます",
+          "meaning": "bisa digunakan"
+        }
+      ]
+    },
+    {
+      "id": "b27-028",
+      "patternKey": "shika",
+      "prompt": "Saya hanya bisa berenang sedikit.",
+      "answer": "私は少ししか泳げません。",
+      "accepted": [
+        "わたしはすこししかおよげません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 少し (すこし) = sedikit; 泳げます (およげます) = bisa berenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N しか + bentuk negatif — Hanya N / tidak ada selain N. Kata benda／jumlah + しか + predikat bentuk negatif。しか dapat melekat pada nomina, bilangan, atau unsur yang dibatasi. Predikat sesudahnya wajib negatif, misalnya ありません／いません／できません／分かりません."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sedikit"
+        },
+        {
+          "kanji": "泳げます",
+          "kana": "およげます",
+          "meaning": "bisa berenang"
+        }
+      ]
+    },
+    {
+      "id": "b27-029",
+      "patternKey": "shika",
+      "prompt": "Karena hanya lima menit tersisa, ayo cepat.",
+      "answer": "あと五分しかないから、急ぎましょう。",
+      "accepted": [
+        "あとごふんしかないから、いそぎましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 五分 (ごふん) = lima menit; 急ぎます (いそぎます) = bergegas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N しか + bentuk negatif — Hanya N / tidak ada selain N. Kata benda／jumlah + しか + predikat bentuk negatif。しか dapat melekat pada nomina, bilangan, atau unsur yang dibatasi. Predikat sesudahnya wajib negatif, misalnya ありません／いません／できません／分かりません."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "五分",
+          "kana": "ごふん",
+          "meaning": "lima menit"
+        },
+        {
+          "kanji": "急ぎます",
+          "kana": "いそぎます",
+          "meaning": "bergegas"
+        }
+      ]
+    },
+    {
+      "id": "b27-030",
+      "patternKey": "shika",
+      "prompt": "Anak itu hanya bisa membaca hiragana.",
+      "answer": "あの子はひらがなしか読めません。",
+      "accepted": [
+        "あのこはひらがなしかよめません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子 (こ) = anak; ひらがな = hiragana; 読めます (よめます) = bisa membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N しか + bentuk negatif — Hanya N / tidak ada selain N. Kata benda／jumlah + しか + predikat bentuk negatif。しか dapat melekat pada nomina, bilangan, atau unsur yang dibatasi. Predikat sesudahnya wajib negatif, misalnya ありません／いません／できません／分かりません."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子",
+          "kana": "こ",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "ひらがな",
+          "kana": "ひらがな",
+          "meaning": "hiragana"
+        },
+        {
+          "kanji": "読めます",
+          "kana": "よめます",
+          "meaning": "bisa membaca"
+        }
+      ]
+    }
+  ]
+}

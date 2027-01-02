@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 66,
+  "title": "Kosakata N3 8: Masyarakat, Makna, dan Konsep",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Hubungan, tanggung jawab, dan peran",
+      "grammarIndex": 0,
+      "sourcePattern": "Hubungan, tanggung jawab, dan peran"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Nuansa dan penekanan",
+      "grammarIndex": 1,
+      "sourcePattern": "Nuansa dan penekanan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Gerakan, arah, dan perubahan",
+      "grammarIndex": 2,
+      "sourcePattern": "Gerakan, arah, dan perubahan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Daya tarik, kemampuan, dan prestasi",
+      "grammarIndex": 3,
+      "sourcePattern": "Daya tarik, kemampuan, dan prestasi"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Perubahan, kemungkinan, dan pengandaian",
+      "grammarIndex": 4,
+      "sourcePattern": "Perubahan, kemungkinan, dan pengandaian"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Perintah, tanggung jawab, dan kewaspadaan",
+      "grammarIndex": 5,
+      "sourcePattern": "Perintah, tanggung jawab, dan kewaspadaan"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Kata benda dan istilah abstrak",
+      "grammarIndex": 6,
+      "sourcePattern": "Kata benda dan istilah abstrak"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Jumlah, keadaan, dan penilaian",
+      "grammarIndex": 7,
+      "sourcePattern": "Jumlah, keadaan, dan penilaian"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b66-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dia mempercayakan pekerjaan penting kepada teman yang membelanya.",
+      "answer": "味方の友人に大切な仕事を任せた。",
+      "accepted": [
+        "みかたのゆうじんにたいせつなしごとをまかせた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 味方 (みかた) = pihak yang mendukung; 任せる (まかせる) = mempercayakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 規則（きそく／peraturan）を + 守る（まもる／mematuhi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "味方",
+          "kana": "みかた",
+          "meaning": "pihak yang mendukung"
+        },
+        {
+          "kanji": "任せる",
+          "kana": "まかせる",
+          "meaning": "mempercayakan"
+        }
+      ]
+    },
+    {
+      "id": "b66-002",
+      "patternKey": "lesson-0",
+      "prompt": "Pemilik toko mempekerjakan pegawai baru dan menyuruh mereka mematuhi aturan.",
+      "answer": "店の主人は新しい従業員を雇い、規則を守るよう言った。",
+      "accepted": [
+        "みせのしゅじんはあたらしいじゅうぎょういんをやとい、きそくをまもるよういった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雇う (やとう) = mempekerjakan; 守る (まもる) = mematuhi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 規則（きそく／peraturan）を + 守る（まもる／mematuhi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雇う",
+          "kana": "やとう",
+          "meaning": "mempekerjakan"
+        },
+        {
+          "kanji": "守る",
+          "kana": "まもる",
+          "meaning": "mematuhi"
+        }
+      ]
+    },
+    {
+      "id": "b66-003",
+      "patternKey": "lesson-1",
+      "prompt": "Saya tidak menyangka dia akan berkata begitu, dan saya jadi semakin bingung.",
+      "answer": "まさか彼がそんなことを言うとは思わず、ますます困ってしまった。",
+      "accepted": [
+        "まさかかれがそんなことをいうとはおもわず、ますますこまってしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: まさか = tidak disangka; ますます = semakin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata sifat-い] → [akar kata sifat] く + なる。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "まさか",
+          "kana": "まさか",
+          "meaning": "tidak disangka"
+        },
+        {
+          "kanji": "ますます",
+          "kana": "ますます",
+          "meaning": "semakin"
+        }
+      ]
+    },
+    {
+      "id": "b66-004",
+      "patternKey": "lesson-1",
+      "prompt": "Karena toko ini jarang libur, pelanggannya semakin bertambah.",
+      "answer": "この店は滅多に休まないので、客はますます増えた。",
+      "accepted": [
+        "このみせはめったにやすまないので、きゃくはますますふえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 滅多に (めったに) = jarang; ますます = semakin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata sifat-い] → [akar kata sifat] く + なる。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "滅多に",
+          "kana": "めったに",
+          "meaning": "jarang"
+        },
+        {
+          "kanji": "ますます",
+          "kana": "ますます",
+          "meaning": "semakin"
+        }
+      ]
+    },
+    {
+      "id": "b66-005",
+      "patternKey": "lesson-2",
+      "prompt": "Di seberang stasiun ada rumah dengan jendela besar yang menghadap ke selatan.",
+      "answer": "駅の向かいに、大きな窓が南を向いた家がある。",
+      "accepted": [
+        "えきのむかいに、おおきなまどがみなみをむいたいえがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 向かい (むかい) = seberang; 向く (むく) = menghadap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat A] は + [Tempat B] の + 向かい（むかい／seberang）に + ある（ada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "向かい",
+          "kana": "むかい",
+          "meaning": "seberang"
+        },
+        {
+          "kanji": "向く",
+          "kana": "むく",
+          "meaning": "menghadap"
+        }
+      ]
+    },
+    {
+      "id": "b66-006",
+      "patternKey": "lesson-2",
+      "prompt": "Dia mengarahkan kamera ke sana lalu memutarnya perlahan.",
+      "answer": "彼はカメラをそちらに向けて、ゆっくり回した。",
+      "accepted": [
+        "かれはかめらをそちらにむけて、ゆっくりまわした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 向ける (むける) = mengarahkan; 回す (まわす) = memutar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat A] は + [Tempat B] の + 向かい（むかい／seberang）に + ある（ada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "向ける",
+          "kana": "むける",
+          "meaning": "mengarahkan"
+        },
+        {
+          "kanji": "回す",
+          "kana": "まわす",
+          "meaning": "memutar"
+        }
+      ]
+    },
+    {
+      "id": "b66-007",
+      "patternKey": "lesson-3",
+      "prompt": "Siswa berprestasi itu punya daya tarik sebagai pemimpin.",
+      "answer": "あの優秀な学生にはリーダーとしての魅力がある。",
+      "accepted": [
+        "あのゆうしゅうながくせいにはりーだーとしてのみりょくがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 優秀 (ゆうしゅう) = berprestasi; 魅力 (みりょく) = daya tarik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 魅力（みりょく／daya tarik） が + ある（ada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "優秀",
+          "kana": "ゆうしゅう",
+          "meaning": "berprestasi"
+        },
+        {
+          "kanji": "魅力",
+          "kana": "みりょく",
+          "meaning": "daya tarik"
+        }
+      ]
+    },
+    {
+      "id": "b66-008",
+      "patternKey": "lesson-3",
+      "prompt": "Pemain yang kompeten itu berhasil menjuarai turnamen.",
+      "answer": "その有能な選手は大会で優勝した。",
+      "accepted": [
+        "そのゆうのうなせんしゅはたいかいでゆうしょうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 有能 (ゆうのう) = kompeten; 優勝する (ゆうしょうする) = menjadi juara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 魅力（みりょく／daya tarik） が + ある（ada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "有能",
+          "kana": "ゆうのう",
+          "meaning": "kompeten"
+        },
+        {
+          "kanji": "優勝する",
+          "kana": "ゆうしょうする",
+          "meaning": "menjadi juara"
+        }
+      ]
+    },
+    {
+      "id": "b66-009",
+      "patternKey": "lesson-4",
+      "prompt": "Untuk berjaga-jaga, saya menitipkan kontak darurat kepada keluarga.",
+      "answer": "万一に備えて、もしものときの連絡先を家族に渡した。",
+      "accepted": [
+        "まんいちにそなえて、もしものときのれんらくさきをかぞくにわたした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 万一 (まんいち) = kalau-kalau; もしも = seandainya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 万一（まんいち／jika terjadi sesuatu yang tidak diharapkan）に + 備える（そなえる／bersiap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "万一",
+          "kana": "まんいち",
+          "meaning": "kalau-kalau"
+        },
+        {
+          "kanji": "もしも",
+          "kana": "もしも",
+          "meaning": "seandainya"
+        }
+      ]
+    },
+    {
+      "id": "b66-010",
+      "patternKey": "lesson-4",
+      "prompt": "Akhirnya dia menjadi satu-satunya orang yang lulus.",
+      "answer": "やがて、彼は唯一の合格者になった。",
+      "accepted": [
+        "やがて、かれはゆいいつのごうかくしゃになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: やがて = akhirnya; 唯一 (ゆいいつ) = satu-satunya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 万一（まんいち／jika terjadi sesuatu yang tidak diharapkan）に + 備える（そなえる／bersiap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "やがて",
+          "kana": "やがて",
+          "meaning": "akhirnya"
+        },
+        {
+          "kanji": "唯一",
+          "kana": "ゆいいつ",
+          "meaning": "satu-satunya"
+        }
+      ]
+    },
+    {
+      "id": "b66-011",
+      "patternKey": "lesson-5",
+      "prompt": "Atasan memerintahkan dia untuk menggunakan cara yang baru.",
+      "answer": "上司は彼に新しい方法を用いるよう命じた。",
+      "accepted": [
+        "じょうしはかれにあたらしいほうほうをもちいるようめいじた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 命じる (めいじる) = memerintahkan; 用いる (もちいる) = menggunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak yang memberi perintah] は + [Pihak yang diperintah] に + [Tugas] を + 命じる（めいじる／memerintahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "命じる",
+          "kana": "めいじる",
+          "meaning": "memerintahkan"
+        },
+        {
+          "kanji": "用いる",
+          "kana": "もちいる",
+          "meaning": "menggunakan"
+        }
+      ]
+    },
+    {
+      "id": "b66-012",
+      "patternKey": "lesson-5",
+      "prompt": "Dia memerintahkan semua orang untuk berhati-hati.",
+      "answer": "彼は全員に用心するよう命令した。",
+      "accepted": [
+        "かれはぜんいんにようじんするようめいれいした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 命令する (めいれいする) = memberi perintah; 用心する (ようじんする) = berhati-hati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak yang memberi perintah] は + [Pihak yang diperintah] に + [Tugas] を + 命じる（めいじる／memerintahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "命令する",
+          "kana": "めいれいする",
+          "meaning": "memberi perintah"
+        },
+        {
+          "kanji": "用心する",
+          "kana": "ようじんする",
+          "meaning": "berhati-hati"
+        }
+      ]
+    },
+    {
+      "id": "b66-013",
+      "patternKey": "lesson-6",
+      "prompt": "Dia menulis cerita dengan huruf yang sangat kecil.",
+      "answer": "彼はとても小さな文字で物語を書いた。",
+      "accepted": [
+        "かれはとてもちいさなもじでものがたりをかいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 文字 (もじ) = huruf; 物語 (ものがたり) = cerita."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 文字（もじ／huruf atau karakter）を + 書く（かく／menulis）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "文字",
+          "kana": "もじ",
+          "meaning": "huruf"
+        },
+        {
+          "kanji": "物語",
+          "kana": "ものがたり",
+          "meaning": "cerita"
+        }
+      ]
+    },
+    {
+      "id": "b66-014",
+      "patternKey": "lesson-6",
+      "prompt": "Dia terbangun karena bunyi pelan lalu mulai memikirkan berbagai hal.",
+      "answer": "小さな物音で目が覚め、いろいろな物事を考え始めた。",
+      "accepted": [
+        "ちいさなものおとでめがさめ、いろいろなものごとをかんがえはじめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 物音 (ものおと) = bunyi; 物事 (ものごと) = berbagai hal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 文字（もじ／huruf atau karakter）を + 書く（かく／menulis）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "物音",
+          "kana": "ものおと",
+          "meaning": "bunyi"
+        },
+        {
+          "kanji": "物事",
+          "kana": "ものごと",
+          "meaning": "berbagai hal"
+        }
+      ]
+    },
+    {
+      "id": "b66-015",
+      "patternKey": "lesson-7",
+      "prompt": "Di daerah yang alamnya melimpah, sayuran mudah didapat.",
+      "answer": "自然が豊かな地域では、野菜が容易に手に入る。",
+      "accepted": [
+        "しぜんがゆたかなちいきでは、やさいがよういにてにはいる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 豊か (ゆたか) = melimpah; 容易 (ようい) = mudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 自然（しぜん／alam）が + 豊か（ゆたか／melimpah atau kaya）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "豊か",
+          "kana": "ゆたか",
+          "meaning": "melimpah"
+        },
+        {
+          "kanji": "容易",
+          "kana": "ようい",
+          "meaning": "mudah"
+        }
+      ]
+    },
+    {
+      "id": "b66-016",
+      "patternKey": "lesson-7",
+      "prompt": "Tempat yang transportasinya nyaman mudah dipahami menguntungkan untuk berdagang.",
+      "answer": "交通が便利な場所は、商売に有利だと容易にわかる。",
+      "accepted": [
+        "こうつうがべんりなばしょは、しょうばいにゆうりだとよういにわかる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 有利 (ゆうり) = menguntungkan; 容易 (ようい) = mudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 自然（しぜん／alam）が + 豊か（ゆたか／melimpah atau kaya）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "有利",
+          "kana": "ゆうり",
+          "meaning": "menguntungkan"
+        },
+        {
+          "kanji": "容易",
+          "kana": "ようい",
+          "meaning": "mudah"
+        }
+      ]
+    }
+  ]
+}

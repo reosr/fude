@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 74,
+  "title": "Kosakata N3 16: Seni, Pertunjukan, Pameran, dan Olahraga",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 3,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Festival, pertunjukan musik, dan penyelenggaraan acara",
+      "grammarIndex": 0,
+      "sourcePattern": "Festival, pertunjukan musik, dan penyelenggaraan acara"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Dunia hiburan dan orang-orang di panggung",
+      "grammarIndex": 1,
+      "sourcePattern": "Dunia hiburan dan orang-orang di panggung"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Karya seni, penampilan, dan dokumentasi",
+      "grammarIndex": 2,
+      "sourcePattern": "Karya seni, penampilan, dan dokumentasi"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Penonton, atlet, dan hasil kompetisi",
+      "grammarIndex": 3,
+      "sourcePattern": "Penonton, atlet, dan hasil kompetisi"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Cabang olahraga dan keikutsertaan dalam kompetisi",
+      "grammarIndex": 4,
+      "sourcePattern": "Cabang olahraga dan keikutsertaan dalam kompetisi"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Penilaian, perolehan poin, dan penghargaan",
+      "grammarIndex": 5,
+      "sourcePattern": "Penilaian, perolehan poin, dan penghargaan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b74-001",
+      "patternKey": "lesson-0",
+      "prompt": "Di festival budaya sekolah, band tampil membawakan musik.",
+      "answer": "学校の文化祭で、バンドが演奏を披露した。",
+      "accepted": [
+        "がっこうのぶんかさいで、ばんどがえんそうをひろうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 文化祭 (ぶんかさい) = festival budaya; 演奏 (えんそう) = pertunjukan musik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Acara] の + 会場（かいじょう／tempat acara） は + [Lokasi] に + あります（ada/berada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "文化祭",
+          "kana": "ぶんかさい",
+          "meaning": "festival budaya"
+        },
+        {
+          "kanji": "演奏",
+          "kana": "えんそう",
+          "meaning": "pertunjukan musik"
+        }
+      ]
+    },
+    {
+      "id": "b74-002",
+      "patternKey": "lesson-0",
+      "prompt": "Di depan tempat acara, tiket masuk dijual.",
+      "answer": "会場の前で入場券を売っていた。",
+      "accepted": [
+        "かいじょうのまえでにゅうじょうけんをうっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会場 (かいじょう) = tempat acara; 入場券 (にゅうじょうけん) = tiket masuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Acara] の + 会場（かいじょう／tempat acara） は + [Lokasi] に + あります（ada/berada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会場",
+          "kana": "かいじょう",
+          "meaning": "tempat acara"
+        },
+        {
+          "kanji": "入場券",
+          "kana": "にゅうじょうけん",
+          "meaning": "tiket masuk"
+        }
+      ]
+    },
+    {
+      "id": "b74-003",
+      "patternKey": "lesson-0",
+      "prompt": "Dia menerima suvenir di tempat acara.",
+      "answer": "会場で記念品をもらった。",
+      "accepted": [
+        "かいじょうできねんひんをもらった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 記念品 (きねんひん) = suvenir; 会場 (かいじょう) = tempat acara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Acara] の + 会場（かいじょう／tempat acara） は + [Lokasi] に + あります（ada/berada）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "記念品",
+          "kana": "きねんひん",
+          "meaning": "suvenir"
+        },
+        {
+          "kanji": "会場",
+          "kana": "かいじょう",
+          "meaning": "tempat acara"
+        }
+      ]
+    },
+    {
+      "id": "b74-004",
+      "patternKey": "lesson-1",
+      "prompt": "Dia aktif sebagai aktor dalam pekerjaan dunia hiburan.",
+      "answer": "彼は芸能の仕事で役者として活躍している。",
+      "accepted": [
+        "かれはげいのうのしごとでやくしゃとしてかつやくしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 芸能 (げいのう) = dunia hiburan; 役者 (やくしゃ) = aktor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [Program/acara] に + 出演する（しゅつえんする／tampil）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "芸能",
+          "kana": "げいのう",
+          "meaning": "dunia hiburan"
+        },
+        {
+          "kanji": "役者",
+          "kana": "やくしゃ",
+          "meaning": "aktor"
+        }
+      ]
+    },
+    {
+      "id": "b74-005",
+      "patternKey": "lesson-1",
+      "prompt": "Akting para aktor yang tampil di drama itu luar biasa.",
+      "answer": "ドラマに出演する役者たちの演技が素晴らしかった。",
+      "accepted": [
+        "どらまにしゅつえんするやくしゃたちのえんぎがすばらしかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出演する (しゅつえんする) = tampil; 演技 (えんぎ) = akting."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [Program/acara] に + 出演する（しゅつえんする／tampil）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出演する",
+          "kana": "しゅつえんする",
+          "meaning": "tampil"
+        },
+        {
+          "kanji": "演技",
+          "kana": "えんぎ",
+          "meaning": "akting"
+        }
+      ]
+    },
+    {
+      "id": "b74-006",
+      "patternKey": "lesson-1",
+      "prompt": "Orang yang memandu acara di program TV itu memperkenalkan para pengisi acara.",
+      "answer": "テレビ番組で司会する人は、出演者を紹介した。",
+      "accepted": [
+        "てれびばんぐみでしかいするひとは、しゅつえんしゃをしょうかいした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 司会する (しかいする) = memandu acara; 出演者 (しゅつえんしゃ) = pengisi acara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [Program/acara] に + 出演する（しゅつえんする／tampil）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "司会する",
+          "kana": "しかいする",
+          "meaning": "memandu acara"
+        },
+        {
+          "kanji": "出演者",
+          "kana": "しゅつえんしゃ",
+          "meaning": "pengisi acara"
+        }
+      ]
+    },
+    {
+      "id": "b74-007",
+      "patternKey": "lesson-2",
+      "prompt": "Pengunjung mengapresiasi lukisan yang dipamerkan di ruangan itu.",
+      "answer": "来場者はその部屋に展示された絵画を鑑賞した。",
+      "accepted": [
+        "らいじょうしゃはそのへやにてんじされたかいがをかんしょうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 展示する (てんじする) = memamerkan; 鑑賞する (かんしょうする) = mengapresiasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak penyelenggara] は + 作品（さくひん／karya）を + 展示する（てんじする／memamerkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "展示する",
+          "kana": "てんじする",
+          "meaning": "memamerkan"
+        },
+        {
+          "kanji": "鑑賞する",
+          "kana": "かんしょうする",
+          "meaning": "mengapresiasi"
+        }
+      ]
+    },
+    {
+      "id": "b74-008",
+      "patternKey": "lesson-2",
+      "prompt": "Saat memotret karya yang dipamerkan, diperlukan izin.",
+      "answer": "展示する作品を撮影するとき、許可が必要だ。",
+      "accepted": [
+        "てんじするさくひんをさつえいするとき、きょかがひつようだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 展示する (てんじする) = memamerkan; 撮影する (さつえいする) = memotret."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak penyelenggara] は + 作品（さくひん／karya）を + 展示する（てんじする／memamerkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "展示する",
+          "kana": "てんじする",
+          "meaning": "memamerkan"
+        },
+        {
+          "kanji": "撮影する",
+          "kana": "さつえいする",
+          "meaning": "memotret"
+        }
+      ]
+    },
+    {
+      "id": "b74-009",
+      "patternKey": "lesson-2",
+      "prompt": "Penonton mengapresiasi pertunjukan musik sambil memotret.",
+      "answer": "観客は撮影しながら演奏を鑑賞した。",
+      "accepted": [
+        "かんきゃくはさつえいしながらえんそうをかんしょうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 撮影する (さつえいする) = memotret; 鑑賞する (かんしょうする) = mengapresiasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak penyelenggara] は + 作品（さくひん／karya）を + 展示する（てんじする／memamerkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "撮影する",
+          "kana": "さつえいする",
+          "meaning": "memotret"
+        },
+        {
+          "kanji": "鑑賞する",
+          "kana": "かんしょうする",
+          "meaning": "mengapresiasi"
+        }
+      ]
+    },
+    {
+      "id": "b74-010",
+      "patternKey": "lesson-3",
+      "prompt": "Penonton menyaksikan penampilan para atlet dari tribun.",
+      "answer": "観客はスタンドから選手の演技を観覧した。",
+      "accepted": [
+        "かんきゃくはすたんどからせんしゅのえんぎをかんらんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 観覧する (かんらんする) = menyaksikan; 選手 (せんしゅ) = atlet."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penonton] は + [Cabang olahraga] を + 観戦する（かんせんする／menonton pertandingan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "観覧する",
+          "kana": "かんらんする",
+          "meaning": "menyaksikan"
+        },
+        {
+          "kanji": "選手",
+          "kana": "せんしゅ",
+          "meaning": "atlet"
+        }
+      ]
+    },
+    {
+      "id": "b74-011",
+      "patternKey": "lesson-3",
+      "prompt": "Kami menonton pertandingan sepak bola dan merayakan kemenangan juara tim.",
+      "answer": "サッカーの試合を観戦し、チームの優勝を喜んだ。",
+      "accepted": [
+        "さっかーのしあいをかんせんし、ちーむのゆうしょうをよろこんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 観戦する (かんせんする) = menonton pertandingan; 優勝 (ゆうしょう) = juara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penonton] は + [Cabang olahraga] を + 観戦する（かんせんする／menonton pertandingan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "観戦する",
+          "kana": "かんせんする",
+          "meaning": "menonton pertandingan"
+        },
+        {
+          "kanji": "優勝",
+          "kana": "ゆうしょう",
+          "meaning": "juara"
+        }
+      ]
+    },
+    {
+      "id": "b74-012",
+      "patternKey": "lesson-4",
+      "prompt": "Cabang olahraga itu diadakan di stadion yang baru.",
+      "answer": "その競技は新しい競技場で行われた。",
+      "accepted": [
+        "そのきょうぎはあたらしいきょうぎじょうでおこなわれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 競技 (きょうぎ) = cabang olahraga; 競技場 (きょうぎじょう) = stadion."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Peserta/tim] は + [Turnamen/kompetisi] に + 出場する（しゅつじょうする／ikut bertanding）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "競技",
+          "kana": "きょうぎ",
+          "meaning": "cabang olahraga"
+        },
+        {
+          "kanji": "競技場",
+          "kana": "きょうぎじょう",
+          "meaning": "stadion"
+        }
+      ]
+    },
+    {
+      "id": "b74-013",
+      "patternKey": "lesson-4",
+      "prompt": "Dia ikut bertanding di nomor andalannya dan bertanding melawan lawan yang kuat.",
+      "answer": "彼は得意な種目に出場し、強い相手と対戦した。",
+      "accepted": [
+        "かれはとくいなしゅもくにしゅつじょうし、つよいあいてとたいせんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出場する (しゅつじょうする) = ikut bertanding; 対戦する (たいせんする) = bertanding melawan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Peserta/tim] は + [Turnamen/kompetisi] に + 出場する（しゅつじょうする／ikut bertanding）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出場する",
+          "kana": "しゅつじょうする",
+          "meaning": "ikut bertanding"
+        },
+        {
+          "kanji": "対戦する",
+          "kana": "たいせんする",
+          "meaning": "bertanding melawan"
+        }
+      ]
+    },
+    {
+      "id": "b74-014",
+      "patternKey": "lesson-5",
+      "prompt": "Para juri menilai dengan teliti karya yang terkumpul.",
+      "answer": "審査員が集まった作品を丁寧に審査した。",
+      "accepted": [
+        "しんさいんがあつまったさくひんをていねいにしんさした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 審査員 (しんさいん) = juri; 審査する (しんさする) = menilai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Juri/pihak penilai] は + 作品（さくひん／karya）を + 審査する（しんさする／menilai）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "審査員",
+          "kana": "しんさいん",
+          "meaning": "juri"
+        },
+        {
+          "kanji": "審査する",
+          "kana": "しんさする",
+          "meaning": "menilai"
+        }
+      ]
+    },
+    {
+      "id": "b74-015",
+      "patternKey": "lesson-5",
+      "prompt": "Karena poin tim sedikit, pelatih menyemangati para pemain.",
+      "answer": "監督はチームの得点が少ないので、選手を励ました。",
+      "accepted": [
+        "かんとくはちーむのとくてんがすくないので、せんしゅをはげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 監督 (かんとく) = pelatih; 得点 (とくてん) = poin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Juri/pihak penilai] は + 作品（さくひん／karya）を + 審査する（しんさする／menilai）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "監督",
+          "kana": "かんとく",
+          "meaning": "pelatih"
+        },
+        {
+          "kanji": "得点",
+          "kana": "とくてん",
+          "meaning": "poin"
+        }
+      ]
+    },
+    {
+      "id": "b74-016",
+      "patternKey": "lesson-5",
+      "prompt": "Penyelenggara memberi penghargaan kepada atlet juara lalu menyerahkan hadiahnya.",
+      "answer": "主催者は優勝した選手を表彰し、賞を渡した。",
+      "accepted": [
+        "しゅさいしゃはゆうしょうしたせんしゅをひょうしょうし、しょうをわたした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 表彰する (ひょうしょうする) = memberi penghargaan; 賞 (しょう) = hadiah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Juri/pihak penilai] は + 作品（さくひん／karya）を + 審査する（しんさする／menilai）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "表彰する",
+          "kana": "ひょうしょうする",
+          "meaning": "memberi penghargaan"
+        },
+        {
+          "kanji": "賞",
+          "kana": "しょう",
+          "meaning": "hadiah"
+        }
+      ]
+    }
+  ]
+}

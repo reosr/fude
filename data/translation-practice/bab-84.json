@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 84,
+  "title": "Kosakata N3 26: Industri Manufaktur dan Proses Produksi",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Industri manufaktur dan kegiatan produksi",
+      "grammarIndex": 0,
+      "sourcePattern": "Industri manufaktur dan kegiatan produksi"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Komponen, pengolahan, dan perakitan",
+      "grammarIndex": 1,
+      "sourcePattern": "Komponen, pengolahan, dan perakitan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Jalur produksi dan produksi massal",
+      "grammarIndex": 2,
+      "sourcePattern": "Jalur produksi dan produksi massal"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Uji coba produk dan pengelolaan persediaan",
+      "grammarIndex": 3,
+      "sourcePattern": "Uji coba produk dan pengelolaan persediaan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Standar produk dan jaminan kualitas",
+      "grammarIndex": 4,
+      "sourcePattern": "Standar produk dan jaminan kualitas"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Tempat produksi, pekerja, dan biaya",
+      "grammarIndex": 5,
+      "sourcePattern": "Tempat produksi, pekerja, dan biaya"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b84-001",
+      "patternKey": "lesson-0",
+      "prompt": "Industri manufaktur membuat produk dari bahan baku.",
+      "answer": "製造業は原材料から製品を作る。",
+      "accepted": [
+        "せいぞうぎょうはげんざいりょうからせいひんをつくる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 製造業 (せいぞうぎょう) = industri manufaktur; 原材料 (げんざいりょう) = bahan baku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pabrik/perusahaan] は + 原材料（げんざいりょう／bahan baku）から + [Produk] を + 生産する（せいさんする／memproduksi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "製造業",
+          "kana": "せいぞうぎょう",
+          "meaning": "industri manufaktur"
+        },
+        {
+          "kanji": "原材料",
+          "kana": "げんざいりょう",
+          "meaning": "bahan baku"
+        }
+      ]
+    },
+    {
+      "id": "b84-002",
+      "patternKey": "lesson-0",
+      "prompt": "Produktivitas naik, dan jumlah produksi pabrik juga bertambah.",
+      "answer": "生産性が上がり、工場の生産量も増えた。",
+      "accepted": [
+        "せいさんせいがあがり、こうじょうのせいさんりょうもふえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 生産性 (せいさんせい) = produktivitas; 生産量 (せいさんりょう) = jumlah produksi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pabrik/perusahaan] は + 原材料（げんざいりょう／bahan baku）から + [Produk] を + 生産する（せいさんする／memproduksi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "生産性",
+          "kana": "せいさんせい",
+          "meaning": "produktivitas"
+        },
+        {
+          "kanji": "生産量",
+          "kana": "せいさんりょう",
+          "meaning": "jumlah produksi"
+        }
+      ]
+    },
+    {
+      "id": "b84-003",
+      "patternKey": "lesson-0",
+      "prompt": "Karena produksi dilakukan secara efisien, produktivitas meningkat.",
+      "answer": "効率よく生産したことで、生産性が高まった。",
+      "accepted": [
+        "こうりつよくせいさんしたことで、せいさんせいがたかまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 生産 (せいさん) = produksi; 生産性 (せいさんせい) = produktivitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pabrik/perusahaan] は + 原材料（げんざいりょう／bahan baku）から + [Produk] を + 生産する（せいさんする／memproduksi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "生産",
+          "kana": "せいさん",
+          "meaning": "produksi"
+        },
+        {
+          "kanji": "生産性",
+          "kana": "せいさんせい",
+          "meaning": "produktivitas"
+        }
+      ]
+    },
+    {
+      "id": "b84-004",
+      "patternKey": "lesson-1",
+      "prompt": "Dengan memakai mesin presisi, mereka mengolah komponen.",
+      "answer": "精密な機械を使って部品を加工している。",
+      "accepted": [
+        "せいみつなきかいをつかってぶひんをかこうしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部品 (ぶひん) = komponen; 加工する (かこうする) = mengolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pekerja/pabrik] は + 部品（ぶひん／komponen）を + 加工する（かこうする／mengolah）／組み立てる（くみたてる／merakit）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部品",
+          "kana": "ぶひん",
+          "meaning": "komponen"
+        },
+        {
+          "kanji": "加工する",
+          "kana": "かこうする",
+          "meaning": "mengolah"
+        }
+      ]
+    },
+    {
+      "id": "b84-005",
+      "patternKey": "lesson-1",
+      "prompt": "Di jalur perakitan, para pekerja merakit produk sesuai urutan prosesnya.",
+      "answer": "組立ラインで、作業員が工程どおりに製品を組み立てる。",
+      "accepted": [
+        "くみたてらいんで、さぎょういんがこうていどおりにせいひんをくみたてる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 組立ライン (くみたてライン) = jalur perakitan; 工程 (こうてい) = tahapan kerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pekerja/pabrik] は + 部品（ぶひん／komponen）を + 加工する（かこうする／mengolah）／組み立てる（くみたてる／merakit）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "組立ライン",
+          "kana": "くみたてライン",
+          "meaning": "jalur perakitan"
+        },
+        {
+          "kanji": "工程",
+          "kana": "こうてい",
+          "meaning": "tahapan kerja"
+        }
+      ]
+    },
+    {
+      "id": "b84-006",
+      "patternKey": "lesson-2",
+      "prompt": "Sebelum mengubah jalur produksi, dia meninjau ulang tahapan produksinya.",
+      "answer": "生産ラインを変える前に、製造工程を見直した。",
+      "accepted": [
+        "せいさんらいんをかえるまえに、せいぞうこうていをみなおした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 生産ライン (せいさんライン) = jalur produksi; 製造工程 (せいぞうこうてい) = tahapan manufaktur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Perusahaan/pabrik] は + [Produk] を + 大量生産する（たいりょうせいさんする／memproduksi secara massal）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "生産ライン",
+          "kana": "せいさんライン",
+          "meaning": "jalur produksi"
+        },
+        {
+          "kanji": "製造工程",
+          "kana": "せいぞうこうてい",
+          "meaning": "tahapan manufaktur"
+        }
+      ]
+    },
+    {
+      "id": "b84-007",
+      "patternKey": "lesson-2",
+      "prompt": "Perusahaan menyiapkan sistem produksi massal lalu mulai memproduksi komponen baru dalam jumlah besar.",
+      "answer": "その会社は大量生産の体制を整え、新しい部品を量産し始めた。",
+      "accepted": [
+        "そのかいしゃはたいりょうせいさんのたいせいをととのえ、あたらしいぶひんをりょうさんしはじめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大量生産 (たいりょうせいさん) = produksi massal; 量産する (りょうさんする) = memproduksi dalam jumlah besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Perusahaan/pabrik] は + [Produk] を + 大量生産する（たいりょうせいさんする／memproduksi secara massal）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大量生産",
+          "kana": "たいりょうせいさん",
+          "meaning": "produksi massal"
+        },
+        {
+          "kanji": "量産する",
+          "kana": "りょうさんする",
+          "meaning": "memproduksi dalam jumlah besar"
+        }
+      ]
+    },
+    {
+      "id": "b84-008",
+      "patternKey": "lesson-2",
+      "prompt": "Berkat perbaikan tahapan manufaktur, mobil itu bisa diproduksi massal.",
+      "answer": "製造工程を改良したことで、車を量産できるようになった。",
+      "accepted": [
+        "せいぞうこうていをかいりょうしたことで、くるまをりょうさんできるようになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 製造工程 (せいぞうこうてい) = tahapan manufaktur; 量産する (りょうさんする) = memproduksi dalam jumlah besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Perusahaan/pabrik] は + [Produk] を + 大量生産する（たいりょうせいさんする／memproduksi secara massal）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "製造工程",
+          "kana": "せいぞうこうてい",
+          "meaning": "tahapan manufaktur"
+        },
+        {
+          "kanji": "量産する",
+          "kana": "りょうさんする",
+          "meaning": "memproduksi dalam jumlah besar"
+        }
+      ]
+    },
+    {
+      "id": "b84-009",
+      "patternKey": "lesson-3",
+      "prompt": "Setelah membuat prototipe produk baru, petugas memeriksa barangnya.",
+      "answer": "新製品を試作したあと、担当者が検品した。",
+      "accepted": [
+        "しんせいひんをしさくしたあと、たんとうしゃがけんぴんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試作する (しさくする) = membuat prototipe; 検品 (けんぴん) = pemeriksaan barang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Perusahaan] は + 新製品（しんせいひん／produk baru）を + 試作する（しさくする／membuat purwarupa）。／[Petugas] は + 在庫（ざいこ／persediaan atau stok）を + 管理する（かんりする／mengelola）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試作する",
+          "kana": "しさくする",
+          "meaning": "membuat prototipe"
+        },
+        {
+          "kanji": "検品",
+          "kana": "けんぴん",
+          "meaning": "pemeriksaan barang"
+        }
+      ]
+    },
+    {
+      "id": "b84-010",
+      "patternKey": "lesson-3",
+      "prompt": "Produsen memantapkan pengelolaan persediaan lalu mengurangi produk cacat.",
+      "answer": "製造元は在庫管理を徹底し、不良品を減らした。",
+      "accepted": [
+        "せいぞうもとはざいこかんりをてっていし、ふりょうひんをへらした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 製造元 (せいぞうもと) = produsen; 在庫管理 (ざいこかんり) = pengelolaan persediaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Perusahaan] は + 新製品（しんせいひん／produk baru）を + 試作する（しさくする／membuat purwarupa）。／[Petugas] は + 在庫（ざいこ／persediaan atau stok）を + 管理する（かんりする／mengelola）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "製造元",
+          "kana": "せいぞうもと",
+          "meaning": "produsen"
+        },
+        {
+          "kanji": "在庫管理",
+          "kana": "ざいこかんり",
+          "meaning": "pengelolaan persediaan"
+        }
+      ]
+    },
+    {
+      "id": "b84-011",
+      "patternKey": "lesson-4",
+      "prompt": "Produk itu sesuai standar dan daya tahannya juga tinggi.",
+      "answer": "その製品は規格に合い、耐久性も高い。",
+      "accepted": [
+        "そのせいひんはきかくにあい、たいきゅうせいもたかい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 規格 (きかく) = standar; 耐久性 (たいきゅうせい) = daya tahan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas] は + 製品（せいひん／produk）が + 規格（きかく／standar atau spesifikasi）に + 合っている（あっている／sesuai）か + 確認する（かくにんする／memeriksa）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "規格",
+          "kana": "きかく",
+          "meaning": "standar"
+        },
+        {
+          "kanji": "耐久性",
+          "kana": "たいきゅうせい",
+          "meaning": "daya tahan"
+        }
+      ]
+    },
+    {
+      "id": "b84-012",
+      "patternKey": "lesson-4",
+      "prompt": "Melalui standardisasi, jaminan kualitas barang sesuai standar menjadi lebih mudah.",
+      "answer": "標準化によって、規格品の品質保証がしやすくなった。",
+      "accepted": [
+        "ひょうじゅんかによって、きかくひんのひんしつほしょうがしやすくなった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 標準化 (ひょうじゅんか) = standardisasi; 規格品 (きかくひん) = barang sesuai standar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas] は + 製品（せいひん／produk）が + 規格（きかく／standar atau spesifikasi）に + 合っている（あっている／sesuai）か + 確認する（かくにんする／memeriksa）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "標準化",
+          "kana": "ひょうじゅんか",
+          "meaning": "standardisasi"
+        },
+        {
+          "kanji": "規格品",
+          "kana": "きかくひん",
+          "meaning": "barang sesuai standar"
+        }
+      ]
+    },
+    {
+      "id": "b84-013",
+      "patternKey": "lesson-5",
+      "prompt": "Di area produksi, banyak pekerja operasional berkumpul.",
+      "answer": "製造現場には大勢の作業員が集まっていた。",
+      "accepted": [
+        "せいぞうげんばにはおおぜいのさぎょういんがあつまっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 製造現場 (せいぞうげんば) = area produksi; 作業員 (さぎょういん) = pekerja operasional."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pabrik/pihak] は + 原価（げんか／biaya pokok produksi）を + 計算する（けいさんする／menghitung）。／[Pihak] は + 納期（のうき／tenggat penyerahan）を + 守る（まもる／memenuhi atau menepati）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "製造現場",
+          "kana": "せいぞうげんば",
+          "meaning": "area produksi"
+        },
+        {
+          "kanji": "作業員",
+          "kana": "さぎょういん",
+          "meaning": "pekerja operasional"
+        }
+      ]
+    },
+    {
+      "id": "b84-014",
+      "patternKey": "lesson-5",
+      "prompt": "Karena tenggat penyerahan ketat, biaya pokok produksinya naik.",
+      "answer": "納期が厳しいため、原価が上がった。",
+      "accepted": [
+        "のうきがきびしいため、げんかがあがった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 納期 (のうき) = tenggat penyerahan; 原価 (げんか) = biaya pokok produksi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pabrik/pihak] は + 原価（げんか／biaya pokok produksi）を + 計算する（けいさんする／menghitung）。／[Pihak] は + 納期（のうき／tenggat penyerahan）を + 守る（まもる／memenuhi atau menepati）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "納期",
+          "kana": "のうき",
+          "meaning": "tenggat penyerahan"
+        },
+        {
+          "kanji": "原価",
+          "kana": "げんか",
+          "meaning": "biaya pokok produksi"
+        }
+      ]
+    },
+    {
+      "id": "b84-015",
+      "patternKey": "lesson-5",
+      "prompt": "Di area produksi industri ini, banyak mesin digunakan.",
+      "answer": "この産業の製造現場では機械が多く使われている。",
+      "accepted": [
+        "このさんぎょうのせいぞうげんばではきかいがおおくつかわれている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 産業 (さんぎょう) = industri; 製造現場 (せいぞうげんば) = area produksi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pabrik/pihak] は + 原価（げんか／biaya pokok produksi）を + 計算する（けいさんする／menghitung）。／[Pihak] は + 納期（のうき／tenggat penyerahan）を + 守る（まもる／memenuhi atau menepati）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "産業",
+          "kana": "さんぎょう",
+          "meaning": "industri"
+        },
+        {
+          "kanji": "製造現場",
+          "kana": "せいぞうげんば",
+          "meaning": "area produksi"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1521 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 5,
+  "title": "Perjalanan dan Tujuan",
+  "summary": {
+    "questionCount": 40,
+    "byPattern": {
+      "tempat-e": 5,
+      "kendaraan-de": 5,
+      "orang-to": 5,
+      "waktu-ni": 5,
+      "tanjoubi": 5,
+      "itsu": 5,
+      "nande": 5,
+      "dare-to": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "tempat-e",
+      "label": "Tempat へ 行きます／来ます／帰ります",
+      "grammarIndex": 0,
+      "sourcePattern": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat"
+    },
+    {
+      "key": "kendaraan-de",
+      "label": "Kendaraan で 行きます／来ます／帰ります",
+      "grammarIndex": 1,
+      "sourcePattern": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan"
+    },
+    {
+      "key": "orang-to",
+      "label": "Orang と 行きます／来ます／帰ります",
+      "grammarIndex": 2,
+      "sourcePattern": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang"
+    },
+    {
+      "key": "waktu-ni",
+      "label": "Waktu/tanggal に 行きます／来ます／帰ります",
+      "grammarIndex": 3,
+      "sourcePattern": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu"
+    },
+    {
+      "key": "tanjoubi",
+      "label": "誕生日は ～月 ～日です",
+      "grammarIndex": 4,
+      "sourcePattern": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?"
+    },
+    {
+      "key": "itsu",
+      "label": "いつ + Vますか／いつですか",
+      "grammarIndex": 5,
+      "sourcePattern": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?"
+    },
+    {
+      "key": "nande",
+      "label": "何で Vますか／N で Vます",
+      "grammarIndex": 6,
+      "sourcePattern": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?"
+    },
+    {
+      "key": "dare-to",
+      "label": "だれと Vますか／N と Vます",
+      "grammarIndex": 7,
+      "sourcePattern": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b5-001",
+      "patternKey": "tempat-e",
+      "prompt": "Besok saya pergi ke museum.",
+      "answer": "明日、美術館へ行きます。",
+      "accepted": [
+        "あした、びじゅつかんへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 美術館 (びじゅつかん) = museum; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat. [Tempat tujuan] + へ + 行きます／来ます／帰ります。へ sebagai partikel arah dibaca え (e).Pertanyaan: どこへ 行きますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "美術館",
+          "kana": "びじゅつかん",
+          "meaning": "museum"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b5-002",
+      "patternKey": "tempat-e",
+      "prompt": "Kakak perempuan saya pulang ke Osaka bulan depan.",
+      "answer": "姉は来月、大阪へ帰ります。",
+      "accepted": [
+        "あねはらいげつ、おおさかへかえります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 来月 (らいげつ) = bulan depan; 帰ります (かえります) = pulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat. [Tempat tujuan] + へ + 行きます／来ます／帰ります。へ sebagai partikel arah dibaca え (e).Pertanyaan: どこへ 行きますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        }
+      ]
+    },
+    {
+      "id": "b5-003",
+      "patternKey": "tempat-e",
+      "prompt": "Paman saya datang ke Jepang bulan lalu.",
+      "answer": "叔父は先月、日本へ来ました。",
+      "accepted": [
+        "おじはせんげつ、にほんへきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 叔父 (おじ) = paman; 先月 (せんげつ) = bulan lalu; 来ます (きます) = datang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat. [Tempat tujuan] + へ + 行きます／来ます／帰ります。へ sebagai partikel arah dibaca え (e).Pertanyaan: どこへ 行きますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "叔父",
+          "kana": "おじ",
+          "meaning": "paman"
+        },
+        {
+          "kanji": "先月",
+          "kana": "せんげつ",
+          "meaning": "bulan lalu"
+        },
+        {
+          "kanji": "来ます",
+          "kana": "きます",
+          "meaning": "datang"
+        }
+      ]
+    },
+    {
+      "id": "b5-004",
+      "patternKey": "tempat-e",
+      "prompt": "Adik laki-laki saya pergi ke taman setiap sore.",
+      "answer": "弟は毎日午後、公園へ行きます。",
+      "accepted": [
+        "おとうとはまいにちごご、こうえんへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 午後 (ごご) = sore/siang; 公園 (こうえん) = taman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat. [Tempat tujuan] + へ + 行きます／来ます／帰ります。へ sebagai partikel arah dibaca え (e).Pertanyaan: どこへ 行きますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "sore/siang"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        }
+      ]
+    },
+    {
+      "id": "b5-005",
+      "patternKey": "tempat-e",
+      "prompt": "Ibu pergi ke supermarket.",
+      "answer": "母はスーパーへ行きます。",
+      "accepted": [
+        "はははすーぱーへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; スーパー = supermarket."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat. [Tempat tujuan] + へ + 行きます／来ます／帰ります。へ sebagai partikel arah dibaca え (e).Pertanyaan: どこへ 行きますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "スーパー",
+          "kana": "スーパー",
+          "meaning": "supermarket"
+        }
+      ]
+    },
+    {
+      "id": "b5-006",
+      "patternKey": "kendaraan-de",
+      "prompt": "Ayah pergi ke Osaka naik kereta cepat.",
+      "answer": "父は新幹線で大阪へ行きます。",
+      "accepted": [
+        "ちちはしんかんせんでおおさかへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 新幹線 (しんかんせん) = kereta cepat; 大阪 (おおさか) = Osaka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan. [Kendaraan/alat transportasi] + で + 行きます／来ます／帰ります。Untuk berjalan kaki: 歩いて（あるいて）+ V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "新幹線",
+          "kana": "しんかんせん",
+          "meaning": "kereta cepat"
+        },
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        }
+      ]
+    },
+    {
+      "id": "b5-007",
+      "patternKey": "kendaraan-de",
+      "prompt": "Kami datang ke hotel naik taksi.",
+      "answer": "私たちはタクシーでホテルへ来ました。",
+      "accepted": [
+        "わたしたちはたくしーでほてるへきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私たち (わたしたち) = kami; タクシー = taksi; ホテル = hotel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan. [Kendaraan/alat transportasi] + で + 行きます／来ます／帰ります。Untuk berjalan kaki: 歩いて（あるいて）+ V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私たち",
+          "kana": "わたしたち",
+          "meaning": "kami"
+        },
+        {
+          "kanji": "タクシー",
+          "kana": "タクシー",
+          "meaning": "taksi"
+        },
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        }
+      ]
+    },
+    {
+      "id": "b5-008",
+      "patternKey": "kendaraan-de",
+      "prompt": "Adik perempuan saya pergi ke taman dengan berjalan kaki.",
+      "answer": "妹は歩いて公園へ行きました。",
+      "accepted": [
+        "いもうとはあるいてこうえんへいきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 歩いて (あるいて) = dengan berjalan kaki; 公園 (こうえん) = taman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan. [Kendaraan/alat transportasi] + で + 行きます／来ます／帰ります。Untuk berjalan kaki: 歩いて（あるいて）+ V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "歩いて",
+          "kana": "あるいて",
+          "meaning": "dengan berjalan kaki"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        }
+      ]
+    },
+    {
+      "id": "b5-009",
+      "patternKey": "kendaraan-de",
+      "prompt": "Saya datang ke Jepang naik pesawat bulan lalu.",
+      "answer": "私は先月、飛行機で日本へ来ました。",
+      "accepted": [
+        "わたしはせんげつ、ひこうきでにほんへきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先月 (せんげつ) = bulan lalu; 飛行機 (ひこうき) = pesawat; 日本 (にほん) = Jepang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan. [Kendaraan/alat transportasi] + で + 行きます／来ます／帰ります。Untuk berjalan kaki: 歩いて（あるいて）+ V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先月",
+          "kana": "せんげつ",
+          "meaning": "bulan lalu"
+        },
+        {
+          "kanji": "飛行機",
+          "kana": "ひこうき",
+          "meaning": "pesawat"
+        },
+        {
+          "kanji": "日本",
+          "kana": "にほん",
+          "meaning": "Jepang"
+        }
+      ]
+    },
+    {
+      "id": "b5-010",
+      "patternKey": "kendaraan-de",
+      "prompt": "Mereka pergi ke restoran naik mobil.",
+      "answer": "彼らは車でレストランへ行きます。",
+      "accepted": [
+        "かれらはくるまでれすとらんへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼ら (かれら) = mereka; 車 (くるま) = mobil; レストラン = restoran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan. [Kendaraan/alat transportasi] + で + 行きます／来ます／帰ります。Untuk berjalan kaki: 歩いて（あるいて）+ V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼ら",
+          "kana": "かれら",
+          "meaning": "mereka"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        }
+      ]
+    },
+    {
+      "id": "b5-011",
+      "patternKey": "orang-to",
+      "prompt": "Saya pergi ke Nara bersama istri.",
+      "answer": "妻と奈良へ行きます。",
+      "accepted": [
+        "つまとならへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妻 (つま) = istri; 奈良 (なら) = Nara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang. [Orang yang menyertai] + と + [kata kerja perpindahan]。Jika sendirian: ひとりで + [kata kerja]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妻",
+          "kana": "つま",
+          "meaning": "istri"
+        },
+        {
+          "kanji": "奈良",
+          "kana": "なら",
+          "meaning": "Nara"
+        }
+      ]
+    },
+    {
+      "id": "b5-012",
+      "patternKey": "orang-to",
+      "prompt": "Ayah pergi ke Hiroshima sendirian.",
+      "answer": "父は一人で広島へ行きます。",
+      "accepted": [
+        "ちちはひとりでひろしまへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 一人で (ひとりで) = sendirian; 広島 (ひろしま) = Hiroshima."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang. [Orang yang menyertai] + と + [kata kerja perpindahan]。Jika sendirian: ひとりで + [kata kerja]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "一人で",
+          "kana": "ひとりで",
+          "meaning": "sendirian"
+        },
+        {
+          "kanji": "広島",
+          "kana": "ひろしま",
+          "meaning": "Hiroshima"
+        }
+      ]
+    },
+    {
+      "id": "b5-013",
+      "patternKey": "orang-to",
+      "prompt": "Saya pergi ke universitas bersama kakak perempuan saya.",
+      "answer": "姉と大学へ行きます。",
+      "accepted": [
+        "あねとだいがくへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 大学 (だいがく) = universitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang. [Orang yang menyertai] + と + [kata kerja perpindahan]。Jika sendirian: ひとりで + [kata kerja]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "universitas"
+        }
+      ]
+    },
+    {
+      "id": "b5-014",
+      "patternKey": "orang-to",
+      "prompt": "Adik laki-laki saya pergi ke sekolah sendirian.",
+      "answer": "弟は一人で学校へ行きます。",
+      "accepted": [
+        "おとうとはひとりでがっこうへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 一人で (ひとりで) = sendirian; 学校 (がっこう) = sekolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang. [Orang yang menyertai] + と + [kata kerja perpindahan]。Jika sendirian: ひとりで + [kata kerja]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "一人で",
+          "kana": "ひとりで",
+          "meaning": "sendirian"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        }
+      ]
+    },
+    {
+      "id": "b5-015",
+      "patternKey": "orang-to",
+      "prompt": "Kami pergi ke pantai bersama paman.",
+      "answer": "叔父と海へ行きます。",
+      "accepted": [
+        "おじとうみへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 叔父 (おじ) = paman; 海 (うみ) = laut/pantai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang. [Orang yang menyertai] + と + [kata kerja perpindahan]。Jika sendirian: ひとりで + [kata kerja]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "叔父",
+          "kana": "おじ",
+          "meaning": "paman"
+        },
+        {
+          "kanji": "海",
+          "kana": "うみ",
+          "meaning": "laut/pantai"
+        }
+      ]
+    },
+    {
+      "id": "b5-016",
+      "patternKey": "waktu-ni",
+      "prompt": "Tanggal 8 Oktober saya pergi ke Tokyo.",
+      "answer": "十月八日に東京へ行きます。",
+      "accepted": [
+        "じゅうがつようかにとうきょうへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 十月 (じゅうがつ) = Oktober; 八日 (ようか) = tanggal 8; 東京 (とうきょう) = Tokyo."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu. [Tanggal atau waktu spesifik] + に + [tujuan] + へ + [kata kerja perpindahan]。Kata waktu relatif seperti 明日・来週・去年 umumnya tidak memakai に."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "十月",
+          "kana": "じゅうがつ",
+          "meaning": "Oktober"
+        },
+        {
+          "kanji": "八日",
+          "kana": "ようか",
+          "meaning": "tanggal 8"
+        },
+        {
+          "kanji": "東京",
+          "kana": "とうきょう",
+          "meaning": "Tokyo"
+        }
+      ]
+    },
+    {
+      "id": "b5-017",
+      "patternKey": "waktu-ni",
+      "prompt": "Tanggal 24 Februari saya datang ke Sapporo.",
+      "answer": "二月二十四日に札幌へ来ます。",
+      "accepted": [
+        "にがつにじゅうよっかにさっぽろへきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 二月 (にがつ) = Februari; 二十四日 (にじゅうよっか) = tanggal 24; 札幌 (さっぽろ) = Sapporo."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu. [Tanggal atau waktu spesifik] + に + [tujuan] + へ + [kata kerja perpindahan]。Kata waktu relatif seperti 明日・来週・去年 umumnya tidak memakai に."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "二月",
+          "kana": "にがつ",
+          "meaning": "Februari"
+        },
+        {
+          "kanji": "二十四日",
+          "kana": "にじゅうよっか",
+          "meaning": "tanggal 24"
+        },
+        {
+          "kanji": "札幌",
+          "kana": "さっぽろ",
+          "meaning": "Sapporo"
+        }
+      ]
+    },
+    {
+      "id": "b5-018",
+      "patternKey": "waktu-ni",
+      "prompt": "Saya pulang ke rumah tanggal 30 April.",
+      "answer": "四月三十日に家へ帰ります。",
+      "accepted": [
+        "しがつさんじゅうにちにいえへかえります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 四月 (しがつ) = April; 三十日 (さんじゅうにち) = tanggal 30; 家 (いえ) = rumah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu. [Tanggal atau waktu spesifik] + に + [tujuan] + へ + [kata kerja perpindahan]。Kata waktu relatif seperti 明日・来週・去年 umumnya tidak memakai に."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "四月",
+          "kana": "しがつ",
+          "meaning": "April"
+        },
+        {
+          "kanji": "三十日",
+          "kana": "さんじゅうにち",
+          "meaning": "tanggal 30"
+        },
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        }
+      ]
+    },
+    {
+      "id": "b5-019",
+      "patternKey": "waktu-ni",
+      "prompt": "Kakek saya datang ke Kyoto tanggal 1 Mei.",
+      "answer": "祖父は五月一日に京都へ来ました。",
+      "accepted": [
+        "そふはごがつついたちにきょうとへきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖父 (そふ) = kakek; 五月 (ごがつ) = Mei; 一日 (ついたち) = tanggal 1."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu. [Tanggal atau waktu spesifik] + に + [tujuan] + へ + [kata kerja perpindahan]。Kata waktu relatif seperti 明日・来週・去年 umumnya tidak memakai に."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖父",
+          "kana": "そふ",
+          "meaning": "kakek"
+        },
+        {
+          "kanji": "五月",
+          "kana": "ごがつ",
+          "meaning": "Mei"
+        },
+        {
+          "kanji": "一日",
+          "kana": "ついたち",
+          "meaning": "tanggal 1"
+        }
+      ]
+    },
+    {
+      "id": "b5-020",
+      "patternKey": "waktu-ni",
+      "prompt": "Kakak laki-laki saya pergi ke Osaka tanggal 14 September.",
+      "answer": "兄は九月十四日に大阪へ行きます。",
+      "accepted": [
+        "あにはくがつじゅうよっかにおおさかへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 九月 (くがつ) = September; 十四日 (じゅうよっか) = tanggal 14; 兄 (あに) = kakak laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu. [Tanggal atau waktu spesifik] + に + [tujuan] + へ + [kata kerja perpindahan]。Kata waktu relatif seperti 明日・来週・去年 umumnya tidak memakai に."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "九月",
+          "kana": "くがつ",
+          "meaning": "September"
+        },
+        {
+          "kanji": "十四日",
+          "kana": "じゅうよっか",
+          "meaning": "tanggal 14"
+        },
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b5-021",
+      "patternKey": "tanjoubi",
+      "prompt": "Ulang tahun kakak perempuan saya tanggal 9 Juli.",
+      "answer": "姉の誕生日は七月九日です。",
+      "accepted": [
+        "あねのたんじょうびはしちがつここのかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誕生日 (たんじょうび) = ulang tahun; 七月 (しちがつ) = Juli; 九日 (ここのか) = tanggal 9."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?. Pertanyaan: [Orang] + の + 誕生日 + は + 何月何日（なんがつなんにち）+ ですか。Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誕生日",
+          "kana": "たんじょうび",
+          "meaning": "ulang tahun"
+        },
+        {
+          "kanji": "七月",
+          "kana": "しちがつ",
+          "meaning": "Juli"
+        },
+        {
+          "kanji": "九日",
+          "kana": "ここのか",
+          "meaning": "tanggal 9"
+        }
+      ]
+    },
+    {
+      "id": "b5-022",
+      "patternKey": "tanjoubi",
+      "prompt": "Ulang tahun ayah saya tanggal 4 Januari.",
+      "answer": "父の誕生日は一月四日です。",
+      "accepted": [
+        "ちちのたんじょうびはいちがつよっかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 一月 (いちがつ) = Januari; 四日 (よっか) = tanggal 4."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?. Pertanyaan: [Orang] + の + 誕生日 + は + 何月何日（なんがつなんにち）+ ですか。Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "一月",
+          "kana": "いちがつ",
+          "meaning": "Januari"
+        },
+        {
+          "kanji": "四日",
+          "kana": "よっか",
+          "meaning": "tanggal 4"
+        }
+      ]
+    },
+    {
+      "id": "b5-023",
+      "patternKey": "tanjoubi",
+      "prompt": "Ulang tahun adik laki-laki saya tanggal 2 Februari.",
+      "answer": "弟の誕生日は二月二日です。",
+      "accepted": [
+        "おとうとのたんじょうびはにがつふつかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 二月 (にがつ) = Februari; 二日 (ふつか) = tanggal 2."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?. Pertanyaan: [Orang] + の + 誕生日 + は + 何月何日（なんがつなんにち）+ ですか。Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "二月",
+          "kana": "にがつ",
+          "meaning": "Februari"
+        },
+        {
+          "kanji": "二日",
+          "kana": "ふつか",
+          "meaning": "tanggal 2"
+        }
+      ]
+    },
+    {
+      "id": "b5-024",
+      "patternKey": "tanjoubi",
+      "prompt": "Ulang tahun teman saya tanggal 20 November.",
+      "answer": "友達の誕生日は十一月二十日です。",
+      "accepted": [
+        "ともだちのたんじょうびはじゅういちがつはつかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 十一月 (じゅういちがつ) = November; 二十日 (はつか) = tanggal 20."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?. Pertanyaan: [Orang] + の + 誕生日 + は + 何月何日（なんがつなんにち）+ ですか。Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "十一月",
+          "kana": "じゅういちがつ",
+          "meaning": "November"
+        },
+        {
+          "kanji": "二十日",
+          "kana": "はつか",
+          "meaning": "tanggal 20"
+        }
+      ]
+    },
+    {
+      "id": "b5-025",
+      "patternKey": "tanjoubi",
+      "prompt": "Ulang tahun kakak laki-laki saya tanggal 3 Agustus.",
+      "answer": "兄の誕生日は八月三日です。",
+      "accepted": [
+        "あにのたんじょうびははちがつみっかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 八月 (はちがつ) = Agustus; 三日 (みっか) = tanggal 3."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?. Pertanyaan: [Orang] + の + 誕生日 + は + 何月何日（なんがつなんにち）+ ですか。Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "八月",
+          "kana": "はちがつ",
+          "meaning": "Agustus"
+        },
+        {
+          "kanji": "三日",
+          "kana": "みっか",
+          "meaning": "tanggal 3"
+        }
+      ]
+    },
+    {
+      "id": "b5-026",
+      "patternKey": "itsu",
+      "prompt": "Kapan kamu pergi ke Hokkaido? — Bulan depan.",
+      "answer": "いつ北海道へ行きますか。来月行きます。",
+      "accepted": [
+        "いつほっかいどうへいきますか。らいげついきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: いつ = kapan; 北海道 (ほっかいどう) = Hokkaido; 来月 (らいげつ) = bulan depan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?. Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. いつ tidak diikuti langsung oleh に; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "いつ",
+          "kana": "いつ",
+          "meaning": "kapan"
+        },
+        {
+          "kanji": "北海道",
+          "kana": "ほっかいどう",
+          "meaning": "Hokkaido"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        }
+      ]
+    },
+    {
+      "id": "b5-027",
+      "patternKey": "itsu",
+      "prompt": "Kapan kamu pulang ke rumah? — Tanggal 6 Juni.",
+      "answer": "いつ家へ帰りますか。六月六日に帰ります。",
+      "accepted": [
+        "いついえへかえりますか。ろくがつむいかにかえります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 六月 (ろくがつ) = Juni; 六日 (むいか) = tanggal 6; 帰ります (かえります) = pulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?. Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. いつ tidak diikuti langsung oleh に; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "六月",
+          "kana": "ろくがつ",
+          "meaning": "Juni"
+        },
+        {
+          "kanji": "六日",
+          "kana": "むいか",
+          "meaning": "tanggal 6"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        }
+      ]
+    },
+    {
+      "id": "b5-028",
+      "patternKey": "itsu",
+      "prompt": "Kapan upacara itu? — Minggu depan.",
+      "answer": "式はいつですか。来週です。",
+      "accepted": [
+        "しきはいつですか。らいしゅうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 式 (しき) = upacara; 来週 (らいしゅう) = minggu depan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?. Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. いつ tidak diikuti langsung oleh に; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "式",
+          "kana": "しき",
+          "meaning": "upacara"
+        },
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        }
+      ]
+    },
+    {
+      "id": "b5-029",
+      "patternKey": "itsu",
+      "prompt": "Kapan kamu datang ke sekolah? — Pukul sembilan.",
+      "answer": "いつ学校へ来ますか。九時に来ます。",
+      "accepted": [
+        "いつがっこうへきますか。くじにきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 九時 (くじ) = pukul sembilan; 来ます (きます) = datang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?. Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. いつ tidak diikuti langsung oleh に; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "九時",
+          "kana": "くじ",
+          "meaning": "pukul sembilan"
+        },
+        {
+          "kanji": "来ます",
+          "kana": "きます",
+          "meaning": "datang"
+        }
+      ]
+    },
+    {
+      "id": "b5-030",
+      "patternKey": "itsu",
+      "prompt": "Kapan ulang tahun ibumu? — Tanggal 10 Mei.",
+      "answer": "お母さんの誕生日はいつですか。五月十日です。",
+      "accepted": [
+        "おかあさんのたんじょうびはいつですか。ごがつとおかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お母さん (おかあさん) = ibu (orang lain/sapaan); 五月 (ごがつ) = Mei; 十日 (とおか) = tanggal 10."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?. Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. いつ tidak diikuti langsung oleh に; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お母さん",
+          "kana": "おかあさん",
+          "meaning": "ibu (orang lain/sapaan)"
+        },
+        {
+          "kanji": "五月",
+          "kana": "ごがつ",
+          "meaning": "Mei"
+        },
+        {
+          "kanji": "十日",
+          "kana": "とおか",
+          "meaning": "tanggal 10"
+        }
+      ]
+    },
+    {
+      "id": "b5-031",
+      "patternKey": "nande",
+      "prompt": "Setiap hari saya pergi ke kantor naik sepeda.",
+      "answer": "毎日自転車で会社へ行きます。",
+      "accepted": [
+        "まいにちじてんしゃでかいしゃへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎日 (まいにち) = setiap hari; 自転車 (じてんしゃ) = sepeda; 会社 (かいしゃ) = kantor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?. Pertanyaan: [pelaku] + は + 何で + [tujuan] + へ + Vますか。Jawaban: [kendaraan/sarana] + で + Vます。Jika berjalan kaki, gunakan 歩いて + Vます, bukan kendaraan + で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        }
+      ]
+    },
+    {
+      "id": "b5-032",
+      "patternKey": "nande",
+      "prompt": "Kamu datang ke kampus naik apa? — Naik kereta bawah tanah.",
+      "answer": "何で大学へ来ますか。地下鉄で来ます。",
+      "accepted": [
+        "なんでだいがくへきますか。ちかてつできます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大学 (だいがく) = kampus/universitas; 地下鉄 (ちかてつ) = kereta bawah tanah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?. Pertanyaan: [pelaku] + は + 何で + [tujuan] + へ + Vますか。Jawaban: [kendaraan/sarana] + で + Vます。Jika berjalan kaki, gunakan 歩いて + Vます, bukan kendaraan + で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "kampus/universitas"
+        },
+        {
+          "kanji": "地下鉄",
+          "kana": "ちかてつ",
+          "meaning": "kereta bawah tanah"
+        }
+      ]
+    },
+    {
+      "id": "b5-033",
+      "patternKey": "nande",
+      "prompt": "Nanti malam kamu pulang naik apa? — Naik bus.",
+      "answer": "今晩何で帰りますか。バスで帰ります。",
+      "accepted": [
+        "こんばんなんでかえりますか。ばすでかえります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今晩 (こんばん) = nanti malam; バス = bus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?. Pertanyaan: [pelaku] + は + 何で + [tujuan] + へ + Vますか。Jawaban: [kendaraan/sarana] + で + Vます。Jika berjalan kaki, gunakan 歩いて + Vます, bukan kendaraan + で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今晩",
+          "kana": "こんばん",
+          "meaning": "nanti malam"
+        },
+        {
+          "kanji": "バス",
+          "kana": "バス",
+          "meaning": "bus"
+        }
+      ]
+    },
+    {
+      "id": "b5-034",
+      "patternKey": "nande",
+      "prompt": "Kamu menulis laporan dengan apa? — Dengan komputer.",
+      "answer": "何でレポートを書きますか。パソコンで書きます。",
+      "accepted": [
+        "なんでれぽーとをかきますか。ぱそこんでかきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レポート = laporan; パソコン = komputer."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?. Pertanyaan: [pelaku] + は + 何で + [tujuan] + へ + Vますか。Jawaban: [kendaraan/sarana] + で + Vます。Jika berjalan kaki, gunakan 歩いて + Vます, bukan kendaraan + で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "パソコン",
+          "kana": "パソコン",
+          "meaning": "komputer"
+        }
+      ]
+    },
+    {
+      "id": "b5-035",
+      "patternKey": "nande",
+      "prompt": "Kamu pergi ke kantor dengan apa? — Dengan berjalan kaki.",
+      "answer": "何で会社へ行きますか。歩いて行きます。",
+      "accepted": [
+        "なんでかいしゃへいきますか。あるいていきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = kantor; 歩いて (あるいて) = dengan berjalan kaki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?. Pertanyaan: [pelaku] + は + 何で + [tujuan] + へ + Vますか。Jawaban: [kendaraan/sarana] + で + Vます。Jika berjalan kaki, gunakan 歩いて + Vます, bukan kendaraan + で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "歩いて",
+          "kana": "あるいて",
+          "meaning": "dengan berjalan kaki"
+        }
+      ]
+    },
+    {
+      "id": "b5-036",
+      "patternKey": "dare-to",
+      "prompt": "Dengan siapa kamu belajar di perpustakaan? — Dengan teman.",
+      "answer": "だれと図書館で勉強しますか。友達と勉強します。",
+      "accepted": [
+        "だれととしょかんでべんきょうしますか。ともだちとべんきょうします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: だれと = dengan siapa; 図書館 (としょかん) = perpustakaan; 友達 (ともだち) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang. Pertanyaan: [pelaku] + は + だれと + Vますか。Jawaban: [orang yang menyertai] + と + Vます。Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "だれと",
+          "kana": "だれと",
+          "meaning": "dengan siapa"
+        },
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b5-037",
+      "patternKey": "dare-to",
+      "prompt": "Dengan siapa kamu minum kopi? — Dengan kakak laki-laki.",
+      "answer": "だれとコーヒーを飲みますか。兄と飲みます。",
+      "accepted": [
+        "だれとこーひーをのみますか。あにとのみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コーヒー = kopi; 兄 (あに) = kakak laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang. Pertanyaan: [pelaku] + は + だれと + Vますか。Jawaban: [orang yang menyertai] + と + Vます。Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b5-038",
+      "patternKey": "dare-to",
+      "prompt": "Dengan siapa kamu membeli tiket? — Dengan teman.",
+      "answer": "だれと切符を買いますか。友達と買います。",
+      "accepted": [
+        "だれときっぷをかいますか。ともだちとかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 切符 (きっぷ) = tiket; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang. Pertanyaan: [pelaku] + は + だれと + Vますか。Jawaban: [orang yang menyertai] + と + Vます。Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "切符",
+          "kana": "きっぷ",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b5-039",
+      "patternKey": "dare-to",
+      "prompt": "Dengan siapa kamu menonton konser? — Dengan kakak perempuan.",
+      "answer": "だれとコンサートを見ますか。姉と見ます。",
+      "accepted": [
+        "だれとこんさーとをみますか。あねとみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コンサート = konser; 姉 (あね) = kakak perempuan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang. Pertanyaan: [pelaku] + は + だれと + Vますか。Jawaban: [orang yang menyertai] + と + Vます。Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コンサート",
+          "kana": "コンサート",
+          "meaning": "konser"
+        },
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        }
+      ]
+    },
+    {
+      "id": "b5-040",
+      "patternKey": "dare-to",
+      "prompt": "Dengan siapa kamu belajar bahasa Jepang? — Dengan teman sekelas.",
+      "answer": "だれと日本語を勉強しますか。クラスメイトと勉強します。",
+      "accepted": [
+        "だれとにほんごをべんきょうしますか。くらすめいととべんきょうします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; クラスメイト = teman sekelas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang. Pertanyaan: [pelaku] + は + だれと + Vますか。Jawaban: [orang yang menyertai] + と + Vます。Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "クラスメイト",
+          "kana": "クラスメイト",
+          "meaning": "teman sekelas"
+        }
+      ]
+    }
+  ]
+}

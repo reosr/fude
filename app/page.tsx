@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Brush, Trophy } from "lucide-react";
+import { Brush, Languages, Trophy } from "lucide-react";
 import HomeOverview from "../components/HomeOverview";
 import HomeGacha from "../components/HomeGacha";
 import DailyProgress from "../components/DailyProgress";
@@ -70,6 +70,35 @@ export default function Dashboard() {
             <p className="text-sm text-[var(--fude-text-muted)]">
               Tulis kanji dari daftar kosakata, atau gambar kanji untuk mencari tahu arti dan cara bacanya.
             </p>
+          </div>
+          <span
+            className="rounded-full px-4 py-2 text-sm font-bold transition group-hover:brightness-110"
+            style={{ background: "var(--fude-secondary)", color: "var(--fude-page-bg)" }}
+          >
+            Mulai
+          </span>
+        </div>
+      </Link>
+
+      {/* LATIHAN TERJEMAHAN */}
+      <Link
+        href="/latihan-terjemahan"
+        className="group relative block overflow-hidden rounded-3xl border border-[var(--fude-border)] bg-[linear-gradient(135deg,var(--fude-surface-card),var(--fude-surface-raised))] p-6 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-[var(--fude-primary)] hover:shadow-2xl"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full blur-3xl"
+          style={{ background: "color-mix(in srgb, var(--fude-primary) 18%, transparent)" }}
+        />
+        <div className="relative flex items-center gap-4">
+          <div
+            className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl shadow-lg transition group-hover:scale-110"
+            style={{ background: "var(--fude-primary)", color: "var(--fude-surface)" }}
+          >
+            <Languages size={28} />
+          </div>
+          <div className="flex-1">
+            <h3 className="text-xl font-black text-[var(--fude-text)]">Latihan Terjemahan</h3>
           </div>
           <span
             className="rounded-full px-4 py-2 text-sm font-bold transition group-hover:brightness-110"

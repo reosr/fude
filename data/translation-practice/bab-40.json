@@ -1,0 +1,1171 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 40,
+  "title": "Kutipan Tidak Langsung dan Mencoba",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "doushi-ka": 10,
+      "ka-douka": 10,
+      "te-mimasu": 10
+    }
+  },
+  "patterns": [
+    {
+      "key": "doushi-ka",
+      "label": "疑問詞 + 普通形 + か",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat"
+    },
+    {
+      "key": "ka-douka",
+      "label": "普通形 + かどうか",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak"
+    },
+    {
+      "key": "te-mimasu",
+      "label": "Vて + みます",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b40-001",
+      "patternKey": "doushi-ka",
+      "prompt": "Saya tidak tahu berapa harga tiket ini.",
+      "answer": "このチケットがいくらか、わかりません。",
+      "accepted": [
+        "このちけっとがいくらか、わかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チケット = tiket; いくら = berapa harga; 分かります (わかります) = tahu/mengerti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "いくら",
+          "kana": "いくら",
+          "meaning": "berapa harga"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "tahu/mengerti"
+        }
+      ]
+    },
+    {
+      "id": "b40-002",
+      "patternKey": "doushi-ka",
+      "prompt": "Tolong tunjukkan di mana ruang tunggu.",
+      "answer": "待合室がどこにあるか、案内してください。",
+      "accepted": [
+        "まちあいしつがどこにあるか、あんないしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 待合室 (まちあいしつ) = ruang tunggu; 案内 (あんない) = memandu/menunjukkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "待合室",
+          "kana": "まちあいしつ",
+          "meaning": "ruang tunggu"
+        },
+        {
+          "kanji": "案内",
+          "kana": "あんない",
+          "meaning": "memandu/menunjukkan"
+        }
+      ]
+    },
+    {
+      "id": "b40-003",
+      "patternKey": "doushi-ka",
+      "prompt": "Saya penasaran siapa yang menang di pertandingan kemarin.",
+      "answer": "昨日の試合で誰が勝ったか、気になります。",
+      "accepted": [
+        "きのうのしあいでだれがかったか、きになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 試合 (しあい) = pertandingan; 勝ちます (かちます) = menang; 気になります (きになります) = penasaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        },
+        {
+          "kanji": "勝ちます",
+          "kana": "かちます",
+          "meaning": "menang"
+        },
+        {
+          "kanji": "気になります",
+          "kana": "きになります",
+          "meaning": "penasaran"
+        }
+      ]
+    },
+    {
+      "id": "b40-004",
+      "patternKey": "doushi-ka",
+      "prompt": "Tolong pastikan kapan toko itu tutup.",
+      "answer": "あの店が何時に閉まるか、確認してください。",
+      "accepted": [
+        "あのみせがなんじにしまるか、かくにんしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 何時 (なんじ) = jam berapa; 閉まります (しまります) = tutup; 確認 (かくにん) = memastikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "何時",
+          "kana": "なんじ",
+          "meaning": "jam berapa"
+        },
+        {
+          "kanji": "閉まります",
+          "kana": "しまります",
+          "meaning": "tutup"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "memastikan"
+        }
+      ]
+    },
+    {
+      "id": "b40-005",
+      "patternKey": "doushi-ka",
+      "prompt": "Saya tidak tahu bagaimana cara mendaftar ke lomba itu.",
+      "answer": "コンテストにどう申し込むか、わかりません。",
+      "accepted": [
+        "こんてすとにどうもうしこむか、わかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コンテスト = lomba; 申し込み (もうしこみ) = pendaftaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コンテスト",
+          "kana": "コンテスト",
+          "meaning": "lomba"
+        },
+        {
+          "kanji": "申し込み",
+          "kana": "もうしこみ",
+          "meaning": "pendaftaran"
+        }
+      ]
+    },
+    {
+      "id": "b40-006",
+      "patternKey": "doushi-ka",
+      "prompt": "Kami membandingkan mana yang lebih cepat, kereta atau bus.",
+      "answer": "電車とバスではどちらが速いか、比べました。",
+      "accepted": [
+        "でんしゃとばすではどちらがはやいか、くらべました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電車 (でんしゃ) = kereta; 速い (はやい) = cepat; 比べます (くらべます) = membandingkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "速い",
+          "kana": "はやい",
+          "meaning": "cepat"
+        },
+        {
+          "kanji": "比べます",
+          "kana": "くらべます",
+          "meaning": "membandingkan"
+        }
+      ]
+    },
+    {
+      "id": "b40-007",
+      "patternKey": "doushi-ka",
+      "prompt": "Saya bertanya kepada guru bagaimana cara membaca kanji ini.",
+      "answer": "この漢字をどう読むか、先生に聞きました。",
+      "accepted": [
+        "このかんじをどうよむか、せんせいにききました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 漢字 (かんじ) = kanji; 読みます (よみます) = membaca; 先生 (せんせい) = guru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "漢字",
+          "kana": "かんじ",
+          "meaning": "kanji"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        }
+      ]
+    },
+    {
+      "id": "b40-008",
+      "patternKey": "doushi-ka",
+      "prompt": "Tolong tanyakan di resepsionis jam berapa sarapan.",
+      "answer": "受付で朝食が何時か、聞いてください。",
+      "accepted": [
+        "うけつけでちょうしょくがなんじか、きいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 受付 (うけつけ) = resepsionis; 朝食 (ちょうしょく) = sarapan; 聞きます (ききます) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "受付",
+          "kana": "うけつけ",
+          "meaning": "resepsionis"
+        },
+        {
+          "kanji": "朝食",
+          "kana": "ちょうしょく",
+          "meaning": "sarapan"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "bertanya"
+        }
+      ]
+    },
+    {
+      "id": "b40-009",
+      "patternKey": "doushi-ka",
+      "prompt": "Saya akan mencari tahu kapan kereta pertama berangkat.",
+      "answer": "始発電車が何時に出るか、調べます。",
+      "accepted": [
+        "しはつでんしゃがなんじにでるか、しらべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 始発電車 (しはつでんしゃ) = kereta pertama; 出ます (でます) = berangkat; 調べます (しらべます) = mencari tahu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "始発電車",
+          "kana": "しはつでんしゃ",
+          "meaning": "kereta pertama"
+        },
+        {
+          "kanji": "出ます",
+          "kana": "でます",
+          "meaning": "berangkat"
+        },
+        {
+          "kanji": "調べます",
+          "kana": "しらべます",
+          "meaning": "mencari tahu"
+        }
+      ]
+    },
+    {
+      "id": "b40-010",
+      "patternKey": "doushi-ka",
+      "prompt": "Tolong hitung berapa jumlah kursi di ruang ini.",
+      "answer": "この部屋に椅子がいくつあるか、数えてください。",
+      "accepted": [
+        "このへやにいすがいくつあるか、かぞえてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = ruang; 椅子 (いす) = kursi; 数えます (かぞえます) = menghitung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat. Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。• Kata kerja: どこへ行くか。• [KS-i]: どちらが安いか。• [KS-na]: どちらが便利か（tanpa だ）。• Kata benda: 何曜日か（tanpa だ）。Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "ruang"
+        },
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "数えます",
+          "kana": "かぞえます",
+          "meaning": "menghitung"
+        }
+      ]
+    },
+    {
+      "id": "b40-011",
+      "patternKey": "ka-douka",
+      "prompt": "Tolong cek apakah pintu sudah terkunci.",
+      "answer": "ドアが閉まっているかどうか、確認してください。",
+      "accepted": [
+        "どあがしまっているかどうか、かくにんしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ドア = pintu; 閉まります (しまります) = terkunci; 確認 (かくにん) = memeriksa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ドア",
+          "kana": "ドア",
+          "meaning": "pintu"
+        },
+        {
+          "kanji": "閉まります",
+          "kana": "しまります",
+          "meaning": "terkunci"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "memeriksa"
+        }
+      ]
+    },
+    {
+      "id": "b40-012",
+      "patternKey": "ka-douka",
+      "prompt": "Saya belum tahu apakah dia akan setuju dengan rencana ini.",
+      "answer": "彼がこの計画に賛成するかどうか、まだ分かりません。",
+      "accepted": [
+        "かれがこのけいかくにさんせいするかどうか、まだわかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 計画 (けいかく) = rencana; 賛成 (さんせい) = setuju."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "賛成",
+          "kana": "さんせい",
+          "meaning": "setuju"
+        }
+      ]
+    },
+    {
+      "id": "b40-013",
+      "patternKey": "ka-douka",
+      "prompt": "Saya mencoba bertanya apakah kereta ini menuju bandara.",
+      "answer": "この電車が空港に行くかどうか、聞いてみます。",
+      "accepted": [
+        "このでんしゃがくうこうにいくかどうか、きいてみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電車 (でんしゃ) = kereta; 空港 (くうこう) = bandara; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "空港",
+          "kana": "くうこう",
+          "meaning": "bandara"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b40-014",
+      "patternKey": "ka-douka",
+      "prompt": "Apakah kamu tahu apakah kunci ini cocok dengan pintu itu?",
+      "answer": "この鍵があのドアに合うかどうか、知っていますか。",
+      "accepted": [
+        "このかぎがあのどあにあうかどうか、しっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍵 (かぎ) = kunci; 合います (あいます) = cocok; 知っています (しっています) = tahu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "合います",
+          "kana": "あいます",
+          "meaning": "cocok"
+        },
+        {
+          "kanji": "知っています",
+          "kana": "しっています",
+          "meaning": "tahu"
+        }
+      ]
+    },
+    {
+      "id": "b40-015",
+      "patternKey": "ka-douka",
+      "prompt": "Saya tidak ingat apakah sudah membayar tagihan listrik atau belum.",
+      "answer": "電気代を払ったかどうか、覚えていません。",
+      "accepted": [
+        "でんきだいをはらったかどうか、おぼえていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電気代 (でんきだい) = tagihan listrik; 払います (はらいます) = membayar; 覚えています (おぼえています) = ingat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電気代",
+          "kana": "でんきだい",
+          "meaning": "tagihan listrik"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        },
+        {
+          "kanji": "覚えています",
+          "kana": "おぼえています",
+          "meaning": "ingat"
+        }
+      ]
+    },
+    {
+      "id": "b40-016",
+      "patternKey": "ka-douka",
+      "prompt": "Saya khawatir apakah anak saya bisa menyesuaikan diri di sekolah baru.",
+      "answer": "子どもが新しい学校に慣れるかどうか、心配です。",
+      "accepted": [
+        "こどもがあたらしいがっこうになれるかどうか、しんぱいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; 慣れます (なれます) = terbiasa/menyesuaikan diri; 心配 (しんぱい) = khawatir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "慣れます",
+          "kana": "なれます",
+          "meaning": "terbiasa/menyesuaikan diri"
+        },
+        {
+          "kanji": "心配",
+          "kana": "しんぱい",
+          "meaning": "khawatir"
+        }
+      ]
+    },
+    {
+      "id": "b40-017",
+      "patternKey": "ka-douka",
+      "prompt": "Saya akan mengecek apakah obat ini aman untuk anak-anak.",
+      "answer": "この薬が子どもに安全かどうか、調べます。",
+      "accepted": [
+        "このくすりがこどもにあんぜんかどうか、しらべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; 安全 (あんぜん) = aman; 調べます (しらべます) = mengecek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "安全",
+          "kana": "あんぜん",
+          "meaning": "aman"
+        },
+        {
+          "kanji": "調べます",
+          "kana": "しらべます",
+          "meaning": "mengecek"
+        }
+      ]
+    },
+    {
+      "id": "b40-018",
+      "patternKey": "ka-douka",
+      "prompt": "Saya ingin tahu apakah harga tiket sudah termasuk makanan.",
+      "answer": "チケットの値段に食事が含まれているかどうか、知りたいです。",
+      "accepted": [
+        "ちけっとのねだんにしょくじがふくまれているかどうか、しりたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 値段 (ねだん) = harga; 食事 (しょくじ) = makanan; 含まれます (ふくまれます) = termasuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "食事",
+          "kana": "しょくじ",
+          "meaning": "makanan"
+        },
+        {
+          "kanji": "含まれます",
+          "kana": "ふくまれます",
+          "meaning": "termasuk"
+        }
+      ]
+    },
+    {
+      "id": "b40-019",
+      "patternKey": "ka-douka",
+      "prompt": "Tolong cek apakah file ini bisa dibuka.",
+      "answer": "このファイルが開けるかどうか、見てください。",
+      "accepted": [
+        "このふぁいるがひらけるかどうか、みてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ファイル = file; 開けます (あけます) = bisa membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ファイル",
+          "kana": "ファイル",
+          "meaning": "file"
+        },
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "bisa membuka"
+        }
+      ]
+    },
+    {
+      "id": "b40-020",
+      "patternKey": "ka-douka",
+      "prompt": "Saya memakai sepatu itu untuk melihat apakah ukurannya pas.",
+      "answer": "その靴を履いて、サイズが合うかどうか、確かめました。",
+      "accepted": [
+        "そのくつをはいて、さいずがあうかどうか、たしかめました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 靴 (くつ) = sepatu; 履きます (はきます) = memakai sepatu; サイズ = ukuran; 確かめます (たしかめます) = memastikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak. Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。Contoh: 来るかどうか分かりません／使えるかどうか確認します。Untuk [KS-na]ektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "履きます",
+          "kana": "はきます",
+          "meaning": "memakai sepatu"
+        },
+        {
+          "kanji": "サイズ",
+          "kana": "サイズ",
+          "meaning": "ukuran"
+        },
+        {
+          "kanji": "確かめます",
+          "kana": "たしかめます",
+          "meaning": "memastikan"
+        }
+      ]
+    },
+    {
+      "id": "b40-021",
+      "patternKey": "te-mimasu",
+      "prompt": "Saya akan mencoba memakai kemeja ini.",
+      "answer": "このシャツを着てみます。",
+      "accepted": [
+        "このしゃつをきてみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: シャツ = kemeja; 着ます (きます) = memakai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "シャツ",
+          "kana": "シャツ",
+          "meaning": "kemeja"
+        },
+        {
+          "kanji": "着ます",
+          "kana": "きます",
+          "meaning": "memakai"
+        }
+      ]
+    },
+    {
+      "id": "b40-022",
+      "patternKey": "te-mimasu",
+      "prompt": "Saya ingin mencoba meniru cara membuat kue nenek.",
+      "answer": "祖母の作り方をまねて作ってみたいです。",
+      "accepted": [
+        "そぼのつくりかたをまねてつくってみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖母 (そぼ) = nenek sendiri; 作り方 (つくりかた) = cara membuat; まねます = meniru; 作ります (つくります) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖母",
+          "kana": "そぼ",
+          "meaning": "nenek sendiri"
+        },
+        {
+          "kanji": "作り方",
+          "kana": "つくりかた",
+          "meaning": "cara membuat"
+        },
+        {
+          "kanji": "まねます",
+          "kana": "まねます",
+          "meaning": "meniru"
+        },
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        }
+      ]
+    },
+    {
+      "id": "b40-023",
+      "patternKey": "te-mimasu",
+      "prompt": "Kalau ada waktu, cobalah membaca buku ini.",
+      "answer": "時間があったら、この本を読んでみてください。",
+      "accepted": [
+        "じかんがあったら、このほんをよんでみてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時間 (じかん) = waktu; 本 (ほん) = buku; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b40-024",
+      "patternKey": "te-mimasu",
+      "prompt": "Saya sudah mencoba menginap di hotel itu.",
+      "answer": "あのホテルに泊まってみました。",
+      "accepted": [
+        "あのほてるにとまってみました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ホテル = hotel; 泊まります (とまります) = menginap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        },
+        {
+          "kanji": "泊まります",
+          "kana": "とまります",
+          "meaning": "menginap"
+        }
+      ]
+    },
+    {
+      "id": "b40-025",
+      "patternKey": "te-mimasu",
+      "prompt": "Saya mencoba menghitung dengan cepat menggunakan sempoa.",
+      "answer": "そろばんで速く計算してみます。",
+      "accepted": [
+        "そろばんではやくけいさんしてみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: そろばん = sempoa; 速い (はやい) = cepat; 計算 (けいさん) = menghitung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "そろばん",
+          "kana": "そろばん",
+          "meaning": "sempoa"
+        },
+        {
+          "kanji": "速い",
+          "kana": "はやい",
+          "meaning": "cepat"
+        },
+        {
+          "kanji": "計算",
+          "kana": "けいさん",
+          "meaning": "menghitung"
+        }
+      ]
+    },
+    {
+      "id": "b40-026",
+      "patternKey": "te-mimasu",
+      "prompt": "Dia ingin mencoba bekerja di luar negeri sekali.",
+      "answer": "彼は一度海外で働いてみたいです。",
+      "accepted": [
+        "かれはいちどかいがいではたらいてみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 一度 (いちど) = sekali; 海外 (かいがい) = luar negeri; 働きます (はたらきます) = bekerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "一度",
+          "kana": "いちど",
+          "meaning": "sekali"
+        },
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "働きます",
+          "kana": "はたらきます",
+          "meaning": "bekerja"
+        }
+      ]
+    },
+    {
+      "id": "b40-027",
+      "patternKey": "te-mimasu",
+      "prompt": "Coba telepon dulu ke toko itu untuk memastikan.",
+      "answer": "まずあの店に電話して、確かめてみてください。",
+      "accepted": [
+        "まずあのみせにでんわして、たしかめてみてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 電話 (でんわ) = telepon; 確かめます (たしかめます) = memastikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "確かめます",
+          "kana": "たしかめます",
+          "meaning": "memastikan"
+        }
+      ]
+    },
+    {
+      "id": "b40-028",
+      "patternKey": "te-mimasu",
+      "prompt": "Saya mencoba membuat kue dengan resep baru.",
+      "answer": "新しいレシピでケーキを作ってみました。",
+      "accepted": [
+        "あたらしいれしぴでけーきをつくってみました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新しい (あたらしい) = baru; レシピ = resep; ケーキ = kue."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新しい",
+          "kana": "あたらしい",
+          "meaning": "baru"
+        },
+        {
+          "kanji": "レシピ",
+          "kana": "レシピ",
+          "meaning": "resep"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        }
+      ]
+    },
+    {
+      "id": "b40-029",
+      "patternKey": "te-mimasu",
+      "prompt": "Cobalah bertanya ke senior tentang pekerjaan itu.",
+      "answer": "先輩にその仕事について聞いてみてください。",
+      "accepted": [
+        "せんぱいにそのしごとについてきいてみてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先輩 (せんぱい) = senior; 仕事 (しごと) = pekerjaan; 聞きます (ききます) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "bertanya"
+        }
+      ]
+    },
+    {
+      "id": "b40-030",
+      "patternKey": "te-mimasu",
+      "prompt": "Saya ingin mencoba bermain gitar.",
+      "answer": "ギターを弾いてみたいです。",
+      "accepted": [
+        "ぎたーをひいてみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ギター = gitar; 弾きます (ひきます) = memainkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Vて + みます — Mencoba melakukan V untuk melihat hasil/pengalamannya. Kata kerja bentuk て + みます。Bentuk lainnya: Vてみたいです (ingin mencoba), Vてみてください (silakan coba), Vてみました (sudah mencoba).Contoh perubahan: 食べます → 食べて → 食べてみます; 書きます → 書いて → 書いてみます; します → して → してみます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ギター",
+          "kana": "ギター",
+          "meaning": "gitar"
+        },
+        {
+          "kanji": "弾きます",
+          "kana": "ひきます",
+          "meaning": "memainkan"
+        }
+      ]
+    }
+  ]
+}

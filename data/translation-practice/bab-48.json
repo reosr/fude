@@ -1,0 +1,2001 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 48,
+  "title": "Bentuk Kausatif dan Meminta Izin",
+  "summary": {
+    "questionCount": 40,
+    "byPattern": {
+      "causative": 16,
+      "permission": 12,
+      "passive": 12
+    }
+  },
+  "patterns": [
+    {
+      "key": "causative",
+      "label": "使役形 (V kausatif)",
+      "grammarIndex": 0,
+      "sourcePattern": "使役形（しえきけい／V kausatif）— cara pembentukan tiga kelompok — Bentuk kausatif: menyuruh atau mengizinkan seseorang melakukan V"
+    },
+    {
+      "key": "permission",
+      "label": "V kausatif + ていただけませんか／てください",
+      "grammarIndex": 1,
+      "sourcePattern": "V kausatif + ていただけませんか／V kausatif + てください — Bisakah Anda mengizinkan saya melakukan V? / Tolong izinkan saya V"
+    },
+    {
+      "key": "passive",
+      "label": "使役受身形 (kausatif-pasif)",
+      "grammarIndex": 2,
+      "sourcePattern": "使役受身形（しえきうけみけい／kausatif-pasif／pengayaan lanjutan） — Dipaksa/terpaksa melakukan V oleh pihak lain"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b48-001",
+      "patternKey": "causative",
+      "prompt": "Kepala bagian menyuruh karyawan membaca laporan.",
+      "answer": "部長は社員にレポートを読ませました。",
+      "accepted": [
+        "ぶちょうはしゃいんにレポートをよませました。",
+        "ぶちょうはしゃいんにれぽーとをよませました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 社員 (しゃいん) = karyawan; レポート = laporan; 読む (よむ) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 読む（よむ） → 読ませる（よませる）. Bentuk sopan lampau: 読ませました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "社員",
+          "kana": "しゃいん",
+          "meaning": "karyawan"
+        },
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "読む",
+          "kana": "よむ",
+          "meaning": "membaca"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "読む",
+        "verbType": "Godan",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-002",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya memakai telepon?",
+      "answer": "すみませんが、電話を使わせていただけませんか。",
+      "accepted": [
+        "すみませんが、でんわをつかわせていただけませんか。",
+        "電話を使わせていただけませんか。",
+        "でんわをつかわせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電話 (でんわ) = telepon; 使う (つかう) = memakai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 使う（つかう） → 使わせる（つかわせる）. Bentuk て: 使わせて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "使う",
+          "kana": "つかう",
+          "meaning": "memakai"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "使う",
+        "verbType": "Godan",
+        "transitivity": "transitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-003",
+      "patternKey": "passive",
+      "prompt": "Saya dipaksa guru menghafal kosakata bahasa Inggris.",
+      "answer": "私は先生に英単語を覚えさせられました。",
+      "accepted": [
+        "わたしはせんせいにえいたんごをおぼえさせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 先生 (せんせい) = guru; 英単語 (えいたんご) = kosakata bahasa Inggris; 覚える (おぼえる) = menghafal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif Ichidan: buang る lalu + させられる. 覚える（おぼえる） → 覚えさせられる（おぼえさせられる）. Bentuk sopan lampau: 覚えさせられました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "英単語",
+          "kana": "えいたんご",
+          "meaning": "kosakata bahasa Inggris"
+        },
+        {
+          "kanji": "覚える",
+          "kana": "おぼえる",
+          "meaning": "menghafal"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "覚える",
+        "verbType": "Ichidan",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-004",
+      "patternKey": "causative",
+      "prompt": "Ibu menyuruh adik laki-laki menulis surat.",
+      "answer": "母は弟に手紙を書かせました。",
+      "accepted": [
+        "はははおとうとにてがみをかかせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 弟 (おとうと) = adik laki-laki; 手紙 (てがみ) = surat; 書く (かく) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 書く（かく） → 書かせる（かかせる）. Bentuk sopan lampau: 書かせました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "書く",
+          "kana": "かく",
+          "meaning": "menulis"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "書く",
+        "verbType": "Godan",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-005",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya meminjam kamus itu?",
+      "answer": "すみませんが、その辞書を借りさせていただけませんか。",
+      "accepted": [
+        "すみませんが、そのじしょをかりさせていただけませんか。",
+        "その辞書を借りさせていただけませんか。",
+        "そのじしょをかりさせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: その辞書 (そのじしょ) = kamus itu; 借りる (かりる) = meminjam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Ichidan: buang る lalu + させる. 借りる（かりる） → 借りさせる（かりさせる）. Bentuk て: 借りさせて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "その辞書",
+          "kana": "そのじしょ",
+          "meaning": "kamus itu"
+        },
+        {
+          "kanji": "借りる",
+          "kana": "かりる",
+          "meaning": "meminjam"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "借りる",
+        "verbType": "Ichidan",
+        "transitivity": "transitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-006",
+      "patternKey": "passive",
+      "prompt": "Adik laki-laki dipaksa ayah mencuci mobil.",
+      "answer": "弟は父に車を洗わされました。",
+      "accepted": [
+        "おとうとはちちにくるまをあらわされました。",
+        "弟は父に車を洗わせられました。",
+        "おとうとはちちにくるまをあらわせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 父 (ちち) = ayah; 車 (くるま) = mobil; 洗う (あらう) = mencuci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif bentuk pendek Godan: akhiran baris あ + される. 洗う（あらう） → 洗わされる（あらわされる）. Bentuk sopan lampau: 洗わされました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "洗う",
+          "kana": "あらう",
+          "meaning": "mencuci"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "洗う",
+        "verbType": "Godan",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-007",
+      "patternKey": "causative",
+      "prompt": "Guru membiarkan murid minum air.",
+      "answer": "先生は生徒に水を飲ませました。",
+      "accepted": [
+        "せんせいはせいとにみずをのませました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 生徒 (せいと) = murid; 水 (みず) = air; 飲む (のむ) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 飲む（のむ） → 飲ませる（のませる）. Bentuk sopan lampau: 飲ませました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "生徒",
+          "kana": "せいと",
+          "meaning": "murid"
+        },
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        },
+        {
+          "kanji": "飲む",
+          "kana": "のむ",
+          "meaning": "minum"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "飲む",
+        "verbType": "Godan",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-008",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya memfotokopi dokumen ini?",
+      "answer": "すみませんが、この書類をコピーさせていただけませんか。",
+      "accepted": [
+        "すみませんが、このしょるいをコピーさせていただけませんか。",
+        "すみませんが、このしょるいをこぴーさせていただけませんか。",
+        "この書類をコピーさせていただけませんか。",
+        "このしょるいをコピーさせていただけませんか。",
+        "このしょるいをこぴーさせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: この書類 (このしょるい) = dokumen ini; コピーする = memfotokopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. コピーする（コピーする） → コピーさせる（コピーさせる）. Bentuk て: コピーさせて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "この書類",
+          "kana": "このしょるい",
+          "meaning": "dokumen ini"
+        },
+        {
+          "kanji": "コピーする",
+          "kana": "コピーする",
+          "meaning": "memfotokopi"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "コピーする",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-009",
+      "patternKey": "passive",
+      "prompt": "Mahasiswa dipaksa guru membaca teks panjang.",
+      "answer": "学生は先生に長い文章を読まされました。",
+      "accepted": [
+        "がくせいはせんせいにながいぶんしょうをよまされました。",
+        "学生は先生に長い文章を読ませられました。",
+        "がくせいはせんせいにながいぶんしょうをよませられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学生 (がくせい) = mahasiswa; 先生 (せんせい) = guru; 長い文章 (ながいぶんしょう) = teks panjang; 読む (よむ) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif bentuk pendek Godan: akhiran baris あ + される. 読む（よむ） → 読まされる（よまされる）. Bentuk sopan lampau: 読まされました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "mahasiswa"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "長い文章",
+          "kana": "ながいぶんしょう",
+          "meaning": "teks panjang"
+        },
+        {
+          "kanji": "読む",
+          "kana": "よむ",
+          "meaning": "membaca"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "読む",
+        "verbType": "Godan",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-010",
+      "patternKey": "causative",
+      "prompt": "Ibu setiap hari menyuruh anak makan buah.",
+      "answer": "母は毎日子どもに果物を食べさせます。",
+      "accepted": [
+        "はははまいにちこどもにくだものをたべさせます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 毎日 (まいにち) = setiap hari; 子ども (こども) = anak; 果物 (くだもの) = buah; 食べる (たべる) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Ichidan: buang る lalu + させる. 食べる（たべる） → 食べさせる（たべさせる）. Bentuk sopan non-lampau: 食べさせます. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "果物",
+          "kana": "くだもの",
+          "meaning": "buah"
+        },
+        {
+          "kanji": "食べる",
+          "kana": "たべる",
+          "meaning": "makan"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-present",
+        "verb": "食べる",
+        "verbType": "Ichidan",
+        "transitivity": "transitive",
+        "tense": "present"
+      }
+    },
+    {
+      "id": "b48-011",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya membaca surat ini?",
+      "answer": "すみませんが、この手紙を読ませていただけませんか。",
+      "accepted": [
+        "すみませんが、このてがみをよませていただけませんか。",
+        "この手紙を読ませていただけませんか。",
+        "このてがみをよませていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: この手紙 (このてがみ) = surat ini; 読む (よむ) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 読む（よむ） → 読ませる（よませる）. Bentuk て: 読ませて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "この手紙",
+          "kana": "このてがみ",
+          "meaning": "surat ini"
+        },
+        {
+          "kanji": "読む",
+          "kana": "よむ",
+          "meaning": "membaca"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "読む",
+        "verbType": "Godan",
+        "transitivity": "transitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-012",
+      "patternKey": "passive",
+      "prompt": "Saya dipaksa kepala bagian menulis laporan.",
+      "answer": "私は部長にレポートを書かされました。",
+      "accepted": [
+        "わたしはぶちょうにレポートをかかされました。",
+        "わたしはぶちょうにれぽーとをかかされました。",
+        "私は部長にレポートを書かせられました。",
+        "わたしはぶちょうにレポートをかかせられました。",
+        "わたしはぶちょうにれぽーとをかかせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 部長 (ぶちょう) = kepala bagian; レポート = laporan; 書く (かく) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif bentuk pendek Godan: akhiran baris あ + される. 書く（かく） → 書かされる（かかされる）. Bentuk sopan lampau: 書かされました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "書く",
+          "kana": "かく",
+          "meaning": "menulis"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "書く",
+        "verbType": "Godan",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-013",
+      "patternKey": "causative",
+      "prompt": "Ibu menyuruh anak membuat kue.",
+      "answer": "母は子どもにケーキを作らせました。",
+      "accepted": [
+        "はははこどもにケーキをつくらせました。",
+        "はははこどもにけーきをつくらせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 子ども (こども) = anak; ケーキ = kue; 作る (つくる) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 作る（つくる） → 作らせる（つくらせる）. Bentuk sopan lampau: 作らせました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "作る",
+          "kana": "つくる",
+          "meaning": "membuat"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "作る",
+        "verbType": "Godan",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-014",
+      "patternKey": "permission",
+      "prompt": "Bisakah Anda mengizinkan saya menginap di sini malam ini?",
+      "answer": "今夜、ここに泊まらせていただけませんか。",
+      "accepted": [
+        "こんや、ここにとまらせていただけませんか。",
+        "すみませんが、今夜、ここに泊まらせていただけませんか。",
+        "すみませんが、こんや、ここにとまらせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今夜 (こんや) = malam ini; ここ = di sini; 泊まる (とまる) = menginap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 泊まる（とまる） → 泊まらせる（とまらせる）. Bentuk て: 泊まらせて. Pola permintaan izin sopan: V kausatif + て + いただけませんか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "ここ",
+          "kana": "ここ",
+          "meaning": "di sini"
+        },
+        {
+          "kanji": "泊まる",
+          "kana": "とまる",
+          "meaning": "menginap"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "泊まる",
+        "verbType": "Godan",
+        "transitivity": "intransitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-015",
+      "patternKey": "passive",
+      "prompt": "Karyawan dipaksa direktur menghadiri rapat pagi.",
+      "answer": "社員は社長に朝の会議に参加させられました。",
+      "accepted": [
+        "しゃいんはしゃちょうにあさのかいぎにさんかさせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社員 (しゃいん) = karyawan; 社長 (しゃちょう) = direktur; 朝の会議 (あさのかいぎ) = rapat pagi; 参加する (さんかする) = menghadiri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif 〜する: する → させられる. 参加する（さんかする） → 参加させられる（さんかさせられる）. Bentuk sopan lampau: 参加させられました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社員",
+          "kana": "しゃいん",
+          "meaning": "karyawan"
+        },
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "朝の会議",
+          "kana": "あさのかいぎ",
+          "meaning": "rapat pagi"
+        },
+        {
+          "kanji": "参加する",
+          "kana": "さんかする",
+          "meaning": "menghadiri"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "参加する",
+        "verbType": "Irregular",
+        "transitivity": "intransitive"
+      }
+    },
+    {
+      "id": "b48-016",
+      "patternKey": "causative",
+      "prompt": "Kepala bagian menyuruh Sato memfotokopi dokumen.",
+      "answer": "部長は佐藤さんに資料をコピーさせました。",
+      "accepted": [
+        "ぶちょうはさとうさんにしりょうをコピーさせました。",
+        "ぶちょうはさとうさんにしりょうをこぴーさせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 佐藤さん (さとうさん) = Sato; 資料 (しりょう) = dokumen; コピーする = memfotokopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. コピーする（コピーする） → コピーさせる（コピーさせる）. Bentuk sopan lampau: コピーさせました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "佐藤さん",
+          "kana": "さとうさん",
+          "meaning": "Sato"
+        },
+        {
+          "kanji": "資料",
+          "kana": "しりょう",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "コピーする",
+          "kana": "コピーする",
+          "meaning": "memfotokopi"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "コピーする",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-017",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya menutup jendela?",
+      "answer": "すみませんが、窓を閉めさせていただけませんか。",
+      "accepted": [
+        "すみませんが、まどをしめさせていただけませんか。",
+        "窓を閉めさせていただけませんか。",
+        "まどをしめさせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓 (まど) = jendela; 閉める (しめる) = menutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Ichidan: buang る lalu + させる. 閉める（しめる） → 閉めさせる（しめさせる）. Bentuk て: 閉めさせて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "閉める",
+          "kana": "しめる",
+          "meaning": "menutup"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "閉める",
+        "verbType": "Ichidan",
+        "transitivity": "transitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-018",
+      "patternKey": "passive",
+      "prompt": "Saya dipaksa ibu membeli sayur setiap pagi.",
+      "answer": "私は母に毎朝野菜を買わされました。",
+      "accepted": [
+        "わたしはははにまいあさやさいをかわされました。",
+        "私は母に毎朝野菜を買わせられました。",
+        "わたしはははにまいあさやさいをかわせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 母 (はは) = ibu; 毎朝 (まいあさ) = setiap pagi; 野菜 (やさい) = sayur; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif bentuk pendek Godan: akhiran baris あ + される. 買う（かう） → 買わされる（かわされる）. Bentuk sopan lampau: 買わされました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "野菜",
+          "kana": "やさい",
+          "meaning": "sayur"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "買う",
+        "verbType": "Godan",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-019",
+      "patternKey": "causative",
+      "prompt": "Guru menyuruh mahasiswa menjelaskan arti kata itu.",
+      "answer": "先生は学生にその言葉の意味を説明させました。",
+      "accepted": [
+        "せんせいはがくせいにそのことばのいみをせつめいさせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 学生 (がくせい) = mahasiswa; その言葉の意味 (そのことばのいみ) = arti kata itu; 説明する (せつめいする) = menjelaskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. 説明する（せつめいする） → 説明させる（せつめいさせる）. Bentuk sopan lampau: 説明させました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "mahasiswa"
+        },
+        {
+          "kanji": "その言葉の意味",
+          "kana": "そのことばのいみ",
+          "meaning": "arti kata itu"
+        },
+        {
+          "kanji": "説明する",
+          "kana": "せつめいする",
+          "meaning": "menjelaskan"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "説明する",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-020",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya bertanya tentang pekerjaan ini?",
+      "answer": "すみませんが、この仕事について質問させていただけませんか。",
+      "accepted": [
+        "すみませんが、このしごとについてしつもんさせていただけませんか。",
+        "この仕事について質問させていただけませんか。",
+        "このしごとについてしつもんさせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: この仕事 (このしごと) = pekerjaan ini; 質問する (しつもんする) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. 質問する（しつもんする） → 質問させる（しつもんさせる）. Bentuk て: 質問させて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "この仕事",
+          "kana": "このしごと",
+          "meaning": "pekerjaan ini"
+        },
+        {
+          "kanji": "質問する",
+          "kana": "しつもんする",
+          "meaning": "bertanya"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "質問する",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-021",
+      "patternKey": "passive",
+      "prompt": "Adik perempuan dipaksa kakak perempuan membereskan kamarnya sendiri.",
+      "answer": "妹は姉に自分の部屋を片付けさせられました。",
+      "accepted": [
+        "いもうとはあねにじぶんのへやをかたづけさせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 姉 (あね) = kakak perempuan; 自分の部屋 (じぶんのへや) = kamarnya sendiri; 片付ける (かたづける) = membereskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif Ichidan: buang る lalu + させられる. 片付ける（かたづける） → 片付けさせられる（かたづけさせられる）. Bentuk sopan lampau: 片付けさせられました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "自分の部屋",
+          "kana": "じぶんのへや",
+          "meaning": "kamarnya sendiri"
+        },
+        {
+          "kanji": "片付ける",
+          "kana": "かたづける",
+          "meaning": "membereskan"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "片付ける",
+        "verbType": "Ichidan",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-022",
+      "patternKey": "causative",
+      "prompt": "Direktur menyuruh karyawan memastikan isi dokumen.",
+      "answer": "社長は社員に書類の内容を確認させました。",
+      "accepted": [
+        "しゃちょうはしゃいんにしょるいのないようをかくにんさせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; 社員 (しゃいん) = karyawan; 書類の内容 (しょるいのないよう) = isi dokumen; 確認する (かくにんする) = memastikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. 確認する（かくにんする） → 確認させる（かくにんさせる）. Bentuk sopan lampau: 確認させました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "社員",
+          "kana": "しゃいん",
+          "meaning": "karyawan"
+        },
+        {
+          "kanji": "書類の内容",
+          "kana": "しょるいのないよう",
+          "meaning": "isi dokumen"
+        },
+        {
+          "kanji": "確認する",
+          "kana": "かくにんする",
+          "meaning": "memastikan"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "確認する",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-023",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya melihat foto itu?",
+      "answer": "すみませんが、その写真を見させていただけませんか。",
+      "accepted": [
+        "すみませんが、そのしゃしんをみさせていただけませんか。",
+        "その写真を見させていただけませんか。",
+        "そのしゃしんをみさせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: その写真 (そのしゃしん) = foto itu; 見る (みる) = melihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Ichidan: buang る lalu + させる. 見る（みる） → 見させる（みさせる）. Bentuk て: 見させて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "その写真",
+          "kana": "そのしゃしん",
+          "meaning": "foto itu"
+        },
+        {
+          "kanji": "見る",
+          "kana": "みる",
+          "meaning": "melihat"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "見る",
+        "verbType": "Ichidan",
+        "transitivity": "transitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-024",
+      "patternKey": "passive",
+      "prompt": "Saya dipaksa guru berlatih piano selama dua jam.",
+      "answer": "私は先生にピアノを二時間練習させられました。",
+      "accepted": [
+        "わたしはせんせいにピアノをにじかんれんしゅうさせられました。",
+        "わたしはせんせいにぴあのをにじかんれんしゅうさせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 先生 (せんせい) = guru; ピアノ = piano; 二時間 (にじかん) = dua jam; 練習する (れんしゅうする) = berlatih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif 〜する: する → させられる. 練習する（れんしゅうする） → 練習させられる（れんしゅうさせられる）. Bentuk sopan lampau: 練習させられました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        },
+        {
+          "kanji": "二時間",
+          "kana": "にじかん",
+          "meaning": "dua jam"
+        },
+        {
+          "kanji": "練習する",
+          "kana": "れんしゅうする",
+          "meaning": "berlatih"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "練習する",
+        "verbType": "Irregular",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-025",
+      "patternKey": "causative",
+      "prompt": "Ibu menyuruh anak membereskan kamar.",
+      "answer": "母は子どもに部屋を片付けさせました。",
+      "accepted": [
+        "はははこどもにへやをかたづけさせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 子ども (こども) = anak; 部屋 (へや) = kamar; 片付ける (かたづける) = membereskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Ichidan: buang る lalu + させる. 片付ける（かたづける） → 片付けさせる（かたづけさせる）. Bentuk sopan lampau: 片付けさせました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "片付ける",
+          "kana": "かたづける",
+          "meaning": "membereskan"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "片付ける",
+        "verbType": "Ichidan",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-026",
+      "patternKey": "permission",
+      "prompt": "Maaf, bisakah Anda mengizinkan saya menelepon ibu dulu?",
+      "answer": "すみませんが、先に母に電話させていただけませんか。",
+      "accepted": [
+        "すみませんが、さきにははにでんわさせていただけませんか。",
+        "先に母に電話させていただけませんか。",
+        "さきにははにでんわさせていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先に (さきに) = dulu; 母 (はは) = ibu; 電話する (でんわする) = menelepon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. 電話する（でんわする） → 電話させる（でんわさせる）. Bentuk て: 電話させて. Pola permintaan izin sopan: V kausatif + て + いただけませんか. Awali dengan すみませんが、."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先に",
+          "kana": "さきに",
+          "meaning": "dulu"
+        },
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "電話する",
+          "kana": "でんわする",
+          "meaning": "menelepon"
+        }
+      ],
+      "meta": {
+        "template": "permission-itadakemasen",
+        "verb": "電話する",
+        "verbType": "Irregular",
+        "transitivity": "intransitive",
+        "form": "itadakemasen"
+      }
+    },
+    {
+      "id": "b48-027",
+      "patternKey": "passive",
+      "prompt": "Anak-anak dipaksa ayah minum obat setiap hari.",
+      "answer": "子どもたちは父に毎日薬を飲まされました。",
+      "accepted": [
+        "こどもたちはちちにまいにちくすりをのまされました。",
+        "子どもたちは父に毎日薬を飲ませられました。",
+        "こどもたちはちちにまいにちくすりをのませられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子どもたち (こどもたち) = anak-anak; 父 (ちち) = ayah; 毎日 (まいにち) = setiap hari; 薬 (くすり) = obat; 飲む (のむ) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif bentuk pendek Godan: akhiran baris あ + される. 飲む（のむ） → 飲まされる（のまされる）. Bentuk sopan lampau: 飲まされました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子どもたち",
+          "kana": "こどもたち",
+          "meaning": "anak-anak"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "飲む",
+          "kana": "のむ",
+          "meaning": "minum"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "飲む",
+        "verbType": "Godan",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-028",
+      "patternKey": "causative",
+      "prompt": "Guru menyuruh murid membersihkan ruang kelas.",
+      "answer": "先生は生徒に教室を掃除させました。",
+      "accepted": [
+        "せんせいはせいとにきょうしつをそうじさせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 生徒 (せいと) = murid; 教室 (きょうしつ) = ruang kelas; 掃除する (そうじする) = membersihkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. 掃除する（そうじする） → 掃除させる（そうじさせる）. Bentuk sopan lampau: 掃除させました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "生徒",
+          "kana": "せいと",
+          "meaning": "murid"
+        },
+        {
+          "kanji": "教室",
+          "kana": "きょうしつ",
+          "meaning": "ruang kelas"
+        },
+        {
+          "kanji": "掃除する",
+          "kana": "そうじする",
+          "meaning": "membersihkan"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "掃除する",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-029",
+      "patternKey": "permission",
+      "prompt": "Tolong izinkan saya yang memesan restoran ini.",
+      "answer": "このレストランは私に予約させてください。",
+      "accepted": [
+        "このレストランはわたしによやくさせてください。",
+        "このれすとらんはわたしによやくさせてください。",
+        "このレストランは私に予約させて下さい。",
+        "このレストランはわたしによやくさせて下さい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: このレストラン = restoran ini; 私 (わたし) = saya; 予約する (よやくする) = memesan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. 予約する（よやくする） → 予約させる（よやくさせる）. Bentuk て: 予約させて. Pola permintaan izin langsung: V kausatif + て + ください. Sebutkan diri sendiri dengan 私に sebelum verba. Jadikan objek sebagai topik dengan は."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "このレストラン",
+          "kana": "このレストラン",
+          "meaning": "restoran ini"
+        },
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "予約する",
+          "kana": "よやくする",
+          "meaning": "memesan"
+        }
+      ],
+      "meta": {
+        "template": "permission-kudasai",
+        "verb": "予約する",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "form": "kudasai"
+      }
+    },
+    {
+      "id": "b48-030",
+      "patternKey": "passive",
+      "prompt": "Saya dipaksa senior membersihkan gudang.",
+      "answer": "私は先輩に倉庫を掃除させられました。",
+      "accepted": [
+        "わたしはせんぱいにそうこをそうじさせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 先輩 (せんぱい) = senior; 倉庫 (そうこ) = gudang; 掃除する (そうじする) = membersihkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif 〜する: する → させられる. 掃除する（そうじする） → 掃除させられる（そうじさせられる）. Bentuk sopan lampau: 掃除させられました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "倉庫",
+          "kana": "そうこ",
+          "meaning": "gudang"
+        },
+        {
+          "kanji": "掃除する",
+          "kana": "そうじする",
+          "meaning": "membersihkan"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "掃除する",
+        "verbType": "Irregular",
+        "transitivity": "transitive"
+      }
+    },
+    {
+      "id": "b48-031",
+      "patternKey": "causative",
+      "prompt": "Kakak perempuan membiarkan adik perempuan bermain di halaman.",
+      "answer": "姉は妹を庭で遊ばせました。",
+      "accepted": [
+        "あねはいもうとをにわであそばせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 妹 (いもうと) = adik perempuan; 庭 (にわ) = halaman; 遊ぶ (あそぶ) = bermain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 遊ぶ（あそぶ） → 遊ばせる（あそばせる）. Bentuk sopan lampau: 遊ばせました. Susunan: penyuruh + は, yang disuruh + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "halaman"
+        },
+        {
+          "kanji": "遊ぶ",
+          "kana": "あそぶ",
+          "meaning": "bermain"
+        }
+      ],
+      "meta": {
+        "template": "causative-intransitive-past",
+        "verb": "遊ぶ",
+        "verbType": "Godan",
+        "transitivity": "intransitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-032",
+      "patternKey": "permission",
+      "prompt": "Tolong izinkan saya menjelaskan sekali lagi.",
+      "answer": "もう一度説明させてください。",
+      "accepted": [
+        "もういちどせつめいさせてください。",
+        "もう一度説明させて下さい。",
+        "もういちどせつめいさせて下さい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: もう一度 (もういちど) = sekali lagi; 説明する (せつめいする) = menjelaskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif 〜する: する → させる. 説明する（せつめいする） → 説明させる（せつめいさせる）. Bentuk て: 説明させて. Pola permintaan izin langsung: V kausatif + て + ください."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "もう一度",
+          "kana": "もういちど",
+          "meaning": "sekali lagi"
+        },
+        {
+          "kanji": "説明する",
+          "kana": "せつめいする",
+          "meaning": "menjelaskan"
+        }
+      ],
+      "meta": {
+        "template": "permission-kudasai",
+        "verb": "説明する",
+        "verbType": "Irregular",
+        "transitivity": "transitive",
+        "form": "kudasai"
+      }
+    },
+    {
+      "id": "b48-033",
+      "patternKey": "passive",
+      "prompt": "Murid dipaksa guru berlari di lapangan sekolah setiap pagi.",
+      "answer": "生徒は先生に毎朝校庭を走らされました。",
+      "accepted": [
+        "せいとはせんせいにまいあさこうていをはしらされました。",
+        "生徒は先生に毎朝校庭を走らせられました。",
+        "せいとはせんせいにまいあさこうていをはしらせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 生徒 (せいと) = murid; 先生 (せんせい) = guru; 毎朝 (まいあさ) = setiap pagi; 校庭 (こうてい) = lapangan sekolah; 走る (はしる) = berlari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif bentuk pendek Godan: akhiran baris あ + される. 走る（はしる） → 走らされる（はしらされる）. Bentuk sopan lampau: 走らされました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "生徒",
+          "kana": "せいと",
+          "meaning": "murid"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "校庭",
+          "kana": "こうてい",
+          "meaning": "lapangan sekolah"
+        },
+        {
+          "kanji": "走る",
+          "kana": "はしる",
+          "meaning": "berlari"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "走る",
+        "verbType": "Godan",
+        "transitivity": "intransitive"
+      }
+    },
+    {
+      "id": "b48-034",
+      "patternKey": "causative",
+      "prompt": "Guru mempersilakan mahasiswa duduk di kursi.",
+      "answer": "先生は学生を椅子に座らせました。",
+      "accepted": [
+        "せんせいはがくせいをいすにすわらせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 学生 (がくせい) = mahasiswa; 椅子 (いす) = kursi; 座る (すわる) = duduk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 座る（すわる） → 座らせる（すわらせる）. Bentuk sopan lampau: 座らせました. Susunan: penyuruh + は, yang disuruh + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "mahasiswa"
+        },
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "座る",
+          "kana": "すわる",
+          "meaning": "duduk"
+        }
+      ],
+      "meta": {
+        "template": "causative-intransitive-past",
+        "verb": "座る",
+        "verbType": "Godan",
+        "transitivity": "intransitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-035",
+      "patternKey": "permission",
+      "prompt": "Tolong izinkan saya duduk di kursi ini.",
+      "answer": "この椅子に座らせてください。",
+      "accepted": [
+        "このいすにすわらせてください。",
+        "この椅子に座らせて下さい。",
+        "このいすにすわらせて下さい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: この椅子 (このいす) = kursi ini; 座る (すわる) = duduk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 座る（すわる） → 座らせる（すわらせる）. Bentuk て: 座らせて. Pola permintaan izin langsung: V kausatif + て + ください."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "この椅子",
+          "kana": "このいす",
+          "meaning": "kursi ini"
+        },
+        {
+          "kanji": "座る",
+          "kana": "すわる",
+          "meaning": "duduk"
+        }
+      ],
+      "meta": {
+        "template": "permission-kudasai",
+        "verb": "座る",
+        "verbType": "Godan",
+        "transitivity": "intransitive",
+        "form": "kudasai"
+      }
+    },
+    {
+      "id": "b48-036",
+      "patternKey": "passive",
+      "prompt": "Saya dipaksa kepala bagian datang ke kantor bahkan pada hari libur.",
+      "answer": "私は部長に休みの日も会社に来させられました。",
+      "accepted": [
+        "わたしはぶちょうにやすみのひもかいしゃにこさせられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 私 (わたし) = saya; 部長 (ぶちょう) = kepala bagian; 休みの日 (やすみのひ) = hari libur; 会社 (かいしゃ) = kantor; 来る (くる) = datang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif-pasif 来る: 来る → 来させられる. Bentuk sopan lampau: 来させられました. Susunan: pihak yang dipaksa + は, pihak yang memaksa + に, lalu V kausatif-pasif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "休みの日",
+          "kana": "やすみのひ",
+          "meaning": "hari libur"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "来る",
+          "kana": "くる",
+          "meaning": "datang"
+        }
+      ],
+      "meta": {
+        "template": "causative-passive",
+        "verb": "来る",
+        "verbType": "Irregular",
+        "transitivity": "intransitive"
+      }
+    },
+    {
+      "id": "b48-037",
+      "patternKey": "causative",
+      "prompt": "Guru membiarkan murid berenang di kolam renang.",
+      "answer": "先生は生徒をプールで泳がせました。",
+      "accepted": [
+        "せんせいはせいとをプールでおよがせました。",
+        "せんせいはせいとをぷーるでおよがせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 生徒 (せいと) = murid; プール = kolam renang; 泳ぐ (およぐ) = berenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 泳ぐ（およぐ） → 泳がせる（およがせる）. Bentuk sopan lampau: 泳がせました. Susunan: penyuruh + は, yang disuruh + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "生徒",
+          "kana": "せいと",
+          "meaning": "murid"
+        },
+        {
+          "kanji": "プール",
+          "kana": "プール",
+          "meaning": "kolam renang"
+        },
+        {
+          "kanji": "泳ぐ",
+          "kana": "およぐ",
+          "meaning": "berenang"
+        }
+      ],
+      "meta": {
+        "template": "causative-intransitive-past",
+        "verb": "泳ぐ",
+        "verbType": "Godan",
+        "transitivity": "intransitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-038",
+      "patternKey": "causative",
+      "prompt": "Ayah menyuruh anak laki-lakinya memperbaiki sepeda.",
+      "answer": "父は息子に自転車を直させました。",
+      "accepted": [
+        "ちちはむすこにじてんしゃをなおさせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 息子 (むすこ) = anak laki-laki; 自転車 (じてんしゃ) = sepeda; 直す (なおす) = memperbaiki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Godan: akhiran baris あ + せる. 直す（なおす） → 直させる（なおさせる）. Bentuk sopan lampau: 直させました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "息子",
+          "kana": "むすこ",
+          "meaning": "anak laki-laki"
+        },
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "直す",
+          "kana": "なおす",
+          "meaning": "memperbaiki"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "直す",
+        "verbType": "Godan",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "b48-039",
+      "patternKey": "causative",
+      "prompt": "Manajer toko setiap pagi menyuruh karyawan baru membuka toko.",
+      "answer": "店長は毎朝新入社員に店を開けさせます。",
+      "accepted": [
+        "てんちょうはまいあさしんにゅうしゃいんにみせをあけさせます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店長 (てんちょう) = manajer toko; 毎朝 (まいあさ) = setiap pagi; 新入社員 (しんにゅうしゃいん) = karyawan baru; 店 (みせ) = toko; 開ける (あける) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Ichidan: buang る lalu + させる. 開ける（あける） → 開けさせる（あけさせる）. Bentuk sopan non-lampau: 開けさせます. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店長",
+          "kana": "てんちょう",
+          "meaning": "manajer toko"
+        },
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "新入社員",
+          "kana": "しんにゅうしゃいん",
+          "meaning": "karyawan baru"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "開ける",
+          "kana": "あける",
+          "meaning": "membuka"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-present",
+        "verb": "開ける",
+        "verbType": "Ichidan",
+        "transitivity": "transitive",
+        "tense": "present"
+      }
+    },
+    {
+      "id": "b48-040",
+      "patternKey": "causative",
+      "prompt": "Kepala bagian menyuruh karyawan baru menghafal aturan perusahaan.",
+      "answer": "部長は新入社員に会社のルールを覚えさせました。",
+      "accepted": [
+        "ぶちょうはしんにゅうしゃいんにかいしゃのルールをおぼえさせました。",
+        "ぶちょうはしんにゅうしゃいんにかいしゃのるーるをおぼえさせました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = kepala bagian; 新入社員 (しんにゅうしゃいん) = karyawan baru; 会社のルール (かいしゃのルール) = aturan perusahaan; 覚える (おぼえる) = menghafal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kausatif Ichidan: buang る lalu + させる. 覚える（おぼえる） → 覚えさせる（おぼえさせる）. Bentuk sopan lampau: 覚えさせました. Susunan: penyuruh + は, yang disuruh + に, objek + を, lalu V kausatif."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "新入社員",
+          "kana": "しんにゅうしゃいん",
+          "meaning": "karyawan baru"
+        },
+        {
+          "kanji": "会社のルール",
+          "kana": "かいしゃのルール",
+          "meaning": "aturan perusahaan"
+        },
+        {
+          "kanji": "覚える",
+          "kana": "おぼえる",
+          "meaning": "menghafal"
+        }
+      ],
+      "meta": {
+        "template": "causative-transitive-past",
+        "verb": "覚える",
+        "verbType": "Ichidan",
+        "transitivity": "transitive",
+        "tense": "past"
+      }
+    }
+  ]
+}

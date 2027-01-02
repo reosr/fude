@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 24,
+  "title": "Memberi dan Menerima Bantuan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "kuremasu": 6,
+      "te-moraimasu": 6,
+      "te-kuremasu": 6,
+      "te-agemasu": 6,
+      "te-itadakimasu": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "kuremasu",
+      "label": "N を くれます",
+      "grammarIndex": 0,
+      "sourcePattern": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya"
+    },
+    {
+      "key": "te-moraimasu",
+      "label": "Vて もらいます",
+      "grammarIndex": 1,
+      "sourcePattern": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang"
+    },
+    {
+      "key": "te-kuremasu",
+      "label": "Vて くれます",
+      "grammarIndex": 2,
+      "sourcePattern": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya"
+    },
+    {
+      "key": "te-agemasu",
+      "label": "Vて あげます",
+      "grammarIndex": 3,
+      "sourcePattern": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain"
+    },
+    {
+      "key": "te-itadakimasu",
+      "label": "Vて いただきます／くださいます",
+      "grammarIndex": 4,
+      "sourcePattern": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b24-001",
+      "patternKey": "kuremasu",
+      "prompt": "Kakek memberi saya uang saku.",
+      "answer": "祖父は私にお小遣いをくれました。",
+      "accepted": [
+        "そふはわたしにおこづかいをくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖父 (そふ) = kakek; 私 (わたし) = saya; お小遣い (おこづかい) = uang saku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya. Pemberi + は + penerima (わたし／keluarga／kelompok saya) + に + benda + を + くれます／くれました。Jika penerima sudah jelas dari konteks, frasa penerima dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖父",
+          "kana": "そふ",
+          "meaning": "kakek"
+        },
+        {
+          "kanji": "私",
+          "kana": "わたし",
+          "meaning": "saya"
+        },
+        {
+          "kanji": "お小遣い",
+          "kana": "おこづかい",
+          "meaning": "uang saku"
+        }
+      ]
+    },
+    {
+      "id": "b24-002",
+      "patternKey": "kuremasu",
+      "prompt": "Bibi memberi adik perempuan saya boneka.",
+      "answer": "叔母は妹に人形をくれました。",
+      "accepted": [
+        "おばはいもうとににんぎょうをくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 叔母 (おば) = bibi; 妹 (いもうと) = adik perempuan; 人形 (にんぎょう) = boneka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya. Pemberi + は + penerima (わたし／keluarga／kelompok saya) + に + benda + を + くれます／くれました。Jika penerima sudah jelas dari konteks, frasa penerima dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "叔母",
+          "kana": "おば",
+          "meaning": "bibi"
+        },
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "人形",
+          "kana": "にんぎょう",
+          "meaning": "boneka"
+        }
+      ]
+    },
+    {
+      "id": "b24-003",
+      "patternKey": "kuremasu",
+      "prompt": "Teman sekelas memberi saya novel.",
+      "answer": "クラスメイトが私に小説をくれました。",
+      "accepted": [
+        "くらすめいとがわたしにしょうせつをくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: クラスメイト = teman sekelas; 小説 (しょうせつ) = novel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya. Pemberi + は + penerima (わたし／keluarga／kelompok saya) + に + benda + を + くれます／くれました。Jika penerima sudah jelas dari konteks, frasa penerima dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "クラスメイト",
+          "kana": "クラスメイト",
+          "meaning": "teman sekelas"
+        },
+        {
+          "kanji": "小説",
+          "kana": "しょうせつ",
+          "meaning": "novel"
+        }
+      ]
+    },
+    {
+      "id": "b24-004",
+      "patternKey": "kuremasu",
+      "prompt": "Paman akan memberi kami tiket pertandingan.",
+      "answer": "叔父は私たちに試合のチケットをくれます。",
+      "accepted": [
+        "おじはわたしたちにしあいのちけっとをくれます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 叔父 (おじ) = paman; 試合 (しあい) = pertandingan; チケット = tiket."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya. Pemberi + は + penerima (わたし／keluarga／kelompok saya) + に + benda + を + くれます／くれました。Jika penerima sudah jelas dari konteks, frasa penerima dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "叔父",
+          "kana": "おじ",
+          "meaning": "paman"
+        },
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        },
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        }
+      ]
+    },
+    {
+      "id": "b24-005",
+      "patternKey": "kuremasu",
+      "prompt": "Nenek memberi saya syal.",
+      "answer": "祖母は私にマフラーをくれました。",
+      "accepted": [
+        "そぼはわたしにまふらーをくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖母 (そぼ) = nenek; マフラー = syal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya. Pemberi + は + penerima (わたし／keluarga／kelompok saya) + に + benda + を + くれます／くれました。Jika penerima sudah jelas dari konteks, frasa penerima dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖母",
+          "kana": "そぼ",
+          "meaning": "nenek"
+        },
+        {
+          "kanji": "マフラー",
+          "kana": "マフラー",
+          "meaning": "syal"
+        }
+      ]
+    },
+    {
+      "id": "b24-006",
+      "patternKey": "kuremasu",
+      "prompt": "Teman kantor memberi saya tiket bioskop.",
+      "answer": "会社の友達が私に映画の券をくれました。",
+      "accepted": [
+        "かいしゃのともだちがわたしにえいがのけんをくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = kantor; 友達 (ともだち) = teman; 映画 (えいが) = film; 券 (けん) = tiket/kupon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を くれます（memberi kepada saya／kelompok saya） — Seseorang memberikan N kepada saya/kelompok saya. Pemberi + は + penerima (わたし／keluarga／kelompok saya) + に + benda + を + くれます／くれました。Jika penerima sudah jelas dari konteks, frasa penerima dapat dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "券",
+          "kana": "けん",
+          "meaning": "tiket/kupon"
+        }
+      ]
+    },
+    {
+      "id": "b24-007",
+      "patternKey": "te-moraimasu",
+      "prompt": "Saya dibantu teman mengerjakan PR matematika.",
+      "answer": "私は友達に数学の宿題を手伝ってもらいました。",
+      "accepted": [
+        "わたしはともだちにすうがくのしゅくだいをてつだってもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 数学 (すうがく) = matematika; 宿題 (しゅくだい) = PR; 手伝います (てつだいます) = membantu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang. Penerima bantuan + は + pemberi + に／から + [kata kerja bentuk て] + もらいます／もらいました。Fokus kalimat adalah pihak yang menerima manfaat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "数学",
+          "kana": "すうがく",
+          "meaning": "matematika"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "手伝います",
+          "kana": "てつだいます",
+          "meaning": "membantu"
+        }
+      ]
+    },
+    {
+      "id": "b24-008",
+      "patternKey": "te-moraimasu",
+      "prompt": "Saya minta kakak perempuan membelikan obat.",
+      "answer": "私は姉に薬を買ってもらいました。",
+      "accepted": [
+        "わたしはあねにくすりをかってもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 薬 (くすり) = obat; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang. Penerima bantuan + は + pemberi + に／から + [kata kerja bentuk て] + もらいます／もらいました。Fokus kalimat adalah pihak yang menerima manfaat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b24-009",
+      "patternKey": "te-moraimasu",
+      "prompt": "Saya minta teman memesan tiket pesawat.",
+      "answer": "私は友達に飛行機のチケットを予約してもらいました。",
+      "accepted": [
+        "わたしはともだちにひこうきのちけっとをよやくしてもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 飛行機 (ひこうき) = pesawat terbang; チケット = tiket; 予約 (よやく) = reservasi/pemesanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang. Penerima bantuan + は + pemberi + に／から + [kata kerja bentuk て] + もらいます／もらいました。Fokus kalimat adalah pihak yang menerima manfaat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "飛行機",
+          "kana": "ひこうき",
+          "meaning": "pesawat terbang"
+        },
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "reservasi/pemesanan"
+        }
+      ]
+    },
+    {
+      "id": "b24-010",
+      "patternKey": "te-moraimasu",
+      "prompt": "Saya dibantu tetangga memindahkan barang.",
+      "answer": "私は隣の人に荷物を運んでもらいました。",
+      "accepted": [
+        "わたしはとなりのひとににもつをはこんでもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 隣 (となり) = sebelah/tetangga; 荷物 (にもつ) = barang; 運びます (はこびます) = memindahkan/mengangkut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang. Penerima bantuan + は + pemberi + に／から + [kata kerja bentuk て] + もらいます／もらいました。Fokus kalimat adalah pihak yang menerima manfaat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "隣",
+          "kana": "となり",
+          "meaning": "sebelah/tetangga"
+        },
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang"
+        },
+        {
+          "kanji": "運びます",
+          "kana": "はこびます",
+          "meaning": "memindahkan/mengangkut"
+        }
+      ]
+    },
+    {
+      "id": "b24-011",
+      "patternKey": "te-moraimasu",
+      "prompt": "Saya dibantu adik laki-laki merapikan kamar.",
+      "answer": "私は弟に部屋を片づけてもらいました。",
+      "accepted": [
+        "わたしはおとうとにへやをかたづけてもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 部屋 (へや) = kamar; 片づけます (かたづけます) = merapikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang. Penerima bantuan + は + pemberi + に／から + [kata kerja bentuk て] + もらいます／もらいました。Fokus kalimat adalah pihak yang menerima manfaat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "片づけます",
+          "kana": "かたづけます",
+          "meaning": "merapikan"
+        }
+      ]
+    },
+    {
+      "id": "b24-012",
+      "patternKey": "te-moraimasu",
+      "prompt": "Saya minta senior memeriksa laporan saya.",
+      "answer": "私は先輩にレポートを確認してもらいました。",
+      "accepted": [
+        "わたしはせんぱいにれぽーとをかくにんしてもらいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先輩 (せんぱい) = senior; レポート = laporan; 確認 (かくにん) = pemeriksaan/konfirmasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて もらいます（menerima bantuan） — Menerima bantuan berupa tindakan V dari seseorang. Penerima bantuan + は + pemberi + に／から + [kata kerja bentuk て] + もらいます／もらいました。Fokus kalimat adalah pihak yang menerima manfaat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "pemeriksaan/konfirmasi"
+        }
+      ]
+    },
+    {
+      "id": "b24-013",
+      "patternKey": "te-kuremasu",
+      "prompt": "Adik perempuan membelikan saya minuman.",
+      "answer": "妹が私に飲み物を買ってくれました。",
+      "accepted": [
+        "いもうとがわたしにのみものをかってくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 飲み物 (のみもの) = minuman; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya. Pemberi/pelaku + が／は + [kata kerja bentuk て] + くれます／くれました。Penerima (わたし／kelompok saya) dapat disebut dengan に bila diperlukan, tetapi sering dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "飲み物",
+          "kana": "のみもの",
+          "meaning": "minuman"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b24-014",
+      "patternKey": "te-kuremasu",
+      "prompt": "Ibu merajutkan saya sweter.",
+      "answer": "母がセーターを編んでくれました。",
+      "accepted": [
+        "ははがせーたーをあんでくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; セーター = sweter; 編みます (あみます) = merajut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya. Pemberi/pelaku + が／は + [kata kerja bentuk て] + くれます／くれました。Penerima (わたし／kelompok saya) dapat disebut dengan に bila diperlukan, tetapi sering dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "セーター",
+          "kana": "セーター",
+          "meaning": "sweter"
+        },
+        {
+          "kanji": "編みます",
+          "kana": "あみます",
+          "meaning": "merajut"
+        }
+      ]
+    },
+    {
+      "id": "b24-015",
+      "patternKey": "te-kuremasu",
+      "prompt": "Guru membetulkan kesalahan saya.",
+      "answer": "先生が私の間違いを直してくれました。",
+      "accepted": [
+        "せんせいがわたしのまちがいをなおしてくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 間違い (まちがい) = kesalahan; 直します (なおします) = membetulkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya. Pemberi/pelaku + が／は + [kata kerja bentuk て] + くれます／くれました。Penerima (わたし／kelompok saya) dapat disebut dengan に bila diperlukan, tetapi sering dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "間違い",
+          "kana": "まちがい",
+          "meaning": "kesalahan"
+        },
+        {
+          "kanji": "直します",
+          "kana": "なおします",
+          "meaning": "membetulkan"
+        }
+      ]
+    },
+    {
+      "id": "b24-016",
+      "patternKey": "te-kuremasu",
+      "prompt": "Teman sekelas meminjamkan saya catatan.",
+      "answer": "クラスメイトが私にノートを貸してくれました。",
+      "accepted": [
+        "くらすめいとがわたしにのーとをかしてくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: クラスメイト = teman sekelas; ノート = catatan/buku tulis; 貸します (かします) = meminjamkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya. Pemberi/pelaku + が／は + [kata kerja bentuk て] + くれます／くれました。Penerima (わたし／kelompok saya) dapat disebut dengan に bila diperlukan, tetapi sering dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "クラスメイト",
+          "kana": "クラスメイト",
+          "meaning": "teman sekelas"
+        },
+        {
+          "kanji": "ノート",
+          "kana": "ノート",
+          "meaning": "catatan/buku tulis"
+        },
+        {
+          "kanji": "貸します",
+          "kana": "かします",
+          "meaning": "meminjamkan"
+        }
+      ]
+    },
+    {
+      "id": "b24-017",
+      "patternKey": "te-kuremasu",
+      "prompt": "Tetangga menggantikan bola lampu kami.",
+      "answer": "隣の人が電球を替えてくれました。",
+      "accepted": [
+        "となりのひとがでんきゅうをかえてくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 隣 (となり) = tetangga/sebelah; 電球 (でんきゅう) = bola lampu; 替えます (かえます) = mengganti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya. Pemberi/pelaku + が／は + [kata kerja bentuk て] + くれます／くれました。Penerima (わたし／kelompok saya) dapat disebut dengan に bila diperlukan, tetapi sering dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "隣",
+          "kana": "となり",
+          "meaning": "tetangga/sebelah"
+        },
+        {
+          "kanji": "電球",
+          "kana": "でんきゅう",
+          "meaning": "bola lampu"
+        },
+        {
+          "kanji": "替えます",
+          "kana": "かえます",
+          "meaning": "mengganti"
+        }
+      ]
+    },
+    {
+      "id": "b24-018",
+      "patternKey": "te-kuremasu",
+      "prompt": "Kakak laki-laki mengajari saya cara berenang.",
+      "answer": "兄が私に泳ぎ方を教えてくれました。",
+      "accepted": [
+        "あにがわたしにおよぎかたをおしえてくれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 泳ぎ方 (およぎかた) = cara berenang; 教えます (おしえます) = mengajari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて くれます（orang lain melakukan untuk saya／kelompok saya） — Seseorang berbaik hati melakukan V untuk saya/kelompok saya. Pemberi/pelaku + が／は + [kata kerja bentuk て] + くれます／くれました。Penerima (わたし／kelompok saya) dapat disebut dengan に bila diperlukan, tetapi sering dihilangkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "泳ぎ方",
+          "kana": "およぎかた",
+          "meaning": "cara berenang"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "mengajari"
+        }
+      ]
+    },
+    {
+      "id": "b24-019",
+      "patternKey": "te-agemasu",
+      "prompt": "Saya membantu adik perempuan berlatih piano.",
+      "answer": "私は妹のピアノの練習を手伝ってあげました。",
+      "accepted": [
+        "わたしはいもうとのぴあののれんしゅうをてつだってあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; ピアノ = piano; 練習 (れんしゅう) = latihan; 手伝います (てつだいます) = membantu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain. Pelaku + は + penerima + に + [kata kerja bentuk て] + あげます／あげました。Urutan: pihak yang melakukan bantuan → pihak yang menerima bantuan → tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        },
+        {
+          "kanji": "練習",
+          "kana": "れんしゅう",
+          "meaning": "latihan"
+        },
+        {
+          "kanji": "手伝います",
+          "kana": "てつだいます",
+          "meaning": "membantu"
+        }
+      ]
+    },
+    {
+      "id": "b24-020",
+      "patternKey": "te-agemasu",
+      "prompt": "Saya membawakan minuman untuk ibu.",
+      "answer": "私は母に飲み物を持ってあげました。",
+      "accepted": [
+        "わたしはははにのみものをもってあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 飲み物 (のみもの) = minuman; 持ちます (もちます) = membawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain. Pelaku + は + penerima + に + [kata kerja bentuk て] + あげます／あげました。Urutan: pihak yang melakukan bantuan → pihak yang menerima bantuan → tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "飲み物",
+          "kana": "のみもの",
+          "meaning": "minuman"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        }
+      ]
+    },
+    {
+      "id": "b24-021",
+      "patternKey": "te-agemasu",
+      "prompt": "Saya memijatkan bahu ayah.",
+      "answer": "私は父の肩を揉んであげました。",
+      "accepted": [
+        "わたしはちちのかたをもんであげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 肩 (かた) = bahu; 揉みます (もみます) = memijat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain. Pelaku + は + penerima + に + [kata kerja bentuk て] + あげます／あげました。Urutan: pihak yang melakukan bantuan → pihak yang menerima bantuan → tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "肩",
+          "kana": "かた",
+          "meaning": "bahu"
+        },
+        {
+          "kanji": "揉みます",
+          "kana": "もみます",
+          "meaning": "memijat"
+        }
+      ]
+    },
+    {
+      "id": "b24-022",
+      "patternKey": "te-agemasu",
+      "prompt": "Saya membacakan buku cerita untuk adik perempuan.",
+      "answer": "私は妹に絵本を読んであげました。",
+      "accepted": [
+        "わたしはいもうとにえほんをよんであげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 絵本 (えほん) = buku cerita bergambar; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain. Pelaku + は + penerima + に + [kata kerja bentuk て] + あげます／あげました。Urutan: pihak yang melakukan bantuan → pihak yang menerima bantuan → tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "絵本",
+          "kana": "えほん",
+          "meaning": "buku cerita bergambar"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b24-023",
+      "patternKey": "te-agemasu",
+      "prompt": "Saya mengantar teman yang sakit pulang ke rumahnya.",
+      "answer": "私は病気の友達を家まで送ってあげました。",
+      "accepted": [
+        "わたしはびょうきのともだちをいえまでおくってあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 病気 (びょうき) = sakit; 友達 (ともだち) = teman; 家 (いえ) = rumah; 送ります (おくります) = mengantar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain. Pelaku + は + penerima + に + [kata kerja bentuk て] + あげます／あげました。Urutan: pihak yang melakukan bantuan → pihak yang menerima bantuan → tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "病気",
+          "kana": "びょうき",
+          "meaning": "sakit"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengantar"
+        }
+      ]
+    },
+    {
+      "id": "b24-024",
+      "patternKey": "te-agemasu",
+      "prompt": "Saya membuatkan kopi untuk tamu.",
+      "answer": "私はお客さんにコーヒーを入れてあげました。",
+      "accepted": [
+        "わたしはおきゃくさんにこーひーをいれてあげました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客さん (おきゃくさん) = tamu; コーヒー = kopi; いれます = membuat (kopi)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて あげます（melakukan sesuatu untuk orang lain） — Melakukan V untuk orang lain. Pelaku + は + penerima + に + [kata kerja bentuk て] + あげます／あげました。Urutan: pihak yang melakukan bantuan → pihak yang menerima bantuan → tindakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客さん",
+          "kana": "おきゃくさん",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "いれます",
+          "kana": "いれます",
+          "meaning": "membuat (kopi)"
+        }
+      ]
+    },
+    {
+      "id": "b24-025",
+      "patternKey": "te-itadakimasu",
+      "prompt": "Saya mendapat bantuan profesor menerjemahkan surat ini.",
+      "answer": "教授にこの手紙を訳していただきました。",
+      "accepted": [
+        "きょうじゅにこのてがみをやくしていただきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 教授 (きょうじゅ) = profesor; 手紙 (てがみ) = surat; 訳します (やくします) = menerjemahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V. Penerima + は + pemberi + に + Vて + いただきます。Pemberi + が + Vて + くださいます。いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "教授",
+          "kana": "きょうじゅ",
+          "meaning": "profesor"
+        },
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "訳します",
+          "kana": "やくします",
+          "meaning": "menerjemahkan"
+        }
+      ]
+    },
+    {
+      "id": "b24-026",
+      "patternKey": "te-itadakimasu",
+      "prompt": "Saya dibantu manajer memeriksa anggaran.",
+      "answer": "課長に予算書をチェックしていただきました。",
+      "accepted": [
+        "かちょうによさんしょをちぇっくしていただきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 課長 (かちょう) = kepala seksi/manajer; 予算書 (よさんしょ) = anggaran; チェック = pemeriksaan/cek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V. Penerima + は + pemberi + に + Vて + いただきます。Pemberi + が + Vて + くださいます。いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "課長",
+          "kana": "かちょう",
+          "meaning": "kepala seksi/manajer"
+        },
+        {
+          "kanji": "予算書",
+          "kana": "よさんしょ",
+          "meaning": "anggaran"
+        },
+        {
+          "kanji": "チェック",
+          "kana": "チェック",
+          "meaning": "pemeriksaan/cek"
+        }
+      ]
+    },
+    {
+      "id": "b24-027",
+      "patternKey": "te-itadakimasu",
+      "prompt": "Saya mendapat bantuan pelanggan mengisi kuesioner.",
+      "answer": "お客様にアンケートに答えていただきました。",
+      "accepted": [
+        "おきゃくさまにアンケートにおこたえていただきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = pelanggan; アンケート = kuesioner; 答えます (こたえます) = menjawab."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V. Penerima + は + pemberi + に + Vて + いただきます。Pemberi + が + Vて + くださいます。いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "pelanggan"
+        },
+        {
+          "kanji": "アンケート",
+          "kana": "アンケート",
+          "meaning": "kuesioner"
+        },
+        {
+          "kanji": "答えます",
+          "kana": "こたえます",
+          "meaning": "menjawab"
+        }
+      ]
+    },
+    {
+      "id": "b24-028",
+      "patternKey": "te-itadakimasu",
+      "prompt": "Direktur berkenan menandatangani dokumen ini.",
+      "answer": "社長がこの書類にサインしてくださいました。",
+      "accepted": [
+        "しゃちょうがこのしょるいにさいんしてくださいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; 書類 (しょるい) = dokumen; サイン = tanda tangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V. Penerima + は + pemberi + に + Vて + いただきます。Pemberi + が + Vて + くださいます。いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "サイン",
+          "kana": "サイン",
+          "meaning": "tanda tangan"
+        }
+      ]
+    },
+    {
+      "id": "b24-029",
+      "patternKey": "te-itadakimasu",
+      "prompt": "Guru berkenan meminjamkan kamus kepada saya.",
+      "answer": "先生が私に辞書を貸してくださいました。",
+      "accepted": [
+        "せんせいがわたしにじしょをかしてくださいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 辞書 (じしょ) = kamus; 貸します (かします) = meminjamkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V. Penerima + は + pemberi + に + Vて + いただきます。Pemberi + が + Vて + くださいます。いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "貸します",
+          "kana": "かします",
+          "meaning": "meminjamkan"
+        }
+      ]
+    },
+    {
+      "id": "b24-030",
+      "patternKey": "te-itadakimasu",
+      "prompt": "Kepala desa berkenan menunjukkan jalan kepada kami.",
+      "answer": "村長さんが私たちに道を案内してくださいました。",
+      "accepted": [
+        "そんちょうさんがわたしたちにみちをあんないしてくださいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 村長 (そんちょう) = kepala desa; 道 (みち) = jalan; 案内 (あんない) = memandu/menunjukkan jalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V. Penerima + は + pemberi + に + Vて + いただきます。Pemberi + が + Vて + くださいます。いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "村長",
+          "kana": "そんちょう",
+          "meaning": "kepala desa"
+        },
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "案内",
+          "kana": "あんない",
+          "meaning": "memandu/menunjukkan jalan"
+        }
+      ]
+    }
+  ]
+}

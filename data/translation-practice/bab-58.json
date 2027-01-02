@@ -1,0 +1,2079 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 58,
+  "title": "N3 Bunpou 8: Syarat, Ketentuan, Kecenderungan, dan Sistem",
+  "summary": {
+    "questionCount": 60,
+    "byPattern": {
+      "nai-koto-wa-nai": 5,
+      "ikura-temo": 5,
+      "tatoe-temo": 5,
+      "sae": 5,
+      "gimi": 5,
+      "darake": 5,
+      "muki": 5,
+      "muke": 5,
+      "wo-hajime": 5,
+      "ni-yotte-wa": 5,
+      "koto-ni-shite-iru": 5,
+      "koto-ni-natte-iru": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "nai-koto-wa-nai",
+      "label": "～ないことはない",
+      "grammarIndex": 0,
+      "sourcePattern": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin ..."
+    },
+    {
+      "key": "ikura-temo",
+      "label": "いくら～ても",
+      "grammarIndex": 1,
+      "sourcePattern": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap ..."
+    },
+    {
+      "key": "tatoe-temo",
+      "label": "たとえ～ても",
+      "grammarIndex": 2,
+      "sourcePattern": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya ..."
+    },
+    {
+      "key": "sae",
+      "label": "～さえ",
+      "grammarIndex": 3,
+      "sourcePattern": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi"
+    },
+    {
+      "key": "gimi",
+      "label": "～気味",
+      "grammarIndex": 6,
+      "sourcePattern": "Kata Benda／batang bentuk-ます + <ruby>気味<rt>ぎみ</rt></ruby> — agak ...; sedikit menunjukkan kecenderungan/gejala ..."
+    },
+    {
+      "key": "darake",
+      "label": "～だらけ",
+      "grammarIndex": 7,
+      "sourcePattern": "Kata Benda + だらけ — penuh dengan ...; dipenuhi ..."
+    },
+    {
+      "key": "muki",
+      "label": "～向き",
+      "grammarIndex": 8,
+      "sourcePattern": "Kata Benda + <ruby>向き<rt>むき</rt></ruby> — cocok untuk ...; sesuai bagi ..."
+    },
+    {
+      "key": "muke",
+      "label": "～向け",
+      "grammarIndex": 9,
+      "sourcePattern": "Kata Benda + <ruby>向け<rt>むけ</rt></ruby> — ditujukan untuk ...; dibuat bagi ..."
+    },
+    {
+      "key": "wo-hajime",
+      "label": "～をはじめ",
+      "grammarIndex": 12,
+      "sourcePattern": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama"
+    },
+    {
+      "key": "ni-yotte-wa",
+      "label": "～によっては",
+      "grammarIndex": 17,
+      "sourcePattern": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus ..."
+    },
+    {
+      "key": "koto-ni-shite-iru",
+      "label": "～ことにしている",
+      "grammarIndex": 18,
+      "sourcePattern": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi"
+    },
+    {
+      "key": "koto-ni-natte-iru",
+      "label": "～ことになっている",
+      "grammarIndex": 19,
+      "sourcePattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b58-001",
+      "patternKey": "nai-koto-wa-nai",
+      "prompt": "Bukan berarti tidak paham, tetapi saya rasa sulit untuk setuju.",
+      "answer": "分からないことはないが、賛成は難しいと思う。",
+      "accepted": [
+        "わからないことはないが、さんせいはむずかしいとおもう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 賛成 (さんせい) = setuju; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin .... [Kata Kerja bentuk-ない] + ことはない。行かない（tidak pergi） → 行かないことはない（bukan berarti tidak pergi; masih mungkin pergi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "賛成",
+          "kana": "さんせい",
+          "meaning": "setuju"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b58-002",
+      "patternKey": "nai-koto-wa-nai",
+      "prompt": "Bukan berarti tidak bisa memasak, tetapi saya tidak punya waktu.",
+      "answer": "料理ができないことはないが、時間がない。",
+      "accepted": [
+        "りょうりができないことはないが、じかんがない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料理 (りょうり) = memasak; 時間 (じかん) = waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin .... [Kata Kerja bentuk-ない] + ことはない。行かない（tidak pergi） → 行かないことはない（bukan berarti tidak pergi; masih mungkin pergi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "memasak"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        }
+      ]
+    },
+    {
+      "id": "b58-003",
+      "patternKey": "nai-koto-wa-nai",
+      "prompt": "Bukan berarti tidak mau pergi, tetapi besok ada ujian.",
+      "answer": "行きたくないことはないが、明日試験がある。",
+      "accepted": [
+        "いきたくないことはないが、あしたしけんがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 明日 (あした) = besok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin .... [Kata Kerja bentuk-ない] + ことはない。行かない（tidak pergi） → 行かないことはない（bukan berarti tidak pergi; masih mungkin pergi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        }
+      ]
+    },
+    {
+      "id": "b58-004",
+      "patternKey": "nai-koto-wa-nai",
+      "prompt": "Bukan berarti tidak bisa dipakai, tetapi sudah cukup tua.",
+      "answer": "使えないことはないが、もう古い。",
+      "accepted": [
+        "つかえないことはないが、もうふるい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 使う (つかう) = memakai; 古い (ふるい) = tua."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin .... [Kata Kerja bentuk-ない] + ことはない。行かない（tidak pergi） → 行かないことはない（bukan berarti tidak pergi; masih mungkin pergi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "使う",
+          "kana": "つかう",
+          "meaning": "memakai"
+        },
+        {
+          "kanji": "古い",
+          "kana": "ふるい",
+          "meaning": "tua"
+        }
+      ]
+    },
+    {
+      "id": "b58-005",
+      "patternKey": "nai-koto-wa-nai",
+      "prompt": "Bukan berarti tidak bisa tinggal di kota ini, tetapi hidupnya mahal.",
+      "answer": "この町に住めないことはないが、生活費が高い。",
+      "accepted": [
+        "このまちにすめないことはないが、せいかつひがたかい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 住む (すむ) = tinggal; 生活費 (せいかつひ) = biaya hidup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことはない — bukan berarti tidak ...; masih mungkin .... [Kata Kerja bentuk-ない] + ことはない。行かない（tidak pergi） → 行かないことはない（bukan berarti tidak pergi; masih mungkin pergi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "住む",
+          "kana": "すむ",
+          "meaning": "tinggal"
+        },
+        {
+          "kanji": "生活費",
+          "kana": "せいかつひ",
+          "meaning": "biaya hidup"
+        }
+      ]
+    },
+    {
+      "id": "b58-006",
+      "patternKey": "ikura-temo",
+      "prompt": "Sebanyak apa pun saya memanggil, dia tidak mau bangun.",
+      "answer": "いくら呼んでも、彼は起きない。",
+      "accepted": [
+        "いくらよんでも、かれはおきない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 呼ぶ (よぶ) = memanggil; 起きる (おきる) = bangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap .... いくら + [Kata Kerja bentuk-て] + も。いくら + [Kata Sifat-い bentuk-く] + ても。いくら + [KS-な／Kata Benda] + でも。Contoh: いくら忙しくても（sesibuk apa pun）、毎朝（setiap pagi）朝ごはん（sarapan）を食べます（makan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "呼ぶ",
+          "kana": "よぶ",
+          "meaning": "memanggil"
+        },
+        {
+          "kanji": "起きる",
+          "kana": "おきる",
+          "meaning": "bangun"
+        }
+      ]
+    },
+    {
+      "id": "b58-007",
+      "patternKey": "ikura-temo",
+      "prompt": "Sesibuk apa pun, saya berusaha menghabiskan waktu dengan keluarga.",
+      "answer": "いくら忙しくても、家族との時間を作るようにしている。",
+      "accepted": [
+        "いくらいそがしくても、かぞくとのじかんをつくるようにしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 忙しい (いそがしい) = sibuk; 家族 (かぞく) = keluarga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap .... いくら + [Kata Kerja bentuk-て] + も。いくら + [Kata Sifat-い bentuk-く] + ても。いくら + [KS-な／Kata Benda] + でも。Contoh: いくら忙しくても（sesibuk apa pun）、毎朝（setiap pagi）朝ごはん（sarapan）を食べます（makan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        },
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        }
+      ]
+    },
+    {
+      "id": "b58-008",
+      "patternKey": "ikura-temo",
+      "prompt": "Sejauh apa pun jaraknya, dia tetap bersepeda ke sekolah.",
+      "answer": "いくら距離があっても、彼は自転車で学校へ通う。",
+      "accepted": [
+        "いくらきょりがあっても、かれはじてんしゃでがっこうへかよう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 距離 (きょり) = jarak; 通う (かよう) = pergi rutin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap .... いくら + [Kata Kerja bentuk-て] + も。いくら + [Kata Sifat-い bentuk-く] + ても。いくら + [KS-な／Kata Benda] + でも。Contoh: いくら忙しくても（sesibuk apa pun）、毎朝（setiap pagi）朝ごはん（sarapan）を食べます（makan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "距離",
+          "kana": "きょり",
+          "meaning": "jarak"
+        },
+        {
+          "kanji": "通う",
+          "kana": "かよう",
+          "meaning": "pergi rutin"
+        }
+      ]
+    },
+    {
+      "id": "b58-009",
+      "patternKey": "ikura-temo",
+      "prompt": "Semahal apa pun, kalau tidak enak saya tidak akan membelinya.",
+      "answer": "いくら高くても、おいしくなければ買わない。",
+      "accepted": [
+        "いくらたかくても、おいしくなければかわない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高い (たかい) = mahal; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap .... いくら + [Kata Kerja bentuk-て] + も。いくら + [Kata Sifat-い bentuk-く] + ても。いくら + [KS-な／Kata Benda] + でも。Contoh: いくら忙しくても（sesibuk apa pun）、毎朝（setiap pagi）朝ごはん（sarapan）を食べます（makan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b58-010",
+      "patternKey": "ikura-temo",
+      "prompt": "Sekunci apa pun alat baru itu, kalau cara pakainya sulit dipahami saya tidak akan memakainya.",
+      "answer": "いくら新しい道具でも、使い方が分かりにくければ使わない。",
+      "accepted": [
+        "いくらあたらしいどうぐでも、つかいかたがわかりにくければつかわない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道具 (どうぐ) = alat; 使い方 (つかいかた) = cara pakai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap .... いくら + [Kata Kerja bentuk-て] + も。いくら + [Kata Sifat-い bentuk-く] + ても。いくら + [KS-な／Kata Benda] + でも。Contoh: いくら忙しくても（sesibuk apa pun）、毎朝（setiap pagi）朝ごはん（sarapan）を食べます（makan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道具",
+          "kana": "どうぐ",
+          "meaning": "alat"
+        },
+        {
+          "kanji": "使い方",
+          "kana": "つかいかた",
+          "meaning": "cara pakai"
+        }
+      ]
+    },
+    {
+      "id": "b58-011",
+      "patternKey": "tatoe-temo",
+      "prompt": "Sekalipun tidak ada yang datang, saya akan tetap memulai acaranya.",
+      "answer": "たとえ誰も来なくても、私はイベントを始める。",
+      "accepted": [
+        "たとえだれもこなくても、わたしはべんとをはじめる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誰も (だれも) = tidak ada yang; 始める (はじめる) = memulai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya .... たとえ + [Kata Kerja bentuk-て] + も。たとえ + [Kata Sifat-い bentuk-く] + ても。たとえ + [KS-な／Kata Benda] + でも。Contoh: たとえ雨（hujan）が降っても（meskipun turun）、出かけます（pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誰も",
+          "kana": "だれも",
+          "meaning": "tidak ada yang"
+        },
+        {
+          "kanji": "始める",
+          "kana": "はじめる",
+          "meaning": "memulai"
+        }
+      ]
+    },
+    {
+      "id": "b58-012",
+      "patternKey": "tatoe-temo",
+      "prompt": "Sekalipun harganya mahal, saya ingin membelinya sebagai hadiah untuk ibu.",
+      "answer": "たとえ高くても、母へのプレゼントとして買いたい。",
+      "accepted": [
+        "たとえたかくても、ははへのぷれぜんととしてかいたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; プレゼント = hadiah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya .... たとえ + [Kata Kerja bentuk-て] + も。たとえ + [Kata Sifat-い bentuk-く] + ても。たとえ + [KS-な／Kata Benda] + でも。Contoh: たとえ雨（hujan）が降っても（meskipun turun）、出かけます（pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "hadiah"
+        }
+      ]
+    },
+    {
+      "id": "b58-013",
+      "patternKey": "tatoe-temo",
+      "prompt": "Sekalipun tidak diterima di perusahaan itu, masih banyak kesempatan lain.",
+      "answer": "たとえ面接に落ちても、ほかにもチャンスはある。",
+      "accepted": [
+        "たとえめんせつにおちても、ほかにもちゃんすはある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 面接 (めんせつ) = wawancara; チャンス = kesempatan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya .... たとえ + [Kata Kerja bentuk-て] + も。たとえ + [Kata Sifat-い bentuk-く] + ても。たとえ + [KS-な／Kata Benda] + でも。Contoh: たとえ雨（hujan）が降っても（meskipun turun）、出かけます（pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "面接",
+          "kana": "めんせつ",
+          "meaning": "wawancara"
+        },
+        {
+          "kanji": "チャンス",
+          "kana": "チャンス",
+          "meaning": "kesempatan"
+        }
+      ]
+    },
+    {
+      "id": "b58-014",
+      "patternKey": "tatoe-temo",
+      "prompt": "Sekalipun dia seorang teman dekat, ada hal yang tidak boleh dikatakannya.",
+      "answer": "たとえ親しい友達でも、言ってはいけないことがある。",
+      "accepted": [
+        "たとえしたしいともだちでも、いってはいけないことがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 親しい (したしい) = dekat; 友達 (ともだち) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya .... たとえ + [Kata Kerja bentuk-て] + も。たとえ + [Kata Sifat-い bentuk-く] + ても。たとえ + [KS-な／Kata Benda] + でも。Contoh: たとえ雨（hujan）が降っても（meskipun turun）、出かけます（pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "親しい",
+          "kana": "したしい",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b58-015",
+      "patternKey": "tatoe-temo",
+      "prompt": "Sekalipun hari libur, saya bangun pagi karena ada pertandingan.",
+      "answer": "たとえ休みでも、試合があるので早く起きる。",
+      "accepted": [
+        "たとえやすみでも、しあいがあるのではやくおきる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休み (やすみ) = libur; 試合 (しあい) = pertandingan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya .... たとえ + [Kata Kerja bentuk-て] + も。たとえ + [Kata Sifat-い bentuk-く] + ても。たとえ + [KS-な／Kata Benda] + でも。Contoh: たとえ雨（hujan）が降っても（meskipun turun）、出かけます（pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        },
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        }
+      ]
+    },
+    {
+      "id": "b58-016",
+      "patternKey": "sae",
+      "prompt": "Asalkan punya uang, saya ingin berkeliling dunia.",
+      "answer": "お金さえあれば、世界を旅行したい。",
+      "accepted": [
+        "おかねさえあれば、せかいをりょこうしたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お金 (おかね) = uang; 世界 (せかい) = dunia."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi. [Kata Benda] + さえ + [predikat bentuk-ば／～なら]。[Batang bentuk-ます] + さえ + すれば。Contoh: 時間（waktu）さえあれば、手伝えます（bisa membantu）。毎日（setiap hari）三十分（tiga puluh menit）歩き（berjalan）さえすれば、体力（stamina）を保てます（dapat menjaga）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "世界",
+          "kana": "せかい",
+          "meaning": "dunia"
+        }
+      ]
+    },
+    {
+      "id": "b58-017",
+      "patternKey": "sae",
+      "prompt": "Asalkan ada komputer, pekerjaan ini bisa selesai malam ini.",
+      "answer": "パソコンさえあれば、この仕事は今夜終わる。",
+      "accepted": [
+        "ぱそこんさえあれば、このしごとはこんやおわる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: パソコン = komputer; 今夜 (こんや) = malam ini."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi. [Kata Benda] + さえ + [predikat bentuk-ば／～なら]。[Batang bentuk-ます] + さえ + すれば。Contoh: 時間（waktu）さえあれば、手伝えます（bisa membantu）。毎日（setiap hari）三十分（tiga puluh menit）歩き（berjalan）さえすれば、体力（stamina）を保てます（dapat menjaga）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "パソコン",
+          "kana": "パソコン",
+          "meaning": "komputer"
+        },
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        }
+      ]
+    },
+    {
+      "id": "b58-018",
+      "patternKey": "sae",
+      "prompt": "Asalkan menghubungi kantor sebelumnya, kita bisa masuk.",
+      "answer": "事前に会社へ連絡さえすれば、中に入れる。",
+      "accepted": [
+        "じぜんにかいしゃへれんらくさえすれば、なかにはいれる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 事前 (じぜん) = sebelumnya; 連絡 (れんらく) = menghubungi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi. [Kata Benda] + さえ + [predikat bentuk-ば／～なら]。[Batang bentuk-ます] + さえ + すれば。Contoh: 時間（waktu）さえあれば、手伝えます（bisa membantu）。毎日（setiap hari）三十分（tiga puluh menit）歩き（berjalan）さえすれば、体力（stamina）を保てます（dapat menjaga）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "事前",
+          "kana": "じぜん",
+          "meaning": "sebelumnya"
+        },
+        {
+          "kanji": "連絡",
+          "kana": "れんらく",
+          "meaning": "menghubungi"
+        }
+      ]
+    },
+    {
+      "id": "b58-019",
+      "patternKey": "sae",
+      "prompt": "Asalkan menghafal rumus ini, soal ini bisa dijawab.",
+      "answer": "この公式さえ覚えれば、この問題は解ける。",
+      "accepted": [
+        "このこうしきさえおぼえれば、このもんだいはとける。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公式 (こうしき) = rumus; 覚える (おぼえる) = menghafal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi. [Kata Benda] + さえ + [predikat bentuk-ば／～なら]。[Batang bentuk-ます] + さえ + すれば。Contoh: 時間（waktu）さえあれば、手伝えます（bisa membantu）。毎日（setiap hari）三十分（tiga puluh menit）歩き（berjalan）さえすれば、体力（stamina）を保てます（dapat menjaga）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公式",
+          "kana": "こうしき",
+          "meaning": "rumus"
+        },
+        {
+          "kanji": "覚える",
+          "kana": "おぼえる",
+          "meaning": "menghafal"
+        }
+      ]
+    },
+    {
+      "id": "b58-020",
+      "patternKey": "sae",
+      "prompt": "Asalkan minum obat ini, demamnya pasti turun.",
+      "answer": "この薬さえ飲めば、熱は下がるはずだ。",
+      "accepted": [
+        "このくすりさえのめば、ねつはさがるはずだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; 熱 (ねつ) = demam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi. [Kata Benda] + さえ + [predikat bentuk-ば／～なら]。[Batang bentuk-ます] + さえ + すれば。Contoh: 時間（waktu）さえあれば、手伝えます（bisa membantu）。毎日（setiap hari）三十分（tiga puluh menit）歩き（berjalan）さえすれば、体力（stamina）を保てます（dapat menjaga）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "熱",
+          "kana": "ねつ",
+          "meaning": "demam"
+        }
+      ]
+    },
+    {
+      "id": "b58-021",
+      "patternKey": "gimi",
+      "prompt": "Akhir-akhir ini saya agak kurang tidur, jadi wajah saya pucat.",
+      "answer": "最近、寝不足気味で、顔色が悪い。",
+      "accepted": [
+        "さいきん、ねぶそくぎみで、かおいろがわるい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寝不足 (ねぶそく) = kurang tidur; 顔色 (かおいろ) = wajah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／batang bentuk-ます + 気味 — agak ...; sedikit menunjukkan kecenderungan/gejala .... [Kata Benda／batang bentuk-ます] + 気味（agak; sedikit menunjukkan gejala）。風邪（masuk angin）気味（agak menunjukkan gejala）／遅れ（keterlambatan）気味（agak terlambat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寝不足",
+          "kana": "ねぶそく",
+          "meaning": "kurang tidur"
+        },
+        {
+          "kanji": "顔色",
+          "kana": "かおいろ",
+          "meaning": "wajah"
+        }
+      ]
+    },
+    {
+      "id": "b58-022",
+      "patternKey": "gimi",
+      "prompt": "Karena makan berlebihan terus, berat badannya agak naik.",
+      "answer": "食べすぎが続いて、少し太り気味だ。",
+      "accepted": [
+        "たべすぎがつづいて、すこしふとりぎみだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 太る (ふとる) = gemuk/naik berat; 食べすぎ (たべすぎ) = makan berlebihan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／batang bentuk-ます + 気味 — agak ...; sedikit menunjukkan kecenderungan/gejala .... [Kata Benda／batang bentuk-ます] + 気味（agak; sedikit menunjukkan gejala）。風邪（masuk angin）気味（agak menunjukkan gejala）／遅れ（keterlambatan）気味（agak terlambat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "太る",
+          "kana": "ふとる",
+          "meaning": "gemuk/naik berat"
+        },
+        {
+          "kanji": "食べすぎ",
+          "kana": "たべすぎ",
+          "meaning": "makan berlebihan"
+        }
+      ]
+    },
+    {
+      "id": "b58-023",
+      "patternKey": "gimi",
+      "prompt": "Karena pekerjaan bertambah, saya agak stres.",
+      "answer": "仕事が増えて、少しストレス気味だ。",
+      "accepted": [
+        "しごとがふえて、すこしすとれすぎみだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ストレス = stres; 増える (ふえる) = bertambah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／batang bentuk-ます + 気味 — agak ...; sedikit menunjukkan kecenderungan/gejala .... [Kata Benda／batang bentuk-ます] + 気味（agak; sedikit menunjukkan gejala）。風邪（masuk angin）気味（agak menunjukkan gejala）／遅れ（keterlambatan）気味（agak terlambat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ストレス",
+          "kana": "ストレス",
+          "meaning": "stres"
+        },
+        {
+          "kanji": "増える",
+          "kana": "ふえる",
+          "meaning": "bertambah"
+        }
+      ]
+    },
+    {
+      "id": "b58-024",
+      "patternKey": "gimi",
+      "prompt": "Mesin ini agak sering bermasalah, kadang-kadang berhenti sendiri.",
+      "answer": "この機械は故障気味で、ときどき止まってしまう。",
+      "accepted": [
+        "このきかいはこしょうぎみで、ときどきとまってしまう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機械 (きかい) = mesin; 故障 (こしょう) = kerusakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／batang bentuk-ます + 気味 — agak ...; sedikit menunjukkan kecenderungan/gejala .... [Kata Benda／batang bentuk-ます] + 気味（agak; sedikit menunjukkan gejala）。風邪（masuk angin）気味（agak menunjukkan gejala）／遅れ（keterlambatan）気味（agak terlambat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機械",
+          "kana": "きかい",
+          "meaning": "mesin"
+        },
+        {
+          "kanji": "故障",
+          "kana": "こしょう",
+          "meaning": "kerusakan"
+        }
+      ]
+    },
+    {
+      "id": "b58-025",
+      "patternKey": "gimi",
+      "prompt": "Belakangan ini dia agak sering datang terlambat, jadi sering ditegur guru.",
+      "answer": "このごろ彼は遅刻気味で、よく先生に注意される。",
+      "accepted": [
+        "このごろかれはちこくぎみで、よくせんせいにちゅういされる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 遅刻 (ちこく) = terlambat; 注意 (ちゅうい) = teguran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／batang bentuk-ます + 気味 — agak ...; sedikit menunjukkan kecenderungan/gejala .... [Kata Benda／batang bentuk-ます] + 気味（agak; sedikit menunjukkan gejala）。風邪（masuk angin）気味（agak menunjukkan gejala）／遅れ（keterlambatan）気味（agak terlambat）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "遅刻",
+          "kana": "ちこく",
+          "meaning": "terlambat"
+        },
+        {
+          "kanji": "注意",
+          "kana": "ちゅうい",
+          "meaning": "teguran"
+        }
+      ]
+    },
+    {
+      "id": "b58-026",
+      "patternKey": "darake",
+      "prompt": "Setelah berolahraga, kausnya penuh keringat.",
+      "answer": "運動の後で、Tシャツが汗だらけになった。",
+      "accepted": [
+        "うんどうのあとで、てぃーしゃつがあせだらけになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 運動 (うんどう) = olahraga; 汗 (あせ) = keringat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + だらけ — penuh dengan ...; dipenuhi .... [Kata Benda] + だらけ。ほこりだらけ（ほこりだらけ／penuh debu）／間違い（kesalahan）だらけ（penuh kesalahan）／泥（lumpur）だらけ（berlumuran lumpur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "運動",
+          "kana": "うんどう",
+          "meaning": "olahraga"
+        },
+        {
+          "kanji": "汗",
+          "kana": "あせ",
+          "meaning": "keringat"
+        }
+      ]
+    },
+    {
+      "id": "b58-027",
+      "patternKey": "darake",
+      "prompt": "Karena sudah lama tidak dibersihkan, kamarnya penuh debu.",
+      "answer": "しばらく掃除していないので、部屋はほこりだらけだ。",
+      "accepted": [
+        "しばらくそうじしていないので、へやはほこりだらけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 掃除 (そうじ) = membersihkan; 部屋 (へや) = kamar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + だらけ — penuh dengan ...; dipenuhi .... [Kata Benda] + だらけ。ほこりだらけ（ほこりだらけ／penuh debu）／間違い（kesalahan）だらけ（penuh kesalahan）／泥（lumpur）だらけ（berlumuran lumpur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "掃除",
+          "kana": "そうじ",
+          "meaning": "membersihkan"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        }
+      ]
+    },
+    {
+      "id": "b58-028",
+      "patternKey": "darake",
+      "prompt": "Karena bermain di pantai, baju mereka penuh pasir.",
+      "answer": "海で遊んだので、服が砂だらけになった。",
+      "accepted": [
+        "うみであそんだので、ふくがすなだらけになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 海 (うみ) = pantai/laut; 砂 (すな) = pasir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + だらけ — penuh dengan ...; dipenuhi .... [Kata Benda] + だらけ。ほこりだらけ（ほこりだらけ／penuh debu）／間違い（kesalahan）だらけ（penuh kesalahan）／泥（lumpur）だらけ（berlumuran lumpur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "海",
+          "kana": "うみ",
+          "meaning": "pantai/laut"
+        },
+        {
+          "kanji": "砂",
+          "kana": "すな",
+          "meaning": "pasir"
+        }
+      ]
+    },
+    {
+      "id": "b58-029",
+      "patternKey": "darake",
+      "prompt": "Lantai toko penuh sampah setelah festival selesai.",
+      "answer": "祭りが終わったあと、店の前はごみだらけだった。",
+      "accepted": [
+        "まつりがおわったあと、みせのまえはごみだらけだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祭り (まつり) = festival; 店 (みせ) = toko."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + だらけ — penuh dengan ...; dipenuhi .... [Kata Benda] + だらけ。ほこりだらけ（ほこりだらけ／penuh debu）／間違い（kesalahan）だらけ（penuh kesalahan）／泥（lumpur）だらけ（berlumuran lumpur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祭り",
+          "kana": "まつり",
+          "meaning": "festival"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        }
+      ]
+    },
+    {
+      "id": "b58-030",
+      "patternKey": "darake",
+      "prompt": "Halaman rumahnya penuh tanaman sehingga sulit masuk.",
+      "answer": "庭が草だらけで、入ることもできない。",
+      "accepted": [
+        "にわがくさだらけで、はいることもできない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 庭 (にわ) = halaman; 草 (くさ) = rumput/tanaman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + だらけ — penuh dengan ...; dipenuhi .... [Kata Benda] + だらけ。ほこりだらけ（ほこりだらけ／penuh debu）／間違い（kesalahan）だらけ（penuh kesalahan）／泥（lumpur）だらけ（berlumuran lumpur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "halaman"
+        },
+        {
+          "kanji": "草",
+          "kana": "くさ",
+          "meaning": "rumput/tanaman"
+        }
+      ]
+    },
+    {
+      "id": "b58-031",
+      "patternKey": "muki",
+      "prompt": "Pasta ini banyak proteinnya, jadi cocok untuk orang yang berolahraga.",
+      "answer": "このパスタはたんぱく質が多いので、運動する人向きだ。",
+      "accepted": [
+        "このぱすたはたんぱくしつがおおいので、うんどうするひとむきだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: パスタ = pasta; たんぱく質 (たんぱくしつ) = protein."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向き — cocok untuk ...; sesuai bagi .... [Sasaran／kelompok] + 向き（cocok untuk; sesuai bagi） + の + Kata Benda。初心者（pemula）向き（cocok untuk pemula）の本（buku）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "パスタ",
+          "kana": "パスタ",
+          "meaning": "pasta"
+        },
+        {
+          "kanji": "たんぱく質",
+          "kana": "たんぱくしつ",
+          "meaning": "protein"
+        }
+      ]
+    },
+    {
+      "id": "b58-032",
+      "patternKey": "muki",
+      "prompt": "Hotel ini kecil sehingga cocok untuk pasangan yang ingin menikmati waktu tenang.",
+      "answer": "このホテルは小さくて、静かに過ごしたいカップル向きだ。",
+      "accepted": [
+        "このほてるはちいさくて、しずかにすごしたいかっぷるむきだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カップル = pasangan; 過ごす (すごす) = menikmati waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向き — cocok untuk ...; sesuai bagi .... [Sasaran／kelompok] + 向き（cocok untuk; sesuai bagi） + の + Kata Benda。初心者（pemula）向き（cocok untuk pemula）の本（buku）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カップル",
+          "kana": "カップル",
+          "meaning": "pasangan"
+        },
+        {
+          "kanji": "過ごす",
+          "kana": "すごす",
+          "meaning": "menikmati waktu"
+        }
+      ]
+    },
+    {
+      "id": "b58-033",
+      "patternKey": "muki",
+      "prompt": "Kamus ini hurufnya besar sehingga cocok untuk orang lanjut usia.",
+      "answer": "この辞書は文字が大きくて、お年寄り向きです。",
+      "accepted": [
+        "このじしょはもじがおおきくて、おとしよりむきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 辞書 (じしょ) = kamus; お年寄り (おとしより) = orang lanjut usia."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向き — cocok untuk ...; sesuai bagi .... [Sasaran／kelompok] + 向き（cocok untuk; sesuai bagi） + の + Kata Benda。初心者（pemula）向き（cocok untuk pemula）の本（buku）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "お年寄り",
+          "kana": "おとしより",
+          "meaning": "orang lanjut usia"
+        }
+      ]
+    },
+    {
+      "id": "b58-034",
+      "patternKey": "muki",
+      "prompt": "Buku ini banyak gambarnya dan cocok untuk anak yang baru belajar bahasa Inggris.",
+      "answer": "この本は絵が多く、英語を初めて学ぶ子供向きだ。",
+      "accepted": [
+        "このほんはえがおおく、えいごをはじめてまなぶこどもむきだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 絵 (え) = gambar; 学ぶ (まなぶ) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向き — cocok untuk ...; sesuai bagi .... [Sasaran／kelompok] + 向き（cocok untuk; sesuai bagi） + の + Kata Benda。初心者（pemula）向き（cocok untuk pemula）の本（buku）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "gambar"
+        },
+        {
+          "kanji": "学ぶ",
+          "kana": "まなぶ",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b58-035",
+      "patternKey": "muki",
+      "prompt": "Meja ini tingginya bisa diubah sehingga cocok untuk orang yang bekerja lama.",
+      "answer": "この机は高さを変えられるので、長時間働く人向きです。",
+      "accepted": [
+        "このつくえはたかさをかえられるので、ちょうじかんはたらくひとむきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高さ (たかさ) = tinggi; 長時間 (ちょうじかん) = waktu lama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向き — cocok untuk ...; sesuai bagi .... [Sasaran／kelompok] + 向き（cocok untuk; sesuai bagi） + の + Kata Benda。初心者（pemula）向き（cocok untuk pemula）の本（buku）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高さ",
+          "kana": "たかさ",
+          "meaning": "tinggi"
+        },
+        {
+          "kanji": "長時間",
+          "kana": "ちょうじかん",
+          "meaning": "waktu lama"
+        }
+      ]
+    },
+    {
+      "id": "b58-036",
+      "patternKey": "muke",
+      "prompt": "Papan petunjuk ini dibuat untuk wisatawan yang baru pertama kali datang.",
+      "answer": "この案内板は、初めて来る旅行者向けに作られた。",
+      "accepted": [
+        "このあんないばんは、はじめてくるりょこうしゃむけにつくられた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 案内板 (あんないばん) = papan petunjuk; 旅行者 (りょこうしゃ) = wisatawan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi .... [Sasaran] + 向け（ditujukan khusus untuk） + の + Kata Benda。外国人（orang asing）向け（ditujukan khusus untuk）の案内（panduan informasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "案内板",
+          "kana": "あんないばん",
+          "meaning": "papan petunjuk"
+        },
+        {
+          "kanji": "旅行者",
+          "kana": "りょこうしゃ",
+          "meaning": "wisatawan"
+        }
+      ]
+    },
+    {
+      "id": "b58-037",
+      "patternKey": "muke",
+      "prompt": "Aplikasi ini ditujukan untuk orang asing yang belajar bahasa Jepang.",
+      "answer": "このアプリは、日本語を勉強する外国人向けだ。",
+      "accepted": [
+        "このあぷりは、にほんごをべんきょうするがいこくじんむけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: アプリ = aplikasi; 外国人 (がいこくじん) = orang asing."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi .... [Sasaran] + 向け（ditujukan khusus untuk） + の + Kata Benda。外国人（orang asing）向け（ditujukan khusus untuk）の案内（panduan informasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "アプリ",
+          "kana": "アプリ",
+          "meaning": "aplikasi"
+        },
+        {
+          "kanji": "外国人",
+          "kana": "がいこくじん",
+          "meaning": "orang asing"
+        }
+      ]
+    },
+    {
+      "id": "b58-038",
+      "patternKey": "muke",
+      "prompt": "Lagu ini ditulis dengan kata-kata lembut untuk anak kecil.",
+      "answer": "この歌は、小さな子供向けに優しい言葉で書かれている。",
+      "accepted": [
+        "このうたは、ちいさなこどもむけにやさしいことばでかかれている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 歌 (うた) = lagu; 優しい (やさしい) = lembut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi .... [Sasaran] + 向け（ditujukan khusus untuk） + の + Kata Benda。外国人（orang asing）向け（ditujukan khusus untuk）の案内（panduan informasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "優しい",
+          "kana": "やさしい",
+          "meaning": "lembut"
+        }
+      ]
+    },
+    {
+      "id": "b58-039",
+      "patternKey": "muke",
+      "prompt": "Penjelasan ini diadakan untuk siswa yang akan belajar di luar negeri tahun depan.",
+      "answer": "この説明会は、来年留学する学生向けに行われる。",
+      "accepted": [
+        "このせつめいかいは、らいねんりゅうがくするがくせいむけにおこなわれる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 説明会 (せつめいかい) = penjelasan; 留学 (りゅうがく) = belajar di luar negeri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi .... [Sasaran] + 向け（ditujukan khusus untuk） + の + Kata Benda。外国人（orang asing）向け（ditujukan khusus untuk）の案内（panduan informasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "説明会",
+          "kana": "せつめいかい",
+          "meaning": "penjelasan"
+        },
+        {
+          "kanji": "留学",
+          "kana": "りゅうがく",
+          "meaning": "belajar di luar negeri"
+        }
+      ]
+    },
+    {
+      "id": "b58-040",
+      "patternKey": "muke",
+      "prompt": "Produk ini dikembangkan untuk para ibu yang sibuk.",
+      "answer": "この商品は、忙しいお母さん向けに開発された。",
+      "accepted": [
+        "このしょうひんは、いそがしいおかあさんむけにかいはつされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 商品 (しょうひん) = produk; 開発 (かいはつ) = pengembangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi .... [Sasaran] + 向け（ditujukan khusus untuk） + の + Kata Benda。外国人（orang asing）向け（ditujukan khusus untuk）の案内（panduan informasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "商品",
+          "kana": "しょうひん",
+          "meaning": "produk"
+        },
+        {
+          "kanji": "開発",
+          "kana": "かいはつ",
+          "meaning": "pengembangan"
+        }
+      ]
+    },
+    {
+      "id": "b58-041",
+      "patternKey": "wo-hajime",
+      "prompt": "Di toko ini dijual berbagai buku, mulai dari buku foto.",
+      "answer": "この店では、写真集をはじめ、いろいろな本が売られている。",
+      "accepted": [
+        "このみせでは、しゃしんしゅうをはじめ、いろいろなほんがうられている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 写真集 (しゃしんしゅう) = buku foto; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama. [Contoh utama] + をはじめ + kelompok。[Contoh utama] + をはじめとする + Kata Benda kelompok。Contoh: 東京（Tokyo）をはじめ、多く（banyak）の町（kota）で外国人観光客（wisatawan asing）が増えています（bertambah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "写真集",
+          "kana": "しゃしんしゅう",
+          "meaning": "buku foto"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b58-042",
+      "patternKey": "wo-hajime",
+      "prompt": "Semua orang di perusahaan, mulai dari direktur, menghadiri rapat.",
+      "answer": "社長をはじめ、会社の全員が会議に出席した。",
+      "accepted": [
+        "しゃちょうをはじめ、かいしゃのぜんいんがかいぎにしゅっせきした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社長 (しゃちょう) = direktur; 出席 (しゅっせき) = menghadiri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama. [Contoh utama] + をはじめ + kelompok。[Contoh utama] + をはじめとする + Kata Benda kelompok。Contoh: 東京（Tokyo）をはじめ、多く（banyak）の町（kota）で外国人観光客（wisatawan asing）が増えています（bertambah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社長",
+          "kana": "しゃちょう",
+          "meaning": "direktur"
+        },
+        {
+          "kanji": "出席",
+          "kana": "しゅっせき",
+          "meaning": "menghadiri"
+        }
+      ]
+    },
+    {
+      "id": "b58-043",
+      "patternKey": "wo-hajime",
+      "prompt": "Di Jepang ada banyak kuil tua, dimulai dari Kyoto.",
+      "answer": "京都をはじめ、日本には古いお寺がたくさんある。",
+      "accepted": [
+        "きょうとをはじめ、にほんにはふるいおてらがたくさんある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 京都 (きょうと) = Kyoto; お寺 (おてら) = kuil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama. [Contoh utama] + をはじめ + kelompok。[Contoh utama] + をはじめとする + Kata Benda kelompok。Contoh: 東京（Tokyo）をはじめ、多く（banyak）の町（kota）で外国人観光客（wisatawan asing）が増えています（bertambah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "京都",
+          "kana": "きょうと",
+          "meaning": "Kyoto"
+        },
+        {
+          "kanji": "お寺",
+          "kana": "おてら",
+          "meaning": "kuil"
+        }
+      ]
+    },
+    {
+      "id": "b58-044",
+      "patternKey": "wo-hajime",
+      "prompt": "Semua orang di kelas, termasuk dia, ikut serta dalam kegiatan sukarela.",
+      "answer": "彼女をはじめ、クラスのみんながボランティアに参加した。",
+      "accepted": [
+        "かのじょをはじめ、くらすのみんながぼらんてぃあにさんかした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: クラス = kelas; ボランティア = sukarela."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama. [Contoh utama] + をはじめ + kelompok。[Contoh utama] + をはじめとする + Kata Benda kelompok。Contoh: 東京（Tokyo）をはじめ、多く（banyak）の町（kota）で外国人観光客（wisatawan asing）が増えています（bertambah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "クラス",
+          "kana": "クラス",
+          "meaning": "kelas"
+        },
+        {
+          "kanji": "ボランティア",
+          "kana": "ボランティア",
+          "meaning": "sukarela"
+        }
+      ]
+    },
+    {
+      "id": "b58-045",
+      "patternKey": "wo-hajime",
+      "prompt": "Di toko ini dibuat roti dan juga kue serta biskuit.",
+      "answer": "この店では、パンをはじめ、ケーキやクッキーも作っている。",
+      "accepted": [
+        "このみせでは、ぱんをはじめ、けーきやくっきーもつくっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: パン = roti; 作る (つくる) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をはじめ（として） — dimulai dari ...; termasuk ... sebagai contoh utama. [Contoh utama] + をはじめ + kelompok。[Contoh utama] + をはじめとする + Kata Benda kelompok。Contoh: 東京（Tokyo）をはじめ、多く（banyak）の町（kota）で外国人観光客（wisatawan asing）が増えています（bertambah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "パン",
+          "kana": "パン",
+          "meaning": "roti"
+        },
+        {
+          "kanji": "作る",
+          "kana": "つくる",
+          "meaning": "membuat"
+        }
+      ]
+    },
+    {
+      "id": "b58-046",
+      "patternKey": "ni-yotte-wa",
+      "prompt": "Bagi sebagian orang, pekerjaan ini mungkin terasa berat.",
+      "answer": "人によっては、この仕事を大変だと感じるだろう。",
+      "accepted": [
+        "ひとによっては、このしごとをたいへんだとかんじるだろう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 大変 (たいへん) = berat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus .... [Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。Sering diikuti ～こともある／場合もある untuk menyatakan variasi pada kasus tertentu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "大変",
+          "kana": "たいへん",
+          "meaning": "berat"
+        }
+      ]
+    },
+    {
+      "id": "b58-047",
+      "patternKey": "ni-yotte-wa",
+      "prompt": "Di beberapa daerah, layanan ini mungkin tidak bisa digunakan.",
+      "answer": "地域によっては、このサービスを利用できない場合がある。",
+      "accepted": [
+        "ちいきによっては、このさーびすをりようできないばあいがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地域 (ちいき) = daerah; 利用 (りよう) = menggunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus .... [Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。Sering diikuti ～こともある／場合もある untuk menyatakan variasi pada kasus tertentu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地域",
+          "kana": "ちいき",
+          "meaning": "daerah"
+        },
+        {
+          "kanji": "利用",
+          "kana": "りよう",
+          "meaning": "menggunakan"
+        }
+      ]
+    },
+    {
+      "id": "b58-048",
+      "patternKey": "ni-yotte-wa",
+      "prompt": "Pada hari tertentu, toko terkadang tutup lebih awal.",
+      "answer": "日によっては、店が早く閉まることもある。",
+      "accepted": [
+        "ひによっては、みせがはやくしまることもある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 閉まる (しまる) = tutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus .... [Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。Sering diikuti ～こともある／場合もある untuk menyatakan variasi pada kasus tertentu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "閉まる",
+          "kana": "しまる",
+          "meaning": "tutup"
+        }
+      ]
+    },
+    {
+      "id": "b58-049",
+      "patternKey": "ni-yotte-wa",
+      "prompt": "Di beberapa negara, etiket ini dianggap tidak sopan.",
+      "answer": "国によっては、このマナーは失礼とされる。",
+      "accepted": [
+        "くにによっては、このまなーはしつれいとされる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 国 (くに) = negara; 失礼 (しつれい) = tidak sopan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus .... [Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。Sering diikuti ～こともある／場合もある untuk menyatakan variasi pada kasus tertentu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "国",
+          "kana": "くに",
+          "meaning": "negara"
+        },
+        {
+          "kanji": "失礼",
+          "kana": "しつれい",
+          "meaning": "tidak sopan"
+        }
+      ]
+    },
+    {
+      "id": "b58-050",
+      "patternKey": "ni-yotte-wa",
+      "prompt": "Pada jam tertentu, kereta terkadang sangat ramai.",
+      "answer": "時間帯によっては、電車がとても混むことがある。",
+      "accepted": [
+        "じかんたいによっては、でんしゃがとてもこむことがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時間帯 (じかんたい) = jam; 混む (こむ) = ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus .... [Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。Sering diikuti ～こともある／場合もある untuk menyatakan variasi pada kasus tertentu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時間帯",
+          "kana": "じかんたい",
+          "meaning": "jam"
+        },
+        {
+          "kanji": "混む",
+          "kana": "こむ",
+          "meaning": "ramai"
+        }
+      ]
+    },
+    {
+      "id": "b58-051",
+      "patternKey": "koto-ni-shite-iru",
+      "prompt": "Setiap malam saya menetapkan kebiasaan menulis buku harian sebelum tidur.",
+      "answer": "私は毎晩、寝る前に日記を書くことにしている。",
+      "accepted": [
+        "わたしはまいばん、ねるまえににっきをかくことにしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日記 (にっき) = buku harian; 寝る (ねる) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi. [Kata Kerja bentuk kamus] + ことにしている。[Kata Kerja bentuk-ない] + ことにしている。Contoh: 毎朝走ることにしている／夜遅くまで働かないことにしている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日記",
+          "kana": "にっき",
+          "meaning": "buku harian"
+        },
+        {
+          "kanji": "寝る",
+          "kana": "ねる",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b58-052",
+      "patternKey": "koto-ni-shite-iru",
+      "prompt": "Pada hari minum alkohol, saya menetapkan aturan untuk tidak mengemudi.",
+      "answer": "お酒を飲んだ日は、運転しないことにしている。",
+      "accepted": [
+        "おさけをのんだひは、うんてんしないことにしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お酒 (おさけ) = alkohol; 運転 (うんてん) = mengemudi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi. [Kata Kerja bentuk kamus] + ことにしている。[Kata Kerja bentuk-ない] + ことにしている。Contoh: 毎朝走ることにしている／夜遅くまで働かないことにしている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お酒",
+          "kana": "おさけ",
+          "meaning": "alkohol"
+        },
+        {
+          "kanji": "運転",
+          "kana": "うんてん",
+          "meaning": "mengemudi"
+        }
+      ]
+    },
+    {
+      "id": "b58-053",
+      "patternKey": "koto-ni-shite-iru",
+      "prompt": "Demi kesehatan, saya menetapkan kebiasaan minum dua liter air setiap hari.",
+      "answer": "健康のために、毎日水を二リットル飲むことにしている。",
+      "accepted": [
+        "けんこうのために、まいにちみずをにりっとるのむことにしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 健康 (けんこう) = kesehatan; 水 (みず) = air."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi. [Kata Kerja bentuk kamus] + ことにしている。[Kata Kerja bentuk-ない] + ことにしている。Contoh: 毎朝走ることにしている／夜遅くまで働かないことにしている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "健康",
+          "kana": "けんこう",
+          "meaning": "kesehatan"
+        },
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        }
+      ]
+    },
+    {
+      "id": "b58-054",
+      "patternKey": "koto-ni-shite-iru",
+      "prompt": "Kalau ada hal yang tidak dipahami, saya menetapkan kebiasaan untuk langsung bertanya.",
+      "answer": "分からないことがあったら、すぐに質問することにしている。",
+      "accepted": [
+        "わからないことがあったら、すぐにしつもんすることにしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 質問 (しつもん) = bertanya; すぐに = langsung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi. [Kata Kerja bentuk kamus] + ことにしている。[Kata Kerja bentuk-ない] + ことにしている。Contoh: 毎朝走ることにしている／夜遅くまで働かないことにしている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "質問",
+          "kana": "しつもん",
+          "meaning": "bertanya"
+        },
+        {
+          "kanji": "すぐに",
+          "kana": "すぐに",
+          "meaning": "langsung"
+        }
+      ]
+    },
+    {
+      "id": "b58-055",
+      "patternKey": "koto-ni-shite-iru",
+      "prompt": "Pada hari libur, saya menetapkan kebiasaan sebisa mungkin tidak keluar rumah.",
+      "answer": "休みの日は、なるべく外出しないことにしている。",
+      "accepted": [
+        "やすみのひは、なるべくがいしゅつしないことにしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 外出 (がいしゅつ) = keluar rumah; 休み (やすみ) = libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi. [Kata Kerja bentuk kamus] + ことにしている。[Kata Kerja bentuk-ない] + ことにしている。Contoh: 毎朝走ることにしている／夜遅くまで働かないことにしている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "外出",
+          "kana": "がいしゅつ",
+          "meaning": "keluar rumah"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        }
+      ]
+    },
+    {
+      "id": "b58-056",
+      "patternKey": "koto-ni-natte-iru",
+      "prompt": "Di asrama ini, sudah menjadi aturan untuk tenang setelah pukul sebelas malam.",
+      "answer": "この寮では、夜十一時以降は静かにすることになっている。",
+      "accepted": [
+        "このりょうでは、よるじゅういちじいこうはしずかにすることになっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寮 (りょう) = asrama; 静か (しずか) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal. [Kata Kerja bentuk kamus] + ことになっている。[Kata Kerja bentuk-ない] + ことになっている。Contoh: 制服を着ることになっている／食べ物を持ち込まないことになっている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寮",
+          "kana": "りょう",
+          "meaning": "asrama"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b58-057",
+      "patternKey": "koto-ni-natte-iru",
+      "prompt": "Di perusahaan ini, rapat dijadwalkan berlangsung setiap hari Jumat.",
+      "answer": "この会社では、毎週金曜日に会議を開くことになっている。",
+      "accepted": [
+        "このかいしゃでは、まいしゅうきんようびにかいぎをひらくことになっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = perusahaan; 金曜日 (きんようび) = hari Jumat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal. [Kata Kerja bentuk kamus] + ことになっている。[Kata Kerja bentuk-ない] + ことになっている。Contoh: 制服を着ることになっている／食べ物を持ち込まないことになっている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "金曜日",
+          "kana": "きんようび",
+          "meaning": "hari Jumat"
+        }
+      ]
+    },
+    {
+      "id": "b58-058",
+      "patternKey": "koto-ni-natte-iru",
+      "prompt": "Di ruang kelas ini, sudah menjadi aturan untuk tidak makan makanan.",
+      "answer": "この教室では、食べ物を食べないことになっている。",
+      "accepted": [
+        "このきょうしつでは、たべものをたべないことになっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 教室 (きょうしつ) = ruang kelas; 食べ物 (たべもの) = makanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal. [Kata Kerja bentuk kamus] + ことになっている。[Kata Kerja bentuk-ない] + ことになっている。Contoh: 制服を着ることになっている／食べ物を持ち込まないことになっている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "教室",
+          "kana": "きょうしつ",
+          "meaning": "ruang kelas"
+        },
+        {
+          "kanji": "食べ物",
+          "kana": "たべもの",
+          "meaning": "makanan"
+        }
+      ]
+    },
+    {
+      "id": "b58-059",
+      "patternKey": "koto-ni-natte-iru",
+      "prompt": "Di sini, sudah ditetapkan bahwa mobil berjalan di sisi kiri.",
+      "answer": "ここでは、車は左側を走ることになっている。",
+      "accepted": [
+        "ここでは、くるまはひだりがわをはしることになっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 左側 (ひだりがわ) = sisi kiri; 走る (はしる) = berjalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal. [Kata Kerja bentuk kamus] + ことになっている。[Kata Kerja bentuk-ない] + ことになっている。Contoh: 制服を着ることになっている／食べ物を持ち込まないことになっている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "左側",
+          "kana": "ひだりがわ",
+          "meaning": "sisi kiri"
+        },
+        {
+          "kanji": "走る",
+          "kana": "はしる",
+          "meaning": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "b58-060",
+      "patternKey": "koto-ni-natte-iru",
+      "prompt": "Pada upacara kelulusan, semua orang diwajibkan mengenakan pakaian hitam.",
+      "answer": "卒業式では、全員が黒い服を着ることになっている。",
+      "accepted": [
+        "そつぎょうしきでは、ぜんいんがくろいふくをきることになっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 卒業式 (そつぎょうしき) = upacara kelulusan; 黒い (くろい) = hitam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal. [Kata Kerja bentuk kamus] + ことになっている。[Kata Kerja bentuk-ない] + ことになっている。Contoh: 制服を着ることになっている／食べ物を持ち込まないことになっている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "卒業式",
+          "kana": "そつぎょうしき",
+          "meaning": "upacara kelulusan"
+        },
+        {
+          "kanji": "黒い",
+          "kana": "くろい",
+          "meaning": "hitam"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1140 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 20,
+  "title": "Gaya Biasa dalam Percakapan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "doushi-futsukei": 6,
+      "ksi-futsukei": 6,
+      "ksna-futsukei": 6,
+      "kb-futsukei": 6,
+      "futsutai-kaiwa": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "doushi-futsukei",
+      "label": "Kata kerja 普通形",
+      "grammarIndex": 0,
+      "sourcePattern": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa"
+    },
+    {
+      "key": "ksi-futsukei",
+      "label": "KS-i 普通形",
+      "grammarIndex": 1,
+      "sourcePattern": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa"
+    },
+    {
+      "key": "ksna-futsukei",
+      "label": "KS-na 普通形",
+      "grammarIndex": 2,
+      "sourcePattern": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa"
+    },
+    {
+      "key": "kb-futsukei",
+      "label": "Kata benda 普通形",
+      "grammarIndex": 3,
+      "sourcePattern": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa"
+    },
+    {
+      "key": "futsutai-kaiwa",
+      "label": "普通体 dalam percakapan akrab",
+      "grammarIndex": 4,
+      "sourcePattern": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b20-001",
+      "patternKey": "doushi-futsukei",
+      "prompt": "Setiap malam saya membaca buku.",
+      "answer": "毎晩本を読む。",
+      "accepted": [
+        "まいばんほんをよむ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎晩 (まいばん) = setiap malam; 本 (ほん) = buku; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa. Nonlampau positif: bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。Nonlampau negatif: bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。Lampau positif: bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。Lampau negatif: bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎晩",
+          "kana": "まいばん",
+          "meaning": "setiap malam"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b20-002",
+      "patternKey": "doushi-futsukei",
+      "prompt": "Besok saya tidak pergi ke kantor.",
+      "answer": "明日会社へ行かない。",
+      "accepted": [
+        "あしたかいしゃへいかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 会社 (かいしゃ) = kantor; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa. Nonlampau positif: bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。Nonlampau negatif: bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。Lampau positif: bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。Lampau negatif: bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b20-003",
+      "patternKey": "doushi-futsukei",
+      "prompt": "Minggu lalu saya bertemu teman di stasiun.",
+      "answer": "先週駅で友達に会った。",
+      "accepted": [
+        "せんしゅうえきでともだちにあった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; 駅 (えき) = stasiun; 友達 (ともだち) = teman; 会います (あいます) = bertemu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa. Nonlampau positif: bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。Nonlampau negatif: bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。Lampau positif: bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。Lampau negatif: bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "会います",
+          "kana": "あいます",
+          "meaning": "bertemu"
+        }
+      ]
+    },
+    {
+      "id": "b20-004",
+      "patternKey": "doushi-futsukei",
+      "prompt": "Kemarin saya tidak minum kopi.",
+      "answer": "昨日コーヒーを飲まなかった。",
+      "accepted": [
+        "きのうこーひーをのまなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; コーヒー = kopi; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa. Nonlampau positif: bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。Nonlampau negatif: bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。Lampau positif: bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。Lampau negatif: bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b20-005",
+      "patternKey": "doushi-futsukei",
+      "prompt": "Ayah pulang ke rumah jam tujuh.",
+      "answer": "父は七時に家へ帰る。",
+      "accepted": [
+        "ちちはしちじにいえへかえる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 七時 (しちじ) = jam tujuh; 家 (いえ) = rumah; 帰ります (かえります) = pulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa. Nonlampau positif: bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。Nonlampau negatif: bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。Lampau positif: bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。Lampau negatif: bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "七時",
+          "kana": "しちじ",
+          "meaning": "jam tujuh"
+        },
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        }
+      ]
+    },
+    {
+      "id": "b20-006",
+      "patternKey": "doushi-futsukei",
+      "prompt": "Kemarin saya tidak menulis surat.",
+      "answer": "昨日は手紙を書かなかった。",
+      "accepted": [
+        "きのうはてがみをかかなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手紙 (てがみ) = surat; 書きます (かきます) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa. Nonlampau positif: bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。Nonlampau negatif: bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。Lampau positif: bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。Lampau negatif: bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b20-007",
+      "patternKey": "ksi-futsukei",
+      "prompt": "Kamar ini luas.",
+      "answer": "この部屋は広い。",
+      "accepted": [
+        "このへやはひろい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 広い (ひろい) = luas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～い (高い)。Nonlampau negatif: ～くない (高くない)。Lampau positif: ～かった (高かった)。Lampau negatif: ～くなかった (高くなかった)。Pengecualian: いい → よくない／よかった／よくなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "広い",
+          "kana": "ひろい",
+          "meaning": "luas"
+        }
+      ]
+    },
+    {
+      "id": "b20-008",
+      "patternKey": "ksi-futsukei",
+      "prompt": "Masakan ini tidak enak.",
+      "answer": "この料理はおいしくない。",
+      "accepted": [
+        "このりょうりはおいしくない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料理 (りょうり) = masakan; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～い (高い)。Nonlampau negatif: ～くない (高くない)。Lampau positif: ～かった (高かった)。Lampau negatif: ～くなかった (高くなかった)。Pengecualian: いい → よくない／よかった／よくなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b20-009",
+      "patternKey": "ksi-futsukei",
+      "prompt": "Pagi ini sangat dingin.",
+      "answer": "今朝はとても寒かった。",
+      "accepted": [
+        "けさはとてもさむかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今朝 (けさ) = pagi ini; 寒い (さむい) = dingin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～い (高い)。Nonlampau negatif: ～くない (高くない)。Lampau positif: ～かった (高かった)。Lampau negatif: ～くなかった (高くなかった)。Pengecualian: いい → よくない／よかった／よくなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今朝",
+          "kana": "けさ",
+          "meaning": "pagi ini"
+        },
+        {
+          "kanji": "寒い",
+          "kana": "さむい",
+          "meaning": "dingin"
+        }
+      ]
+    },
+    {
+      "id": "b20-010",
+      "patternKey": "ksi-futsukei",
+      "prompt": "Ujian minggu lalu tidak sulit.",
+      "answer": "先週の試験は難しくなかった。",
+      "accepted": [
+        "せんしゅうのしけんはむずかしくなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; 試験 (しけん) = ujian; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～い (高い)。Nonlampau negatif: ～くない (高くない)。Lampau positif: ～かった (高かった)。Lampau negatif: ～くなかった (高くなかった)。Pengecualian: いい → よくない／よかった／よくなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b20-011",
+      "patternKey": "ksi-futsukei",
+      "prompt": "Film itu tidak bagus.",
+      "answer": "あの映画はよくない。",
+      "accepted": [
+        "あのえいがはよくない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; いい = bagus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～い (高い)。Nonlampau negatif: ～くない (高くない)。Lampau positif: ～かった (高かった)。Lampau negatif: ～くなかった (高くなかった)。Pengecualian: いい → よくない／よかった／よくなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        }
+      ]
+    },
+    {
+      "id": "b20-012",
+      "patternKey": "ksi-futsukei",
+      "prompt": "Libur musim panas tahun lalu menyenangkan.",
+      "answer": "去年の夏休みは楽しかった。",
+      "accepted": [
+        "きょねんのなつやすみはたのしかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 去年 (きょねん) = tahun lalu; 夏休み (なつやすみ) = libur musim panas; 楽しい (たのしい) = menyenangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～い (高い)。Nonlampau negatif: ～くない (高くない)。Lampau positif: ～かった (高かった)。Lampau negatif: ～くなかった (高くなかった)。Pengecualian: いい → よくない／よかった／よくなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "去年",
+          "kana": "きょねん",
+          "meaning": "tahun lalu"
+        },
+        {
+          "kanji": "夏休み",
+          "kana": "なつやすみ",
+          "meaning": "libur musim panas"
+        },
+        {
+          "kanji": "楽しい",
+          "kana": "たのしい",
+          "meaning": "menyenangkan"
+        }
+      ]
+    },
+    {
+      "id": "b20-013",
+      "patternKey": "ksna-futsukei",
+      "prompt": "Perpustakaan itu tenang.",
+      "answer": "図書館は静かだ。",
+      "accepted": [
+        "としょかんはしずかだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 静か (しずか) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～だ (静かだ)。Nonlampau negatif: ～じゃない (静かじゃない)。Lampau positif: ～だった (静かだった)。Lampau negatif: ～じゃなかった (静かじゃなかった)。Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b20-014",
+      "patternKey": "ksna-futsukei",
+      "prompt": "Kemarin saya senggang.",
+      "answer": "昨日は暇だった。",
+      "accepted": [
+        "きのうはひまだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 暇 (ひま) = senggang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～だ (静かだ)。Nonlampau negatif: ～じゃない (静かじゃない)。Lampau positif: ～だった (静かだった)。Lampau negatif: ～じゃなかった (静かじゃなかった)。Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "暇",
+          "kana": "ひま",
+          "meaning": "senggang"
+        }
+      ]
+    },
+    {
+      "id": "b20-015",
+      "patternKey": "ksna-futsukei",
+      "prompt": "Ujian bulan lalu lebih mudah dari yang saya kira.",
+      "answer": "先月の試験は思ったより簡単だった。",
+      "accepted": [
+        "せんげつのしけんはおもったよりかんたんだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先月 (せんげつ) = bulan lalu; 試験 (しけん) = ujian; 思います (おもいます) = berpikir/mengira; 簡単 (かんたん) = mudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～だ (静かだ)。Nonlampau negatif: ～じゃない (静かじゃない)。Lampau positif: ～だった (静かだった)。Lampau negatif: ～じゃなかった (静かじゃなかった)。Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先月",
+          "kana": "せんげつ",
+          "meaning": "bulan lalu"
+        },
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "思います",
+          "kana": "おもいます",
+          "meaning": "berpikir/mengira"
+        },
+        {
+          "kanji": "簡単",
+          "kana": "かんたん",
+          "meaning": "mudah"
+        }
+      ]
+    },
+    {
+      "id": "b20-016",
+      "patternKey": "ksna-futsukei",
+      "prompt": "Pesta kemarin sangat meriah.",
+      "answer": "昨日のパーティーはとてもにぎやかだった。",
+      "accepted": [
+        "きのうのぱーてぃーはとてもにぎやかだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: パーティー = pesta; にぎやか = meriah/ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～だ (静かだ)。Nonlampau negatif: ～じゃない (静かじゃない)。Lampau positif: ～だった (静かだった)。Lampau negatif: ～じゃなかった (静かじゃなかった)。Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "meriah/ramai"
+        }
+      ]
+    },
+    {
+      "id": "b20-017",
+      "patternKey": "ksna-futsukei",
+      "prompt": "Film itu tidak terkenal.",
+      "answer": "あの映画は有名じゃない。",
+      "accepted": [
+        "あのえいがはゆうめいじゃない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; 有名 (ゆうめい) = terkenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～だ (静かだ)。Nonlampau negatif: ～じゃない (静かじゃない)。Lampau positif: ～だった (静かだった)。Lampau negatif: ～じゃなかった (静かじゃなかった)。Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "terkenal"
+        }
+      ]
+    },
+    {
+      "id": "b20-018",
+      "patternKey": "ksna-futsukei",
+      "prompt": "Daerah ini juga tenang di malam hari.",
+      "answer": "この辺は夜も静かだ。",
+      "accepted": [
+        "このへんはよるもしずかだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: この辺 (このへん) = daerah ini; 夜 (よる) = malam; 静か (しずか) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa. Nonlampau positif: ～だ (静かだ)。Nonlampau negatif: ～じゃない (静かじゃない)。Lampau positif: ～だった (静かだった)。Lampau negatif: ～じゃなかった (静かじゃなかった)。Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "この辺",
+          "kana": "このへん",
+          "meaning": "daerah ini"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b20-019",
+      "patternKey": "kb-futsukei",
+      "prompt": "Ibu adalah dokter.",
+      "answer": "母は医者だ。",
+      "accepted": [
+        "はははいしゃだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 医者 (いしゃ) = dokter."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa. Nonlampau positif: N + だ。Nonlampau negatif: N + じゃない。Lampau positif: N + だった。Lampau negatif: N + じゃなかった。Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "医者",
+          "kana": "いしゃ",
+          "meaning": "dokter"
+        }
+      ]
+    },
+    {
+      "id": "b20-020",
+      "patternKey": "kb-futsukei",
+      "prompt": "Dia bukan karyawan perusahaan.",
+      "answer": "彼は会社員じゃない。",
+      "accepted": [
+        "かれはかいしゃいんじゃない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 会社員 (かいしゃいん) = karyawan perusahaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa. Nonlampau positif: N + だ。Nonlampau negatif: N + じゃない。Lampau positif: N + だった。Lampau negatif: N + じゃなかった。Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "会社員",
+          "kana": "かいしゃいん",
+          "meaning": "karyawan perusahaan"
+        }
+      ]
+    },
+    {
+      "id": "b20-021",
+      "patternKey": "kb-futsukei",
+      "prompt": "Kemarin hari Minggu.",
+      "answer": "昨日は日曜日だった。",
+      "accepted": [
+        "きのうはにちようびだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 日曜日 (にちようび) = hari Minggu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa. Nonlampau positif: N + だ。Nonlampau negatif: N + じゃない。Lampau positif: N + だった。Lampau negatif: N + じゃなかった。Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        }
+      ]
+    },
+    {
+      "id": "b20-022",
+      "patternKey": "kb-futsukei",
+      "prompt": "Sabtu minggu lalu saya bekerja.",
+      "answer": "先週の土曜日は仕事だった。",
+      "accepted": [
+        "せんしゅうのどようびはしごとだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 土曜日 (どようび) = hari Sabtu; 仕事 (しごと) = pekerjaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa. Nonlampau positif: N + だ。Nonlampau negatif: N + じゃない。Lampau positif: N + だった。Lampau negatif: N + じゃなかった。Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "土曜日",
+          "kana": "どようび",
+          "meaning": "hari Sabtu"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        }
+      ]
+    },
+    {
+      "id": "b20-023",
+      "patternKey": "kb-futsukei",
+      "prompt": "Teman saya orang Jepang.",
+      "answer": "友達は日本人だ。",
+      "accepted": [
+        "ともだちはにほんじんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 日本人 (にほんじん) = orang Jepang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa. Nonlampau positif: N + だ。Nonlampau negatif: N + じゃない。Lampau positif: N + だった。Lampau negatif: N + じゃなかった。Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "日本人",
+          "kana": "にほんじん",
+          "meaning": "orang Jepang"
+        }
+      ]
+    },
+    {
+      "id": "b20-024",
+      "patternKey": "kb-futsukei",
+      "prompt": "Tahun lalu dia bukan guru.",
+      "answer": "去年、彼は先生じゃなかった。",
+      "accepted": [
+        "きょねん、かれはせんせいじゃなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 去年 (きょねん) = tahun lalu; 彼 (かれ) = dia; 先生 (せんせい) = guru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa. Nonlampau positif: N + だ。Nonlampau negatif: N + じゃない。Lampau positif: N + だった。Lampau negatif: N + じゃなかった。Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "去年",
+          "kana": "きょねん",
+          "meaning": "tahun lalu"
+        },
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        }
+      ]
+    },
+    {
+      "id": "b20-025",
+      "patternKey": "futsutai-kaiwa",
+      "prompt": "Saya akan bermain sepak bola di taman.",
+      "answer": "公園でサッカーをする。",
+      "accepted": [
+        "こうえんでさっかーをする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; サッカー = sepak bola; します = melakukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab. 丁寧体: ～です／～ます。普通体: gunakan bentuk biasa dari kata kerja, [KS-i], [KS-na], dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "サッカー",
+          "kana": "サッカー",
+          "meaning": "sepak bola"
+        },
+        {
+          "kanji": "します",
+          "kana": "します",
+          "meaning": "melakukan"
+        }
+      ]
+    },
+    {
+      "id": "b20-026",
+      "patternKey": "futsutai-kaiwa",
+      "prompt": "Ya, pemandangan dari sini sangat bagus.",
+      "answer": "うん、ここからの景色はとてもいいよ。",
+      "accepted": [
+        "うん、ここから（の）けしきはとてもいいよ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: うん = ya (akrab); 景色 (けしき) = pemandangan; とても = sangat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab. 丁寧体: ～です／～ます。普通体: gunakan bentuk biasa dari kata kerja, [KS-i], [KS-na], dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "うん",
+          "kana": "うん",
+          "meaning": "ya (akrab)"
+        },
+        {
+          "kanji": "景色",
+          "kana": "けしき",
+          "meaning": "pemandangan"
+        },
+        {
+          "kanji": "とても",
+          "kana": "とても",
+          "meaning": "sangat"
+        }
+      ]
+    },
+    {
+      "id": "b20-027",
+      "patternKey": "futsutai-kaiwa",
+      "prompt": "Tidak, kemarin saya tidak pergi ke mana-mana.",
+      "answer": "ううん、昨日はどこへも行かなかった。",
+      "accepted": [
+        "ううん、きのうはどこへもいかなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ううん = tidak (akrab); どこへも = ke mana-mana pun; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab. 丁寧体: ～です／～ます。普通体: gunakan bentuk biasa dari kata kerja, [KS-i], [KS-na], dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ううん",
+          "kana": "ううん",
+          "meaning": "tidak (akrab)"
+        },
+        {
+          "kanji": "どこへも",
+          "kana": "どこへも",
+          "meaning": "ke mana-mana pun"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b20-028",
+      "patternKey": "futsutai-kaiwa",
+      "prompt": "Tidak, kelas bahasa Jepang tidak sulit.",
+      "answer": "ううん、日本語の授業は難しくなかったよ。",
+      "accepted": [
+        "ううん、にほんごのじゅぎょうはむずかしくなかったよ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 授業 (じゅぎょう) = kelas/pelajaran; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab. 丁寧体: ～です／～ます。普通体: gunakan bentuk biasa dari kata kerja, [KS-i], [KS-na], dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "授業",
+          "kana": "じゅぎょう",
+          "meaning": "kelas/pelajaran"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b20-029",
+      "patternKey": "futsutai-kaiwa",
+      "prompt": "Ya, film yang saya tonton hari Minggu sangat bagus.",
+      "answer": "うん、日曜日に見た映画はとてもよかったよ。",
+      "accepted": [
+        "うん、にちようびにみたえいがはとてもよかったよ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日曜日 (にちようび) = hari Minggu; 見ます (みます) = menonton; 映画 (えいが) = film; いい = bagus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab. 丁寧体: ～です／～ます。普通体: gunakan bentuk biasa dari kata kerja, [KS-i], [KS-na], dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        }
+      ]
+    },
+    {
+      "id": "b20-030",
+      "patternKey": "futsutai-kaiwa",
+      "prompt": "Tidak, kamar itu tidak terlalu bersih.",
+      "answer": "ううん、あの部屋はあまりきれいじゃないよ。",
+      "accepted": [
+        "ううん、あのへやはあまりきれいじゃないよ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; あまり = tidak terlalu; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab. 丁寧体: ～です／～ます。普通体: gunakan bentuk biasa dari kata kerja, [KS-i], [KS-na], dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "tidak terlalu"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    }
+  ]
+}

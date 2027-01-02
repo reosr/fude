@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 87,
+  "title": "Kosakata N3 29: Makanan, Bahan Pangan, dan Pengolahan",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 3,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Bahan pangan, bumbu, dan asal produk",
+      "grammarIndex": 0,
+      "sourcePattern": "Bahan pangan, bumbu, dan asal produk"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Asal dan jenis produk pangan",
+      "grammarIndex": 1,
+      "sourcePattern": "Asal dan jenis produk pangan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Bahan tambahan dan label tanggal makanan",
+      "grammarIndex": 2,
+      "sourcePattern": "Bahan tambahan dan label tanggal makanan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Zat gizi dan kandungan makanan",
+      "grammarIndex": 3,
+      "sourcePattern": "Zat gizi dan kandungan makanan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Persiapan bahan dan pemberian rasa",
+      "grammarIndex": 4,
+      "sourcePattern": "Persiapan bahan dan pemberian rasa"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Teknik memasak dan peralatan dapur",
+      "grammarIndex": 5,
+      "sourcePattern": "Teknik memasak dan peralatan dapur"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b87-001",
+      "patternKey": "lesson-0",
+      "prompt": "Toko ini hanya memakai bahan pangan yang datang langsung dari daerah asal.",
+      "answer": "この店は産地から届いた食材だけを使っている。",
+      "accepted": [
+        "このみせはさんちからとどいたしょくざいだけをつかっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 産地 (さんち) = daerah asal; 食材 (しょくざい) = bahan pangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[料理／hidangan] に + [食材／bahan] や [調味料／bumbu] を + 使う。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "産地",
+          "kana": "さんち",
+          "meaning": "daerah asal"
+        },
+        {
+          "kanji": "食材",
+          "kana": "しょくざい",
+          "meaning": "bahan pangan"
+        }
+      ]
+    },
+    {
+      "id": "b87-002",
+      "patternKey": "lesson-0",
+      "prompt": "Rempah dan bumbu penyedap dimasukkan sedikit untuk merapikan aroma dan rasa.",
+      "answer": "香辛料と調味料を少し入れて、香りと味を整えた。",
+      "accepted": [
+        "こうしんりょうとちょうみりょうをすこしいれて、かおりとあじをととのえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 香辛料 (こうしんりょう) = rempah; 調味料 (ちょうみりょう) = bumbu penyedap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[料理／hidangan] に + [食材／bahan] や [調味料／bumbu] を + 使う。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "香辛料",
+          "kana": "こうしんりょう",
+          "meaning": "rempah"
+        },
+        {
+          "kanji": "調味料",
+          "kana": "ちょうみりょう",
+          "meaning": "bumbu penyedap"
+        }
+      ]
+    },
+    {
+      "id": "b87-003",
+      "patternKey": "lesson-0",
+      "prompt": "Pelengkap dicincang untuk menonjolkan rasa bahan pangan.",
+      "answer": "薬味を細かく切って、食材の味を引き立てた。",
+      "accepted": [
+        "やくみをこまかくきって、しょくざいのあじをひきたてた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬味 (やくみ) = pelengkap; 食材 (しょくざい) = bahan pangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[料理／hidangan] に + [食材／bahan] や [調味料／bumbu] を + 使う。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬味",
+          "kana": "やくみ",
+          "meaning": "pelengkap"
+        },
+        {
+          "kanji": "食材",
+          "kana": "しょくざい",
+          "meaning": "bahan pangan"
+        }
+      ]
+    },
+    {
+      "id": "b87-004",
+      "patternKey": "lesson-1",
+      "prompt": "Toko itu lebih banyak menjual barang impor daripada produk dalam negeri.",
+      "answer": "その店は国産より輸入品の方を多く置いている。",
+      "accepted": [
+        "そのみせはこくさんよりゆにゅうひんのほうをおおくおいている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 国産 (こくさん) = produk dalam negeri; 輸入品 (ゆにゅうひん) = barang impor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[商品／produk] は + 国産です／輸入品です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "国産",
+          "kana": "こくさん",
+          "meaning": "produk dalam negeri"
+        },
+        {
+          "kanji": "輸入品",
+          "kana": "ゆにゅうひん",
+          "meaning": "barang impor"
+        }
+      ]
+    },
+    {
+      "id": "b87-005",
+      "patternKey": "lesson-1",
+      "prompt": "Makanan beku dan makanan olahan dipilih karena praktis.",
+      "answer": "冷凍食品や加工食品は手軽なのでよく買う。",
+      "accepted": [
+        "れいとうしょくひんやかこうしょくひんはてがるなのでよくかう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 冷凍食品 (れいとうしょくひん) = makanan beku; 加工食品 (かこうしょくひん) = makanan olahan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[商品／produk] は + 国産です／輸入品です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "冷凍食品",
+          "kana": "れいとうしょくひん",
+          "meaning": "makanan beku"
+        },
+        {
+          "kanji": "加工食品",
+          "kana": "かこうしょくひん",
+          "meaning": "makanan olahan"
+        }
+      ]
+    },
+    {
+      "id": "b87-006",
+      "patternKey": "lesson-1",
+      "prompt": "Bahan pangan segar dan makanan beku disimpan terpisah agar tidak tertukar.",
+      "answer": "生鮮食品と冷凍食品を間違えないよう、分けて保存している。",
+      "accepted": [
+        "せいせんしょくひんとれいとうしょくひんをまちがえないよう、わけてほぞんしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 生鮮食品 (せいせんしょくひん) = bahan pangan segar; 冷凍食品 (れいとうしょくひん) = makanan beku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[商品／produk] は + 国産です／輸入品です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "生鮮食品",
+          "kana": "せいせんしょくひん",
+          "meaning": "bahan pangan segar"
+        },
+        {
+          "kanji": "冷凍食品",
+          "kana": "れいとうしょくひん",
+          "meaning": "makanan beku"
+        }
+      ]
+    },
+    {
+      "id": "b87-007",
+      "patternKey": "lesson-2",
+      "prompt": "Bahan tambahan pangan dan bahan pengawet dicantumkan pada label makanan.",
+      "answer": "食品添加物や保存料は食品表示に書かれている。",
+      "accepted": [
+        "しょくひんてんかぶつやほぞんりょうはしょくひんひょうじにかかれている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食品添加物 (しょくひんてんかぶつ) = bahan tambahan pangan; 保存料 (ほぞんりょう) = bahan pengawet."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [食品表示／label makanan] で + [賞味期限／best-before] を + 確認する。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食品添加物",
+          "kana": "しょくひんてんかぶつ",
+          "meaning": "bahan tambahan pangan"
+        },
+        {
+          "kanji": "保存料",
+          "kana": "ほぞんりょう",
+          "meaning": "bahan pengawet"
+        }
+      ]
+    },
+    {
+      "id": "b87-008",
+      "patternKey": "lesson-2",
+      "prompt": "Tanggal baik dikonsumsi adalah patokan kualitas, sedangkan batas konsumsi adalah batas waktu makan.",
+      "answer": "賞味期限は品質の目安で、消費期限は食べられる期限だ。",
+      "accepted": [
+        "しょうみきげんはひんしつのめやすで、しょうひきげんはたべられるきげんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 賞味期限 (しょうみきげん) = tanggal baik dikonsumsi; 消費期限 (しょうひきげん) = batas konsumsi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [食品表示／label makanan] で + [賞味期限／best-before] を + 確認する。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "賞味期限",
+          "kana": "しょうみきげん",
+          "meaning": "tanggal baik dikonsumsi"
+        },
+        {
+          "kanji": "消費期限",
+          "kana": "しょうひきげん",
+          "meaning": "batas konsumsi"
+        }
+      ]
+    },
+    {
+      "id": "b87-009",
+      "patternKey": "lesson-2",
+      "prompt": "Karena tidak memakai bahan pengawet, batas konsumsinya pendek.",
+      "answer": "保存料を使っていないため、消費期限が短い。",
+      "accepted": [
+        "ほぞんりょうをつかっていないため、しょうひきげんがみじかい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 保存料 (ほぞんりょう) = bahan pengawet; 消費期限 (しょうひきげん) = batas konsumsi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + [食品表示／label makanan] で + [賞味期限／best-before] を + 確認する。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "保存料",
+          "kana": "ほぞんりょう",
+          "meaning": "bahan pengawet"
+        },
+        {
+          "kanji": "消費期限",
+          "kana": "しょうひきげん",
+          "meaning": "batas konsumsi"
+        }
+      ]
+    },
+    {
+      "id": "b87-010",
+      "patternKey": "lesson-3",
+      "prompt": "Nasi mengandung banyak karbohidrat, sedangkan telur kaya protein.",
+      "answer": "ご飯には炭水化物が多く、卵はたんぱく質が豊富だ。",
+      "accepted": [
+        "ごはんにはたんすいかぶつがおおく、たまごはたんぱくしつがほうふだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 炭水化物 (たんすいかぶつ) = karbohidrat; たんぱく質 (たんぱくしつ) = protein."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[食品／makanan] には + [栄養素／zat gizi] が + 含まれている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "炭水化物",
+          "kana": "たんすいかぶつ",
+          "meaning": "karbohidrat"
+        },
+        {
+          "kanji": "たんぱく質",
+          "kana": "たんぱくしつ",
+          "meaning": "protein"
+        }
+      ]
+    },
+    {
+      "id": "b87-011",
+      "patternKey": "lesson-3",
+      "prompt": "Selain lemak, serat pangan juga tercantum pada kolom zat gizi.",
+      "answer": "栄養素の欄には脂質のほか、食物繊維も書かれている。",
+      "accepted": [
+        "えいようそのらんにはししつのほか、しょくもつせんいもかかれている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 脂質 (ししつ) = lemak; 食物繊維 (しょくもつせんい) = serat pangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[食品／makanan] には + [栄養素／zat gizi] が + 含まれている。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "脂質",
+          "kana": "ししつ",
+          "meaning": "lemak"
+        },
+        {
+          "kanji": "食物繊維",
+          "kana": "しょくもつせんい",
+          "meaning": "serat pangan"
+        }
+      ]
+    },
+    {
+      "id": "b87-012",
+      "patternKey": "lesson-4",
+      "prompt": "Setelah persiapan awal, dia membumbui lalu memasak perlahan dengan api kecil.",
+      "answer": "下ごしらえのあと味付けして、弱火でじっくり煮込んだ。",
+      "accepted": [
+        "したごしらえのあとあじつけして、よわびでじっくりにこんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 下ごしらえ (したごしらえ) = persiapan awal; 煮込む (にこむ) = memasak perlahan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[料理を始める前／sebelum mulai memasak] に + [下ごしらえ] をする。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "下ごしらえ",
+          "kana": "したごしらえ",
+          "meaning": "persiapan awal"
+        },
+        {
+          "kanji": "煮込む",
+          "kana": "にこむ",
+          "meaning": "memasak perlahan"
+        }
+      ]
+    },
+    {
+      "id": "b87-013",
+      "patternKey": "lesson-4",
+      "prompt": "Sayuran ditumis sebentar sebelum diolah sebagai isi sup.",
+      "answer": "野菜をさっと炒めてから、汁物の具として調理する。",
+      "accepted": [
+        "やさいをさっといためてから、しるもののぐとしてちょうりする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 炒める (いためる) = menumis; 調理する (ちょうりする) = mengolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[料理を始める前／sebelum mulai memasak] に + [下ごしらえ] をする。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "炒める",
+          "kana": "いためる",
+          "meaning": "menumis"
+        },
+        {
+          "kanji": "調理する",
+          "kana": "ちょうりする",
+          "meaning": "mengolah"
+        }
+      ]
+    },
+    {
+      "id": "b87-014",
+      "patternKey": "lesson-5",
+      "prompt": "Di dapur restoran, dia mengukus sayuran sambil memakai alat masak.",
+      "answer": "厨房で調理器具を使って、野菜を蒸した。",
+      "accepted": [
+        "ちゅうぼうでちょうりきぐをつかって、やさいをむした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 厨房 (ちゅうぼう) = dapur restoran; 調理器具 (ちょうりきぐ) = alat masak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[食材／bahan] を + 蒸す／揚げる。／[料理／hidangan] を + [皿／piring] に + 盛り付ける。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "厨房",
+          "kana": "ちゅうぼう",
+          "meaning": "dapur restoran"
+        },
+        {
+          "kanji": "調理器具",
+          "kana": "ちょうりきぐ",
+          "meaning": "alat masak"
+        }
+      ]
+    },
+    {
+      "id": "b87-015",
+      "patternKey": "lesson-5",
+      "prompt": "Hidangan yang sudah digoreng ditata rapi di piring lalu disajikan kepada tamu.",
+      "answer": "揚げた料理をきれいに皿へ盛り付けて客に出す。",
+      "accepted": [
+        "あげたりょうりをきれいにさらへもりつけてきゃくにだす。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 揚げる (あげる) = menggoreng; 盛り付ける (もりつける) = menata di piring."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[食材／bahan] を + 蒸す／揚げる。／[料理／hidangan] を + [皿／piring] に + 盛り付ける。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "揚げる",
+          "kana": "あげる",
+          "meaning": "menggoreng"
+        },
+        {
+          "kanji": "盛り付ける",
+          "kana": "もりつける",
+          "meaning": "menata di piring"
+        }
+      ]
+    }
+  ]
+}

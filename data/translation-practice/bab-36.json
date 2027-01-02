@@ -1,0 +1,1248 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 36,
+  "title": "Tujuan dan Perubahan Kebiasaan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "you-ni-mokuteki": 8,
+      "you-ni-narimashita": 8,
+      "you-ni-shiteimasu": 7,
+      "you-ni-shitekudasai": 7
+    }
+  },
+  "patterns": [
+    {
+      "key": "you-ni-mokuteki",
+      "label": "V辞書形／Vない + ように",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak ..."
+    },
+    {
+      "key": "you-ni-narimashita",
+      "label": "V可能形／V辞書形 + ようになりました",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa ..."
+    },
+    {
+      "key": "you-ni-shiteimasu",
+      "label": "V辞書形／Vない + ようにしています",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak ..."
+    },
+    {
+      "key": "you-ni-shitekudasai",
+      "label": "V辞書形／Vない + ようにしてください",
+      "grammarIndex": 3,
+      "sourcePattern": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b36-001",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Agar bisa berenang lebih jauh, saya berlatih di kolam setiap minggu.",
+      "answer": "もっと長く泳げるように、毎週プールで練習しています。",
+      "accepted": [
+        "もっとながくおよげるように、まいしゅうぷーるでれんしゅうしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 長い (ながい) = jauh/panjang; 泳げます (およげます) = bisa berenang; 毎週 (まいしゅう) = setiap minggu; プール = kolam renang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "長い",
+          "kana": "ながい",
+          "meaning": "jauh/panjang"
+        },
+        {
+          "kanji": "泳げます",
+          "kana": "およげます",
+          "meaning": "bisa berenang"
+        },
+        {
+          "kanji": "毎週",
+          "kana": "まいしゅう",
+          "meaning": "setiap minggu"
+        },
+        {
+          "kanji": "プール",
+          "kana": "プール",
+          "meaning": "kolam renang"
+        }
+      ]
+    },
+    {
+      "id": "b36-002",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Agar tidak salah alamat, saya mengecek peta di ponsel.",
+      "answer": "住所を間違えないように、携帯で地図を確認しました。",
+      "accepted": [
+        "じゅうしょをまちがえないように、けいたいでちずをかくにんしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 住所 (じゅうしょ) = alamat; 間違えます (まちがえます) = salah; 携帯 (けいたい) = ponsel; 地図 (ちず) = peta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "住所",
+          "kana": "じゅうしょ",
+          "meaning": "alamat"
+        },
+        {
+          "kanji": "間違えます",
+          "kana": "まちがえます",
+          "meaning": "salah"
+        },
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        }
+      ]
+    },
+    {
+      "id": "b36-003",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Tolong berbicara pelan agar anak-anak bisa tidur.",
+      "answer": "子どもが眠れるように、小さな声で話してください。",
+      "accepted": [
+        "こどもがねむれるように、ちいさなこえではなしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子ども (こども) = anak-anak; 眠れます (ねむれます) = bisa tidur; 声 (こえ) = suara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak-anak"
+        },
+        {
+          "kanji": "眠れます",
+          "kana": "ねむれます",
+          "meaning": "bisa tidur"
+        },
+        {
+          "kanji": "声",
+          "kana": "こえ",
+          "meaning": "suara"
+        }
+      ]
+    },
+    {
+      "id": "b36-004",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Agar semua orang bisa ikut, rapat dimulai malam hari.",
+      "answer": "みんなが参加できるように、会議は夜に始めます。",
+      "accepted": [
+        "みんながさんかできるように、かいぎはよるにはじめます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 参加 (さんか) = ikut serta; 会議 (かいぎ) = rapat; 夜 (よる) = malam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "参加",
+          "kana": "さんか",
+          "meaning": "ikut serta"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        }
+      ]
+    },
+    {
+      "id": "b36-005",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Agar tidak lupa kata-kata baru, saya membuat kartu kosakata.",
+      "answer": "新しい言葉を忘れないように、単語カードを作っています。",
+      "accepted": [
+        "あたらしいことばをわすれないように、たんごかーどをつくっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 言葉 (ことば) = kata; 単語 (たんご) = kosakata; カード = kartu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "言葉",
+          "kana": "ことば",
+          "meaning": "kata"
+        },
+        {
+          "kanji": "単語",
+          "kana": "たんご",
+          "meaning": "kosakata"
+        },
+        {
+          "kanji": "カード",
+          "kana": "カード",
+          "meaning": "kartu"
+        }
+      ]
+    },
+    {
+      "id": "b36-006",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Agar bisa mengemudikan mobil, dia kursus setiap Minggu.",
+      "answer": "車を運転できるように、彼は日曜ごとに教習所へ通っています。",
+      "accepted": [
+        "くるまをうんてんできるように、かれはにちようごとにきょうしゅうじょにかよっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 車 (くるま) = mobil; 運転 (うんてん) = mengemudikan; 日曜 (にちよう) = hari Minggu; 教習所 (きょうしゅうじょ) = tempat kursus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "運転",
+          "kana": "うんてん",
+          "meaning": "mengemudikan"
+        },
+        {
+          "kanji": "日曜",
+          "kana": "にちよう",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "教習所",
+          "kana": "きょうしゅうじょ",
+          "meaning": "tempat kursus"
+        }
+      ]
+    },
+    {
+      "id": "b36-007",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Agar semua siswa bisa mendengar, guru memakai mikrofon.",
+      "answer": "学生全員に聞こえるように、先生はマイクを使っています。",
+      "accepted": [
+        "がくせいぜんいんにきこえるように、せんせいはまいくをつかっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学生 (がくせい) = siswa; 全員 (ぜんいん) = semua; 聞こえます (きこえます) = terdengar; マイク = mikrofon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "siswa"
+        },
+        {
+          "kanji": "全員",
+          "kana": "ぜんいん",
+          "meaning": "semua"
+        },
+        {
+          "kanji": "聞こえます",
+          "kana": "きこえます",
+          "meaning": "terdengar"
+        },
+        {
+          "kanji": "マイク",
+          "kana": "マイク",
+          "meaning": "mikrofon"
+        }
+      ]
+    },
+    {
+      "id": "b36-008",
+      "patternKey": "you-ni-mokuteki",
+      "prompt": "Agar tidak lupa mengunci pintu, saya memasang catatan di pintu.",
+      "answer": "ドアの鍵を忘れないように、玄関にメモを貼っています。",
+      "accepted": [
+        "どあのかぎをわすれないように、げんかんにめもをはっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍵 (かぎ) = kunci; 玄関 (げんかん) = pintu masuk; メモ = catatan; 貼ります (はります) = menempel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V辞書形／Vない形 + ように、～（tujuan） — Agar dapat ... / agar tidak .... V bentuk kamus atau bentuk ない + ように、+ tindakan/ikhtiar untuk mencapai tujuan。Sering dipakai dengan kata kerja potensial atau kata kerja yang menunjukkan keadaan yang diinginkan: 話せるように、忘れないように、聞こえるように。Bentuk tujuan negatif: Vない + ように。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "玄関",
+          "kana": "げんかん",
+          "meaning": "pintu masuk"
+        },
+        {
+          "kanji": "メモ",
+          "kana": "メモ",
+          "meaning": "catatan"
+        },
+        {
+          "kanji": "貼ります",
+          "kana": "はります",
+          "meaning": "menempel"
+        }
+      ]
+    },
+    {
+      "id": "b36-009",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Sekarang adik saya sudah bisa menulis kanji sederhana.",
+      "answer": "妹は簡単な漢字が書けるようになりました。",
+      "accepted": [
+        "いもうとはかんたんなかんじがかけるようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 簡単 (かんたん) = sederhana; 漢字 (かんじ) = kanji; 書けます (かけます) = bisa menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "簡単",
+          "kana": "かんたん",
+          "meaning": "sederhana"
+        },
+        {
+          "kanji": "漢字",
+          "kana": "かんじ",
+          "meaning": "kanji"
+        },
+        {
+          "kanji": "書けます",
+          "kana": "かけます",
+          "meaning": "bisa menulis"
+        }
+      ]
+    },
+    {
+      "id": "b36-010",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Akhir-akhir ini ayah berhenti merokok.",
+      "answer": "父はこの頃、たばこを吸わないようになりました。",
+      "accepted": [
+        "ちちはこのごろ、たばこをすわないようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; この頃 (このごろ) = akhir-akhir ini; 吸います (すいます) = menghisap/merokok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "この頃",
+          "kana": "このごろ",
+          "meaning": "akhir-akhir ini"
+        },
+        {
+          "kanji": "吸います",
+          "kana": "すいます",
+          "meaning": "menghisap/merokok"
+        }
+      ]
+    },
+    {
+      "id": "b36-011",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Setelah pindah ke Jepang, dia menjadi bisa makan natto.",
+      "answer": "日本へ引っ越してから、納豆が食べられるようになりました。",
+      "accepted": [
+        "にほんへひっこしてから、なっとうがたべられるようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引っ越します (ひっこします) = pindah; 納豆 (なっとう) = natto; 食べられます (たべられます) = bisa makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引っ越します",
+          "kana": "ひっこします",
+          "meaning": "pindah"
+        },
+        {
+          "kanji": "納豆",
+          "kana": "なっとう",
+          "meaning": "natto"
+        },
+        {
+          "kanji": "食べられます",
+          "kana": "たべられます",
+          "meaning": "bisa makan"
+        }
+      ]
+    },
+    {
+      "id": "b36-012",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Sekarang saya bisa bangun sendiri jam enam pagi.",
+      "answer": "今は一人で朝六時に起きられるようになりました。",
+      "accepted": [
+        "いまはひとりであさろくじにおきられるようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一人 (ひとり) = sendiri; 朝 (あさ) = pagi; 六時 (ろくじ) = jam enam; 起きられます (おきられます) = bisa bangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一人",
+          "kana": "ひとり",
+          "meaning": "sendiri"
+        },
+        {
+          "kanji": "朝",
+          "kana": "あさ",
+          "meaning": "pagi"
+        },
+        {
+          "kanji": "六時",
+          "kana": "ろくじ",
+          "meaning": "jam enam"
+        },
+        {
+          "kanji": "起きられます",
+          "kana": "おきられます",
+          "meaning": "bisa bangun"
+        }
+      ]
+    },
+    {
+      "id": "b36-013",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Karena sering berlatih, dia menjadi pandai bermain gitar.",
+      "answer": "よく練習したので、ギターが上手に弾けるようになりました。",
+      "accepted": [
+        "よくれんしゅうしたので、ぎたーがじょうずにひけるようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 練習 (れんしゅう) = latihan; ギター = gitar; 上手 (じょうず) = pandai; 弾けます (ひけます) = bisa memainkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "練習",
+          "kana": "れんしゅう",
+          "meaning": "latihan"
+        },
+        {
+          "kanji": "ギター",
+          "kana": "ギター",
+          "meaning": "gitar"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        },
+        {
+          "kanji": "弾けます",
+          "kana": "ひけます",
+          "meaning": "bisa memainkan"
+        }
+      ]
+    },
+    {
+      "id": "b36-014",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Akhir-akhir ini saya menjadi jarang minum kopi.",
+      "answer": "最近、コーヒーをあまり飲まないようになりました。",
+      "accepted": [
+        "さいきん、こーひーをあまりのまないようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 最近 (さいきん) = akhir-akhir ini; コーヒー = kopi; あまり = jarang/tidak terlalu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "最近",
+          "kana": "さいきん",
+          "meaning": "akhir-akhir ini"
+        },
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "jarang/tidak terlalu"
+        }
+      ]
+    },
+    {
+      "id": "b36-015",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Sekarang saya sudah bisa membuat masakan Jepang sendiri.",
+      "answer": "今は自分で日本料理を作れるようになりました。",
+      "accepted": [
+        "いまはじぶんにほんりょうりをつくれるようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自分 (じぶん) = sendiri; 日本料理 (にほんりょうり) = masakan Jepang; 作れます (つくれます) = bisa membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自分",
+          "kana": "じぶん",
+          "meaning": "sendiri"
+        },
+        {
+          "kanji": "日本料理",
+          "kana": "にほんりょうり",
+          "meaning": "masakan Jepang"
+        },
+        {
+          "kanji": "作れます",
+          "kana": "つくれます",
+          "meaning": "bisa membuat"
+        }
+      ]
+    },
+    {
+      "id": "b36-016",
+      "patternKey": "you-ni-narimashita",
+      "prompt": "Karena sering mendengar bahasa Jepang, saya menjadi paham sedikit-sedikit.",
+      "answer": "日本語をよく聞くので、少しずつ分かるようになりました。",
+      "accepted": [
+        "にほんごをよくきくので、すこしずつわかるようになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 聞きます (ききます) = mendengar; 少しずつ (すこしずつ) = sedikit-sedikit; 分かります (わかります) = memahami."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V可能形／V辞書形 + ようになりました — Menjadi bisa ... / mulai menjadi terbiasa .... Kemampuan yang baru diperoleh: V bentuk potensial + ようになりました。Perubahan kebiasaan/keadaan: V bentuk kamus atau bentuk ない + ようになりました (sesuai makna).Contoh perubahan kemampuan: 読みます → 読めます → 読めるようになりました。Contoh perubahan kebiasaan: 甘い物を食べないようになりました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "mendengar"
+        },
+        {
+          "kanji": "少しずつ",
+          "kana": "すこしずつ",
+          "meaning": "sedikit-sedikit"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "memahami"
+        }
+      ]
+    },
+    {
+      "id": "b36-017",
+      "patternKey": "you-ni-shiteimasu",
+      "prompt": "Saya berusaha tidur sebelum jam sebelas malam.",
+      "answer": "夜十一時前に寝るようにしています。",
+      "accepted": [
+        "よるじゅういちじまえにねるようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜 (よる) = malam; 十一時 (じゅういちじ) = jam sebelas; 前 (まえ) = sebelum; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak .... Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。Kebiasaan yang dihindari: V bentuk ない + ようにしています。Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "十一時",
+          "kana": "じゅういちじ",
+          "meaning": "jam sebelas"
+        },
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "sebelum"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b36-018",
+      "patternKey": "you-ni-shiteimasu",
+      "prompt": "Saya berusaha menggunakan tangga sebisa mungkin.",
+      "answer": "できるだけ階段を使うようにしています。",
+      "accepted": [
+        "できるだけかいだんをつかうようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: できるだけ = sebisa mungkin; 階段 (かいだん) = tangga; 使います (つかいます) = menggunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak .... Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。Kebiasaan yang dihindari: V bentuk ない + ようにしています。Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "できるだけ",
+          "kana": "できるだけ",
+          "meaning": "sebisa mungkin"
+        },
+        {
+          "kanji": "階段",
+          "kana": "かいだん",
+          "meaning": "tangga"
+        },
+        {
+          "kanji": "使います",
+          "kana": "つかいます",
+          "meaning": "menggunakan"
+        }
+      ]
+    },
+    {
+      "id": "b36-019",
+      "patternKey": "you-ni-shiteimasu",
+      "prompt": "Saya berusaha menyiapkan baju besok sejak malam.",
+      "answer": "翌日の服は前の晩に用意するようにしています。",
+      "accepted": [
+        "よくじつのふくはまえのばんによういするようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 翌日 (よくじつ) = hari berikutnya; 服 (ふく) = baju; 晩 (ばん) = malam; 用意 (ようい) = menyiapkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak .... Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。Kebiasaan yang dihindari: V bentuk ない + ようにしています。Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "翌日",
+          "kana": "よくじつ",
+          "meaning": "hari berikutnya"
+        },
+        {
+          "kanji": "服",
+          "kana": "ふく",
+          "meaning": "baju"
+        },
+        {
+          "kanji": "晩",
+          "kana": "ばん",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "用意",
+          "kana": "ようい",
+          "meaning": "menyiapkan"
+        }
+      ]
+    },
+    {
+      "id": "b36-020",
+      "patternKey": "you-ni-shiteimasu",
+      "prompt": "Saya berusaha mematikan AC sebelum keluar rumah.",
+      "answer": "出かける前にエアコンを消すようにしています。",
+      "accepted": [
+        "でかけるまえにえあこんをけすようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出かけます (でかけます) = keluar/berangkat; エアコン = AC; 消します (けします) = mematikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak .... Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。Kebiasaan yang dihindari: V bentuk ない + ようにしています。Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "keluar/berangkat"
+        },
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "AC"
+        },
+        {
+          "kanji": "消します",
+          "kana": "けします",
+          "meaning": "mematikan"
+        }
+      ]
+    },
+    {
+      "id": "b36-021",
+      "patternKey": "you-ni-shiteimasu",
+      "prompt": "Saya berusaha membaca berita bahasa Jepang setiap pagi.",
+      "answer": "毎朝日本語のニュースを読むようにしています。",
+      "accepted": [
+        "まいあさにほんごのにゅーすをよむようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎朝 (まいあさ) = setiap pagi; 日本語 (にほんご) = bahasa Jepang; ニュース = berita; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak .... Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。Kebiasaan yang dihindari: V bentuk ない + ようにしています。Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "ニュース",
+          "kana": "ニュース",
+          "meaning": "berita"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b36-022",
+      "patternKey": "you-ni-shiteimasu",
+      "prompt": "Saya berusaha tidak minum minuman manis setelah makan malam.",
+      "answer": "夜ご飯の後は甘い飲み物を飲まないようにしています。",
+      "accepted": [
+        "よるごはんのあとはあまいのみものをのまないようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜ご飯 (よるごはん) = makan malam; 後 (あと) = setelah; 甘い (あまい) = manis; 飲み物 (のみもの) = minuman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak .... Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。Kebiasaan yang dihindari: V bentuk ない + ようにしています。Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜ご飯",
+          "kana": "よるごはん",
+          "meaning": "makan malam"
+        },
+        {
+          "kanji": "後",
+          "kana": "あと",
+          "meaning": "setelah"
+        },
+        {
+          "kanji": "甘い",
+          "kana": "あまい",
+          "meaning": "manis"
+        },
+        {
+          "kanji": "飲み物",
+          "kana": "のみもの",
+          "meaning": "minuman"
+        }
+      ]
+    },
+    {
+      "id": "b36-023",
+      "patternKey": "you-ni-shiteimasu",
+      "prompt": "Saya berusaha menyapa tetangga setiap pagi.",
+      "answer": "毎朝、近所の人にあいさつするようにしています。",
+      "accepted": [
+        "まいあさ、きんじょのひとにあいさつするようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎朝 (まいあさ) = setiap pagi; 近所 (きんじょ) = tetangga sekitar; あいさつ = menyapa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】V辞書形／Vない形 + ようにしています — Berusaha membiasakan diri untuk ... / berusaha agar tidak .... Kebiasaan yang diusahakan: V bentuk kamus + ようにしています。Kebiasaan yang dihindari: V bentuk ない + ようにしています。Contoh: 毎日歩くようにしています／夜遅く食べないようにしています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "近所",
+          "kana": "きんじょ",
+          "meaning": "tetangga sekitar"
+        },
+        {
+          "kanji": "あいさつ",
+          "kana": "あいさつ",
+          "meaning": "menyapa"
+        }
+      ]
+    },
+    {
+      "id": "b36-024",
+      "patternKey": "you-ni-shitekudasai",
+      "prompt": "Tolong usahakan memeriksa email setiap pagi.",
+      "answer": "毎朝メールをチェックするようにしてください。",
+      "accepted": [
+        "まいあさめーるをちぇっくするようにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎朝 (まいあさ) = setiap pagi; メール = email; チェック = memeriksa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai .... Permintaan untuk melakukan: V bentuk kamus + ようにしてください。Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。Contoh: 毎日練習するようにしてください／忘れないようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        },
+        {
+          "kanji": "チェック",
+          "kana": "チェック",
+          "meaning": "memeriksa"
+        }
+      ]
+    },
+    {
+      "id": "b36-025",
+      "patternKey": "you-ni-shitekudasai",
+      "prompt": "Tolong usahakan menghafal kosakata baru setiap hari.",
+      "answer": "毎日新しい単語を覚えるようにしてください。",
+      "accepted": [
+        "まいにちあたらしいたんごをおぼえるようにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎日 (まいにち) = setiap hari; 単語 (たんご) = kosakata; 覚えます (おぼえます) = menghafal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai .... Permintaan untuk melakukan: V bentuk kamus + ようにしてください。Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。Contoh: 毎日練習するようにしてください／忘れないようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "単語",
+          "kana": "たんご",
+          "meaning": "kosakata"
+        },
+        {
+          "kanji": "覚えます",
+          "kana": "おぼえます",
+          "meaning": "menghafal"
+        }
+      ]
+    },
+    {
+      "id": "b36-026",
+      "patternKey": "you-ni-shitekudasai",
+      "prompt": "Tolong pastikan membawa tiket.",
+      "answer": "チケットを必ず持ってくるようにしてください。",
+      "accepted": [
+        "ちけっとをかならずもってくるようにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チケット = tiket; 必ず (かならず) = pasti; 持ちます (もちます) = membawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai .... Permintaan untuk melakukan: V bentuk kamus + ようにしてください。Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。Contoh: 毎日練習するようにしてください／忘れないようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "必ず",
+          "kana": "かならず",
+          "meaning": "pasti"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        }
+      ]
+    },
+    {
+      "id": "b36-027",
+      "patternKey": "you-ni-shitekudasai",
+      "prompt": "Tolong usahakan tidur paling lambat jam dua belas.",
+      "answer": "十二時までに寝るようにしてください。",
+      "accepted": [
+        "じゅうにじまでにねるようにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 十二時 (じゅうにじ) = jam dua belas; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai .... Permintaan untuk melakukan: V bentuk kamus + ようにしてください。Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。Contoh: 毎日練習するようにしてください／忘れないようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "十二時",
+          "kana": "じゅうにじ",
+          "meaning": "jam dua belas"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b36-028",
+      "patternKey": "you-ni-shitekudasai",
+      "prompt": "Tolong pastikan membayar uang sekolah setiap akhir bulan.",
+      "answer": "月末までに学費を払うようにしてください。",
+      "accepted": [
+        "げつまつまでにがくひをはらうようにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 月末 (げつまつ) = akhir bulan; 学費 (がくひ) = uang sekolah; 払います (はらいます) = membayar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai .... Permintaan untuk melakukan: V bentuk kamus + ようにしてください。Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。Contoh: 毎日練習するようにしてください／忘れないようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "月末",
+          "kana": "げつまつ",
+          "meaning": "akhir bulan"
+        },
+        {
+          "kanji": "学費",
+          "kana": "がくひ",
+          "meaning": "uang sekolah"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        }
+      ]
+    },
+    {
+      "id": "b36-029",
+      "patternKey": "you-ni-shitekudasai",
+      "prompt": "Tolong usahakan mengirim jadwal kerja setiap hari Jumat.",
+      "answer": "金曜日には仕事の予定を送るようにしてください。",
+      "accepted": [
+        "きんようびにはしごとのよていをおくるようにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 金曜日 (きんようび) = hari Jumat; 仕事 (しごと) = pekerjaan; 予定 (よてい) = jadwal/rencana; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai .... Permintaan untuk melakukan: V bentuk kamus + ようにしてください。Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。Contoh: 毎日練習するようにしてください／忘れないようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "金曜日",
+          "kana": "きんようび",
+          "meaning": "hari Jumat"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "予定",
+          "kana": "よてい",
+          "meaning": "jadwal/rencana"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b36-030",
+      "patternKey": "you-ni-shitekudasai",
+      "prompt": "Tolong usahakan tidak memakai listrik secara boros.",
+      "answer": "電気を無駄に使わないようにしてください。",
+      "accepted": [
+        "でんきをむだにつかわないようにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電気 (でんき) = listrik; 無駄 (むだ) = boros/sia-sia; 使います (つかいます) = memakai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】V辞書形／Vない形 + ようにしてください — Tolong usahakan untuk ... / tolong jangan sampai .... Permintaan untuk melakukan: V bentuk kamus + ようにしてください。Permintaan untuk tidak melakukan: V bentuk ない + ようにしてください。Contoh: 毎日練習するようにしてください／忘れないようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電気",
+          "kana": "でんき",
+          "meaning": "listrik"
+        },
+        {
+          "kanji": "無駄",
+          "kana": "むだ",
+          "meaning": "boros/sia-sia"
+        },
+        {
+          "kanji": "使います",
+          "kana": "つかいます",
+          "meaning": "memakai"
+        }
+      ]
+    }
+  ]
+}

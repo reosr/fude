@@ -1,0 +1,1172 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 12,
+  "title": "Perbandingan dan Cuaca",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "lampau-positif-negatif": 5,
+      "kb1-wa-kb2-yori": 5,
+      "kb1-wa-kb2-hodo": 5,
+      "dochira-ga": 5,
+      "ichiban": 5,
+      "mada": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "lampau-positif-negatif",
+      "label": "Bentuk lampau positif dan negatif",
+      "grammarIndex": 0,
+      "sourcePattern": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau"
+    },
+    {
+      "key": "kb1-wa-kb2-yori",
+      "label": "KB1 は KB2 より Aです",
+      "grammarIndex": 1,
+      "sourcePattern": "KB1 は KB2 より A です — KB1 lebih ... daripada KB2"
+    },
+    {
+      "key": "kb1-wa-kb2-hodo",
+      "label": "Pengayaan: KB1 は KB2 ほど Aくないです",
+      "grammarIndex": 2,
+      "sourcePattern": "【Pengayaan perbandingan】KB1 は KB2 ほど Aくないです／Aじゃありません — KB1 tidak se-... KB2 / KB1 tidak se-A seperti KB2"
+    },
+    {
+      "key": "dochira-ga",
+      "label": "KB1 と KB2 と どちらが A ですか",
+      "grammarIndex": 3,
+      "sourcePattern": "KB1 と KB2 と どちらが A ですか。— KB1 のほうが A です — Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan"
+    },
+    {
+      "key": "ichiban",
+      "label": "KB1 で KB2 が いちばん Aです",
+      "grammarIndex": 4,
+      "sourcePattern": "KB1 で KB2 が いちばん A です — KB2 paling ... di antara kelompok KB1"
+    },
+    {
+      "key": "mada",
+      "label": "Ungkapan pendukung: まだ",
+      "grammarIndex": 5,
+      "sourcePattern": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b12-001",
+      "patternKey": "lampau-positif-negatif",
+      "prompt": "Perjalanannya sangat menyenangkan.",
+      "answer": "旅行はとても楽しかったです。",
+      "accepted": [
+        "りょこうはとてもたのしかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = perjalanan; 楽しい (たのしい) = menyenangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau. [KS-i]: ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).[KS-na]: ～でした; negatif ～じゃありませんでした／～ではありませんでした.Kata benda: N + でした; negatif N + じゃありませんでした／ではありませんでした.Pengecualian: いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "楽しい",
+          "kana": "たのしい",
+          "meaning": "menyenangkan"
+        }
+      ]
+    },
+    {
+      "id": "b12-002",
+      "patternKey": "lampau-positif-negatif",
+      "prompt": "Waktu kecil, badan saya lemah.",
+      "answer": "子どものころ、体が弱かったです。",
+      "accepted": [
+        "こどものころ、からだがよわかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子ども (こども) = anak; 体 (からだ) = badan/tubuh; 弱い (よわい) = lemah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau. [KS-i]: ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).[KS-na]: ～でした; negatif ～じゃありませんでした／～ではありませんでした.Kata benda: N + でした; negatif N + じゃありませんでした／ではありませんでした.Pengecualian: いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "体",
+          "kana": "からだ",
+          "meaning": "badan/tubuh"
+        },
+        {
+          "kanji": "弱い",
+          "kana": "よわい",
+          "meaning": "lemah"
+        }
+      ]
+    },
+    {
+      "id": "b12-003",
+      "patternKey": "lampau-positif-negatif",
+      "prompt": "Pesta minggu lalu meriah.",
+      "answer": "先週のパーティーはにぎやかでした。",
+      "accepted": [
+        "せんしゅうのぱーてぃーはにぎやかでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; パーティー = pesta; にぎやか = meriah/ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau. [KS-i]: ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).[KS-na]: ～でした; negatif ～じゃありませんでした／～ではありませんでした.Kata benda: N + でした; negatif N + じゃありませんでした／ではありませんでした.Pengecualian: いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "meriah/ramai"
+        }
+      ]
+    },
+    {
+      "id": "b12-004",
+      "patternKey": "lampau-positif-negatif",
+      "prompt": "Kamar sebelumnya tidak terlalu bersih.",
+      "answer": "前の部屋はあまりきれいじゃありませんでした。",
+      "accepted": [
+        "まえのへやはあまりきれいじゃありませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 前 (まえ) = sebelumnya/depan; 部屋 (へや) = kamar; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau. [KS-i]: ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).[KS-na]: ～でした; negatif ～じゃありませんでした／～ではありませんでした.Kata benda: N + でした; negatif N + じゃありませんでした／ではありませんでした.Pengecualian: いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "sebelumnya/depan"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b12-005",
+      "patternKey": "lampau-positif-negatif",
+      "prompt": "Ujian hari ini sulit.",
+      "answer": "今日のテストは難しかったです。",
+      "accepted": [
+        "きょうのてすとはむずかしかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今日 (きょう) = hari ini; テスト = ujian/tes; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau. [KS-i]: ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).[KS-na]: ～でした; negatif ～じゃありませんでした／～ではありませんでした.Kata benda: N + でした; negatif N + じゃありませんでした／ではありませんでした.Pengecualian: いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今日",
+          "kana": "きょう",
+          "meaning": "hari ini"
+        },
+        {
+          "kanji": "テスト",
+          "kana": "テスト",
+          "meaning": "ujian/tes"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b12-006",
+      "patternKey": "kb1-wa-kb2-yori",
+      "prompt": "Sepeda ini lebih ringan daripada sepeda itu.",
+      "answer": "この自転車はあの自転車より軽いです。",
+      "accepted": [
+        "このじてんしゃはあのじてんしゃよりかるいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 軽い (かるい) = ringan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 より A です — KB1 lebih ... daripada KB2. hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。KB1 は KB2 より + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "軽い",
+          "kana": "かるい",
+          "meaning": "ringan"
+        }
+      ]
+    },
+    {
+      "id": "b12-007",
+      "patternKey": "kb1-wa-kb2-yori",
+      "prompt": "Tokyo lebih banyak orangnya daripada Osaka.",
+      "answer": "東京は大阪より人が多いです。",
+      "accepted": [
+        "とうきょうはおおさかよりひとがおおいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 東京 (とうきょう) = Tokyo; 大阪 (おおさか) = Osaka; 人 (ひと) = orang; 多い (おおい) = banyak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 より A です — KB1 lebih ... daripada KB2. hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。KB1 は KB2 より + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "東京",
+          "kana": "とうきょう",
+          "meaning": "Tokyo"
+        },
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        },
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        },
+        {
+          "kanji": "多い",
+          "kana": "おおい",
+          "meaning": "banyak"
+        }
+      ]
+    },
+    {
+      "id": "b12-008",
+      "patternKey": "kb1-wa-kb2-yori",
+      "prompt": "Anjing lebih aktif daripada kucing.",
+      "answer": "犬は猫より元気です。",
+      "accepted": [
+        "いぬはねこよりげんきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 犬 (いぬ) = anjing; 猫 (ねこ) = kucing; 元気 (げんき) = sehat/bersemangat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 より A です — KB1 lebih ... daripada KB2. hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。KB1 は KB2 より + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "猫",
+          "kana": "ねこ",
+          "meaning": "kucing"
+        },
+        {
+          "kanji": "元気",
+          "kana": "げんき",
+          "meaning": "sehat/bersemangat"
+        }
+      ]
+    },
+    {
+      "id": "b12-009",
+      "patternKey": "kb1-wa-kb2-yori",
+      "prompt": "Masakan ini lebih pedas daripada masakan itu.",
+      "answer": "この料理はあの料理より辛いです。",
+      "accepted": [
+        "このりょうりはあのりょうりよりからいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料理 (りょうり) = masakan; 辛い (からい) = pedas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 より A です — KB1 lebih ... daripada KB2. hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。KB1 は KB2 より + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "辛い",
+          "kana": "からい",
+          "meaning": "pedas"
+        }
+      ]
+    },
+    {
+      "id": "b12-010",
+      "patternKey": "kb1-wa-kb2-yori",
+      "prompt": "Kereta bawah tanah lebih praktis daripada bus.",
+      "answer": "地下鉄はバスより便利です。",
+      "accepted": [
+        "ちかてつはばすよりべんりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地下鉄 (ちかてつ) = kereta bawah tanah; バス = bus; 便利 (べんり) = praktis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 より A です — KB1 lebih ... daripada KB2. hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。KB1 は KB2 より + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地下鉄",
+          "kana": "ちかてつ",
+          "meaning": "kereta bawah tanah"
+        },
+        {
+          "kanji": "バス",
+          "kana": "バス",
+          "meaning": "bus"
+        },
+        {
+          "kanji": "便利",
+          "kana": "べんり",
+          "meaning": "praktis"
+        }
+      ]
+    },
+    {
+      "id": "b12-011",
+      "patternKey": "kb1-wa-kb2-hodo",
+      "prompt": "Kamar saya tidak seluas hotel.",
+      "answer": "私の部屋はホテルほど広くないです。",
+      "accepted": [
+        "わたしのへやはほてるほどひろくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; ホテル = hotel; 広い (ひろい) = luas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan perbandingan】KB1 は KB2 ほど Aくないです／Aじゃありません — KB1 tidak se-... KB2 / KB1 tidak se-A seperti KB2. Untuk [KS-i]: [KB1] + は + [KB2] + ほど + [[KS-i] tanpa い] + くないです。Untuk [KS-na]: [KB1] + は + [KB2] + ほど + [[KS-na]] + じゃありません。Lebih formal: [KS-na] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        },
+        {
+          "kanji": "広い",
+          "kana": "ひろい",
+          "meaning": "luas"
+        }
+      ]
+    },
+    {
+      "id": "b12-012",
+      "patternKey": "kb1-wa-kb2-hodo",
+      "prompt": "Bahasa Jepang tidak semudah bahasa Inggris.",
+      "answer": "日本語は英語ほど簡単じゃありません。",
+      "accepted": [
+        "にほんごはえいごほどかんたんじゃありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 英語 (えいご) = bahasa Inggris; 簡単 (かんたん) = mudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan perbandingan】KB1 は KB2 ほど Aくないです／Aじゃありません — KB1 tidak se-... KB2 / KB1 tidak se-A seperti KB2. Untuk [KS-i]: [KB1] + は + [KB2] + ほど + [[KS-i] tanpa い] + くないです。Untuk [KS-na]: [KB1] + は + [KB2] + ほど + [[KS-na]] + じゃありません。Lebih formal: [KS-na] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "簡単",
+          "kana": "かんたん",
+          "meaning": "mudah"
+        }
+      ]
+    },
+    {
+      "id": "b12-013",
+      "patternKey": "kb1-wa-kb2-hodo",
+      "prompt": "Kakak laki-laki saya tidak se-awal ayah bangun.",
+      "answer": "兄は父ほど早く起きないです。",
+      "accepted": [
+        "あにはちちほどはやくおきないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 父 (ちち) = ayah; 早い (はやい) = awal; 起きます (おきます) = bangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan perbandingan】KB1 は KB2 ほど Aくないです／Aじゃありません — KB1 tidak se-... KB2 / KB1 tidak se-A seperti KB2. Untuk [KS-i]: [KB1] + は + [KB2] + ほど + [[KS-i] tanpa い] + くないです。Untuk [KS-na]: [KB1] + は + [KB2] + ほど + [[KS-na]] + じゃありません。Lebih formal: [KS-na] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "早い",
+          "kana": "はやい",
+          "meaning": "awal"
+        },
+        {
+          "kanji": "起きます",
+          "kana": "おきます",
+          "meaning": "bangun"
+        }
+      ]
+    },
+    {
+      "id": "b12-014",
+      "patternKey": "kb1-wa-kb2-hodo",
+      "prompt": "Taman ini tidak setenang yang saya kira.",
+      "answer": "この公園は思ったほど静かじゃありません。",
+      "accepted": [
+        "このこうえんはおもったほどしずかじゃありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; 思った (おもった) = yang saya kira/dipikirkan; 静か (しずか) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan perbandingan】KB1 は KB2 ほど Aくないです／Aじゃありません — KB1 tidak se-... KB2 / KB1 tidak se-A seperti KB2. Untuk [KS-i]: [KB1] + は + [KB2] + ほど + [[KS-i] tanpa い] + くないです。Untuk [KS-na]: [KB1] + は + [KB2] + ほど + [[KS-na]] + じゃありません。Lebih formal: [KS-na] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "思った",
+          "kana": "おもった",
+          "meaning": "yang saya kira/dipikirkan"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b12-015",
+      "patternKey": "kb1-wa-kb2-hodo",
+      "prompt": "Musim dingin tahun ini tidak sedingin tahun lalu.",
+      "answer": "今年の冬は去年ほど寒くないです。",
+      "accepted": [
+        "ことしのふゆはきょねんほどさむくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今年 (ことし) = tahun ini; 冬 (ふゆ) = musim dingin; 去年 (きょねん) = tahun lalu; 寒い (さむい) = dingin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan perbandingan】KB1 は KB2 ほど Aくないです／Aじゃありません — KB1 tidak se-... KB2 / KB1 tidak se-A seperti KB2. Untuk [KS-i]: [KB1] + は + [KB2] + ほど + [[KS-i] tanpa い] + くないです。Untuk [KS-na]: [KB1] + は + [KB2] + ほど + [[KS-na]] + じゃありません。Lebih formal: [KS-na] + ではありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今年",
+          "kana": "ことし",
+          "meaning": "tahun ini"
+        },
+        {
+          "kanji": "冬",
+          "kana": "ふゆ",
+          "meaning": "musim dingin"
+        },
+        {
+          "kanji": "去年",
+          "kana": "きょねん",
+          "meaning": "tahun lalu"
+        },
+        {
+          "kanji": "寒い",
+          "kana": "さむい",
+          "meaning": "dingin"
+        }
+      ]
+    },
+    {
+      "id": "b12-016",
+      "patternKey": "dochira-ga",
+      "prompt": "Untuk peliharaan, mana yang lebih kamu sukai, anjing atau kucing? — Saya lebih suka anjing.",
+      "answer": "ペットは犬と猫とどちらが好きですか。私は犬のほうが好きです。",
+      "accepted": [
+        "ぺっとはいぬとねことどちらがすきですか。わたしはいぬのほうがすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ペット = hewan peliharaan; 犬 (いぬ) = anjing; 猫 (ねこ) = kucing; 好き (すき) = suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 と KB2 と どちらが A ですか。— KB1 のほうが A です — Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan. Pertanyaan: KB1 + と + KB2 + と + どちら + が + A + ですか。Jawaban: KB1 + の + ほうが + A + です。Jika keduanya sama-sama berlaku: どちらも + A + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ペット",
+          "kana": "ペット",
+          "meaning": "hewan peliharaan"
+        },
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "猫",
+          "kana": "ねこ",
+          "meaning": "kucing"
+        },
+        {
+          "kanji": "好き",
+          "kana": "すき",
+          "meaning": "suka"
+        }
+      ]
+    },
+    {
+      "id": "b12-017",
+      "patternKey": "dochira-ga",
+      "prompt": "Mana yang lebih besar, Tokyo atau Osaka? — Tokyo lebih besar.",
+      "answer": "東京と大阪とどちらが大きいですか。東京のほうが大きいです。",
+      "accepted": [
+        "とうきょうとおおさかとどちらがおおきいですか。とうきょうのほうがおおきいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 東京 (とうきょう) = Tokyo; 大阪 (おおさか) = Osaka; 大きい (おおきい) = besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 と KB2 と どちらが A ですか。— KB1 のほうが A です — Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan. Pertanyaan: KB1 + と + KB2 + と + どちら + が + A + ですか。Jawaban: KB1 + の + ほうが + A + です。Jika keduanya sama-sama berlaku: どちらも + A + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "東京",
+          "kana": "とうきょう",
+          "meaning": "Tokyo"
+        },
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        },
+        {
+          "kanji": "大きい",
+          "kana": "おおきい",
+          "meaning": "besar"
+        }
+      ]
+    },
+    {
+      "id": "b12-018",
+      "patternKey": "dochira-ga",
+      "prompt": "Di antara musim di Jepang, kamu lebih suka musim semi atau musim gugur? — Saya lebih suka musim gugur.",
+      "answer": "日本の季節では春と秋とどちらが好きですか。私は秋のほうが好きです。",
+      "accepted": [
+        "にほんのきせつでははるとあきとどちらがすきですか。わたしはあきのほうがすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 季節 (きせつ) = musim; 春 (はる) = musim semi; 秋 (あき) = musim gugur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 と KB2 と どちらが A ですか。— KB1 のほうが A です — Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan. Pertanyaan: KB1 + と + KB2 + と + どちら + が + A + ですか。Jawaban: KB1 + の + ほうが + A + です。Jika keduanya sama-sama berlaku: どちらも + A + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "季節",
+          "kana": "きせつ",
+          "meaning": "musim"
+        },
+        {
+          "kanji": "春",
+          "kana": "はる",
+          "meaning": "musim semi"
+        },
+        {
+          "kanji": "秋",
+          "kana": "あき",
+          "meaning": "musim gugur"
+        }
+      ]
+    },
+    {
+      "id": "b12-019",
+      "patternKey": "dochira-ga",
+      "prompt": "Mana yang lebih cepat, bus atau taksi? — Taksi lebih cepat.",
+      "answer": "バスとタクシーとどちらが速いですか。タクシーのほうが速いです。",
+      "accepted": [
+        "ばすとたくしーとどちらがはやいですか。たくしーのほうがはやいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: バス = bus; タクシー = taksi; 速い (はやい) = cepat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 と KB2 と どちらが A ですか。— KB1 のほうが A です — Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan. Pertanyaan: KB1 + と + KB2 + と + どちら + が + A + ですか。Jawaban: KB1 + の + ほうが + A + です。Jika keduanya sama-sama berlaku: どちらも + A + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "バス",
+          "kana": "バス",
+          "meaning": "bus"
+        },
+        {
+          "kanji": "タクシー",
+          "kana": "タクシー",
+          "meaning": "taksi"
+        },
+        {
+          "kanji": "速い",
+          "kana": "はやい",
+          "meaning": "cepat"
+        }
+      ]
+    },
+    {
+      "id": "b12-020",
+      "patternKey": "dochira-ga",
+      "prompt": "Mana yang lebih enak, toko ini atau toko itu? — Toko ini lebih enak.",
+      "answer": "この店とあの店とどちらがおいしいですか。この店のほうがおいしいです。",
+      "accepted": [
+        "このみせとあのみせとどちらがおいしいですか。このみせのほうがおいしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko/restoran; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 と KB2 と どちらが A ですか。— KB1 のほうが A です — Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan. Pertanyaan: KB1 + と + KB2 + と + どちら + が + A + ですか。Jawaban: KB1 + の + ほうが + A + です。Jika keduanya sama-sama berlaku: どちらも + A + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko/restoran"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b12-021",
+      "patternKey": "ichiban",
+      "prompt": "Di antara semua menu, mana yang paling mahal? — Steak paling mahal.",
+      "answer": "メニューの中でどれがいちばん高いですか。ステーキがいちばん高いです。",
+      "accepted": [
+        "めにゅーのなかでどれがいちばんたかいですか。すてーきがいちばんたかいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: メニュー = menu; どれ = yang mana; 高い (たかい) = mahal; ステーキ = steak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 で KB2 が いちばん A です — KB2 paling ... di antara kelompok KB1. kelompok + で + hal yang paling + が + いちばん + kata sifat + です。Pertanyaan: kelompok + で + 何／どれ／だれ + が + いちばん + A + ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "メニュー",
+          "kana": "メニュー",
+          "meaning": "menu"
+        },
+        {
+          "kanji": "どれ",
+          "kana": "どれ",
+          "meaning": "yang mana"
+        },
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "ステーキ",
+          "kana": "ステーキ",
+          "meaning": "steak"
+        }
+      ]
+    },
+    {
+      "id": "b12-022",
+      "patternKey": "ichiban",
+      "prompt": "Di antara buah-buahan, apel paling murah.",
+      "answer": "果物の中でりんごがいちばん安いです。",
+      "accepted": [
+        "くだもののなかでりんごがいちばんやすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 果物 (くだもの) = buah; りんご = apel; 安い (やすい) = murah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 で KB2 が いちばん A です — KB2 paling ... di antara kelompok KB1. kelompok + で + hal yang paling + が + いちばん + kata sifat + です。Pertanyaan: kelompok + で + 何／どれ／だれ + が + いちばん + A + ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "果物",
+          "kana": "くだもの",
+          "meaning": "buah"
+        },
+        {
+          "kanji": "りんご",
+          "kana": "りんご",
+          "meaning": "apel"
+        },
+        {
+          "kanji": "安い",
+          "kana": "やすい",
+          "meaning": "murah"
+        }
+      ]
+    },
+    {
+      "id": "b12-023",
+      "patternKey": "ichiban",
+      "prompt": "Di kelas ini siapa yang paling pandai menyanyi? — Yamaguchi paling pandai.",
+      "answer": "このクラスで誰がいちばん歌が上手ですか。山口さんがいちばん上手です。",
+      "accepted": [
+        "このくらすでだれがいちばんうたがじょうずですか。やまぐちさんがいちばんじょうずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誰 (だれ) = siapa; 歌 (うた) = lagu; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 で KB2 が いちばん A です — KB2 paling ... di antara kelompok KB1. kelompok + で + hal yang paling + が + いちばん + kata sifat + です。Pertanyaan: kelompok + で + 何／どれ／だれ + が + いちばん + A + ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誰",
+          "kana": "だれ",
+          "meaning": "siapa"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b12-024",
+      "patternKey": "ichiban",
+      "prompt": "Di kota ini toko ini paling tua.",
+      "answer": "この町でこの店がいちばん古いです。",
+      "accepted": [
+        "このまちでこのみせがいちばんふるいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 古い (ふるい) = tua/lama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 で KB2 が いちばん A です — KB2 paling ... di antara kelompok KB1. kelompok + で + hal yang paling + が + いちばん + kata sifat + です。Pertanyaan: kelompok + で + 何／どれ／だれ + が + いちばん + A + ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "古い",
+          "kana": "ふるい",
+          "meaning": "tua/lama"
+        }
+      ]
+    },
+    {
+      "id": "b12-025",
+      "patternKey": "ichiban",
+      "prompt": "Di antara musim, saya paling suka musim semi.",
+      "answer": "季節の中で私は春がいちばん好きです。",
+      "accepted": [
+        "きせつのなかでわたしははるがいちばんすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 季節 (きせつ) = musim; 春 (はる) = musim semi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 で KB2 が いちばん A です — KB2 paling ... di antara kelompok KB1. kelompok + で + hal yang paling + が + いちばん + kata sifat + です。Pertanyaan: kelompok + で + 何／どれ／だれ + が + いちばん + A + ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "季節",
+          "kana": "きせつ",
+          "meaning": "musim"
+        },
+        {
+          "kanji": "春",
+          "kana": "はる",
+          "meaning": "musim semi"
+        }
+      ]
+    },
+    {
+      "id": "b12-026",
+      "patternKey": "mada",
+      "prompt": "Kakak perempuan saya belum bangun.",
+      "answer": "姉はまだ起きていません。",
+      "accepted": [
+        "あねはまだおきていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; まだ = belum/masih; 起きます (おきます) = bangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi. まだ + kalimat positif = masih ...。まだ + kalimat negatif = belum ...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "まだ",
+          "kana": "まだ",
+          "meaning": "belum/masih"
+        },
+        {
+          "kanji": "起きます",
+          "kana": "おきます",
+          "meaning": "bangun"
+        }
+      ]
+    },
+    {
+      "id": "b12-027",
+      "patternKey": "mada",
+      "prompt": "Saya belum makan siang.",
+      "answer": "私はまだ昼ご飯を食べていません。",
+      "accepted": [
+        "わたしはまだひるごはんをたべていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昼ご飯 (ひるごはん) = makan siang; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi. まだ + kalimat positif = masih ...。まだ + kalimat negatif = belum ...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昼ご飯",
+          "kana": "ひるごはん",
+          "meaning": "makan siang"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b12-028",
+      "patternKey": "mada",
+      "prompt": "PR belum selesai.",
+      "answer": "宿題はまだ終わっていません。",
+      "accepted": [
+        "しゅくだいはまだおわっていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿題 (しゅくだい) = PR; 終わります (おわります) = selesai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi. まだ + kalimat positif = masih ...。まだ + kalimat negatif = belum ...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "終わります",
+          "kana": "おわります",
+          "meaning": "selesai"
+        }
+      ]
+    },
+    {
+      "id": "b12-029",
+      "patternKey": "mada",
+      "prompt": "Hujan masih turun.",
+      "answer": "雨はまだ降っています。",
+      "accepted": [
+        "あめはまだふっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雨 (あめ) = hujan; 降ります (ふります) = turun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi. まだ + kalimat positif = masih ...。まだ + kalimat negatif = belum ...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "降ります",
+          "kana": "ふります",
+          "meaning": "turun"
+        }
+      ]
+    },
+    {
+      "id": "b12-030",
+      "patternKey": "mada",
+      "prompt": "Ayah masih di kantor.",
+      "answer": "父はまだ会社にいます。",
+      "accepted": [
+        "ちちはまだかいしゃにいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 会社 (かいしゃ) = kantor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi. まだ + kalimat positif = masih ...。まだ + kalimat negatif = belum ...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        }
+      ]
+    }
+  ]
+}

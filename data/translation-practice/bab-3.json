@@ -1,0 +1,1219 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 3,
+  "title": "Tempat, Asal, dan Harga",
+  "summary": {
+    "questionCount": 35,
+    "byPattern": {
+      "koko-wa-tempat": 5,
+      "tempat-wa-koko": 5,
+      "tempat-wa-lokasi": 5,
+      "sopan-kotchi": 5,
+      "dokono": 5,
+      "asal-no": 5,
+      "ikura": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "koko-wa-tempat",
+      "label": "ここは [nama tempat] です",
+      "grammarIndex": 0,
+      "sourcePattern": "ここは [nama tempat] です — Menyebutkan tempat"
+    },
+    {
+      "key": "tempat-wa-koko",
+      "label": "[Tempat/benda] は ここ／そこ／あそこ です",
+      "grammarIndex": 1,
+      "sourcePattern": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi"
+    },
+    {
+      "key": "tempat-wa-lokasi",
+      "label": "[Tempat/benda] は [nama tempat] です",
+      "grammarIndex": 2,
+      "sourcePattern": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi"
+    },
+    {
+      "key": "sopan-kotchi",
+      "label": "[Tempat] は こちら／そちら／あちら です",
+      "grammarIndex": 3,
+      "sourcePattern": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan"
+    },
+    {
+      "key": "dokono",
+      "label": "どこの N ですか／N は [negara] です",
+      "grammarIndex": 4,
+      "sourcePattern": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal"
+    },
+    {
+      "key": "asal-no",
+      "label": "KB1 の KB2 (asal)",
+      "grammarIndex": 5,
+      "sourcePattern": "KB1 の KB2（asal atau tempat pembuatan） — Menyebutkan asal benda"
+    },
+    {
+      "key": "ikura",
+      "label": "N は ～円です／いくらですか",
+      "grammarIndex": 6,
+      "sourcePattern": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b3-001",
+      "patternKey": "koko-wa-tempat",
+      "prompt": "Ruang guru ada di sini.",
+      "answer": "ここは職員室です。",
+      "accepted": [
+        "ここはしょくいんしつです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ここ = di sini; 職員室 (しょくいんしつ) = ruang guru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ここは [nama tempat] です — Menyebutkan tempat. ここ + は + [nama tempat/fasilitas] + です。ここ menunjuk tempat dekat pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ここ",
+          "kana": "ここ",
+          "meaning": "di sini"
+        },
+        {
+          "kanji": "職員室",
+          "kana": "しょくいんしつ",
+          "meaning": "ruang guru"
+        }
+      ]
+    },
+    {
+      "id": "b3-002",
+      "patternKey": "koko-wa-tempat",
+      "prompt": "Ruang rapat ada di situ.",
+      "answer": "そこは会議室です。",
+      "accepted": [
+        "そこはかいぎしつです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: そこ = di situ; 会議室 (かいぎしつ) = ruang rapat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ここは [nama tempat] です — Menyebutkan tempat. ここ + は + [nama tempat/fasilitas] + です。ここ menunjuk tempat dekat pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "そこ",
+          "kana": "そこ",
+          "meaning": "di situ"
+        },
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        }
+      ]
+    },
+    {
+      "id": "b3-003",
+      "patternKey": "koko-wa-tempat",
+      "prompt": "Tempat parkir ada di sana.",
+      "answer": "あそこは駐車場です。",
+      "accepted": [
+        "あそこはちゅうしゃじょうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: あそこ = di sana; 駐車場 (ちゅうしゃじょう) = tempat parkir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ここは [nama tempat] です — Menyebutkan tempat. ここ + は + [nama tempat/fasilitas] + です。ここ menunjuk tempat dekat pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "あそこ",
+          "kana": "あそこ",
+          "meaning": "di sana"
+        },
+        {
+          "kanji": "駐車場",
+          "kana": "ちゅうしゃじょう",
+          "meaning": "tempat parkir"
+        }
+      ]
+    },
+    {
+      "id": "b3-004",
+      "patternKey": "koko-wa-tempat",
+      "prompt": "Kantin sekolah ada di sini.",
+      "answer": "ここは学校の食堂です。",
+      "accepted": [
+        "ここはがっこうのしょくどうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; 食堂 (しょくどう) = kantin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ここは [nama tempat] です — Menyebutkan tempat. ここ + は + [nama tempat/fasilitas] + です。ここ menunjuk tempat dekat pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "食堂",
+          "kana": "しょくどう",
+          "meaning": "kantin"
+        }
+      ]
+    },
+    {
+      "id": "b3-005",
+      "patternKey": "koko-wa-tempat",
+      "prompt": "Kantor sekolah ada di situ.",
+      "answer": "そこは学校の事務所です。",
+      "accepted": [
+        "そこはがっこうのじむしょです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 事務所 (じむしょ) = kantor; 学校 (がっこう) = sekolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ここは [nama tempat] です — Menyebutkan tempat. ここ + は + [nama tempat/fasilitas] + です。ここ menunjuk tempat dekat pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "事務所",
+          "kana": "じむしょ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        }
+      ]
+    },
+    {
+      "id": "b3-006",
+      "patternKey": "tempat-wa-koko",
+      "prompt": "Kantin ada di sini.",
+      "answer": "食堂はここです。",
+      "accepted": [
+        "しょくどうはここです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食堂 (しょくどう) = kantin; ここ = di sini."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi. [Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。Pertanyaan umum: [N] + は + どこですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食堂",
+          "kana": "しょくどう",
+          "meaning": "kantin"
+        },
+        {
+          "kanji": "ここ",
+          "kana": "ここ",
+          "meaning": "di sini"
+        }
+      ]
+    },
+    {
+      "id": "b3-007",
+      "patternKey": "tempat-wa-koko",
+      "prompt": "Ruang guru sekolah ada di mana?",
+      "answer": "学校の職員室はどこですか。",
+      "accepted": [
+        "がっこうのしょくいんしつはどこですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 職員室 (しょくいんしつ) = ruang guru; どこ = di mana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi. [Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。Pertanyaan umum: [N] + は + どこですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "職員室",
+          "kana": "しょくいんしつ",
+          "meaning": "ruang guru"
+        },
+        {
+          "kanji": "どこ",
+          "kana": "どこ",
+          "meaning": "di mana"
+        }
+      ]
+    },
+    {
+      "id": "b3-008",
+      "patternKey": "tempat-wa-koko",
+      "prompt": "Kamar mandi ada di situ.",
+      "answer": "お手洗いはそこです。",
+      "accepted": [
+        "おてあらいはそこです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お手洗い (おてあらい) = kamar mandi; そこ = di situ."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi. [Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。Pertanyaan umum: [N] + は + どこですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お手洗い",
+          "kana": "おてあらい",
+          "meaning": "kamar mandi"
+        },
+        {
+          "kanji": "そこ",
+          "kana": "そこ",
+          "meaning": "di situ"
+        }
+      ]
+    },
+    {
+      "id": "b3-009",
+      "patternKey": "tempat-wa-koko",
+      "prompt": "Di mana letak tempat parkir sekolah?",
+      "answer": "学校の駐車場はどこですか。",
+      "accepted": [
+        "がっこうのちゅうしゃじょうはどこですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駐車場 (ちゅうしゃじょう) = tempat parkir; 学校 (がっこう) = sekolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi. [Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。Pertanyaan umum: [N] + は + どこですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駐車場",
+          "kana": "ちゅうしゃじょう",
+          "meaning": "tempat parkir"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        }
+      ]
+    },
+    {
+      "id": "b3-010",
+      "patternKey": "tempat-wa-koko",
+      "prompt": "Di mana ruang rapat?",
+      "answer": "会議室はどこですか。",
+      "accepted": [
+        "かいぎしつはどこですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議室 (かいぎしつ) = ruang rapat; どこ = di mana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi. [Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。Pertanyaan umum: [N] + は + どこですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        },
+        {
+          "kanji": "どこ",
+          "kana": "どこ",
+          "meaning": "di mana"
+        }
+      ]
+    },
+    {
+      "id": "b3-011",
+      "patternKey": "tempat-wa-lokasi",
+      "prompt": "Di lantai tiga ada telepon.",
+      "answer": "電話は三階です。",
+      "accepted": [
+        "でんわはさんがいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電話 (でんわ) = telepon; 三階 (さんがい) = lantai tiga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi. [Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "三階",
+          "kana": "さんがい",
+          "meaning": "lantai tiga"
+        }
+      ]
+    },
+    {
+      "id": "b3-012",
+      "patternKey": "tempat-wa-lokasi",
+      "prompt": "Ruang rapat ada di lantai empat.",
+      "answer": "会議室は四階です。",
+      "accepted": [
+        "かいぎしつはよんかいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議室 (かいぎしつ) = ruang rapat; 四階 (よんかい) = lantai empat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi. [Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        },
+        {
+          "kanji": "四階",
+          "kana": "よんかい",
+          "meaning": "lantai empat"
+        }
+      ]
+    },
+    {
+      "id": "b3-013",
+      "patternKey": "tempat-wa-lokasi",
+      "prompt": "Ruang guru ada di lantai lima.",
+      "answer": "職員室は五階です。",
+      "accepted": [
+        "しょくいんしつはごかいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 職員室 (しょくいんしつ) = ruang guru; 五階 (ごかい) = lantai lima."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi. [Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "職員室",
+          "kana": "しょくいんしつ",
+          "meaning": "ruang guru"
+        },
+        {
+          "kanji": "五階",
+          "kana": "ごかい",
+          "meaning": "lantai lima"
+        }
+      ]
+    },
+    {
+      "id": "b3-014",
+      "patternKey": "tempat-wa-lokasi",
+      "prompt": "Kantin ada di lantai satu.",
+      "answer": "食堂は一階です。",
+      "accepted": [
+        "しょくどうはいっかいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食堂 (しょくどう) = kantin; 一階 (いっかい) = lantai satu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi. [Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食堂",
+          "kana": "しょくどう",
+          "meaning": "kantin"
+        },
+        {
+          "kanji": "一階",
+          "kana": "いっかい",
+          "meaning": "lantai satu"
+        }
+      ]
+    },
+    {
+      "id": "b3-015",
+      "patternKey": "tempat-wa-lokasi",
+      "prompt": "Ruang musik ada di lantai dua.",
+      "answer": "音楽室は二階です。",
+      "accepted": [
+        "おんがくしつはにかいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 音楽室 (おんがくしつ) = ruang musik; 二階 (にかい) = lantai dua."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi. [Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "音楽室",
+          "kana": "おんがくしつ",
+          "meaning": "ruang musik"
+        },
+        {
+          "kanji": "二階",
+          "kana": "にかい",
+          "meaning": "lantai dua"
+        }
+      ]
+    },
+    {
+      "id": "b3-016",
+      "patternKey": "sopan-kotchi",
+      "prompt": "Ruang guru ada di sebelah situ.",
+      "answer": "職員室はそちらです。",
+      "accepted": [
+        "しょくいんしつはそちらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 職員室 (しょくいんしつ) = ruang guru; そちら = sebelah situ."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan. [Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "職員室",
+          "kana": "しょくいんしつ",
+          "meaning": "ruang guru"
+        },
+        {
+          "kanji": "そちら",
+          "kana": "そちら",
+          "meaning": "sebelah situ"
+        }
+      ]
+    },
+    {
+      "id": "b3-017",
+      "patternKey": "sopan-kotchi",
+      "prompt": "Kantin sekolah ada di sebelah sini.",
+      "answer": "学校の食堂はこちらです。",
+      "accepted": [
+        "がっこうのしょくどうはこちらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食堂 (しょくどう) = kantin; こちら = sebelah sini."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan. [Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食堂",
+          "kana": "しょくどう",
+          "meaning": "kantin"
+        },
+        {
+          "kanji": "こちら",
+          "kana": "こちら",
+          "meaning": "sebelah sini"
+        }
+      ]
+    },
+    {
+      "id": "b3-018",
+      "patternKey": "sopan-kotchi",
+      "prompt": "Di sebelah sana ada tempat parkir.",
+      "answer": "駐車場はあちらです。",
+      "accepted": [
+        "ちゅうしゃじょうはあちらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駐車場 (ちゅうしゃじょう) = tempat parkir; あちら = sebelah sana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan. [Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駐車場",
+          "kana": "ちゅうしゃじょう",
+          "meaning": "tempat parkir"
+        },
+        {
+          "kanji": "あちら",
+          "kana": "あちら",
+          "meaning": "sebelah sana"
+        }
+      ]
+    },
+    {
+      "id": "b3-019",
+      "patternKey": "sopan-kotchi",
+      "prompt": "Ruang rapat sekolah ada di sebelah situ.",
+      "answer": "学校の会議室はそちらです。",
+      "accepted": [
+        "がっこうのかいぎしつはそちらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議室 (かいぎしつ) = ruang rapat; そちら = sebelah situ."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan. [Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        },
+        {
+          "kanji": "そちら",
+          "kana": "そちら",
+          "meaning": "sebelah situ"
+        }
+      ]
+    },
+    {
+      "id": "b3-020",
+      "patternKey": "sopan-kotchi",
+      "prompt": "Kantor sekolah ada di sebelah sana.",
+      "answer": "事務所はあちらです。",
+      "accepted": [
+        "じむしょはあちらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 事務所 (じむしょ) = kantor; あちら = sebelah sana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan. [Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "事務所",
+          "kana": "じむしょ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "あちら",
+          "kana": "あちら",
+          "meaning": "sebelah sana"
+        }
+      ]
+    },
+    {
+      "id": "b3-021",
+      "patternKey": "dokono",
+      "prompt": "Jam tangan ini buatan negara mana?",
+      "answer": "この腕時計はどこの腕時計ですか。",
+      "accepted": [
+        "このうでどけいはどこのうでどけいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 腕時計 (うでどけい) = jam tangan; どこの = buatan negara mana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal. Pertanyaan: [N] + は + どこの + N ですか。Jawaban: [N] + は + [negara/perusahaan] + です。どこの = dari negara/perusahaan mana."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "腕時計",
+          "kana": "うでどけい",
+          "meaning": "jam tangan"
+        },
+        {
+          "kanji": "どこの",
+          "kana": "どこの",
+          "meaning": "buatan negara mana"
+        }
+      ]
+    },
+    {
+      "id": "b3-022",
+      "patternKey": "dokono",
+      "prompt": "Apakah kamera itu buatan Jerman?",
+      "answer": "はい、あれはドイツのカメラです。",
+      "accepted": [
+        "はい、あれはどいつのかめらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カメラ = kamera; ドイツ = Jerman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal. Pertanyaan: [N] + は + どこの + N ですか。Jawaban: [N] + は + [negara/perusahaan] + です。どこの = dari negara/perusahaan mana."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        },
+        {
+          "kanji": "ドイツ",
+          "kana": "ドイツ",
+          "meaning": "Jerman"
+        }
+      ]
+    },
+    {
+      "id": "b3-023",
+      "patternKey": "dokono",
+      "prompt": "Dari negara mana tas ini?",
+      "answer": "この鞄はどこの鞄ですか。",
+      "accepted": [
+        "このかばんはどこのかばんですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鞄 (かばん) = tas; どこの = buatan negara mana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal. Pertanyaan: [N] + は + どこの + N ですか。Jawaban: [N] + は + [negara/perusahaan] + です。どこの = dari negara/perusahaan mana."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "どこの",
+          "kana": "どこの",
+          "meaning": "buatan negara mana"
+        }
+      ]
+    },
+    {
+      "id": "b3-024",
+      "patternKey": "dokono",
+      "prompt": "Sepatu ini buatan Spanyol.",
+      "answer": "この靴はスペインのです。",
+      "accepted": [
+        "このくつはすぺいんのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 靴 (くつ) = sepatu; スペイン = Spanyol."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal. Pertanyaan: [N] + は + どこの + N ですか。Jawaban: [N] + は + [negara/perusahaan] + です。どこの = dari negara/perusahaan mana."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "スペイン",
+          "kana": "スペイン",
+          "meaning": "Spanyol"
+        }
+      ]
+    },
+    {
+      "id": "b3-025",
+      "patternKey": "dokono",
+      "prompt": "Apakah jam tangan ini buatan Swiss?",
+      "answer": "この腕時計はスイスのですか。",
+      "accepted": [
+        "このうでどけいはすいすのですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 腕時計 (うでどけい) = jam tangan; スイス = Swiss."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal. Pertanyaan: [N] + は + どこの + N ですか。Jawaban: [N] + は + [negara/perusahaan] + です。どこの = dari negara/perusahaan mana."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "腕時計",
+          "kana": "うでどけい",
+          "meaning": "jam tangan"
+        },
+        {
+          "kanji": "スイス",
+          "kana": "スイス",
+          "meaning": "Swiss"
+        }
+      ]
+    },
+    {
+      "id": "b3-026",
+      "patternKey": "asal-no",
+      "prompt": "Ini kamera dari Jepang.",
+      "answer": "これは日本のカメラです。",
+      "accepted": [
+        "これはにほんのかめらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本 (にほん) = Jepang; カメラ = kamera."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（asal atau tempat pembuatan） — Menyebutkan asal benda. [Negara/tempat asal] + の + [produk/benda]。Contoh: 日本 + の + 車。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本",
+          "kana": "にほん",
+          "meaning": "Jepang"
+        },
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        }
+      ]
+    },
+    {
+      "id": "b3-027",
+      "patternKey": "asal-no",
+      "prompt": "Ini sepatu dari Korea.",
+      "answer": "これは韓国の靴です。",
+      "accepted": [
+        "これはかんこくのくつです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 韓国 (かんこく) = Korea; 靴 (くつ) = sepatu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（asal atau tempat pembuatan） — Menyebutkan asal benda. [Negara/tempat asal] + の + [produk/benda]。Contoh: 日本 + の + 車。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "韓国",
+          "kana": "かんこく",
+          "meaning": "Korea"
+        },
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        }
+      ]
+    },
+    {
+      "id": "b3-028",
+      "patternKey": "asal-no",
+      "prompt": "Mobil itu buatan Jerman.",
+      "answer": "あれはドイツの車です。",
+      "accepted": [
+        "あれはどいつのくるまです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ドイツ = Jerman; 車 (くるま) = mobil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（asal atau tempat pembuatan） — Menyebutkan asal benda. [Negara/tempat asal] + の + [produk/benda]。Contoh: 日本 + の + 車。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ドイツ",
+          "kana": "ドイツ",
+          "meaning": "Jerman"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        }
+      ]
+    },
+    {
+      "id": "b3-029",
+      "patternKey": "asal-no",
+      "prompt": "Itu kamera buatan Prancis.",
+      "answer": "あれはフランスのカメラです。",
+      "accepted": [
+        "あれはふらんすのかめらです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: フランス = Prancis; カメラ = kamera."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（asal atau tempat pembuatan） — Menyebutkan asal benda. [Negara/tempat asal] + の + [produk/benda]。Contoh: 日本 + の + 車。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "フランス",
+          "kana": "フランス",
+          "meaning": "Prancis"
+        },
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        }
+      ]
+    },
+    {
+      "id": "b3-030",
+      "patternKey": "asal-no",
+      "prompt": "Tas ini buatan Vietnam.",
+      "answer": "この鞄はベトナムの鞄です。",
+      "accepted": [
+        "このかばんはべとなむのかばんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鞄 (かばん) = tas; ベトナム = Vietnam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（asal atau tempat pembuatan） — Menyebutkan asal benda. [Negara/tempat asal] + の + [produk/benda]。Contoh: 日本 + の + 車。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "ベトナム",
+          "kana": "ベトナム",
+          "meaning": "Vietnam"
+        }
+      ]
+    },
+    {
+      "id": "b3-031",
+      "patternKey": "ikura",
+      "prompt": "Berapa harga tas sekolah ini?",
+      "answer": "この学校の鞄はいくらですか。",
+      "accepted": [
+        "このがっこうのかばんはいくらですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鞄 (かばん) = tas; 学校 (がっこう) = sekolah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga. Pertanyaan: [Barang] + は + いくら + ですか。Jawaban: [Barang] + は + [angka] + 円（えん）+ です。Untuk menunjuk barang: この／その／あの + N + は + いくらですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        }
+      ]
+    },
+    {
+      "id": "b3-032",
+      "patternKey": "ikura",
+      "prompt": "Tas itu harganya delapan ribu yen.",
+      "answer": "そのかばんは八千円です。",
+      "accepted": [
+        "そのかばんははっせんえんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: かばん = tas; 八千円 (はっせんえん) = delapan ribu yen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga. Pertanyaan: [Barang] + は + いくら + ですか。Jawaban: [Barang] + は + [angka] + 円（えん）+ です。Untuk menunjuk barang: この／その／あの + N + は + いくらですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "かばん",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "八千円",
+          "kana": "はっせんえん",
+          "meaning": "delapan ribu yen"
+        }
+      ]
+    },
+    {
+      "id": "b3-033",
+      "patternKey": "ikura",
+      "prompt": "Kamera ini harganya dua puluh lima ribu yen.",
+      "answer": "このカメラは二万五千円です。",
+      "accepted": [
+        "このかめらはにまんごせんえんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カメラ = kamera; 二万五千円 (にまんごせんえん) = dua puluh lima ribu yen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga. Pertanyaan: [Barang] + は + いくら + ですか。Jawaban: [Barang] + は + [angka] + 円（えん）+ です。Untuk menunjuk barang: この／その／あの + N + は + いくらですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        },
+        {
+          "kanji": "二万五千円",
+          "kana": "にまんごせんえん",
+          "meaning": "dua puluh lima ribu yen"
+        }
+      ]
+    },
+    {
+      "id": "b3-034",
+      "patternKey": "ikura",
+      "prompt": "Berapa harga kamera itu?",
+      "answer": "あのカメラはいくらですか。",
+      "accepted": [
+        "あのかめらはいくらですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カメラ = kamera; いくら = berapa harga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga. Pertanyaan: [Barang] + は + いくら + ですか。Jawaban: [Barang] + は + [angka] + 円（えん）+ です。Untuk menunjuk barang: この／その／あの + N + は + いくらですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        },
+        {
+          "kanji": "いくら",
+          "kana": "いくら",
+          "meaning": "berapa harga"
+        }
+      ]
+    },
+    {
+      "id": "b3-035",
+      "patternKey": "ikura",
+      "prompt": "Tiket ini harganya seribu lima ratus yen.",
+      "answer": "この切符は千円五百円です。",
+      "accepted": [
+        "このきっぷはせんえんごひゃくえんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 切符 (きっぷ) = tiket; 千円五百円 (せんえんごひゃくえん) = seribu lima ratus yen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga. Pertanyaan: [Barang] + は + いくら + ですか。Jawaban: [Barang] + は + [angka] + 円（えん）+ です。Untuk menunjuk barang: この／その／あの + N + は + いくらですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "切符",
+          "kana": "きっぷ",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "千円五百円",
+          "kana": "せんえんごひゃくえん",
+          "meaning": "seribu lima ratus yen"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 16,
+  "title": "Urutan Kegiatan dan Penghubung",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "te-te-rangkaian": 6,
+      "te-kara": 6,
+      "ks-te-renzoku": 6,
+      "wa-ga-ks": 6,
+      "te-riyuu": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "te-te-rangkaian",
+      "label": "Vて、Vて、～（rangkaian kegiatan）",
+      "grammarIndex": 0,
+      "sourcePattern": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3"
+    },
+    {
+      "key": "te-kara",
+      "label": "V1てから V2",
+      "grammarIndex": 1,
+      "sourcePattern": "V1てから V2 — Setelah menyelesaikan V1, kemudian melakukan V2"
+    },
+    {
+      "key": "ks-te-renzoku",
+      "label": "KS くて／で／N で",
+      "grammarIndex": 2,
+      "sourcePattern": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan ..."
+    },
+    {
+      "key": "wa-ga-ks",
+      "label": "KB1 は KB2 が Aです",
+      "grammarIndex": 3,
+      "sourcePattern": "KB1 は KB2 が A です — Kalau mengenai KB1, KB2-nya bersifat ..."
+    },
+    {
+      "key": "te-riyuu",
+      "label": "Pengayaan: Vて、～（alasan/reaksi）",
+      "grammarIndex": 4,
+      "sourcePattern": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b16-001",
+      "patternKey": "te-te-rangkaian",
+      "prompt": "Pagi ini saya minum kopi, membaca koran, lalu keluar rumah.",
+      "answer": "今朝コーヒーを飲んで、新聞を読んで、家を出ました。",
+      "accepted": [
+        "けさこーひーをのんで、しんぶんをよんで、いえをでました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今朝 (けさ) = pagi ini; 新聞 (しんぶん) = koran; 飲みます (のみます) = minum; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3. kata kerja 1 bentuk て + kata kerja 2 bentuk て + kata kerja 3 (bentuk sesuai waktu/jenis kalimat)。Kata kerja terakhir menentukan bentuk sopan/lampau kalimat; kata kerja sebelumnya tetap berbentuk て."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今朝",
+          "kana": "けさ",
+          "meaning": "pagi ini"
+        },
+        {
+          "kanji": "新聞",
+          "kana": "しんぶん",
+          "meaning": "koran"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b16-002",
+      "patternKey": "te-te-rangkaian",
+      "prompt": "Tadi malam saya bertemu teman, menonton film, lalu makan malam.",
+      "answer": "ゆうべ友達に会って、映画を見て、晩ご飯を食べました。",
+      "accepted": [
+        "ゆうべともだちにあって、えいがをみて、ばんごはんをたべました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ゆうべ = tadi malam; 友達 (ともだち) = teman; 映画 (えいが) = film; 晩ご飯 (ばんごはん) = makan malam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3. kata kerja 1 bentuk て + kata kerja 2 bentuk て + kata kerja 3 (bentuk sesuai waktu/jenis kalimat)。Kata kerja terakhir menentukan bentuk sopan/lampau kalimat; kata kerja sebelumnya tetap berbentuk て."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ゆうべ",
+          "kana": "ゆうべ",
+          "meaning": "tadi malam"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        }
+      ]
+    },
+    {
+      "id": "b16-003",
+      "patternKey": "te-te-rangkaian",
+      "prompt": "Akhir pekan saya membersihkan kamar, mencuci pakaian, lalu pergi belanja.",
+      "answer": "週末は部屋を掃除して、洗濯して、買い物に行きます。",
+      "accepted": [
+        "しゅうまつはへやをそうじして、せんたくして、かいものにいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 掃除 (そうじ) = bersih-bersih; 洗濯 (せんたく) = mencuci pakaian; 買い物 (かいもの) = belanja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3. kata kerja 1 bentuk て + kata kerja 2 bentuk て + kata kerja 3 (bentuk sesuai waktu/jenis kalimat)。Kata kerja terakhir menentukan bentuk sopan/lampau kalimat; kata kerja sebelumnya tetap berbentuk て."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "掃除",
+          "kana": "そうじ",
+          "meaning": "bersih-bersih"
+        },
+        {
+          "kanji": "洗濯",
+          "kana": "せんたく",
+          "meaning": "mencuci pakaian"
+        },
+        {
+          "kanji": "買い物",
+          "kana": "かいもの",
+          "meaning": "belanja"
+        }
+      ]
+    },
+    {
+      "id": "b16-004",
+      "patternKey": "te-te-rangkaian",
+      "prompt": "Saya pulang dari sekolah, mengerjakan PR, lalu mandi.",
+      "answer": "学校から帰って、宿題をして、お風呂に入ります。",
+      "accepted": [
+        "がっこうからかえって、しゅくだいをして、おふろにはいります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; 帰ります (かえります) = pulang; 宿題 (しゅくだい) = PR; お風呂 (おふろ) = bak mandi/mandi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3. kata kerja 1 bentuk て + kata kerja 2 bentuk て + kata kerja 3 (bentuk sesuai waktu/jenis kalimat)。Kata kerja terakhir menentukan bentuk sopan/lampau kalimat; kata kerja sebelumnya tetap berbentuk て."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "お風呂",
+          "kana": "おふろ",
+          "meaning": "bak mandi/mandi"
+        }
+      ]
+    },
+    {
+      "id": "b16-005",
+      "patternKey": "te-te-rangkaian",
+      "prompt": "Pagi ini saya bangun jam enam, jalan-jalan dengan anjing, lalu sarapan.",
+      "answer": "今朝六時に起きて、犬と散歩して、朝ご飯を食べました。",
+      "accepted": [
+        "けさろくじにおきて、いぬとさんぽして、あさごはんをたべました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 六時 (ろくじ) = jam enam; 犬 (いぬ) = anjing; 散歩 (さんぽ) = jalan-jalan; 朝ご飯 (あさごはん) = sarapan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3. kata kerja 1 bentuk て + kata kerja 2 bentuk て + kata kerja 3 (bentuk sesuai waktu/jenis kalimat)。Kata kerja terakhir menentukan bentuk sopan/lampau kalimat; kata kerja sebelumnya tetap berbentuk て."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "六時",
+          "kana": "ろくじ",
+          "meaning": "jam enam"
+        },
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "散歩",
+          "kana": "さんぽ",
+          "meaning": "jalan-jalan"
+        },
+        {
+          "kanji": "朝ご飯",
+          "kana": "あさごはん",
+          "meaning": "sarapan"
+        }
+      ]
+    },
+    {
+      "id": "b16-006",
+      "patternKey": "te-te-rangkaian",
+      "prompt": "Kemarin saya pulang ke rumah, merapikan kamar, lalu beristirahat santai.",
+      "answer": "昨日は家に帰って、部屋を片づけて、ゆっくり休みました。",
+      "accepted": [
+        "きのうはいえにかえって、へやをかたづけて、ゆっくりやすみました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 片づけます (かたづけます) = merapikan; 休みます (やすみます) = beristirahat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3. kata kerja 1 bentuk て + kata kerja 2 bentuk て + kata kerja 3 (bentuk sesuai waktu/jenis kalimat)。Kata kerja terakhir menentukan bentuk sopan/lampau kalimat; kata kerja sebelumnya tetap berbentuk て."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "片づけます",
+          "kana": "かたづけます",
+          "meaning": "merapikan"
+        },
+        {
+          "kanji": "休みます",
+          "kana": "やすみます",
+          "meaning": "beristirahat"
+        }
+      ]
+    },
+    {
+      "id": "b16-007",
+      "patternKey": "te-kara",
+      "prompt": "Saya tidur setelah menyikat gigi.",
+      "answer": "歯を磨いてから、寝ます。",
+      "accepted": [
+        "はをみがいてから、ねます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 歯 (は) = gigi; 磨きます (みがきます) = menyikat; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V1てから V2 — Setelah menyelesaikan V1, kemudian melakukan V2. kata kerja 1 bentuk て + から + kata kerja 2 (bentuk sesuai waktu/jenis kalimat)。V1 harus selesai lebih dahulu sebelum V2 dilakukan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "歯",
+          "kana": "は",
+          "meaning": "gigi"
+        },
+        {
+          "kanji": "磨きます",
+          "kana": "みがきます",
+          "meaning": "menyikat"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b16-008",
+      "patternKey": "te-kara",
+      "prompt": "Saya makan malam setelah mandi.",
+      "answer": "お風呂に入ってから、晩ご飯を食べます。",
+      "accepted": [
+        "おふろにはいってから、ばんごはんをたべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お風呂 (おふろ) = bak mandi/mandi; 晩ご飯 (ばんごはん) = makan malam; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V1てから V2 — Setelah menyelesaikan V1, kemudian melakukan V2. kata kerja 1 bentuk て + から + kata kerja 2 (bentuk sesuai waktu/jenis kalimat)。V1 harus selesai lebih dahulu sebelum V2 dilakukan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お風呂",
+          "kana": "おふろ",
+          "meaning": "bak mandi/mandi"
+        },
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b16-009",
+      "patternKey": "te-kara",
+      "prompt": "Saya pergi keluar setelah istirahat sebentar.",
+      "answer": "少し休んでから、出かけます。",
+      "accepted": [
+        "すこしやすんでから、でかけます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 少し (すこし) = sebentar/sedikit; 休みます (やすみます) = beristirahat; 出かけます (でかけます) = pergi keluar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V1てから V2 — Setelah menyelesaikan V1, kemudian melakukan V2. kata kerja 1 bentuk て + から + kata kerja 2 (bentuk sesuai waktu/jenis kalimat)。V1 harus selesai lebih dahulu sebelum V2 dilakukan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sebentar/sedikit"
+        },
+        {
+          "kanji": "休みます",
+          "kana": "やすみます",
+          "meaning": "beristirahat"
+        },
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "pergi keluar"
+        }
+      ]
+    },
+    {
+      "id": "b16-010",
+      "patternKey": "te-kara",
+      "prompt": "Setelah tiba di Osaka naik Shinkansen, saya pergi ke hotel.",
+      "answer": "新幹線で大阪に着いてから、ホテルへ行きます。",
+      "accepted": [
+        "しんかんせんでおおさかについてから、ほてるへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新幹線 (しんかんせん) = kereta Shinkansen; 大阪 (おおさか) = Osaka; 着きます (つきます) = tiba; ホテル = hotel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V1てから V2 — Setelah menyelesaikan V1, kemudian melakukan V2. kata kerja 1 bentuk て + から + kata kerja 2 (bentuk sesuai waktu/jenis kalimat)。V1 harus selesai lebih dahulu sebelum V2 dilakukan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新幹線",
+          "kana": "しんかんせん",
+          "meaning": "kereta Shinkansen"
+        },
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        },
+        {
+          "kanji": "着きます",
+          "kana": "つきます",
+          "meaning": "tiba"
+        },
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        }
+      ]
+    },
+    {
+      "id": "b16-011",
+      "patternKey": "te-kara",
+      "prompt": "Saya tidur setelah minum obat.",
+      "answer": "薬を飲んでから、寝ました。",
+      "accepted": [
+        "くすりをのんでから、ねました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V1てから V2 — Setelah menyelesaikan V1, kemudian melakukan V2. kata kerja 1 bentuk て + から + kata kerja 2 (bentuk sesuai waktu/jenis kalimat)。V1 harus selesai lebih dahulu sebelum V2 dilakukan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b16-012",
+      "patternKey": "te-kara",
+      "prompt": "Saya menulis balasan setelah membaca email.",
+      "answer": "メールを読んでから、返事を書きます。",
+      "accepted": [
+        "めーるをよんでから、へんじをかきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: メール = email; 返事 (へんじ) = balasan; 書きます (かきます) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V1てから V2 — Setelah menyelesaikan V1, kemudian melakukan V2. kata kerja 1 bentuk て + から + kata kerja 2 (bentuk sesuai waktu/jenis kalimat)。V1 harus selesai lebih dahulu sebelum V2 dilakukan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        },
+        {
+          "kanji": "返事",
+          "kana": "へんじ",
+          "meaning": "balasan"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b16-013",
+      "patternKey": "ks-te-renzoku",
+      "prompt": "Kamar saya sempit dan gelap.",
+      "answer": "私の部屋は狭くて、暗いです。",
+      "accepted": [
+        "わたしのへやはせまくて、くらいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 狭い (せまい) = sempit; 暗い (くらい) = gelap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan .... [KS-i]: hilangkan い + くて (高い→高くて)。[KS-na]: hilangkan な + で (静かな→静かで)。Kata benda: N + で。Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "狭い",
+          "kana": "せまい",
+          "meaning": "sempit"
+        },
+        {
+          "kanji": "暗い",
+          "kana": "くらい",
+          "meaning": "gelap"
+        }
+      ]
+    },
+    {
+      "id": "b16-014",
+      "patternKey": "ks-te-renzoku",
+      "prompt": "Restoran ini populer dan selalu ramai.",
+      "answer": "このレストランは人気で、いつもにぎやかです。",
+      "accepted": [
+        "このれすとらんはにんきで、いつもにぎやかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 人気 (にんき) = populer; にぎやか = ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan .... [KS-i]: hilangkan い + くて (高い→高くて)。[KS-na]: hilangkan な + で (静かな→静かで)。Kata benda: N + で。Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "人気",
+          "kana": "にんき",
+          "meaning": "populer"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "ramai"
+        }
+      ]
+    },
+    {
+      "id": "b16-015",
+      "patternKey": "ks-te-renzoku",
+      "prompt": "Kota saya kecil dan sangat praktis.",
+      "answer": "私の町は小さくて、とても便利です。",
+      "accepted": [
+        "わたしのまちはちいさくて、とてもべんりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 小さい (ちいさい) = kecil; 便利 (べんり) = praktis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan .... [KS-i]: hilangkan い + くて (高い→高くて)。[KS-na]: hilangkan な + で (静かな→静かで)。Kata benda: N + で。Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "便利",
+          "kana": "べんり",
+          "meaning": "praktis"
+        }
+      ]
+    },
+    {
+      "id": "b16-016",
+      "patternKey": "ks-te-renzoku",
+      "prompt": "Kakak laki-laki saya karyawan perusahaan dan kakak perempuan saya perawat.",
+      "answer": "兄は会社員で、姉は看護師です。",
+      "accepted": [
+        "あにはかいしゃいんで、あねはかんごしです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 会社員 (かいしゃいん) = karyawan perusahaan; 姉 (あね) = kakak perempuan; 看護師 (かんごし) = perawat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan .... [KS-i]: hilangkan い + くて (高い→高くて)。[KS-na]: hilangkan な + で (静かな→静かで)。Kata benda: N + で。Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "会社員",
+          "kana": "かいしゃいん",
+          "meaning": "karyawan perusahaan"
+        },
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "看護師",
+          "kana": "かんごし",
+          "meaning": "perawat"
+        }
+      ]
+    },
+    {
+      "id": "b16-017",
+      "patternKey": "ks-te-renzoku",
+      "prompt": "Dekat stasiun praktis dan ramai.",
+      "answer": "駅の近くは便利で、にぎやかです。",
+      "accepted": [
+        "えきのちかくはべんりで、にぎやかです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 近く (ちかく) = dekat; 便利 (べんり) = praktis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan .... [KS-i]: hilangkan い + くて (高い→高くて)。[KS-na]: hilangkan な + で (静かな→静かで)。Kata benda: N + で。Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "便利",
+          "kana": "べんり",
+          "meaning": "praktis"
+        }
+      ]
+    },
+    {
+      "id": "b16-018",
+      "patternKey": "ks-te-renzoku",
+      "prompt": "Guru bahasa Jepang saya baik hati dan lucu.",
+      "answer": "日本語の先生は優しくて、おもしろいです。",
+      "accepted": [
+        "にほんごのせんせいはやさしくて、おもしろいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 先生 (せんせい) = guru; 優しい (やさしい) = baik hati; おもしろい = menarik/lucu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan .... [KS-i]: hilangkan い + くて (高い→高くて)。[KS-na]: hilangkan な + で (静かな→静かで)。Kata benda: N + で。Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "優しい",
+          "kana": "やさしい",
+          "meaning": "baik hati"
+        },
+        {
+          "kanji": "おもしろい",
+          "kana": "おもしろい",
+          "meaning": "menarik/lucu"
+        }
+      ]
+    },
+    {
+      "id": "b16-019",
+      "patternKey": "wa-ga-ks",
+      "prompt": "Adik laki-laki saya berbadan pendek.",
+      "answer": "弟は背が低いです。",
+      "accepted": [
+        "おとうとはせがひくいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 背 (せ) = tinggi badan; 低い (ひくい) = rendah/pendek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 が A です — Kalau mengenai KB1, KB2-nya bersifat .... topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。KB1 は KB2 が + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "背",
+          "kana": "せ",
+          "meaning": "tinggi badan"
+        },
+        {
+          "kanji": "低い",
+          "kana": "ひくい",
+          "meaning": "rendah/pendek"
+        }
+      ]
+    },
+    {
+      "id": "b16-020",
+      "patternKey": "wa-ga-ks",
+      "prompt": "Ibu saya rambutnya berwarna putih.",
+      "answer": "私の母は髪が白いです。",
+      "accepted": [
+        "わたしのはははかみがしろいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 髪 (かみ) = rambut; 白い (しろい) = putih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 が A です — Kalau mengenai KB1, KB2-nya bersifat .... topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。KB1 は KB2 が + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "髪",
+          "kana": "かみ",
+          "meaning": "rambut"
+        },
+        {
+          "kanji": "白い",
+          "kana": "しろい",
+          "meaning": "putih"
+        }
+      ]
+    },
+    {
+      "id": "b16-021",
+      "patternKey": "wa-ga-ks",
+      "prompt": "Osaka makanannya enak.",
+      "answer": "大阪は食べ物がおいしいです。",
+      "accepted": [
+        "おおさかはたべものがおいしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大阪 (おおさか) = Osaka; 食べ物 (たべもの) = makanan; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 が A です — Kalau mengenai KB1, KB2-nya bersifat .... topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。KB1 は KB2 が + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        },
+        {
+          "kanji": "食べ物",
+          "kana": "たべもの",
+          "meaning": "makanan"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b16-022",
+      "patternKey": "wa-ga-ks",
+      "prompt": "Toko ini pelayanannya bagus.",
+      "answer": "この店はサービスがいいです。",
+      "accepted": [
+        "このみせはさーびすがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; サービス = layanan; いい = bagus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 が A です — Kalau mengenai KB1, KB2-nya bersifat .... topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。KB1 は KB2 が + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "サービス",
+          "kana": "サービス",
+          "meaning": "layanan"
+        },
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        }
+      ]
+    },
+    {
+      "id": "b16-023",
+      "patternKey": "wa-ga-ks",
+      "prompt": "Kakak laki-laki saya kakinya cepat.",
+      "answer": "私の兄は足が速いです。",
+      "accepted": [
+        "わたしのあにはあしがはやいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 足 (あし) = kaki; 速い (はやい) = cepat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 が A です — Kalau mengenai KB1, KB2-nya bersifat .... topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。KB1 は KB2 が + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "足",
+          "kana": "あし",
+          "meaning": "kaki"
+        },
+        {
+          "kanji": "速い",
+          "kana": "はやい",
+          "meaning": "cepat"
+        }
+      ]
+    },
+    {
+      "id": "b16-024",
+      "patternKey": "wa-ga-ks",
+      "prompt": "Kota ini tamannya banyak.",
+      "answer": "この町は公園が多いです。",
+      "accepted": [
+        "このまちはこうえんがおおいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 公園 (こうえん) = taman; 多い (おおい) = banyak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 が A です — Kalau mengenai KB1, KB2-nya bersifat .... topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。KB1 は KB2 が + [KS-i]／[KS-na] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "多い",
+          "kana": "おおい",
+          "meaning": "banyak"
+        }
+      ]
+    },
+    {
+      "id": "b16-025",
+      "patternKey": "te-riyuu",
+      "prompt": "Kemarin saya begadang semalaman, jadi sangat mengantuk.",
+      "answer": "昨日は徹夜して、とても眠いです。",
+      "accepted": [
+        "きのうはてつやして、とてもねむいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 徹夜 (てつや) = begadang semalaman; 眠い (ねむい) = mengantuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami .... kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "徹夜",
+          "kana": "てつや",
+          "meaning": "begadang semalaman"
+        },
+        {
+          "kanji": "眠い",
+          "kana": "ねむい",
+          "meaning": "mengantuk"
+        }
+      ]
+    },
+    {
+      "id": "b16-026",
+      "patternKey": "te-riyuu",
+      "prompt": "Saya kehilangan dompet dan menjadi kerepotan.",
+      "answer": "財布をなくして、困りました。",
+      "accepted": [
+        "さいふをなくして、こまりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 財布 (さいふ) = dompet; なくします = kehilangan; 困ります (こまります) = kerepotan/mengalami kesulitan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami .... kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "財布",
+          "kana": "さいふ",
+          "meaning": "dompet"
+        },
+        {
+          "kanji": "なくします",
+          "kana": "なくします",
+          "meaning": "kehilangan"
+        },
+        {
+          "kanji": "困ります",
+          "kana": "こまります",
+          "meaning": "kerepotan/mengalami kesulitan"
+        }
+      ]
+    },
+    {
+      "id": "b16-027",
+      "patternKey": "te-riyuu",
+      "prompt": "Saya senang dipuji guru.",
+      "answer": "先生にほめられて、嬉しかったです。",
+      "accepted": [
+        "せんせいにほめられて、うれしかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; ほめます = memuji; 嬉しい (うれしい) = senang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami .... kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "ほめます",
+          "kana": "ほめます",
+          "meaning": "memuji"
+        },
+        {
+          "kanji": "嬉しい",
+          "kana": "うれしい",
+          "meaning": "senang"
+        }
+      ]
+    },
+    {
+      "id": "b16-028",
+      "patternKey": "te-riyuu",
+      "prompt": "Saya tersesat dan terlambat.",
+      "answer": "道に迷って、遅刻しました。",
+      "accepted": [
+        "みちにまよって、ちこくしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalan; 迷います (まよいます) = tersesat; 遅刻 (ちこく) = terlambat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami .... kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "迷います",
+          "kana": "まよいます",
+          "meaning": "tersesat"
+        },
+        {
+          "kanji": "遅刻",
+          "kana": "ちこく",
+          "meaning": "terlambat"
+        }
+      ]
+    },
+    {
+      "id": "b16-029",
+      "patternKey": "te-riyuu",
+      "prompt": "Karena panas, saya membuka jendela.",
+      "answer": "暑くて、窓を開けました。",
+      "accepted": [
+        "あつくて、まどをあけました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 暑い (あつい) = panas; 窓 (まど) = jendela; 開けます (あけます) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami .... kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "暑い",
+          "kana": "あつい",
+          "meaning": "panas"
+        },
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "membuka"
+        }
+      ]
+    },
+    {
+      "id": "b16-030",
+      "patternKey": "te-riyuu",
+      "prompt": "Saya terharu setelah menonton film.",
+      "answer": "映画を見て、感動しました。",
+      "accepted": [
+        "えいがをみて、かんどうしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; 感動 (かんどう) = terharu/tersentuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami .... kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "感動",
+          "kana": "かんどう",
+          "meaning": "terharu/tersentuh"
+        }
+      ]
+    }
+  ]
+}

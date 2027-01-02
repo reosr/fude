@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 82,
+  "title": "Kosakata N3 24: Transportasi, Perjalanan, dan Logistik",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Sarana transportasi dan aturan lalu lintas",
+      "grammarIndex": 0,
+      "sourcePattern": "Sarana transportasi dan aturan lalu lintas"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Pengaturan lalu lintas dan perjalanan kerja",
+      "grammarIndex": 1,
+      "sourcePattern": "Pengaturan lalu lintas dan perjalanan kerja"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Tiket perjalanan dan perpindahan kendaraan",
+      "grammarIndex": 2,
+      "sourcePattern": "Tiket perjalanan dan perpindahan kendaraan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Jadwal kereta dan gangguan layanan",
+      "grammarIndex": 3,
+      "sourcePattern": "Jadwal kereta dan gangguan layanan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Layanan stasiun dan penumpang",
+      "grammarIndex": 4,
+      "sourcePattern": "Layanan stasiun dan penumpang"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Kemacetan jalan raya, kargo, dan logistik",
+      "grammarIndex": 5,
+      "sourcePattern": "Kemacetan jalan raya, kargo, dan logistik"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b82-001",
+      "patternKey": "lesson-0",
+      "prompt": "Biaya transportasi naik, dan orang yang memakai sarana transportasi pun berkurang.",
+      "answer": "交通費が上がり、交通機関を使う人も減った。",
+      "accepted": [
+        "こうつうひがあがり、こうつうきかんをつかうひともへった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 交通費 (こうつうひ) = biaya transportasi; 交通機関 (こうつうきかん) = sarana transportasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 交通機関（こうつうきかん／sarana transportasi）を + 利用する（りようする／menggunakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "交通費",
+          "kana": "こうつうひ",
+          "meaning": "biaya transportasi"
+        },
+        {
+          "kanji": "交通機関",
+          "kana": "こうつうきかん",
+          "meaning": "sarana transportasi"
+        }
+      ]
+    },
+    {
+      "id": "b82-002",
+      "patternKey": "lesson-0",
+      "prompt": "Karena kecelakaan lalu lintas, dia memutuskan mengganti cara bepergiannya.",
+      "answer": "交通事故のため、交通手段を変えることにした。",
+      "accepted": [
+        "こうつうじこのため、こうつうしゅだんをかえることにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 交通事故 (こうつうじこ) = kecelakaan lalu lintas; 交通手段 (こうつうしゅだん) = cara bepergian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 交通機関（こうつうきかん／sarana transportasi）を + 利用する（りようする／menggunakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "交通事故",
+          "kana": "こうつうじこ",
+          "meaning": "kecelakaan lalu lintas"
+        },
+        {
+          "kanji": "交通手段",
+          "kana": "こうつうしゅだん",
+          "meaning": "cara bepergian"
+        }
+      ]
+    },
+    {
+      "id": "b82-003",
+      "patternKey": "lesson-0",
+      "prompt": "Peraturan lalu lintas juga berlaku bagi pengguna sarana transportasi.",
+      "answer": "交通規則は交通機関の利用者にも当てはまる。",
+      "accepted": [
+        "こうつうきそくはこうつうきかんのりようしゃにもあてはまる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 交通規則 (こうつうきそく) = peraturan lalu lintas; 交通機関 (こうつうきかん) = sarana transportasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 交通機関（こうつうきかん／sarana transportasi）を + 利用する（りようする／menggunakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "交通規則",
+          "kana": "こうつうきそく",
+          "meaning": "peraturan lalu lintas"
+        },
+        {
+          "kanji": "交通機関",
+          "kana": "こうつうきかん",
+          "meaning": "sarana transportasi"
+        }
+      ]
+    },
+    {
+      "id": "b82-004",
+      "patternKey": "lesson-1",
+      "prompt": "Dia pergi-pulang kerja naik kereta dengan tiket berlangganan.",
+      "answer": "電車の定期券で通勤している。",
+      "accepted": [
+        "でんしゃのていきけんでつうきんしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 定期券 (ていきけん) = tiket berlangganan; 通勤する (つうきんする) = pergi-pulang kerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 運転手（うんてんしゅ／pengemudi）として + 働く（はたらく／bekerja）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "定期券",
+          "kana": "ていきけん",
+          "meaning": "tiket berlangganan"
+        },
+        {
+          "kanji": "通勤する",
+          "kana": "つうきんする",
+          "meaning": "pergi-pulang kerja"
+        }
+      ]
+    },
+    {
+      "id": "b82-005",
+      "patternKey": "lesson-1",
+      "prompt": "Untuk menjadi pengemudi, dia harus mendapatkan surat izin mengemudi.",
+      "answer": "運転手になるために、運転免許を取らなければならない。",
+      "accepted": [
+        "うんてんしゅになるために、うんてんめんきょをとらなければならない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 運転手 (うんてんしゅ) = pengemudi; 運転免許 (うんてんめんきょ) = surat izin mengemudi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang] は + 運転手（うんてんしゅ／pengemudi）として + 働く（はたらく／bekerja）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "運転手",
+          "kana": "うんてんしゅ",
+          "meaning": "pengemudi"
+        },
+        {
+          "kanji": "運転免許",
+          "kana": "うんてんめんきょ",
+          "meaning": "surat izin mengemudi"
+        }
+      ]
+    },
+    {
+      "id": "b82-006",
+      "patternKey": "lesson-2",
+      "prompt": "Tiket pulang-pergi lebih mahal daripada tiket satu arah.",
+      "answer": "往復の切符より片道の方が高い。",
+      "accepted": [
+        "おうふくのきっぷよりかたみちのほうがたかい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 往復 (おうふく) = pulang-pergi; 片道 (かたみち) = satu arah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penumpang] は + [Kendaraan/jalur asal] から + [Kendaraan/jalur tujuan] に + 乗り換える（のりかえる／berpindah atau berganti kendaraan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "往復",
+          "kana": "おうふく",
+          "meaning": "pulang-pergi"
+        },
+        {
+          "kanji": "片道",
+          "kana": "かたみち",
+          "meaning": "satu arah"
+        }
+      ]
+    },
+    {
+      "id": "b82-007",
+      "patternKey": "lesson-2",
+      "prompt": "Dia memakai tiket beberapa kali perjalanan, tetapi melewati stasiun tujuannya.",
+      "answer": "回数券を使って電車に乗ったが、駅を乗り過ごしてしまった。",
+      "accepted": [
+        "かいすうけんをつかってでんしゃにのったが、えきをのりすごしてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 回数券 (かいすうけん) = tiket beberapa kali perjalanan; 乗り過ごす (のりすごす) = melewati tujuan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penumpang] は + [Kendaraan/jalur asal] から + [Kendaraan/jalur tujuan] に + 乗り換える（のりかえる／berpindah atau berganti kendaraan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "回数券",
+          "kana": "かいすうけん",
+          "meaning": "tiket beberapa kali perjalanan"
+        },
+        {
+          "kanji": "乗り過ごす",
+          "kana": "のりすごす",
+          "meaning": "melewati tujuan"
+        }
+      ]
+    },
+    {
+      "id": "b82-008",
+      "patternKey": "lesson-2",
+      "prompt": "Perjalanan pulang-pergi itu membutuhkan satu kali perpindahan kendaraan.",
+      "answer": "往復の途中で一度乗り換えが必要だ。",
+      "accepted": [
+        "おうふくのとちゅうでいちどのりかえがひつようだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 往復 (おうふく) = pulang-pergi; 乗り換え (のりかえ) = perpindahan kendaraan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penumpang] は + [Kendaraan/jalur asal] から + [Kendaraan/jalur tujuan] に + 乗り換える（のりかえる／berpindah atau berganti kendaraan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "往復",
+          "kana": "おうふく",
+          "meaning": "pulang-pergi"
+        },
+        {
+          "kanji": "乗り換え",
+          "kana": "のりかえ",
+          "meaning": "perpindahan kendaraan"
+        }
+      ]
+    },
+    {
+      "id": "b82-009",
+      "patternKey": "lesson-3",
+      "prompt": "Karena terlambat keluar rumah, dia ketinggalan kereta pertama.",
+      "answer": "家を出るのが遅くなり、始発に乗り遅れてしまった。",
+      "accepted": [
+        "いえをでるのがおそくなり、しはつにのりおくれてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 始発 (しはつ) = kereta pertama; 乗り遅れる (のりおくれる) = ketinggalan kendaraan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kendaraan/layanan] が + 遅延する（ちえんする／mengalami keterlambatan）／運休する（うんきゅうする／dihentikan atau dibatalkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "始発",
+          "kana": "しはつ",
+          "meaning": "kereta pertama"
+        },
+        {
+          "kanji": "乗り遅れる",
+          "kana": "のりおくれる",
+          "meaning": "ketinggalan kendaraan"
+        }
+      ]
+    },
+    {
+      "id": "b82-010",
+      "patternKey": "lesson-3",
+      "prompt": "Jalur itu beroperasi seperti biasa, tetapi kereta terakhir tadi malam dibatalkan.",
+      "answer": "その路線は平常どおり運行していたが、昨夜の終電は運休した。",
+      "accepted": [
+        "そのろせんはへいじょうどおりうんこうしていたが、さくやのしゅうでんはうんきゅうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 運行する (うんこうする) = beroperasi; 運休する (うんきゅうする) = dibatalkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kendaraan/layanan] が + 遅延する（ちえんする／mengalami keterlambatan）／運休する（うんきゅうする／dihentikan atau dibatalkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "運行する",
+          "kana": "うんこうする",
+          "meaning": "beroperasi"
+        },
+        {
+          "kanji": "運休する",
+          "kana": "うんきゅうする",
+          "meaning": "dibatalkan"
+        }
+      ]
+    },
+    {
+      "id": "b82-011",
+      "patternKey": "lesson-4",
+      "prompt": "Kondektur berdiri dekat pintu lalu menjelaskan tentang keterlambatan.",
+      "answer": "車掌は扉の近くに立ち、遅延について説明した。",
+      "accepted": [
+        "しゃしょうはとびらのちかくにたち、ちえんについてせつめいした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 車掌 (しゃしょう) = kondektur; 遅延する (ちえんする) = mengalami keterlambatan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas] は + 乗客（じょうきゃく／penumpang）を + 案内する（あんないする／mengarahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "車掌",
+          "kana": "しゃしょう",
+          "meaning": "kondektur"
+        },
+        {
+          "kanji": "遅延する",
+          "kana": "ちえんする",
+          "meaning": "mengalami keterlambatan"
+        }
+      ]
+    },
+    {
+      "id": "b82-012",
+      "patternKey": "lesson-4",
+      "prompt": "Para penumpang memasukkan tiket di gerbang tiket.",
+      "answer": "乗客たちは改札口で乗車券を通した。",
+      "accepted": [
+        "じょうきゃくたちはかいさつぐちでじょうしゃけんをとおした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 乗客 (じょうきゃく) = penumpang; 改札口 (かいさつぐち) = gerbang tiket."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas] は + 乗客（じょうきゃく／penumpang）を + 案内する（あんないする／mengarahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "乗客",
+          "kana": "じょうきゃく",
+          "meaning": "penumpang"
+        },
+        {
+          "kanji": "改札口",
+          "kana": "かいさつぐち",
+          "meaning": "gerbang tiket"
+        }
+      ]
+    },
+    {
+      "id": "b82-013",
+      "patternKey": "lesson-5",
+      "prompt": "Karena jalan ditutup, dia memutuskan pergi dengan kereta lokal.",
+      "answer": "道路が通行止めになり、各駅停車で行くことにした。",
+      "accepted": [
+        "どうろがつうこうどめになり、かくえきていしゃでいくことにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 通行止め (つうこうどめ) = penutupan jalan; 各駅停車 (かくえきていしゃ) = kereta lokal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/jalan] で + 渋滞（じゅうたい／kemacetan）が + 発生する（はっせいする／terjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "通行止め",
+          "kana": "つうこうどめ",
+          "meaning": "penutupan jalan"
+        },
+        {
+          "kanji": "各駅停車",
+          "kana": "かくえきていしゃ",
+          "meaning": "kereta lokal"
+        }
+      ]
+    },
+    {
+      "id": "b82-014",
+      "patternKey": "lesson-5",
+      "prompt": "Karena ada kemacetan, pengiriman kargo tertunda.",
+      "answer": "渋滞のせいで、貨物の到着が遅れた。",
+      "accepted": [
+        "じゅうたいのせいで、かもつのとうちゃくがおくれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 渋滞 (じゅうたい) = kemacetan; 貨物 (かもつ) = kargo."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/jalan] で + 渋滞（じゅうたい／kemacetan）が + 発生する（はっせいする／terjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "渋滞",
+          "kana": "じゅうたい",
+          "meaning": "kemacetan"
+        },
+        {
+          "kanji": "貨物",
+          "kana": "かもつ",
+          "meaning": "kargo"
+        }
+      ]
+    },
+    {
+      "id": "b82-015",
+      "patternKey": "lesson-5",
+      "prompt": "Jika lalu lintas macet, logistik bisa terganggu.",
+      "answer": "道路が混むと、物流に影響が出る。",
+      "accepted": [
+        "どうろがこむと、ぶつりゅうにえいきょうがでる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 物流 (ぶつりゅう) = logistik; 渋滞 (じゅうたい) = kemacetan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/jalan] で + 渋滞（じゅうたい／kemacetan）が + 発生する（はっせいする／terjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "物流",
+          "kana": "ぶつりゅう",
+          "meaning": "logistik"
+        },
+        {
+          "kanji": "渋滞",
+          "kana": "じゅうたい",
+          "meaning": "kemacetan"
+        }
+      ]
+    }
+  ]
+}

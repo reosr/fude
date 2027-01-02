@@ -28,6 +28,7 @@ const STATIC_PATHS: Array<{
   { path: "/flashcard", priority: 0.7, changeFrequency: "monthly" },
   { path: "/latihan-kosakata", priority: 0.7, changeFrequency: "monthly" },
   { path: "/latihan-kuas", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/latihan-terjemahan", priority: 0.7, changeFrequency: "monthly" },
   { path: "/kosakata", priority: 0.7, changeFrequency: "monthly" },
   { path: "/bentuk-kata", priority: 0.6, changeFrequency: "monthly" },
   { path: "/konjugasi", priority: 0.6, changeFrequency: "monthly" },

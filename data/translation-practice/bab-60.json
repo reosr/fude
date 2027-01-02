@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 60,
+  "title": "Kosakata N3 2: Studi, Pekerjaan, dan Kehidupan Sosial",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Belajar dan pendidikan",
+      "grammarIndex": 0,
+      "sourcePattern": "Belajar dan pendidikan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Perusahaan dan keuangan",
+      "grammarIndex": 1,
+      "sourcePattern": "Perusahaan dan keuangan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Perusahaan, lembaga, dan hubungan antarnegara",
+      "grammarIndex": 2,
+      "sourcePattern": "Perusahaan, lembaga, dan hubungan antarnegara"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Perasaan, sikap, dan reaksi",
+      "grammarIndex": 3,
+      "sourcePattern": "Perasaan, sikap, dan reaksi"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Perjalanan, pengamatan, dan kegiatan umum",
+      "grammarIndex": 4,
+      "sourcePattern": "Perjalanan, pengamatan, dan kegiatan umum"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Uang, aset, dan bahan",
+      "grammarIndex": 5,
+      "sourcePattern": "Uang, aset, dan bahan"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Sifat, kemampuan, dan keadaan",
+      "grammarIndex": 6,
+      "sourcePattern": "Sifat, kemampuan, dan keadaan"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Komunikasi, penilaian, dan hubungan sosial",
+      "grammarIndex": 7,
+      "sourcePattern": "Komunikasi, penilaian, dan hubungan sosial"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b60-001",
+      "patternKey": "lesson-0",
+      "prompt": "Di semester baru ini saya belajar mata pelajaran yang sulit.",
+      "answer": "新学期は難しい科目を学習することにした。",
+      "accepted": [
+        "しんがっきはむずかしいかもくをがくしゅうすることにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学期 (がっき) = semester; 科目 (かもく) = mata pelajaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 学習（がくしゅう／proses belajar）を + 続ける（つづける／melanjutkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学期",
+          "kana": "がっき",
+          "meaning": "semester"
+        },
+        {
+          "kanji": "科目",
+          "kana": "かもく",
+          "meaning": "mata pelajaran"
+        }
+      ]
+    },
+    {
+      "id": "b60-002",
+      "patternKey": "lesson-0",
+      "prompt": "Ilmuwan itu berbicara tentang hasil belajarnya selama bertahun-tahun.",
+      "answer": "あの学者は長年の学習について話した。",
+      "accepted": [
+        "あのがくしゃはながねんのがくしゅうについてはなした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学者 (がくしゃ) = ilmuwan; 学習する (がくしゅうする) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 学習（がくしゅう／proses belajar）を + 続ける（つづける／melanjutkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学者",
+          "kana": "がくしゃ",
+          "meaning": "ilmuwan"
+        },
+        {
+          "kanji": "学習する",
+          "kana": "がくしゅうする",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b60-003",
+      "patternKey": "lesson-1",
+      "prompt": "Perusahaan itu menaikkan harga produknya.",
+      "answer": "あの企業は製品の価格を上げた。",
+      "accepted": [
+        "あのきぎょうはせいひんのかかくをあげた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 企業 (きぎょう) = perusahaan; 価格 (かかく) = harga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (barang)] の + 価格（かかく／harga）が + 上がる（あがる／naik）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "企業",
+          "kana": "きぎょう",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "価格",
+          "kana": "かかく",
+          "meaning": "harga"
+        }
+      ]
+    },
+    {
+      "id": "b60-004",
+      "patternKey": "lesson-1",
+      "prompt": "Pada masa krisis keuangan, harga barang naik.",
+      "answer": "金融危機のとき、品物の価格が上がった。",
+      "accepted": [
+        "きんゆうききのとき、しなもののかかくがあがった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 金融 (きんゆう) = keuangan; 価格 (かかく) = harga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (barang)] の + 価格（かかく／harga）が + 上がる（あがる／naik）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "金融",
+          "kana": "きんゆう",
+          "meaning": "keuangan"
+        },
+        {
+          "kanji": "価格",
+          "kana": "かかく",
+          "meaning": "harga"
+        }
+      ]
+    },
+    {
+      "id": "b60-005",
+      "patternKey": "lesson-2",
+      "prompt": "Organisasi besar itu mengadakan pembicaraan di bidang diplomasi.",
+      "answer": "大きな組織が外交の場で話し合いを開いた。",
+      "accepted": [
+        "おおきなそしきががいこうのばではなしあいをひらいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 組織 (そしき) = organisasi; 外交 (がいこう) = diplomasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + [Kata Benda (organisasi)] を + 管理する（かんりする／mengelola）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "組織",
+          "kana": "そしき",
+          "meaning": "organisasi"
+        },
+        {
+          "kanji": "外交",
+          "kana": "がいこう",
+          "meaning": "diplomasi"
+        }
+      ]
+    },
+    {
+      "id": "b60-006",
+      "patternKey": "lesson-2",
+      "prompt": "Dia mengelola organisasi kecil itu.",
+      "answer": "彼は小さな組織を管理している。",
+      "accepted": [
+        "かれはちいさなそしきをかんりしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 組織 (そしき) = organisasi; 管理する (かんりする) = mengelola."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + [Kata Benda (organisasi)] を + 管理する（かんりする／mengelola）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "組織",
+          "kana": "そしき",
+          "meaning": "organisasi"
+        },
+        {
+          "kanji": "管理する",
+          "kana": "かんりする",
+          "meaning": "mengelola"
+        }
+      ]
+    },
+    {
+      "id": "b60-007",
+      "patternKey": "lesson-3",
+      "prompt": "Dia siap gagal dan menahan rasa sakitnya.",
+      "answer": "彼は失敗を覚悟して、苦しさを我慢した。",
+      "accepted": [
+        "かれはしっぱいをかくごして、くるしさをがまんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 覚悟する (かくごする) = bersiap; 我慢する (がまんする) = menahan diri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 覚悟（かくご／tekad atau kesiapan）を + 決める（きめる／memantapkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "覚悟する",
+          "kana": "かくごする",
+          "meaning": "bersiap"
+        },
+        {
+          "kanji": "我慢する",
+          "kana": "がまんする",
+          "meaning": "menahan diri"
+        }
+      ]
+    },
+    {
+      "id": "b60-008",
+      "patternKey": "lesson-3",
+      "prompt": "Karena suasana hatinya buruk, dia kecewa dengan hasil itu.",
+      "answer": "機嫌が悪いので、彼は結果にがっかりした。",
+      "accepted": [
+        "きげんがわるいので、かれはけっかにがっかりした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機嫌 (きげん) = suasana hati; がっかりする = kecewa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 覚悟（かくご／tekad atau kesiapan）を + 決める（きめる／memantapkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機嫌",
+          "kana": "きげん",
+          "meaning": "suasana hati"
+        },
+        {
+          "kanji": "がっかりする",
+          "kana": "がっかりする",
+          "meaning": "kecewa"
+        }
+      ]
+    },
+    {
+      "id": "b60-009",
+      "patternKey": "lesson-4",
+      "prompt": "Pada hari libur saya keluar rumah lalu berwisata ke kuil.",
+      "answer": "休みの日は外出して、お寺を観光した。",
+      "accepted": [
+        "やすみのひはがいしゅつして、おてらをかんこうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 外出する (がいしゅつする) = pergi keluar; 観光する (かんこうする) = berwisata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Keterangan waktu/tempat] + [Kata Benda (pelaku)] は + 外出する（がいしゅつする／pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "外出する",
+          "kana": "がいしゅつする",
+          "meaning": "pergi keluar"
+        },
+        {
+          "kanji": "観光する",
+          "kana": "かんこうする",
+          "meaning": "berwisata"
+        }
+      ]
+    },
+    {
+      "id": "b60-010",
+      "patternKey": "lesson-4",
+      "prompt": "Penonton mengamati gerakan pemain dengan saksama.",
+      "answer": "観客は選手の動きをよく観察している。",
+      "accepted": [
+        "かんきゃくはせんしゅのうごきをよくかんさつしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 観客 (かんきゃく) = penonton; 観察する (かんさつする) = mengamati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Keterangan waktu/tempat] + [Kata Benda (pelaku)] は + 外出する（がいしゅつする／pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "観客",
+          "kana": "かんきゃく",
+          "meaning": "penonton"
+        },
+        {
+          "kanji": "観察する",
+          "kana": "かんさつする",
+          "meaning": "mengamati"
+        }
+      ]
+    },
+    {
+      "id": "b60-011",
+      "patternKey": "lesson-5",
+      "prompt": "Dokumen saham itu saya simpan di brankas.",
+      "answer": "株の書類は金庫に入れておいた。",
+      "accepted": [
+        "かぶのしょるいはきんこにいれておいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 株 (かぶ) = saham; 金庫 (きんこ) = brankas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (barang)] を + 金庫（きんこ／brankas）に + 保管する（ほかんする／menyimpan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "株",
+          "kana": "かぶ",
+          "meaning": "saham"
+        },
+        {
+          "kanji": "金庫",
+          "kana": "きんこ",
+          "meaning": "brankas"
+        }
+      ]
+    },
+    {
+      "id": "b60-012",
+      "patternKey": "lesson-5",
+      "prompt": "Saya menjual komponen logam lalu menerima uang.",
+      "answer": "金属の部品を売って、金銭を受け取った。",
+      "accepted": [
+        "きんぞくのぶひんをうって、きんせんをうけとった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 金属 (きんぞく) = logam; 金銭 (きんせん) = uang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (barang)] を + 金庫（きんこ／brankas）に + 保管する（ほかんする／menyimpan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "金属",
+          "kana": "きんぞく",
+          "meaning": "logam"
+        },
+        {
+          "kanji": "金銭",
+          "kana": "きんせん",
+          "meaning": "uang"
+        }
+      ]
+    },
+    {
+      "id": "b60-013",
+      "patternKey": "lesson-6",
+      "prompt": "Di tengah jalan menanjak yang berat terdengar suara aneh.",
+      "answer": "きつい坂道の途中で奇妙な音が聞こえた。",
+      "accepted": [
+        "きついさかみちのとちゅうできみょうなおとがきこえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: きつい = berat; 奇妙 (きみょう) = aneh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "仕事（しごと／pekerjaan）が + きつい（berat atau melelahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "きつい",
+          "kana": "きつい",
+          "meaning": "berat"
+        },
+        {
+          "kanji": "奇妙",
+          "kana": "きみょう",
+          "meaning": "aneh"
+        }
+      ]
+    },
+    {
+      "id": "b60-014",
+      "patternKey": "lesson-6",
+      "prompt": "Dia terampil menggunakan alat yang ampuh itu.",
+      "answer": "彼は器用に強力な道具を使いこなす。",
+      "accepted": [
+        "かれはきようにきょうりょくなどうぐをつかいこなす。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 器用 (きよう) = terampil; 強力 (きょうりょく) = kuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "仕事（しごと／pekerjaan）が + きつい（berat atau melelahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "器用",
+          "kana": "きよう",
+          "meaning": "terampil"
+        },
+        {
+          "kanji": "強力",
+          "kana": "きょうりょく",
+          "meaning": "kuat"
+        }
+      ]
+    },
+    {
+      "id": "b60-015",
+      "patternKey": "lesson-7",
+      "prompt": "Saya punya pertanyaan tentang penggunaan uang yang disumbangkan.",
+      "answer": "寄付したお金の使い方に疑問を持った。",
+      "accepted": [
+        "きふしたおかねのつかいようにぎもんをもった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寄付する (きふする) = menyumbang; 疑問 (ぎもん) = pertanyaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + 疑問（ぎもん／pertanyaan atau keraguan）を + 持つ（もつ／memiliki）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寄付する",
+          "kana": "きふする",
+          "meaning": "menyumbang"
+        },
+        {
+          "kanji": "疑問",
+          "kana": "ぎもん",
+          "meaning": "pertanyaan"
+        }
+      ]
+    },
+    {
+      "id": "b60-016",
+      "patternKey": "lesson-7",
+      "prompt": "Dia berbicara tentang tata krama di sekolah.",
+      "answer": "彼は学校の行儀に関する話をした。",
+      "accepted": [
+        "かれはがっこうのぎょうぎにかんするはなしをした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 行儀 (ぎょうぎ) = tata krama; 関する (かんする) = berkaitan dengan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + 疑問（ぎもん／pertanyaan atau keraguan）を + 持つ（もつ／memiliki）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "行儀",
+          "kana": "ぎょうぎ",
+          "meaning": "tata krama"
+        },
+        {
+          "kanji": "関する",
+          "kana": "かんする",
+          "meaning": "berkaitan dengan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 79,
+  "title": "Kosakata N3 21: Hukum, Pengadilan, dan Politik",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 3,
+      "lesson-4": 3,
+      "lesson-5": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Persidangan dan lembaga pengadilan",
+      "grammarIndex": 0,
+      "sourcePattern": "Persidangan dan lembaga pengadilan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Kejahatan dan penyelidikan",
+      "grammarIndex": 1,
+      "sourcePattern": "Kejahatan dan penyelidikan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Orang-orang dalam proses hukum",
+      "grammarIndex": 2,
+      "sourcePattern": "Orang-orang dalam proses hukum"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Putusan dan hukuman",
+      "grammarIndex": 3,
+      "sourcePattern": "Putusan dan hukuman"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Tindakan dan proses hukum",
+      "grammarIndex": 4,
+      "sourcePattern": "Tindakan dan proses hukum"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Politik dan pemilihan umum",
+      "grammarIndex": 5,
+      "sourcePattern": "Politik dan pemilihan umum"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b79-001",
+      "patternKey": "lesson-0",
+      "prompt": "Di pengadilan, hakim memimpin persidangan.",
+      "answer": "裁判所で裁判官が裁判を進める。",
+      "accepted": [
+        "さいばんしょでさいばんかんがさいばんをすすめる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 裁判所 (さいばんしょ) = pengadilan; 裁判官 (さいばんかん) = hakim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak] は + 裁判所（さいばんしょ／pengadilan）で + 裁判（さいばん／persidangan）を + 受ける（うける／menjalani）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "裁判所",
+          "kana": "さいばんしょ",
+          "meaning": "pengadilan"
+        },
+        {
+          "kanji": "裁判官",
+          "kana": "さいばんかん",
+          "meaning": "hakim"
+        }
+      ]
+    },
+    {
+      "id": "b79-002",
+      "patternKey": "lesson-0",
+      "prompt": "Karena melanggar peraturan, dia menerima putusan pengadilan.",
+      "answer": "規則に違反したため、判決を受けた。",
+      "accepted": [
+        "きそくにいはんしたため、はんけつをうけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 違反 (いはん) = pelanggaran; 判決 (はんけつ) = putusan pengadilan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak] は + 裁判所（さいばんしょ／pengadilan）で + 裁判（さいばん／persidangan）を + 受ける（うける／menjalani）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "違反",
+          "kana": "いはん",
+          "meaning": "pelanggaran"
+        },
+        {
+          "kanji": "判決",
+          "kana": "はんけつ",
+          "meaning": "putusan pengadilan"
+        }
+      ]
+    },
+    {
+      "id": "b79-003",
+      "patternKey": "lesson-0",
+      "prompt": "Persidangan di pengadilan itu berlangsung selama tiga hari.",
+      "answer": "その裁判所での裁判は三日間続いた。",
+      "accepted": [
+        "そのさいばんしょでのさいばんはみっかかんつづいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 裁判所 (さいばんしょ) = pengadilan; 裁判 (さいばん) = persidangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak] は + 裁判所（さいばんしょ／pengadilan）で + 裁判（さいばん／persidangan）を + 受ける（うける／menjalani）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "裁判所",
+          "kana": "さいばんしょ",
+          "meaning": "pengadilan"
+        },
+        {
+          "kanji": "裁判",
+          "kana": "さいばん",
+          "meaning": "persidangan"
+        }
+      ]
+    },
+    {
+      "id": "b79-004",
+      "patternKey": "lesson-1",
+      "prompt": "Polisi memulai penyelidikan atas kejahatan itu.",
+      "answer": "警察は犯罪の捜査を始めた。",
+      "accepted": [
+        "けいさつははんざいのそうさをはじめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 犯罪 (はんざい) = kejahatan; 捜査 (そうさ) = penyelidikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak penyelidik] は + 犯人（はんにん／pelaku kejahatan）を + 探す（さがす／mencari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "犯罪",
+          "kana": "はんざい",
+          "meaning": "kejahatan"
+        },
+        {
+          "kanji": "捜査",
+          "kana": "そうさ",
+          "meaning": "penyelidikan"
+        }
+      ]
+    },
+    {
+      "id": "b79-005",
+      "patternKey": "lesson-1",
+      "prompt": "Tersangka ditangkap, tetapi pelaku sebenarnya belum diketahui.",
+      "answer": "容疑者は逮捕されたが、本当の犯人はまだわかっていない。",
+      "accepted": [
+        "ようぎしゃはたいほされたが、ほんとうのはんにんはまだわかっていない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 容疑者 (ようぎしゃ) = tersangka; 逮捕する (たいほする) = menangkap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak penyelidik] は + 犯人（はんにん／pelaku kejahatan）を + 探す（さがす／mencari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "容疑者",
+          "kana": "ようぎしゃ",
+          "meaning": "tersangka"
+        },
+        {
+          "kanji": "逮捕する",
+          "kana": "たいほする",
+          "meaning": "menangkap"
+        }
+      ]
+    },
+    {
+      "id": "b79-006",
+      "patternKey": "lesson-2",
+      "prompt": "Penggugat dan terdakwa menyampaikan pendapat di pengadilan.",
+      "answer": "原告と被告が裁判所で意見を述べた。",
+      "accepted": [
+        "げんこくとひこくがさいばんしょでいけんをのべた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 原告 (げんこく) = penggugat; 被告 (ひこく) = terdakwa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak] は + 裁判（さいばん／persidangan）で + [Pendapat] を + 述べる（のべる／menyampaikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "原告",
+          "kana": "げんこく",
+          "meaning": "penggugat"
+        },
+        {
+          "kanji": "被告",
+          "kana": "ひこく",
+          "meaning": "terdakwa"
+        }
+      ]
+    },
+    {
+      "id": "b79-007",
+      "patternKey": "lesson-2",
+      "prompt": "Petugas polisi di kantor polisi menerima laporan kecelakaan.",
+      "answer": "警察署の警察官が事故の連絡を受けた。",
+      "accepted": [
+        "けいさつしょのけいさつかんがじこのれんらくをうけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 警察署 (けいさつしょ) = kantor polisi; 警察官 (けいさつかん) = petugas polisi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak] は + 裁判（さいばん／persidangan）で + [Pendapat] を + 述べる（のべる／menyampaikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "警察署",
+          "kana": "けいさつしょ",
+          "meaning": "kantor polisi"
+        },
+        {
+          "kanji": "警察官",
+          "kana": "けいさつかん",
+          "meaning": "petugas polisi"
+        }
+      ]
+    },
+    {
+      "id": "b79-008",
+      "patternKey": "lesson-3",
+      "prompt": "Setelah mendengar kesaksian, hakim memutuskan bersalah atau tidak.",
+      "answer": "証言を聞いたあと、裁判官は有罪か無罪かを決めた。",
+      "accepted": [
+        "しょうげんをきいたあと、さいばんかんはゆうざいかむざいかをきめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 有罪 (ゆうざい) = bersalah; 無罪 (むざい) = tidak bersalah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 罪（つみ／kesalahan atau tindak kejahatan）を + 認める（みとめる／mengakui）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "有罪",
+          "kana": "ゆうざい",
+          "meaning": "bersalah"
+        },
+        {
+          "kanji": "無罪",
+          "kana": "むざい",
+          "meaning": "tidak bersalah"
+        }
+      ]
+    },
+    {
+      "id": "b79-009",
+      "patternKey": "lesson-3",
+      "prompt": "Dia mengakui kesalahannya lalu menerima hukuman pidana.",
+      "answer": "彼は自分の罪を認め、刑罰を受けた。",
+      "accepted": [
+        "かれはじぶんのつみをみとめ、けいばつをうけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 罪 (つみ) = kesalahan; 刑罰 (けいばつ) = hukuman pidana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 罪（つみ／kesalahan atau tindak kejahatan）を + 認める（みとめる／mengakui）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "罪",
+          "kana": "つみ",
+          "meaning": "kesalahan"
+        },
+        {
+          "kanji": "刑罰",
+          "kana": "けいばつ",
+          "meaning": "hukuman pidana"
+        }
+      ]
+    },
+    {
+      "id": "b79-010",
+      "patternKey": "lesson-3",
+      "prompt": "Pengadilan menjatuhkan pidana kurungan sebagai hukuman pidana.",
+      "answer": "裁判所は刑罰として拘禁刑を言い渡した。",
+      "accepted": [
+        "さいばんしょはけいばつとしてこうきんけいをいいわたした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 拘禁刑 (こうきんけい) = pidana kurungan; 刑罰 (けいばつ) = hukuman pidana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 罪（つみ／kesalahan atau tindak kejahatan）を + 認める（みとめる／mengakui）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "拘禁刑",
+          "kana": "こうきんけい",
+          "meaning": "pidana kurungan"
+        },
+        {
+          "kanji": "刑罰",
+          "kana": "けいばつ",
+          "meaning": "hukuman pidana"
+        }
+      ]
+    },
+    {
+      "id": "b79-011",
+      "patternKey": "lesson-4",
+      "prompt": "Jaksa menuntut terdakwa, sedangkan pengacara membelanya.",
+      "answer": "検察は被告を起訴し、弁護士は被告を弁護した。",
+      "accepted": [
+        "けんさつはひこくをきそし、べんごしはひこくをべんごした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 起訴する (きそする) = mengajukan tuntutan pidana; 弁護する (べんごする) = membela secara hukum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jaksa] は + [Orang yang dituntut] を + 起訴する（きそする／mengajukan tuntutan pidana）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "起訴する",
+          "kana": "きそする",
+          "meaning": "mengajukan tuntutan pidana"
+        },
+        {
+          "kanji": "弁護する",
+          "kana": "べんごする",
+          "meaning": "membela secara hukum"
+        }
+      ]
+    },
+    {
+      "id": "b79-012",
+      "patternKey": "lesson-4",
+      "prompt": "Karena kesalahannya terbukti, dia dihukum.",
+      "answer": "罪が証明されたので、彼は処罰された。",
+      "accepted": [
+        "つみがしょうめいされたので、かれはしょばつされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 証明 (しょうめい) = pembuktian; 処罰する (しょばつする) = menghukum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jaksa] は + [Orang yang dituntut] を + 起訴する（きそする／mengajukan tuntutan pidana）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "証明",
+          "kana": "しょうめい",
+          "meaning": "pembuktian"
+        },
+        {
+          "kanji": "処罰する",
+          "kana": "しょばつする",
+          "meaning": "menghukum"
+        }
+      ]
+    },
+    {
+      "id": "b79-013",
+      "patternKey": "lesson-4",
+      "prompt": "Karena bukti tidak cukup, dia dibebaskan tanpa dituntut.",
+      "answer": "証拠が足りないため、起訴されずに釈放された。",
+      "accepted": [
+        "しょうこがたりないため、きそされずにしゃくほうされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 起訴する (きそする) = mengajukan tuntutan pidana; 釈放する (しゃくほうする) = membebaskan dari tahanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jaksa] は + [Orang yang dituntut] を + 起訴する（きそする／mengajukan tuntutan pidana）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "起訴する",
+          "kana": "きそする",
+          "meaning": "mengajukan tuntutan pidana"
+        },
+        {
+          "kanji": "釈放する",
+          "kana": "しゃくほうする",
+          "meaning": "membebaskan dari tahanan"
+        }
+      ]
+    },
+    {
+      "id": "b79-014",
+      "patternKey": "lesson-5",
+      "prompt": "Saat pemilihan umum, para kandidat menyampaikan janji kepada pendukung.",
+      "answer": "選挙で候補者は支援者に約束を伝えた。",
+      "accepted": [
+        "せんきょでこうほしゃはしえんしゃにやくそくをつたえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 選挙 (せんきょ) = pemilihan umum; 候補者 (こうほしゃ) = kandidat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[候補者（こうほしゃ／kandidat）] は + [Gagasan/kebijakan] を + 説明する（せつめいする／menjelaskan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "選挙",
+          "kana": "せんきょ",
+          "meaning": "pemilihan umum"
+        },
+        {
+          "kanji": "候補者",
+          "kana": "こうほしゃ",
+          "meaning": "kandidat"
+        }
+      ]
+    },
+    {
+      "id": "b79-015",
+      "patternKey": "lesson-5",
+      "prompt": "Politikus itu mengkritik kebijakan partainya sendiri.",
+      "answer": "その政治家は自分の政党の政策を批判した。",
+      "accepted": [
+        "そのせいじかはじぶんのせいとうのせいさくをひはんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 政治家 (せいじか) = politikus; 批判 (ひはん) = kritik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[候補者（こうほしゃ／kandidat）] は + [Gagasan/kebijakan] を + 説明する（せつめいする／menjelaskan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "政治家",
+          "kana": "せいじか",
+          "meaning": "politikus"
+        },
+        {
+          "kanji": "批判",
+          "kana": "ひはん",
+          "meaning": "kritik"
+        }
+      ]
+    }
+  ]
+}

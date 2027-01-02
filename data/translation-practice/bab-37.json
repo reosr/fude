@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 37,
+  "title": "Kalimat Pasif (Ukemi)",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "ukemi-chokusetsu": 6,
+      "ukemi-mochimono": 6,
+      "ukemi-kansetsu": 6,
+      "ukemi-mono": 6,
+      "ukemi-teimasu": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "ukemi-chokusetsu",
+      "label": "KB は KB に V受身",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】KB1は KB2に V受身（pasif langsung） — KB1 dikenai tindakan oleh KB2 / KB1 di-V oleh KB2"
+    },
+    {
+      "key": "ukemi-mochimono",
+      "label": "KB は KB に KB を V受身",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】KB1は KB2に KB3を V受身（pasif kepemilikan／terdampak） — KB1 mengalami tindakan terhadap KB3 oleh KB2 (sering merugikan KB1)"
+    },
+    {
+      "key": "ukemi-kansetsu",
+      "label": "Pasif tidak langsung",
+      "grammarIndex": 2,
+      "sourcePattern": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung)"
+    },
+    {
+      "key": "ukemi-mono",
+      "label": "N が／は V受身",
+      "grammarIndex": 3,
+      "sourcePattern": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan"
+    },
+    {
+      "key": "ukemi-teimasu",
+      "label": "N が／は V受身ています",
+      "grammarIndex": 4,
+      "sourcePattern": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b37-001",
+      "patternKey": "ukemi-chokusetsu",
+      "prompt": "Saya dipuji oleh pelanggan karena pelayanan saya.",
+      "answer": "私はお客様にサービスを褒められました。",
+      "accepted": [
+        "わたしはおきゃくさまにさーびすをほめられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客様 (おきゃくさま) = pelanggan; サービス = pelayanan; 褒めます (ほめます) = memuji."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】KB1は KB2に V受身（pasif langsung） — KB1 dikenai tindakan oleh KB2 / KB1 di-V oleh KB2. Kelompok I: bunyi akhir bentuk kamus berubah ke baris あ + れる. Khusus う berubah menjadi われる: 書く→書かれる、飲む→飲まれる、買う→買われる。Kelompok II: hilangkan る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る（くる）→来られる（こられる）。Susunan kalimat: pihak yang dikenai tindakan + は + pelaku + に + kata kerja pasif。Contoh perubahan dari bentuk ます: 書きます→書く→書かれる; 食べます→食べる→食べられる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客様",
+          "kana": "おきゃくさま",
+          "meaning": "pelanggan"
+        },
+        {
+          "kanji": "サービス",
+          "kana": "サービス",
+          "meaning": "pelayanan"
+        },
+        {
+          "kanji": "褒めます",
+          "kana": "ほめます",
+          "meaning": "memuji"
+        }
+      ]
+    },
+    {
+      "id": "b37-002",
+      "patternKey": "ukemi-chokusetsu",
+      "prompt": "Karena merusak jendela, anak itu dimarahi gurunya.",
+      "answer": "窓を壊したので、あの子は先生に叱られました。",
+      "accepted": [
+        "まどをこわしたので、あのこはせんせいにしかられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓 (まど) = jendela; 壊します (こわします) = merusak; 子 (こ) = anak; 叱ります (しかります) = memarahi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】KB1は KB2に V受身（pasif langsung） — KB1 dikenai tindakan oleh KB2 / KB1 di-V oleh KB2. Kelompok I: bunyi akhir bentuk kamus berubah ke baris あ + れる. Khusus う berubah menjadi われる: 書く→書かれる、飲む→飲まれる、買う→買われる。Kelompok II: hilangkan る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る（くる）→来られる（こられる）。Susunan kalimat: pihak yang dikenai tindakan + は + pelaku + に + kata kerja pasif。Contoh perubahan dari bentuk ます: 書きます→書く→書かれる; 食べます→食べる→食べられる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "壊します",
+          "kana": "こわします",
+          "meaning": "merusak"
+        },
+        {
+          "kanji": "子",
+          "kana": "こ",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "叱ります",
+          "kana": "しかります",
+          "meaning": "memarahi"
+        }
+      ]
+    },
+    {
+      "id": "b37-003",
+      "patternKey": "ukemi-chokusetsu",
+      "prompt": "Saya diajak teman ke konser musik.",
+      "answer": "私は友達に音楽会に誘われました。",
+      "accepted": [
+        "わたしはともだちにおんがくかいにさそわれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 音楽会 (おんがくかい) = konser musik; 誘います (さそいます) = mengajak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】KB1は KB2に V受身（pasif langsung） — KB1 dikenai tindakan oleh KB2 / KB1 di-V oleh KB2. Kelompok I: bunyi akhir bentuk kamus berubah ke baris あ + れる. Khusus う berubah menjadi われる: 書く→書かれる、飲む→飲まれる、買う→買われる。Kelompok II: hilangkan る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る（くる）→来られる（こられる）。Susunan kalimat: pihak yang dikenai tindakan + は + pelaku + に + kata kerja pasif。Contoh perubahan dari bentuk ます: 書きます→書く→書かれる; 食べます→食べる→食べられる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "音楽会",
+          "kana": "おんがくかい",
+          "meaning": "konser musik"
+        },
+        {
+          "kanji": "誘います",
+          "kana": "さそいます",
+          "meaning": "mengajak"
+        }
+      ]
+    },
+    {
+      "id": "b37-004",
+      "patternKey": "ukemi-chokusetsu",
+      "prompt": "Dia dipanggil manajer ke ruang rapat.",
+      "answer": "彼は部長に会議室へ呼ばれました。",
+      "accepted": [
+        "かれはぶちょうにかいぎしつへよばれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 部長 (ぶちょう) = manajer/kepala bagian; 会議室 (かいぎしつ) = ruang rapat; 呼びます (よびます) = memanggil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】KB1は KB2に V受身（pasif langsung） — KB1 dikenai tindakan oleh KB2 / KB1 di-V oleh KB2. Kelompok I: bunyi akhir bentuk kamus berubah ke baris あ + れる. Khusus う berubah menjadi われる: 書く→書かれる、飲む→飲まれる、買う→買われる。Kelompok II: hilangkan る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る（くる）→来られる（こられる）。Susunan kalimat: pihak yang dikenai tindakan + は + pelaku + に + kata kerja pasif。Contoh perubahan dari bentuk ます: 書きます→書く→書かれる; 食べます→食べる→食べられる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "manajer/kepala bagian"
+        },
+        {
+          "kanji": "会議室",
+          "kana": "かいぎしつ",
+          "meaning": "ruang rapat"
+        },
+        {
+          "kanji": "呼びます",
+          "kana": "よびます",
+          "meaning": "memanggil"
+        }
+      ]
+    },
+    {
+      "id": "b37-005",
+      "patternKey": "ukemi-chokusetsu",
+      "prompt": "Kucing itu diperiksa oleh dokter hewan.",
+      "answer": "その猫は獣医に診られました。",
+      "accepted": [
+        "そのねこはじゅういにみられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 猫 (ねこ) = kucing; 獣医 (じゅうい) = dokter hewan; 診ます (みます) = memeriksa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】KB1は KB2に V受身（pasif langsung） — KB1 dikenai tindakan oleh KB2 / KB1 di-V oleh KB2. Kelompok I: bunyi akhir bentuk kamus berubah ke baris あ + れる. Khusus う berubah menjadi われる: 書く→書かれる、飲む→飲まれる、買う→買われる。Kelompok II: hilangkan る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る（くる）→来られる（こられる）。Susunan kalimat: pihak yang dikenai tindakan + は + pelaku + に + kata kerja pasif。Contoh perubahan dari bentuk ます: 書きます→書く→書かれる; 食べます→食べる→食べられる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "猫",
+          "kana": "ねこ",
+          "meaning": "kucing"
+        },
+        {
+          "kanji": "獣医",
+          "kana": "じゅうい",
+          "meaning": "dokter hewan"
+        },
+        {
+          "kanji": "診ます",
+          "kana": "みます",
+          "meaning": "memeriksa"
+        }
+      ]
+    },
+    {
+      "id": "b37-006",
+      "patternKey": "ukemi-chokusetsu",
+      "prompt": "Dia dikirim ke luar negeri oleh perusahaan.",
+      "answer": "彼は会社から海外へ派遣されました。",
+      "accepted": [
+        "かれはかいしゃからかいがいへはけんされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会社 (かいしゃ) = perusahaan; 海外 (かいがい) = luar negeri; 派遣 (はけん) = pengiriman tugas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】KB1は KB2に V受身（pasif langsung） — KB1 dikenai tindakan oleh KB2 / KB1 di-V oleh KB2. Kelompok I: bunyi akhir bentuk kamus berubah ke baris あ + れる. Khusus う berubah menjadi われる: 書く→書かれる、飲む→飲まれる、買う→買われる。Kelompok II: hilangkan る + られる: 食べる→食べられる、見る→見られる。Kelompok III: する→される、来る（くる）→来られる（こられる）。Susunan kalimat: pihak yang dikenai tindakan + は + pelaku + に + kata kerja pasif。Contoh perubahan dari bentuk ます: 書きます→書く→書かれる; 食べます→食べる→食べられる."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "派遣",
+          "kana": "はけん",
+          "meaning": "pengiriman tugas"
+        }
+      ]
+    },
+    {
+      "id": "b37-007",
+      "patternKey": "ukemi-mochimono",
+      "prompt": "Cokelat saya dimakan adik perempuan saya.",
+      "answer": "私は妹にチョコレートを食べられました。",
+      "accepted": [
+        "わたしはいもうとにちょこれーとをたべられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】KB1は KB2に KB3を V受身（pasif kepemilikan／terdampak） — KB1 mengalami tindakan terhadap KB3 oleh KB2 (sering merugikan KB1). Orang yang terdampak + は + pelaku + に + benda/bagian miliknya + を + kata kerja pasif。Contoh: 私は弟にケーキを食べられました。KB3 adalah benda yang dimiliki/berkaitan dengan KB1 dan menjadi objek tindakan pelaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b37-008",
+      "patternKey": "ukemi-mochimono",
+      "prompt": "Sepeda saya dicuri seseorang di depan toko.",
+      "answer": "私は誰かに店の前で自転車を盗まれました。",
+      "accepted": [
+        "わたしはだれかにみせのまえでじてんしゃをぬすまれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誰か (だれか) = seseorang; 店 (みせ) = toko; 前 (まえ) = depan; 自転車 (じてんしゃ) = sepeda; 盗みます (ぬすみます) = mencuri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】KB1は KB2に KB3を V受身（pasif kepemilikan／terdampak） — KB1 mengalami tindakan terhadap KB3 oleh KB2 (sering merugikan KB1). Orang yang terdampak + は + pelaku + に + benda/bagian miliknya + を + kata kerja pasif。Contoh: 私は弟にケーキを食べられました。KB3 adalah benda yang dimiliki/berkaitan dengan KB1 dan menjadi objek tindakan pelaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誰か",
+          "kana": "だれか",
+          "meaning": "seseorang"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "depan"
+        },
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "盗みます",
+          "kana": "ぬすみます",
+          "meaning": "mencuri"
+        }
+      ]
+    },
+    {
+      "id": "b37-009",
+      "patternKey": "ukemi-mochimono",
+      "prompt": "Kacamata ayah dirusak adik kecil.",
+      "answer": "父は弟に眼鏡を壊されました。",
+      "accepted": [
+        "ちちはおとうとにめがねをこわされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 弟 (おとうと) = adik laki-laki; 眼鏡 (めがね) = kacamata."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】KB1は KB2に KB3を V受身（pasif kepemilikan／terdampak） — KB1 mengalami tindakan terhadap KB3 oleh KB2 (sering merugikan KB1). Orang yang terdampak + は + pelaku + に + benda/bagian miliknya + を + kata kerja pasif。Contoh: 私は弟にケーキを食べられました。KB3 adalah benda yang dimiliki/berkaitan dengan KB1 dan menjadi objek tindakan pelaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "眼鏡",
+          "kana": "めがね",
+          "meaning": "kacamata"
+        }
+      ]
+    },
+    {
+      "id": "b37-010",
+      "patternKey": "ukemi-mochimono",
+      "prompt": "Rencana rahasia saya dibocorkan rekan kerja.",
+      "answer": "私は同僚に秘密の計画を話されました。",
+      "accepted": [
+        "わたしはどうりょうにひみつのけいかくをはなされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 同僚 (どうりょう) = rekan kerja; 秘密 (ひみつ) = rahasia; 計画 (けいかく) = rencana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】KB1は KB2に KB3を V受身（pasif kepemilikan／terdampak） — KB1 mengalami tindakan terhadap KB3 oleh KB2 (sering merugikan KB1). Orang yang terdampak + は + pelaku + に + benda/bagian miliknya + を + kata kerja pasif。Contoh: 私は弟にケーキを食べられました。KB3 adalah benda yang dimiliki/berkaitan dengan KB1 dan menjadi objek tindakan pelaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "同僚",
+          "kana": "どうりょう",
+          "meaning": "rekan kerja"
+        },
+        {
+          "kanji": "秘密",
+          "kana": "ひみつ",
+          "meaning": "rahasia"
+        },
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        }
+      ]
+    },
+    {
+      "id": "b37-011",
+      "patternKey": "ukemi-mochimono",
+      "prompt": "Tas saya dikotori anak itu.",
+      "answer": "私はあの子に鞄を汚されました。",
+      "accepted": [
+        "わたしはあのこにかばんをよごされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鞄 (かばん) = tas; 汚します (よごします) = mengotori."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】KB1は KB2に KB3を V受身（pasif kepemilikan／terdampak） — KB1 mengalami tindakan terhadap KB3 oleh KB2 (sering merugikan KB1). Orang yang terdampak + は + pelaku + に + benda/bagian miliknya + を + kata kerja pasif。Contoh: 私は弟にケーキを食べられました。KB3 adalah benda yang dimiliki/berkaitan dengan KB1 dan menjadi objek tindakan pelaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "汚します",
+          "kana": "よごします",
+          "meaning": "mengotori"
+        }
+      ]
+    },
+    {
+      "id": "b37-012",
+      "patternKey": "ukemi-mochimono",
+      "prompt": "Adik perempuan saya merusak mainan saya.",
+      "answer": "私は妹におもちゃを壊されました。",
+      "accepted": [
+        "わたしはいもうとにおもちゃをこわされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; おもちゃ = mainan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】KB1は KB2に KB3を V受身（pasif kepemilikan／terdampak） — KB1 mengalami tindakan terhadap KB3 oleh KB2 (sering merugikan KB1). Orang yang terdampak + は + pelaku + に + benda/bagian miliknya + を + kata kerja pasif。Contoh: 私は弟にケーキを食べられました。KB3 adalah benda yang dimiliki/berkaitan dengan KB1 dan menjadi objek tindakan pelaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "おもちゃ",
+          "kana": "おもちゃ",
+          "meaning": "mainan"
+        }
+      ]
+    },
+    {
+      "id": "b37-013",
+      "patternKey": "ukemi-kansetsu",
+      "prompt": "Karena teman tertidur di sofa, saya tidak bisa menonton TV.",
+      "answer": "友達にソファで寝られて、テレビが見られませんでした。",
+      "accepted": [
+        "ともだちにそふぁでねられて、てれびがみられませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 寝ます (ねます) = tidur; 見られます (みられます) = bisa menonton."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung). Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        },
+        {
+          "kanji": "見られます",
+          "kana": "みられます",
+          "meaning": "bisa menonton"
+        }
+      ]
+    },
+    {
+      "id": "b37-014",
+      "patternKey": "ukemi-kansetsu",
+      "prompt": "Karena adik laki-laki menangis sepanjang malam, saya tidak bisa belajar.",
+      "answer": "弟に夜中泣かれて、勉強できませんでした。",
+      "accepted": [
+        "おとうとにやなかなかれて、べんきょうできませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 夜中 (よなか) = tengah malam; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung). Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "夜中",
+          "kana": "よなか",
+          "meaning": "tengah malam"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b37-015",
+      "patternKey": "ukemi-kansetsu",
+      "prompt": "Saya kerepotan karena tamu datang tiba-tiba.",
+      "answer": "お客さんに急に来られて、困りました。",
+      "accepted": [
+        "おきゃくさんにきゅうにこられて、こまりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客さん (おきゃくさん) = tamu; 急に (きゅうに) = tiba-tiba; 困ります (こまります) = kerepotan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung). Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客さん",
+          "kana": "おきゃくさん",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "急に",
+          "kana": "きゅうに",
+          "meaning": "tiba-tiba"
+        },
+        {
+          "kanji": "困ります",
+          "kana": "こまります",
+          "meaning": "kerepotan"
+        }
+      ]
+    },
+    {
+      "id": "b37-016",
+      "patternKey": "ukemi-kansetsu",
+      "prompt": "Karena kehujanan saat berkemah, tenda kami basah.",
+      "answer": "キャンプ中に雨に降られて、テントが濡れました。",
+      "accepted": [
+        "きゃんぷちゅうにあめにふられて、てんとがぬれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 中 (ちゅう) = saat/selama; 雨 (あめ) = hujan; 降ります (ふります) = turun (hujan); 濡れます (ぬれます) = basah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung). Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "中",
+          "kana": "ちゅう",
+          "meaning": "saat/selama"
+        },
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "降ります",
+          "kana": "ふります",
+          "meaning": "turun (hujan)"
+        },
+        {
+          "kanji": "濡れます",
+          "kana": "ぬれます",
+          "meaning": "basah"
+        }
+      ]
+    },
+    {
+      "id": "b37-017",
+      "patternKey": "ukemi-kansetsu",
+      "prompt": "Saya pusing karena anak-anak berisik.",
+      "answer": "子どもたちに騒がれて、頭が痛くなりました。",
+      "accepted": [
+        "こどもたちにさわがれて、あたまがいたくなりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 騒ぎます (さわぎます) = berisik; 頭 (あたま) = kepala; 痛い (いたい) = sakit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung). Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "騒ぎます",
+          "kana": "さわぎます",
+          "meaning": "berisik"
+        },
+        {
+          "kanji": "頭",
+          "kana": "あたま",
+          "meaning": "kepala"
+        },
+        {
+          "kanji": "痛い",
+          "kana": "いたい",
+          "meaning": "sakit"
+        }
+      ]
+    },
+    {
+      "id": "b37-018",
+      "patternKey": "ukemi-kansetsu",
+      "prompt": "Karena angin kencang, payung saya rusak.",
+      "answer": "強い風に吹かれて、傘が壊れました。",
+      "accepted": [
+        "つよいかぜにふかれて、かさがこわれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 強い (つよい) = kencang; 風 (かぜ) = angin; 吹きます (ふきます) = bertiup; 傘 (かさ) = payung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung). Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "強い",
+          "kana": "つよい",
+          "meaning": "kencang"
+        },
+        {
+          "kanji": "風",
+          "kana": "かぜ",
+          "meaning": "angin"
+        },
+        {
+          "kanji": "吹きます",
+          "kana": "ふきます",
+          "meaning": "bertiup"
+        },
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        }
+      ]
+    },
+    {
+      "id": "b37-019",
+      "patternKey": "ukemi-mono",
+      "prompt": "Jembatan ini dibangun seratus tahun lalu.",
+      "answer": "この橋は百年前に建てられました。",
+      "accepted": [
+        "このはしはひゃくねんまえにたてられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 橋 (はし) = jembatan; 百年 (ひゃくねん) = seratus tahun; 建てます (たてます) = membangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan. Benda/peristiwa + が + kata kerja pasif。Benda/topik + は + kata kerja pasif。Jika pelaku tidak diketahui/tidak penting, pelaku dan に dapat dihilangkan. Jika pelaku pencipta disebut secara formal, dapat digunakan によって."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "橋",
+          "kana": "はし",
+          "meaning": "jembatan"
+        },
+        {
+          "kanji": "百年",
+          "kana": "ひゃくねん",
+          "meaning": "seratus tahun"
+        },
+        {
+          "kanji": "建てます",
+          "kana": "たてます",
+          "meaning": "membangun"
+        }
+      ]
+    },
+    {
+      "id": "b37-020",
+      "patternKey": "ukemi-mono",
+      "prompt": "Acara itu akan diadakan di aula sekolah.",
+      "answer": "そのイベントは学校のホールで行われます。",
+      "accepted": [
+        "そのいべんとはがっこうのほーるでおこなわれます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; ホール = aula; 行います (おこないます) = mengadakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan. Benda/peristiwa + が + kata kerja pasif。Benda/topik + は + kata kerja pasif。Jika pelaku tidak diketahui/tidak penting, pelaku dan に dapat dihilangkan. Jika pelaku pencipta disebut secara formal, dapat digunakan によって."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "ホール",
+          "kana": "ホール",
+          "meaning": "aula"
+        },
+        {
+          "kanji": "行います",
+          "kana": "おこないます",
+          "meaning": "mengadakan"
+        }
+      ]
+    },
+    {
+      "id": "b37-021",
+      "patternKey": "ukemi-mono",
+      "prompt": "Lagu ini dibuat oleh musisi muda.",
+      "answer": "この曲は若い音楽家によって作られました。",
+      "accepted": [
+        "このきょくはわかいおんがくかによってつくられました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 曲 (きょく) = lagu; 若い (わかい) = muda; 音楽家 (おんがくか) = musisi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan. Benda/peristiwa + が + kata kerja pasif。Benda/topik + は + kata kerja pasif。Jika pelaku tidak diketahui/tidak penting, pelaku dan に dapat dihilangkan. Jika pelaku pencipta disebut secara formal, dapat digunakan によって."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "曲",
+          "kana": "きょく",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "若い",
+          "kana": "わかい",
+          "meaning": "muda"
+        },
+        {
+          "kanji": "音楽家",
+          "kana": "おんがくか",
+          "meaning": "musisi"
+        }
+      ]
+    },
+    {
+      "id": "b37-022",
+      "patternKey": "ukemi-mono",
+      "prompt": "Stasiun lama itu akan dibongkar tahun depan.",
+      "answer": "古い駅は来年取り壊されます。",
+      "accepted": [
+        "ふるいえきはらいねんとりこわされます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 古い (ふるい) = lama; 駅 (えき) = stasiun; 来年 (らいねん) = tahun depan; 取り壊します (とりこわします) = membongkar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan. Benda/peristiwa + が + kata kerja pasif。Benda/topik + は + kata kerja pasif。Jika pelaku tidak diketahui/tidak penting, pelaku dan に dapat dihilangkan. Jika pelaku pencipta disebut secara formal, dapat digunakan によって."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "古い",
+          "kana": "ふるい",
+          "meaning": "lama"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "来年",
+          "kana": "らいねん",
+          "meaning": "tahun depan"
+        },
+        {
+          "kanji": "取り壊します",
+          "kana": "とりこわします",
+          "meaning": "membongkar"
+        }
+      ]
+    },
+    {
+      "id": "b37-023",
+      "patternKey": "ukemi-mono",
+      "prompt": "Buku ini diterjemahkan ke dalam bahasa Indonesia.",
+      "answer": "この本はインドネシア語に翻訳されました。",
+      "accepted": [
+        "このほんはいんどねしあごにほんやくされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; インドネシア語 (いんどねしあご) = bahasa Indonesia; 翻訳 (ほんやく) = menerjemahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan. Benda/peristiwa + が + kata kerja pasif。Benda/topik + は + kata kerja pasif。Jika pelaku tidak diketahui/tidak penting, pelaku dan に dapat dihilangkan. Jika pelaku pencipta disebut secara formal, dapat digunakan によって."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "インドネシア語",
+          "kana": "いんどねしあご",
+          "meaning": "bahasa Indonesia"
+        },
+        {
+          "kanji": "翻訳",
+          "kana": "ほんやく",
+          "meaning": "menerjemahkan"
+        }
+      ]
+    },
+    {
+      "id": "b37-024",
+      "patternKey": "ukemi-mono",
+      "prompt": "Pulau kecil itu ditemukan oleh nelayan.",
+      "answer": "小さな島は漁師によって発見されました。",
+      "accepted": [
+        "ちいさなしまはりょうしによってはっけんされました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 小さい (ちいさい) = kecil; 島 (しま) = pulau; 漁師 (りょうし) = nelayan; 発見 (はっけん) = penemuan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】Nが／Nは V受身（pasif benda/fakta） — N dibuat/dilakukan/dikenai tindakan. Benda/peristiwa + が + kata kerja pasif。Benda/topik + は + kata kerja pasif。Jika pelaku tidak diketahui/tidak penting, pelaku dan に dapat dihilangkan. Jika pelaku pencipta disebut secara formal, dapat digunakan によって."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "島",
+          "kana": "しま",
+          "meaning": "pulau"
+        },
+        {
+          "kanji": "漁師",
+          "kana": "りょうし",
+          "meaning": "nelayan"
+        },
+        {
+          "kanji": "発見",
+          "kana": "はっけん",
+          "meaning": "penemuan"
+        }
+      ]
+    },
+    {
+      "id": "b37-025",
+      "patternKey": "ukemi-teimasu",
+      "prompt": "Beras dari daerah ini diekspor ke luar negeri.",
+      "answer": "この地方のお米は海外へ輸出されています。",
+      "accepted": [
+        "このちほうのおこめはかいがいへゆしゅつされています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地方 (ちほう) = daerah; お米 (おこめ) = beras; 海外 (かいがい) = luar negeri; 輸出 (ゆしゅつ) = ekspor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku. Benda/topik + が／は + kata kerja pasif bentuk て + います。Contoh: 輸出されています／使われています／知られています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地方",
+          "kana": "ちほう",
+          "meaning": "daerah"
+        },
+        {
+          "kanji": "お米",
+          "kana": "おこめ",
+          "meaning": "beras"
+        },
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "輸出",
+          "kana": "ゆしゅつ",
+          "meaning": "ekspor"
+        }
+      ]
+    },
+    {
+      "id": "b37-026",
+      "patternKey": "ukemi-teimasu",
+      "prompt": "Aplikasi ini digunakan oleh banyak pelajar.",
+      "answer": "このアプリは多くの学生に使われています。",
+      "accepted": [
+        "このあぷりはおおくのがくせいにつかわれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: アプリ = aplikasi; 多く (おおく) = banyak; 学生 (がくせい) = pelajar; 使います (つかいます) = menggunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku. Benda/topik + が／は + kata kerja pasif bentuk て + います。Contoh: 輸出されています／使われています／知られています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "アプリ",
+          "kana": "アプリ",
+          "meaning": "aplikasi"
+        },
+        {
+          "kanji": "多く",
+          "kana": "おおく",
+          "meaning": "banyak"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "pelajar"
+        },
+        {
+          "kanji": "使います",
+          "kana": "つかいます",
+          "meaning": "menggunakan"
+        }
+      ]
+    },
+    {
+      "id": "b37-027",
+      "patternKey": "ukemi-teimasu",
+      "prompt": "Lagu daerah itu masih dinyanyikan sampai sekarang.",
+      "answer": "その地方の歌は今も歌われています。",
+      "accepted": [
+        "そのちほうのうたはいまもうたわれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地方 (ちほう) = daerah; 歌 (うた) = lagu; 今 (いま) = sekarang; 歌います (うたいます) = menyanyikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku. Benda/topik + が／は + kata kerja pasif bentuk て + います。Contoh: 輸出されています／使われています／知られています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地方",
+          "kana": "ちほう",
+          "meaning": "daerah"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "menyanyikan"
+        }
+      ]
+    },
+    {
+      "id": "b37-028",
+      "patternKey": "ukemi-teimasu",
+      "prompt": "Drama itu ditonton oleh jutaan orang.",
+      "answer": "そのドラマは何百万人もの人に見られています。",
+      "accepted": [
+        "そのどらまはなんびゃくまんにんものひとにみられています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ドラマ = drama; 何百万人 (なんびゃくまんにん) = jutaan orang; 見ます (みます) = menonton."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku. Benda/topik + が／は + kata kerja pasif bentuk て + います。Contoh: 輸出されています／使われています／知られています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ドラマ",
+          "kana": "ドラマ",
+          "meaning": "drama"
+        },
+        {
+          "kanji": "何百万人",
+          "kana": "なんびゃくまんにん",
+          "meaning": "jutaan orang"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        }
+      ]
+    },
+    {
+      "id": "b37-029",
+      "patternKey": "ukemi-teimasu",
+      "prompt": "Bahasa Inggris digunakan di banyak negara.",
+      "answer": "英語は多くの国で話されています。",
+      "accepted": [
+        "えいごはおおくのくにではなされています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 英語 (えいご) = bahasa Inggris; 国 (くに) = negara; 話します (はなします) = berbicara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku. Benda/topik + が／は + kata kerja pasif bentuk て + います。Contoh: 輸出されています／使われています／知られています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "国",
+          "kana": "くに",
+          "meaning": "negara"
+        },
+        {
+          "kanji": "話します",
+          "kana": "はなします",
+          "meaning": "berbicara"
+        }
+      ]
+    },
+    {
+      "id": "b37-030",
+      "patternKey": "ukemi-teimasu",
+      "prompt": "Novel itu sedang diterjemahkan ke bahasa Jepang.",
+      "answer": "あの小説は今日本語に翻訳されています。",
+      "accepted": [
+        "あのしょうせつはいまにほんごにほんやくされています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 小説 (しょうせつ) = novel; 日本語 (にほんご) = bahasa Jepang; 翻訳 (ほんやく) = menerjemahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】Nが／Nは V受身ています（keadaan/fakta yang berlangsung） — N sedang/masih dalam keadaan di-V; N telah di-V dan keadaan itu berlaku. Benda/topik + が／は + kata kerja pasif bentuk て + います。Contoh: 輸出されています／使われています／知られています。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "小説",
+          "kana": "しょうせつ",
+          "meaning": "novel"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "翻訳",
+          "kana": "ほんやく",
+          "meaning": "menerjemahkan"
+        }
+      ]
+    }
+  ]
+}

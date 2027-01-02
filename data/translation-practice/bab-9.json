@@ -1,0 +1,1145 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 9,
+  "title": "Kesukaan dan Kemampuan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "suki-kirai": 6,
+      "jouzu-heta": 6,
+      "wakarimasu": 6,
+      "ga-arimasu": 6,
+      "kara-alasan": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "suki-kirai",
+      "label": "N が 好きです／嫌いです",
+      "grammarIndex": 0,
+      "sourcePattern": "N が 好きです／嫌いです — Menyukai/tidak menyukai N"
+    },
+    {
+      "key": "jouzu-heta",
+      "label": "N が 上手です／下手です",
+      "grammarIndex": 1,
+      "sourcePattern": "N が 上手です／下手です — Mahir/tidak mahir dalam N"
+    },
+    {
+      "key": "wakarimasu",
+      "label": "N が 分かります",
+      "grammarIndex": 2,
+      "sourcePattern": "N が 分かります — Memahami/mengerti N"
+    },
+    {
+      "key": "ga-arimasu",
+      "label": "N が あります",
+      "grammarIndex": 3,
+      "sourcePattern": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N"
+    },
+    {
+      "key": "kara-alasan",
+      "label": "Alasan + から",
+      "grammarIndex": 4,
+      "sourcePattern": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b9-001",
+      "patternKey": "suki-kirai",
+      "prompt": "Kakak perempuan saya suka film.",
+      "answer": "姉は映画が好きです。",
+      "accepted": [
+        "あねはえいががすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 映画 (えいが) = film; 好き (すき) = suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 好きです／嫌いです — Menyukai/tidak menyukai N. [Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "好き",
+          "kana": "すき",
+          "meaning": "suka"
+        }
+      ]
+    },
+    {
+      "id": "b9-002",
+      "patternKey": "suki-kirai",
+      "prompt": "Saya tidak suka dansa.",
+      "answer": "私はダンスが嫌いです。",
+      "accepted": [
+        "わたしはだんすがきらいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ダンス = dansa; 嫌い (きらい) = tidak suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 好きです／嫌いです — Menyukai/tidak menyukai N. [Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ダンス",
+          "kana": "ダンス",
+          "meaning": "dansa"
+        },
+        {
+          "kanji": "嫌い",
+          "kana": "きらい",
+          "meaning": "tidak suka"
+        }
+      ]
+    },
+    {
+      "id": "b9-003",
+      "patternKey": "suki-kirai",
+      "prompt": "Adik perempuan saya tidak suka olahraga.",
+      "answer": "妹はスポーツが嫌いです。",
+      "accepted": [
+        "いもうとはすぽーつがきらいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; スポーツ = olahraga; 嫌い (きらい) = tidak suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 好きです／嫌いです — Menyukai/tidak menyukai N. [Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "スポーツ",
+          "kana": "スポーツ",
+          "meaning": "olahraga"
+        },
+        {
+          "kanji": "嫌い",
+          "kana": "きらい",
+          "meaning": "tidak suka"
+        }
+      ]
+    },
+    {
+      "id": "b9-004",
+      "patternKey": "suki-kirai",
+      "prompt": "Ayah sangat suka musik klasik.",
+      "answer": "父はクラシック音楽がとても好きです。",
+      "accepted": [
+        "ちちはくらしっくおんがくがとてもすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; クラシック音楽 (クラシックおんがく) = musik klasik; とても = sangat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 好きです／嫌いです — Menyukai/tidak menyukai N. [Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "クラシック音楽",
+          "kana": "クラシックおんがく",
+          "meaning": "musik klasik"
+        },
+        {
+          "kanji": "とても",
+          "kana": "とても",
+          "meaning": "sangat"
+        }
+      ]
+    },
+    {
+      "id": "b9-005",
+      "patternKey": "suki-kirai",
+      "prompt": "Saya suka perjalanan.",
+      "answer": "私は旅行が好きです。",
+      "accepted": [
+        "わたしはりょこうがすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = perjalanan; 好き (すき) = suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 好きです／嫌いです — Menyukai/tidak menyukai N. [Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "好き",
+          "kana": "すき",
+          "meaning": "suka"
+        }
+      ]
+    },
+    {
+      "id": "b9-006",
+      "patternKey": "suki-kirai",
+      "prompt": "Adik laki-laki saya suka sekali karaoke.",
+      "answer": "弟はカラオケがとても好きです。",
+      "accepted": [
+        "おとうとはからおけがとてもすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; カラオケ = karaoke."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 好きです／嫌いです — Menyukai/tidak menyukai N. [Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "カラオケ",
+          "kana": "カラオケ",
+          "meaning": "karaoke"
+        }
+      ]
+    },
+    {
+      "id": "b9-007",
+      "patternKey": "jouzu-heta",
+      "prompt": "Kakak perempuan saya pandai bermain piano.",
+      "answer": "姉はピアノが上手です。",
+      "accepted": [
+        "あねはぴあのがじょうずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; ピアノ = piano; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 上手です／下手です — Mahir/tidak mahir dalam N. [Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b9-008",
+      "patternKey": "jouzu-heta",
+      "prompt": "Saya kurang pandai berbahasa Inggris.",
+      "answer": "私は英語が下手です。",
+      "accepted": [
+        "わたしはえいごがへたです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 英語 (えいご) = bahasa Inggris; 下手 (へた) = kurang pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 上手です／下手です — Mahir/tidak mahir dalam N. [Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "下手",
+          "kana": "へた",
+          "meaning": "kurang pandai"
+        }
+      ]
+    },
+    {
+      "id": "b9-009",
+      "patternKey": "jouzu-heta",
+      "prompt": "Teman saya pandai bermain bisbol.",
+      "answer": "友達は野球が上手です。",
+      "accepted": [
+        "ともだちはやきゅうがじょうずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 野球 (やきゅう) = bisbol; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 上手です／下手です — Mahir/tidak mahir dalam N. [Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "野球",
+          "kana": "やきゅう",
+          "meaning": "bisbol"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b9-010",
+      "patternKey": "jouzu-heta",
+      "prompt": "Adik laki-laki saya kurang pandai berenang.",
+      "answer": "弟は泳ぐのが下手です。",
+      "accepted": [
+        "おとうとはおよぐのがへたです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 泳ぎます (およぎます) = berenang; 下手 (へた) = kurang pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 上手です／下手です — Mahir/tidak mahir dalam N. [Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "泳ぎます",
+          "kana": "およぎます",
+          "meaning": "berenang"
+        },
+        {
+          "kanji": "下手",
+          "kana": "へた",
+          "meaning": "kurang pandai"
+        }
+      ]
+    },
+    {
+      "id": "b9-011",
+      "patternKey": "jouzu-heta",
+      "prompt": "Kakak laki-laki saya pandai menyanyi.",
+      "answer": "兄は歌が上手です。",
+      "accepted": [
+        "あにはうたがじょうずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 歌 (うた) = lagu; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 上手です／下手です — Mahir/tidak mahir dalam N. [Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b9-012",
+      "patternKey": "jouzu-heta",
+      "prompt": "Adik perempuan saya kurang pandai berhitung.",
+      "answer": "妹は計算が下手です。",
+      "accepted": [
+        "いもうとはけいさんがへたです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 計算 (けいさん) = hitungan/berhitung; 下手 (へた) = kurang pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 上手です／下手です — Mahir/tidak mahir dalam N. [Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "計算",
+          "kana": "けいさん",
+          "meaning": "hitungan/berhitung"
+        },
+        {
+          "kanji": "下手",
+          "kana": "へた",
+          "meaning": "kurang pandai"
+        }
+      ]
+    },
+    {
+      "id": "b9-013",
+      "patternKey": "wakarimasu",
+      "prompt": "Saya cukup mengerti hiragana.",
+      "answer": "私はひらがながだいたい分かります。",
+      "accepted": [
+        "わたしはひらがながだいたいわかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ひらがな = huruf hiragana; だいたい = kira-kira/cukup; 分かります (わかります) = mengerti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 分かります — Memahami/mengerti N. [Orang/topik] + は + [hal yang dipahami] + が + 分かります。Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ひらがな",
+          "kana": "ひらがな",
+          "meaning": "huruf hiragana"
+        },
+        {
+          "kanji": "だいたい",
+          "kana": "だいたい",
+          "meaning": "kira-kira/cukup"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "mengerti"
+        }
+      ]
+    },
+    {
+      "id": "b9-014",
+      "patternKey": "wakarimasu",
+      "prompt": "Saya sama sekali tidak mengerti bahasa Prancis.",
+      "answer": "私はフランス語がぜんぜん分かりません。",
+      "accepted": [
+        "わたしはふらんすごがぜんぜんわかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: フランス語 (フランスご) = bahasa Prancis; ぜんぜん = sama sekali; 分かります (わかります) = mengerti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 分かります — Memahami/mengerti N. [Orang/topik] + は + [hal yang dipahami] + が + 分かります。Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "フランス語",
+          "kana": "フランスご",
+          "meaning": "bahasa Prancis"
+        },
+        {
+          "kanji": "ぜんぜん",
+          "kana": "ぜんぜん",
+          "meaning": "sama sekali"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "mengerti"
+        }
+      ]
+    },
+    {
+      "id": "b9-015",
+      "patternKey": "wakarimasu",
+      "prompt": "Apakah kamu mengerti arti kata ini?",
+      "answer": "この言葉の意味が分かりますか。",
+      "accepted": [
+        "このことばのいみがわかりますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 言葉 (ことば) = kata; 意味 (いみ) = arti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 分かります — Memahami/mengerti N. [Orang/topik] + は + [hal yang dipahami] + が + 分かります。Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "言葉",
+          "kana": "ことば",
+          "meaning": "kata"
+        },
+        {
+          "kanji": "意味",
+          "kana": "いみ",
+          "meaning": "arti"
+        }
+      ]
+    },
+    {
+      "id": "b9-016",
+      "patternKey": "wakarimasu",
+      "prompt": "Teman saya tidak begitu mengerti bahasa Jepang.",
+      "answer": "友達は日本語があまり分かりません。",
+      "accepted": [
+        "ともだちはにほんごがあまりわかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 日本語 (にほんご) = bahasa Jepang; あまり = tidak begitu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 分かります — Memahami/mengerti N. [Orang/topik] + は + [hal yang dipahami] + が + 分かります。Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "tidak begitu"
+        }
+      ]
+    },
+    {
+      "id": "b9-017",
+      "patternKey": "wakarimasu",
+      "prompt": "Ibu saya mengerti bahasa Inggris dengan baik.",
+      "answer": "母は英語がよく分かります。",
+      "accepted": [
+        "はははえいごがよくわかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 英語 (えいご) = bahasa Inggris; よく = dengan baik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 分かります — Memahami/mengerti N. [Orang/topik] + は + [hal yang dipahami] + が + 分かります。Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "よく",
+          "kana": "よく",
+          "meaning": "dengan baik"
+        }
+      ]
+    },
+    {
+      "id": "b9-018",
+      "patternKey": "wakarimasu",
+      "prompt": "Saya tidak mengerti pertanyaan itu.",
+      "answer": "私はその質問が分かりません。",
+      "accepted": [
+        "わたしはそのしつもんがわかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 質問 (しつもん) = pertanyaan; 分かります (わかります) = mengerti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が 分かります — Memahami/mengerti N. [Orang/topik] + は + [hal yang dipahami] + が + 分かります。Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "質問",
+          "kana": "しつもん",
+          "meaning": "pertanyaan"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "mengerti"
+        }
+      ]
+    },
+    {
+      "id": "b9-019",
+      "patternKey": "ga-arimasu",
+      "prompt": "Saya punya banyak buku.",
+      "answer": "私は本がたくさんあります。",
+      "accepted": [
+        "わたしはほんがたくさんあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; たくさん = banyak; あります = ada/memiliki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N. [Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "たくさん",
+          "kana": "たくさん",
+          "meaning": "banyak"
+        },
+        {
+          "kanji": "あります",
+          "kana": "あります",
+          "meaning": "ada/memiliki"
+        }
+      ]
+    },
+    {
+      "id": "b9-020",
+      "patternKey": "ga-arimasu",
+      "prompt": "Apakah kamu punya uang kecil?",
+      "answer": "細かいお金がありますか。",
+      "accepted": [
+        "こまかいおかねがありますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 細かいお金 (こまかいおかね) = uang kecil/receh; あります = punya/ada."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N. [Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "細かいお金",
+          "kana": "こまかいおかね",
+          "meaning": "uang kecil/receh"
+        },
+        {
+          "kanji": "あります",
+          "kana": "あります",
+          "meaning": "punya/ada"
+        }
+      ]
+    },
+    {
+      "id": "b9-021",
+      "patternKey": "ga-arimasu",
+      "prompt": "Minggu depan ada ujian.",
+      "answer": "来週、テストがあります。",
+      "accepted": [
+        "らいしゅう、てすとがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; テスト = ujian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N. [Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "テスト",
+          "kana": "テスト",
+          "meaning": "ujian"
+        }
+      ]
+    },
+    {
+      "id": "b9-022",
+      "patternKey": "ga-arimasu",
+      "prompt": "Saya ada janji dengan teman.",
+      "answer": "私は友達と約束があります。",
+      "accepted": [
+        "わたしはともだちとやくそくがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 約束 (やくそく) = janji; 友達 (ともだち) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N. [Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "約束",
+          "kana": "やくそく",
+          "meaning": "janji"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b9-023",
+      "patternKey": "ga-arimasu",
+      "prompt": "Saya tidak punya uang hari ini.",
+      "answer": "今日はお金がありません。",
+      "accepted": [
+        "きょうはおかねがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今日 (きょう) = hari ini; お金 (おかね) = uang; ありません = tidak punya/ada."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N. [Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今日",
+          "kana": "きょう",
+          "meaning": "hari ini"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "ありません",
+          "kana": "ありません",
+          "meaning": "tidak punya/ada"
+        }
+      ]
+    },
+    {
+      "id": "b9-024",
+      "patternKey": "ga-arimasu",
+      "prompt": "Adik perempuan saya punya banyak mainan.",
+      "answer": "妹はおもちゃがたくさんあります。",
+      "accepted": [
+        "いもうとはおもちゃがたくさんあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; おもちゃ = mainan; たくさん = banyak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N. [Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "おもちゃ",
+          "kana": "おもちゃ",
+          "meaning": "mainan"
+        },
+        {
+          "kanji": "たくさん",
+          "kana": "たくさん",
+          "meaning": "banyak"
+        }
+      ]
+    },
+    {
+      "id": "b9-025",
+      "patternKey": "kara-alasan",
+      "prompt": "Karena tidak punya uang, saya tidak membeli mobil.",
+      "answer": "お金がありませんから、車を買いません。",
+      "accepted": [
+        "おかねがありませんから、くるまをかいません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お金 (おかね) = uang; 車 (くるま) = mobil; 買います (かいます) = membeli; から = karena."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?. [Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。Pertanyaan: どうして + [kalimat] + か。Jawaban: [alasan] + から。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        },
+        {
+          "kanji": "から",
+          "kana": "から",
+          "meaning": "karena"
+        }
+      ]
+    },
+    {
+      "id": "b9-026",
+      "patternKey": "kara-alasan",
+      "prompt": "Karena besok libur, saya pergi ke Kyoto.",
+      "answer": "明日休みですから、京都へ行きます。",
+      "accepted": [
+        "あしたやすみですから、きょうとへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 休み (やすみ) = libur; 京都 (きょうと) = Kyoto."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?. [Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。Pertanyaan: どうして + [kalimat] + か。Jawaban: [alasan] + から。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        },
+        {
+          "kanji": "京都",
+          "kana": "きょうと",
+          "meaning": "Kyoto"
+        }
+      ]
+    },
+    {
+      "id": "b9-027",
+      "patternKey": "kara-alasan",
+      "prompt": "Mengapa kamu tidak makan sayur?",
+      "answer": "どうして野菜を食べませんか。",
+      "accepted": [
+        "どうしてやさいをたべませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: どうして = mengapa; 野菜 (やさい) = sayur; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?. [Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。Pertanyaan: どうして + [kalimat] + か。Jawaban: [alasan] + から。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "どうして",
+          "kana": "どうして",
+          "meaning": "mengapa"
+        },
+        {
+          "kanji": "野菜",
+          "kana": "やさい",
+          "meaning": "sayur"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b9-028",
+      "patternKey": "kara-alasan",
+      "prompt": "Karena hujan, saya tidak pergi ke taman.",
+      "answer": "雨ですから、公園へ行きません。",
+      "accepted": [
+        "あめですから、こうえんへいきません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雨 (あめ) = hujan; 公園 (こうえん) = taman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?. [Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。Pertanyaan: どうして + [kalimat] + か。Jawaban: [alasan] + から。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        }
+      ]
+    },
+    {
+      "id": "b9-029",
+      "patternKey": "kara-alasan",
+      "prompt": "Karena suka musik jazz, saya membeli banyak CD.",
+      "answer": "ジャズが好きですから、CDをたくさん買います。",
+      "accepted": [
+        "じゃずがすきですから、しーでぃーをたくさんかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ジャズ = jazz; CD (シーディー) = CD; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?. [Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。Pertanyaan: どうして + [kalimat] + か。Jawaban: [alasan] + から。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ジャズ",
+          "kana": "ジャズ",
+          "meaning": "jazz"
+        },
+        {
+          "kanji": "CD",
+          "kana": "シーディー",
+          "meaning": "CD"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b9-030",
+      "patternKey": "kara-alasan",
+      "prompt": "Mengapa kamu datang ke Jepang?",
+      "answer": "どうして日本へ来ましたか。",
+      "accepted": [
+        "どうしてにほんへきましたか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: どうして = mengapa; 日本 (にほん) = Jepang; 来ます (きます) = datang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?. [Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。Pertanyaan: どうして + [kalimat] + か。Jawaban: [alasan] + から。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "どうして",
+          "kana": "どうして",
+          "meaning": "mengapa"
+        },
+        {
+          "kanji": "日本",
+          "kana": "にほん",
+          "meaning": "Jepang"
+        },
+        {
+          "kanji": "来ます",
+          "kana": "きます",
+          "meaning": "datang"
+        }
+      ]
+    }
+  ]
+}

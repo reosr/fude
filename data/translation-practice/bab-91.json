@@ -1,0 +1,1040 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 91,
+  "title": "N3 Bunpou 41: Ungkapan Waktu dan Interjeksi",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "attoiumani": 6,
+      "achikochi": 6,
+      "ara": 6,
+      "akumade": 6,
+      "akumademo": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "attoiumani",
+      "label": "あっという間に",
+      "grammarIndex": 0,
+      "sourcePattern": "あっという間に — dalam sekejap; dalam sekejap mata"
+    },
+    {
+      "key": "achikochi",
+      "label": "あちこち",
+      "grammarIndex": 1,
+      "sourcePattern": "あちこち — sana-sini; di mana-mana; here and there"
+    },
+    {
+      "key": "ara",
+      "label": "あら",
+      "grammarIndex": 2,
+      "sourcePattern": "あら — aduh; oh!; ah!"
+    },
+    {
+      "key": "akumade",
+      "label": "あくまで",
+      "grammarIndex": 3,
+      "sourcePattern": "あくまで — sampai akhir; strictly speaking; to the end"
+    },
+    {
+      "key": "akumademo",
+      "label": "あくまでも",
+      "grammarIndex": 4,
+      "sourcePattern": "あくまでも — tetap saja; to the last; no matter what"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b91-001",
+      "patternKey": "attoiumani",
+      "prompt": "Dalam sekejap, seminggu sudah berlalu.",
+      "answer": "あっという間に、一週間が過ぎてしまった。",
+      "accepted": [
+        "あっというまに、いっしゅうかんがすぎてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一週間 (いっしゅうかん) = seminggu; 過ぎる (すぎる) = berlalu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あっという間に — dalam sekejap; dalam sekejap mata. あっという間に + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一週間",
+          "kana": "いっしゅうかん",
+          "meaning": "seminggu"
+        },
+        {
+          "kanji": "過ぎる",
+          "kana": "すぎる",
+          "meaning": "berlalu"
+        }
+      ]
+    },
+    {
+      "id": "b91-002",
+      "patternKey": "attoiumani",
+      "prompt": "Dalam sekejap, libur obon tiba.",
+      "answer": "あっという間に、お盆の休みがやってきた。",
+      "accepted": [
+        "あっというまに、おぼんのやすみがやってきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お盆 (おぼん) = obon; 休み (やすみ) = libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あっという間に — dalam sekejap; dalam sekejap mata. あっという間に + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お盆",
+          "kana": "おぼん",
+          "meaning": "obon"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        }
+      ]
+    },
+    {
+      "id": "b91-003",
+      "patternKey": "attoiumani",
+      "prompt": "Dalam sekejap, kelopak bunga sakura berguguran.",
+      "answer": "あっという間に、桜の花びらが散ってしまった。",
+      "accepted": [
+        "あっというまに、さくらのはなびらがちってしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 桜 (さくら) = sakura; 散る (ちる) = berguguran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あっという間に — dalam sekejap; dalam sekejap mata. あっという間に + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "桜",
+          "kana": "さくら",
+          "meaning": "sakura"
+        },
+        {
+          "kanji": "散る",
+          "kana": "ちる",
+          "meaning": "berguguran"
+        }
+      ]
+    },
+    {
+      "id": "b91-004",
+      "patternKey": "attoiumani",
+      "prompt": "Dalam sekejap, sampai di puncak gunung.",
+      "answer": "あっという間に、山の頂上に着いた。",
+      "accepted": [
+        "あっというまに、やまのちょうじょうについた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 山 (やま) = gunung; 頂上 (ちょうじょう) = puncak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あっという間に — dalam sekejap; dalam sekejap mata. あっという間に + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "山",
+          "kana": "やま",
+          "meaning": "gunung"
+        },
+        {
+          "kanji": "頂上",
+          "kana": "ちょうじょう",
+          "meaning": "puncak"
+        }
+      ]
+    },
+    {
+      "id": "b91-005",
+      "patternKey": "attoiumani",
+      "prompt": "Dalam sekejap, kuenya habis terjual.",
+      "answer": "あっという間に、ケーキが売り切れた。",
+      "accepted": [
+        "あっというまに、けーきがうりきれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ケーキ = kue; 売り切れる (うりきれる) = habis terjual."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あっという間に — dalam sekejap; dalam sekejap mata. あっという間に + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "売り切れる",
+          "kana": "うりきれる",
+          "meaning": "habis terjual"
+        }
+      ]
+    },
+    {
+      "id": "b91-006",
+      "patternKey": "attoiumani",
+      "prompt": "Dalam sekejap, sosoknya tidak terlihat lagi.",
+      "answer": "あっという間に、彼の姿が見えなくなった。",
+      "accepted": [
+        "あっというまに、かれのすがたがみえなくなった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姿 (すがた) = sosok; 見える (みえる) = terlihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あっという間に — dalam sekejap; dalam sekejap mata. あっという間に + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姿",
+          "kana": "すがた",
+          "meaning": "sosok"
+        },
+        {
+          "kanji": "見える",
+          "kana": "みえる",
+          "meaning": "terlihat"
+        }
+      ]
+    },
+    {
+      "id": "b91-007",
+      "patternKey": "achikochi",
+      "prompt": "Di berbagai tempat di kota ini ada kuil tua.",
+      "answer": "この町のあちこちに古いお寺がある。",
+      "accepted": [
+        "このまちのあちこちにふるいおてらがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; お寺 (おてら) = kuil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あちこち — sana-sini; di mana-mana; here and there. あちこち + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "お寺",
+          "kana": "おてら",
+          "meaning": "kuil"
+        }
+      ]
+    },
+    {
+      "id": "b91-008",
+      "patternKey": "achikochi",
+      "prompt": "Orang-orang berkumpul dari berbagai tempat.",
+      "answer": "あちこちから人が集まってきた。",
+      "accepted": [
+        "あちこちからひとがあつまってきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 人 (ひと) = orang; 集まる (あつまる) = berkumpul."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あちこち — sana-sini; di mana-mana; here and there. あちこち + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        },
+        {
+          "kanji": "集まる",
+          "kana": "あつまる",
+          "meaning": "berkumpul"
+        }
+      ]
+    },
+    {
+      "id": "b91-009",
+      "patternKey": "achikochi",
+      "prompt": "Saya ingin bepergian ke sana-sini.",
+      "answer": "僕はあちこちに旅行に行きたい。",
+      "accepted": [
+        "ぼくはあちこちにりょこうにいきたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 僕 (ぼく) = saya (laki-laki); 旅行 (りょこう) = bepergian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あちこち — sana-sini; di mana-mana; here and there. あちこち + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "僕",
+          "kana": "ぼく",
+          "meaning": "saya (laki-laki)"
+        },
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "bepergian"
+        }
+      ]
+    },
+    {
+      "id": "b91-010",
+      "patternKey": "achikochi",
+      "prompt": "Waktu kecil, saya bermain-main di mana-mana di sungai ini.",
+      "answer": "子供のころ、この川であちこち遊んだ。",
+      "accepted": [
+        "こどものころ、このかわであちこちあそんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 川 (かわ) = sungai; 遊ぶ (あそぶ) = bermain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あちこち — sana-sini; di mana-mana; here and there. あちこち + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "川",
+          "kana": "かわ",
+          "meaning": "sungai"
+        },
+        {
+          "kanji": "遊ぶ",
+          "kana": "あそぶ",
+          "meaning": "bermain"
+        }
+      ]
+    },
+    {
+      "id": "b91-011",
+      "patternKey": "achikochi",
+      "prompt": "Saya mencari barang yang sama di berbagai toko.",
+      "answer": "あちこちの店で同じ商品を探した。",
+      "accepted": [
+        "あちこちのみせでおなじしょうひんをさがした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 商品 (しょうひん) = barang; 探す (さがす) = mencari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あちこち — sana-sini; di mana-mana; here and there. あちこち + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "商品",
+          "kana": "しょうひん",
+          "meaning": "barang"
+        },
+        {
+          "kanji": "探す",
+          "kana": "さがす",
+          "meaning": "mencari"
+        }
+      ]
+    },
+    {
+      "id": "b91-012",
+      "patternKey": "achikochi",
+      "prompt": "Nenek punya teman di mana-mana.",
+      "answer": "祖母はあちこちに友達がいる。",
+      "accepted": [
+        "そぼはあちこちにともだちがいる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖母 (そぼ) = nenek; 友達 (ともだち) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あちこち — sana-sini; di mana-mana; here and there. あちこち + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖母",
+          "kana": "そぼ",
+          "meaning": "nenek"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b91-013",
+      "patternKey": "ara",
+      "prompt": "Aduh, jendelanya terbuka.",
+      "answer": "あら、窓が開いている。",
+      "accepted": [
+        "あら、まどがあいている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓 (まど) = jendela; 開く (あく) = terbuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あら — aduh; oh!; ah!. あら (＋[Kalimat])."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "開く",
+          "kana": "あく",
+          "meaning": "terbuka"
+        }
+      ]
+    },
+    {
+      "id": "b91-014",
+      "patternKey": "ara",
+      "prompt": "Oh, ternyata kuncinya ada di tempat seperti ini.",
+      "answer": "あら、こんな所に鍵があった。",
+      "accepted": [
+        "あら、こんなところにかぎがあった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 所 (ところ) = tempat; 鍵 (かぎ) = kunci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あら — aduh; oh!; ah!. あら (＋[Kalimat])."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "所",
+          "kana": "ところ",
+          "meaning": "tempat"
+        },
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        }
+      ]
+    },
+    {
+      "id": "b91-015",
+      "patternKey": "ara",
+      "prompt": "Aduh, sudah jam segini.",
+      "answer": "あら、もうこんな時間だ。",
+      "accepted": [
+        "あら、もうこんなじかんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時間 (じかん) = jam/waktu; もう = sudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あら — aduh; oh!; ah!. あら (＋[Kalimat])."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "jam/waktu"
+        },
+        {
+          "kanji": "もう",
+          "kana": "もう",
+          "meaning": "sudah"
+        }
+      ]
+    },
+    {
+      "id": "b91-016",
+      "patternKey": "ara",
+      "prompt": "Oh, katanya besok hujan.",
+      "answer": "あら、明日は雨らしい。",
+      "accepted": [
+        "あら、あしたはあめらしい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 雨 (あめ) = hujan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あら — aduh; oh!; ah!. あら (＋[Kalimat])."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        }
+      ]
+    },
+    {
+      "id": "b91-017",
+      "patternKey": "ara",
+      "prompt": "Oh, sepucuk surat datang darinya.",
+      "answer": "あら、彼から手紙が届いた。",
+      "accepted": [
+        "あら、かれからてがみがとどいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手紙 (てがみ) = surat; 届く (とどく) = tiba/sampai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あら — aduh; oh!; ah!. あら (＋[Kalimat])."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "届く",
+          "kana": "とどく",
+          "meaning": "tiba/sampai"
+        }
+      ]
+    },
+    {
+      "id": "b91-018",
+      "patternKey": "ara",
+      "prompt": "Oh, telepon berbunyi.",
+      "answer": "あら、電話が鳴っている。",
+      "accepted": [
+        "あら、でんわがなっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電話 (でんわ) = telepon; 鳴る (なる) = berbunyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あら — aduh; oh!; ah!. あら (＋[Kalimat])."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "鳴る",
+          "kana": "なる",
+          "meaning": "berbunyi"
+        }
+      ]
+    },
+    {
+      "id": "b91-019",
+      "patternKey": "akumade",
+      "prompt": "Saya akan memprosesnya tetap mengikuti aturan.",
+      "answer": "あくまで規則に従って処理します。",
+      "accepted": [
+        "あくまできそくにしたがってしょりします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 規則 (きそく) = aturan; 処理 (しょり) = pemrosesan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまで — sampai akhir; strictly speaking; to the end. あくまで + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "規則",
+          "kana": "きそく",
+          "meaning": "aturan"
+        },
+        {
+          "kanji": "処理",
+          "kana": "しょり",
+          "meaning": "pemrosesan"
+        }
+      ]
+    },
+    {
+      "id": "b91-020",
+      "patternKey": "akumade",
+      "prompt": "Target kami tetap juara.",
+      "answer": "あくまで目標は優勝です。",
+      "accepted": [
+        "あくまでもくひょうはゆうしょうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 目標 (もくひょう) = target; 優勝 (ゆうしょう) = juara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまで — sampai akhir; strictly speaking; to the end. あくまで + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "目標",
+          "kana": "もくひょう",
+          "meaning": "target"
+        },
+        {
+          "kanji": "優勝",
+          "kana": "ゆうしょう",
+          "meaning": "juara"
+        }
+      ]
+    },
+    {
+      "id": "b91-021",
+      "patternKey": "akumade",
+      "prompt": "Dia tetap tidak mengubah pendapatnya sendiri.",
+      "answer": "あくまで自分の考えを曲げない。",
+      "accepted": [
+        "あくまでじぶんのかんがえをまげない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 考え (かんがえ) = pendapat; 曲げる (まげる) = mengubah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまで — sampai akhir; strictly speaking; to the end. あくまで + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "考え",
+          "kana": "かんがえ",
+          "meaning": "pendapat"
+        },
+        {
+          "kanji": "曲げる",
+          "kana": "まげる",
+          "meaning": "mengubah"
+        }
+      ]
+    },
+    {
+      "id": "b91-022",
+      "patternKey": "akumade",
+      "prompt": "Saya simpan sebagai catatan untuk berjaga-jaga.",
+      "answer": "あくまで記録として残しておく。",
+      "accepted": [
+        "あくまできろくとしてのこしておく。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 記録 (きろく) = catatan; 残す (のこす) = menyisakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまで — sampai akhir; strictly speaking; to the end. あくまで + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "記録",
+          "kana": "きろく",
+          "meaning": "catatan"
+        },
+        {
+          "kanji": "残す",
+          "kana": "のこす",
+          "meaning": "menyisakan"
+        }
+      ]
+    },
+    {
+      "id": "b91-023",
+      "patternKey": "akumade",
+      "prompt": "Menurut kami, tim kitalah yang pantas menang.",
+      "answer": "あくまで私たちのチームが勝つべきだ。",
+      "accepted": [
+        "あくまでわたしたちのちーむがかつべきだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チーム = tim; 勝つ (かつ) = menang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまで — sampai akhir; strictly speaking; to the end. あくまで + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チーム",
+          "kana": "チーム",
+          "meaning": "tim"
+        },
+        {
+          "kanji": "勝つ",
+          "kana": "かつ",
+          "meaning": "menang"
+        }
+      ]
+    },
+    {
+      "id": "b91-024",
+      "patternKey": "akumade",
+      "prompt": "Sesungguhnya perhitungan saya yang salah.",
+      "answer": "あくまで私の計算が間違っていた。",
+      "accepted": [
+        "あくまでわたしのけいさんがまちがっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 計算 (けいさん) = perhitungan; 間違う (まちがう) = salah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまで — sampai akhir; strictly speaking; to the end. あくまで + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "計算",
+          "kana": "けいさん",
+          "meaning": "perhitungan"
+        },
+        {
+          "kanji": "間違う",
+          "kana": "まちがう",
+          "meaning": "salah"
+        }
+      ]
+    },
+    {
+      "id": "b91-025",
+      "patternKey": "akumademo",
+      "prompt": "Tetap saja menghormati pendapat pihak lain.",
+      "answer": "あくまでも相手の意見を尊重する。",
+      "accepted": [
+        "あくまでもあいてのいけんをそんちょうする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 相手 (あいて) = pihak lain; 尊重 (そんちょう) = menghormati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまでも — tetap saja; to the last; no matter what. あくまでも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "相手",
+          "kana": "あいて",
+          "meaning": "pihak lain"
+        },
+        {
+          "kanji": "尊重",
+          "kana": "そんちょう",
+          "meaning": "menghormati"
+        }
+      ]
+    },
+    {
+      "id": "b91-026",
+      "patternKey": "akumademo",
+      "prompt": "Tetap ingin menjaga keyakinan sendiri.",
+      "answer": "あくまでも自分の信念を守りたい。",
+      "accepted": [
+        "あくまでもじぶんのしんねんをまもりたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 信念 (しんねん) = keyakinan; 守る (まもる) = menjaga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまでも — tetap saja; to the last; no matter what. あくまでも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "信念",
+          "kana": "しんねん",
+          "meaning": "keyakinan"
+        },
+        {
+          "kanji": "守る",
+          "kana": "まもる",
+          "meaning": "menjaga"
+        }
+      ]
+    },
+    {
+      "id": "b91-027",
+      "patternKey": "akumademo",
+      "prompt": "Tetap sebagai orang tua melindungi anak.",
+      "answer": "あくまでも親として子供を守る。",
+      "accepted": [
+        "あくまでもおやとしてこどもをまもる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 親 (おや) = orang tua; 子供 (こども) = anak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまでも — tetap saja; to the last; no matter what. あくまでも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "親",
+          "kana": "おや",
+          "meaning": "orang tua"
+        },
+        {
+          "kanji": "子供",
+          "kana": "こども",
+          "meaning": "anak"
+        }
+      ]
+    },
+    {
+      "id": "b91-028",
+      "patternKey": "akumademo",
+      "prompt": "Tetap tidak menyerah dalam pertandingan sampai akhir.",
+      "answer": "あくまでも最後まで試合をあきらめない。",
+      "accepted": [
+        "あくまでもさいごまでしあいをあきらめない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 最後 (さいご) = akhir; あきらめる = menyerah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまでも — tetap saja; to the last; no matter what. あくまでも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "最後",
+          "kana": "さいご",
+          "meaning": "akhir"
+        },
+        {
+          "kanji": "あきらめる",
+          "kana": "あきらめる",
+          "meaning": "menyerah"
+        }
+      ]
+    },
+    {
+      "id": "b91-029",
+      "patternKey": "akumademo",
+      "prompt": "Apa pun yang terjadi, saya berniat mengungkap kebenaran.",
+      "answer": "あくまでも、真実を明らかにするつもりだ。",
+      "accepted": [
+        "あくまでも、しんじつをあきらかにするつもりだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 真実 (しんじつ) = kebenaran; 明らか (あきらか) = jelas/terungkap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまでも — tetap saja; to the last; no matter what. あくまでも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "真実",
+          "kana": "しんじつ",
+          "meaning": "kebenaran"
+        },
+        {
+          "kanji": "明らか",
+          "kana": "あきらか",
+          "meaning": "jelas/terungkap"
+        }
+      ]
+    },
+    {
+      "id": "b91-030",
+      "patternKey": "akumademo",
+      "prompt": "Tetap akan terus mencari bukti.",
+      "answer": "あくまでも証拠を探し続ける。",
+      "accepted": [
+        "あくまでもしょうこをさがしつづける。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 証拠 (しょうこ) = bukti; 探す (さがす) = mencari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "あくまでも — tetap saja; to the last; no matter what. あくまでも + [Kalimat]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "証拠",
+          "kana": "しょうこ",
+          "meaning": "bukti"
+        },
+        {
+          "kanji": "探す",
+          "kana": "さがす",
+          "meaning": "mencari"
+        }
+      ]
+    }
+  ]
+}

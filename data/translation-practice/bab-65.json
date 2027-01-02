@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 65,
+  "title": "Kosakata N3 7: Pekerjaan, Ekspresi, dan Informasi",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Aktivitas dan proses kerja",
+      "grammarIndex": 0,
+      "sourcePattern": "Aktivitas dan proses kerja"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Penilaian dan suasana",
+      "grammarIndex": 1,
+      "sourcePattern": "Penilaian dan suasana"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Gerakan, tindakan, dan perubahan posisi",
+      "grammarIndex": 2,
+      "sourcePattern": "Gerakan, tindakan, dan perubahan posisi"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Menyusun, merangkum, dan menjelaskan informasi",
+      "grammarIndex": 3,
+      "sourcePattern": "Menyusun, merangkum, dan menjelaskan informasi"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Jumlah, ukuran, dan perbandingan",
+      "grammarIndex": 4,
+      "sourcePattern": "Jumlah, ukuran, dan perbandingan"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Keadaan, penampilan, dan suasana",
+      "grammarIndex": 5,
+      "sourcePattern": "Keadaan, penampilan, dan suasana"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Pekerjaan, kegiatan, dan hasil",
+      "grammarIndex": 6,
+      "sourcePattern": "Pekerjaan, kegiatan, dan hasil"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Ekspresi spontan dan tingkat intensitas",
+      "grammarIndex": 7,
+      "sourcePattern": "Ekspresi spontan dan tingkat intensitas"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b65-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dia ingin mengembangkan bakatnya sendiri.",
+      "answer": "彼は自分の才能を伸ばしたいと望んでいる。",
+      "accepted": [
+        "かれはじぶんのさいのうをのばしたいとのぞんでいる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 望む (のぞむ) = menginginkan; 伸ばす (のばす) = mengembangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 時間（じかん／waktu）を + 計る（はかる／mengukur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "望む",
+          "kana": "のぞむ",
+          "meaning": "menginginkan"
+        },
+        {
+          "kanji": "伸ばす",
+          "kana": "のばす",
+          "meaning": "mengembangkan"
+        }
+      ]
+    },
+    {
+      "id": "b65-002",
+      "patternKey": "lesson-0",
+      "prompt": "Saya berdiskusi dengan anggota lain lalu menghitung waktu yang dibutuhkan untuk persiapan.",
+      "answer": "メンバーと話し合い、準備にかかる時間を計った。",
+      "accepted": [
+        "めんばーとはなしあい、じゅんびにかかるじかんをはかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 話し合う (はなしあう) = berdiskusi; 計る (はかる) = mengukur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 時間（じかん／waktu）を + 計る（はかる／mengukur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "話し合う",
+          "kana": "はなしあう",
+          "meaning": "berdiskusi"
+        },
+        {
+          "kanji": "計る",
+          "kana": "はかる",
+          "meaning": "mengukur"
+        }
+      ]
+    },
+    {
+      "id": "b65-003",
+      "patternKey": "lesson-1",
+      "prompt": "Dia menyangkal kecurigaan itu, tetapi posisinya sulit dinilai.",
+      "answer": "彼はその疑いを否定したが、立場は微妙だった。",
+      "accepted": [
+        "かれはそのうたがいをひていしたが、たちばはびみょうだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 否定する (ひていする) = menyangkal; 微妙 (びみょう) = halus/samar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 意見（いけん／pendapat）を + 否定する（ひていする／menyangkal atau membantah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "否定する",
+          "kana": "ひていする",
+          "meaning": "menyangkal"
+        },
+        {
+          "kanji": "微妙",
+          "kana": "びみょう",
+          "meaning": "halus/samar"
+        }
+      ]
+    },
+    {
+      "id": "b65-004",
+      "patternKey": "lesson-1",
+      "prompt": "Suasana kantor membuat semua orang diperlakukan secara setara.",
+      "answer": "会社の雰囲気は、誰もが平等に扱われるものだった。",
+      "accepted": [
+        "かいしゃのふんいきは、だれもがびょうどうにあつかわれるものだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雰囲気 (ふんいき) = suasana; 平等 (びょうどう) = setara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 意見（いけん／pendapat）を + 否定する（ひていする／menyangkal atau membantah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雰囲気",
+          "kana": "ふんいき",
+          "meaning": "suasana"
+        },
+        {
+          "kanji": "平等",
+          "kana": "びょうどう",
+          "meaning": "setara"
+        }
+      ]
+    },
+    {
+      "id": "b65-005",
+      "patternKey": "lesson-2",
+      "prompt": "Setelah menarik tambang itu, dia tiba-tiba melepaskan tangannya.",
+      "answer": "彼はロープを引っ張ったあと、急に手を放してしまった。",
+      "accepted": [
+        "かれはろーぷをひっぱったあと、きゅうにてをはなしてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引っ張る (ひっぱる) = menarik; 放す (はなす) = melepaskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 手（て／tangan）を + 放す（はなす／melepaskan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引っ張る",
+          "kana": "ひっぱる",
+          "meaning": "menarik"
+        },
+        {
+          "kanji": "放す",
+          "kana": "はなす",
+          "meaning": "melepaskan"
+        }
+      ]
+    },
+    {
+      "id": "b65-006",
+      "patternKey": "lesson-2",
+      "prompt": "Dia memisahkan kedua kursi lalu duduk di tempat yang agak menjauh.",
+      "answer": "彼は二つの椅子を離して、少し離れた場所に座った。",
+      "accepted": [
+        "かれはふたつのいすをはなして、すこしはなれたばしょにすわった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 離す (はなす) = memisahkan; 離れる (はなれる) = terpisah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 手（て／tangan）を + 放す（はなす／melepaskan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "離す",
+          "kana": "はなす",
+          "meaning": "memisahkan"
+        },
+        {
+          "kanji": "離れる",
+          "kana": "はなれる",
+          "meaning": "terpisah"
+        }
+      ]
+    },
+    {
+      "id": "b65-007",
+      "patternKey": "lesson-3",
+      "prompt": "Agar laporannya singkat, dia menghilangkan bagian yang tidak perlu.",
+      "answer": "レポートを短くするため、不要な部分を省いた。",
+      "accepted": [
+        "れぽーとをみじかくするため、ふようなぶぶんをはぶいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 省く (はぶく) = menghilangkan; 部分 (ぶぶん) = bagian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 説明（せつめい／penjelasan）を + 省く（はぶく／menghilangkan atau meniadakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "省く",
+          "kana": "はぶく",
+          "meaning": "menghilangkan"
+        },
+        {
+          "kanji": "部分",
+          "kana": "ぶぶん",
+          "meaning": "bagian"
+        }
+      ]
+    },
+    {
+      "id": "b65-008",
+      "patternKey": "lesson-3",
+      "prompt": "Tabel itu mengandung semua data penjualan bulan ini.",
+      "answer": "あの表には今月の売上データがすべて含まれている。",
+      "accepted": [
+        "あのひょうにはこんげつのうりあげでーたがすべてふくまれている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 表 (ひょう) = tabel; 含む (ふくむ) = mencakup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 説明（せつめい／penjelasan）を + 省く（はぶく／menghilangkan atau meniadakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "表",
+          "kana": "ひょう",
+          "meaning": "tabel"
+        },
+        {
+          "kanji": "含む",
+          "kana": "ふくむ",
+          "meaning": "mencakup"
+        }
+      ]
+    },
+    {
+      "id": "b65-009",
+      "patternKey": "lesson-4",
+      "prompt": "Untuk memperlebar jalan raya itu dibutuhkan biaya yang sangat besar.",
+      "answer": "道路の幅を広げるには莫大な費用がかかる。",
+      "accepted": [
+        "どうろのはばをひろげるにはばくだいなひようがかかる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 幅 (はば) = lebar; 莫大 (ばくだい) = sangat besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 幅（はば／lebar）が + 広い（ひろい／luas）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "幅",
+          "kana": "はば",
+          "meaning": "lebar"
+        },
+        {
+          "kanji": "莫大",
+          "kana": "ばくだい",
+          "meaning": "sangat besar"
+        }
+      ]
+    },
+    {
+      "id": "b65-010",
+      "patternKey": "lesson-4",
+      "prompt": "Jika dirata-ratakan, pengeluaran bulanannya menjadi jumlah yang sangat besar.",
+      "answer": "平均すると、月の支出は莫大な額になる。",
+      "accepted": [
+        "へいきんすると、つきのししゅつはばくだいながくになる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 平均する (へいきんする) = merata-ratakan; 莫大 (ばくだい) = sangat besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 幅（はば／lebar）が + 広い（ひろい／luas）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "平均する",
+          "kana": "へいきんする",
+          "meaning": "merata-ratakan"
+        },
+        {
+          "kanji": "莫大",
+          "kana": "ばくだい",
+          "meaning": "sangat besar"
+        }
+      ]
+    },
+    {
+      "id": "b65-011",
+      "patternKey": "lesson-5",
+      "prompt": "Pada adegan terakhir film itu, pakaian tokoh utamanya sangat berkesan.",
+      "answer": "映画の最後の場面では、主役の服装が印象的だった。",
+      "accepted": [
+        "えいがのさいごのばめんでは、しゅやくのふくそうがいんしょうてきだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 場面 (ばめん) = adegan; 服装 (ふくそう) = pakaian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "大切（たいせつ／penting）な + 場面（ばめん／situasi atau adegan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "場面",
+          "kana": "ばめん",
+          "meaning": "adegan"
+        },
+        {
+          "kanji": "服装",
+          "kana": "ふくそう",
+          "meaning": "pakaian"
+        }
+      ]
+    },
+    {
+      "id": "b65-012",
+      "patternKey": "lesson-5",
+      "prompt": "Biasanya dia sibuk, tetapi hari ini dia menikmati pemandangan gunung.",
+      "answer": "普段は忙しいが、今日は山の風景を楽しんだ。",
+      "accepted": [
+        "ふだんはいそがしいが、きょうはやまのふうけいをたのしんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 普段 (ふだん) = biasanya; 風景 (ふうけい) = pemandangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "大切（たいせつ／penting）な + 場面（ばめん／situasi atau adegan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "普段",
+          "kana": "ふだん",
+          "meaning": "biasanya"
+        },
+        {
+          "kanji": "風景",
+          "kana": "ふうけい",
+          "meaning": "pemandangan"
+        }
+      ]
+    },
+    {
+      "id": "b65-013",
+      "patternKey": "lesson-6",
+      "prompt": "Peneliti menemukan fungsi enzim yang baru.",
+      "answer": "研究者が新しい酵素の働きを発見した。",
+      "accepted": [
+        "けんきゅうしゃがあたらしいこうそのはたらきをはっけんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 発見する (はっけんする) = menemukan; 働き (はたらき) = fungsi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 新しい（あたらしい／baru）方法（ほうほう／cara atau metode）を + 発見する（はっけんする／menemukan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "発見する",
+          "kana": "はっけんする",
+          "meaning": "menemukan"
+        },
+        {
+          "kanji": "働き",
+          "kana": "はたらき",
+          "meaning": "fungsi"
+        }
+      ]
+    },
+    {
+      "id": "b65-014",
+      "patternKey": "lesson-6",
+      "prompt": "Toko itu menjual barang palsu dan terlibat kecurangan.",
+      "answer": "あの店は偽物を販売し、不正に関わっていた。",
+      "accepted": [
+        "あのみせはにせものをはんばいし、ふせいにかかわっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 販売する (はんばいする) = menjual; 不正 (ふせい) = kecurangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 新しい（あたらしい／baru）方法（ほうほう／cara atau metode）を + 発見する（はっけんする／menemukan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "販売する",
+          "kana": "はんばいする",
+          "meaning": "menjual"
+        },
+        {
+          "kanji": "不正",
+          "kana": "ふせい",
+          "meaning": "kecurangan"
+        }
+      ]
+    },
+    {
+      "id": "b65-015",
+      "patternKey": "lesson-7",
+      "prompt": "Ketika sedang bersantai di taman, dia terkejut melihat ular.",
+      "answer": "公園でのんびりしていたら、蛇を見てびっくりした。",
+      "accepted": [
+        "こうえんでのんびりしていたら、へびをみてびっくりした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: のんびり = santai; びっくりする = terkejut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Keterangan waktu/tempat] + のんびり + 過ごす（すごす／menghabiskan waktu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "のんびり",
+          "kana": "のんびり",
+          "meaning": "santai"
+        },
+        {
+          "kanji": "びっくりする",
+          "kana": "びっくりする",
+          "meaning": "terkejut"
+        }
+      ]
+    },
+    {
+      "id": "b65-016",
+      "patternKey": "lesson-7",
+      "prompt": "Saat tanpa sengaja melihat ke luar jendela, dia terkejut karena salju turun.",
+      "answer": "窓の外をふと見ると、雪が降っていてびっくりした。",
+      "accepted": [
+        "まどのそとをふとみると、ゆきがふっていてびっくりした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ふと = tanpa sengaja; びっくりする = terkejut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Keterangan waktu/tempat] + のんびり + 過ごす（すごす／menghabiskan waktu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ふと",
+          "kana": "ふと",
+          "meaning": "tanpa sengaja"
+        },
+        {
+          "kanji": "びっくりする",
+          "kana": "びっくりする",
+          "meaning": "terkejut"
+        }
+      ]
+    }
+  ]
+}

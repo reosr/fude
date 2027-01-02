@@ -1,0 +1,1136 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 17,
+  "title": "Bentuk Nai: Larangan dan Kewajiban",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "naide-kudasai": 5,
+      "nakereba-narimasen": 5,
+      "nakutemo-ii-desu": 5,
+      "n-wa-toritate": 5,
+      "made-ni": 5,
+      "naide-tanpa": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "naide-kudasai",
+      "label": "Vないでください",
+      "grammarIndex": 0,
+      "sourcePattern": "Vないでください — Tolong jangan melakukan V"
+    },
+    {
+      "key": "nakereba-narimasen",
+      "label": "Vなければなりません",
+      "grammarIndex": 1,
+      "sourcePattern": "Vなければなりません — Harus / wajib melakukan V"
+    },
+    {
+      "key": "nakutemo-ii-desu",
+      "label": "Vなくてもいいです",
+      "grammarIndex": 2,
+      "sourcePattern": "Vなくてもいいです — Tidak perlu / tidak wajib melakukan V"
+    },
+    {
+      "key": "n-wa-toritate",
+      "label": "N は（取り立て・対比）",
+      "grammarIndex": 3,
+      "sourcePattern": "N は（取り立て・対比） — Mengenai N, ... / N (berbeda dengan hal lain), ..."
+    },
+    {
+      "key": "made-ni",
+      "label": "までに（batas waktu）",
+      "grammarIndex": 4,
+      "sourcePattern": "Ungkapan pendukung: batas waktu までに — Paling lambat ... / sebelum batas waktu ..."
+    },
+    {
+      "key": "naide-tanpa",
+      "label": "Pengayaan: Vないで（tanpa melakukan V）",
+      "grammarIndex": 5,
+      "sourcePattern": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b17-001",
+      "patternKey": "naide-kudasai",
+      "prompt": "Tolong jangan makan di dalam gedung ini.",
+      "answer": "この建物の中で食べないでください。",
+      "accepted": [
+        "このたてもののなかでたべないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 建物 (たてもの) = gedung; 中 (なか) = dalam; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vないでください — Tolong jangan melakukan V. kata kerja bentuk ない + で + ください。Kelompok I: ubah bunyi akhir ke baris あ + ない (う→わない).Kelompok II: る→ない。Kelompok III: する→しない、来る→こない."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "建物",
+          "kana": "たてもの",
+          "meaning": "gedung"
+        },
+        {
+          "kanji": "中",
+          "kana": "なか",
+          "meaning": "dalam"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b17-002",
+      "patternKey": "naide-kudasai",
+      "prompt": "Tolong jangan menaruh barang bawaan di sana.",
+      "answer": "あそこに荷物を置かないでください。",
+      "accepted": [
+        "あそこにもつをおかないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 荷物 (にもつ) = barang bawaan; 置きます (おきます) = menaruh/menempatkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vないでください — Tolong jangan melakukan V. kata kerja bentuk ない + で + ください。Kelompok I: ubah bunyi akhir ke baris あ + ない (う→わない).Kelompok II: る→ない。Kelompok III: する→しない、来る→こない."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang bawaan"
+        },
+        {
+          "kanji": "置きます",
+          "kana": "おきます",
+          "meaning": "menaruh/menempatkan"
+        }
+      ]
+    },
+    {
+      "id": "b17-003",
+      "patternKey": "naide-kudasai",
+      "prompt": "Tolong jangan berlari di lorong.",
+      "answer": "廊下を走らないでください。",
+      "accepted": [
+        "ろうかをはしらないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 廊下 (ろうか) = lorong; 走ります (はしります) = berlari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vないでください — Tolong jangan melakukan V. kata kerja bentuk ない + で + ください。Kelompok I: ubah bunyi akhir ke baris あ + ない (う→わない).Kelompok II: る→ない。Kelompok III: する→しない、来る→こない."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "廊下",
+          "kana": "ろうか",
+          "meaning": "lorong"
+        },
+        {
+          "kanji": "走ります",
+          "kana": "はしります",
+          "meaning": "berlari"
+        }
+      ]
+    },
+    {
+      "id": "b17-004",
+      "patternKey": "naide-kudasai",
+      "prompt": "Tolong jangan menggunakan payung saya.",
+      "answer": "私の傘を使わないでください。",
+      "accepted": [
+        "わたしのかさをつかわないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 傘 (かさ) = payung; 使います (つかいます) = menggunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vないでください — Tolong jangan melakukan V. kata kerja bentuk ない + で + ください。Kelompok I: ubah bunyi akhir ke baris あ + ない (う→わない).Kelompok II: る→ない。Kelompok III: する→しない、来る→こない."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        },
+        {
+          "kanji": "使います",
+          "kana": "つかいます",
+          "meaning": "menggunakan"
+        }
+      ]
+    },
+    {
+      "id": "b17-005",
+      "patternKey": "naide-kudasai",
+      "prompt": "Tolong jangan memberitahukan nomor telepon ini.",
+      "answer": "この電話番号を教えないでください。",
+      "accepted": [
+        "このでんわばんごうをおしえないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電話番号 (でんわばんごう) = nomor telepon; 教えます (おしえます) = memberitahukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vないでください — Tolong jangan melakukan V. kata kerja bentuk ない + で + ください。Kelompok I: ubah bunyi akhir ke baris あ + ない (う→わない).Kelompok II: る→ない。Kelompok III: する→しない、来る→こない."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電話番号",
+          "kana": "でんわばんごう",
+          "meaning": "nomor telepon"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "memberitahukan"
+        }
+      ]
+    },
+    {
+      "id": "b17-006",
+      "patternKey": "nakereba-narimasen",
+      "prompt": "Saya harus mengerjakan PR paling lambat besok.",
+      "answer": "明日までに宿題をしなければなりません。",
+      "accepted": [
+        "あしたまでにしゅくだいをしなければなりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿題 (しゅくだい) = PR; しなければなりません = harus melakukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなければなりません — Harus / wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + ければなりません。行かない → 行かなければなりません。Bentuk alternatif yang juga sering dipakai: Vなければいけません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "しなければなりません",
+          "kana": "しなければなりません",
+          "meaning": "harus melakukan"
+        }
+      ]
+    },
+    {
+      "id": "b17-007",
+      "patternKey": "nakereba-narimasen",
+      "prompt": "Setiap hari Minggu saya harus pergi bekerja.",
+      "answer": "毎週日曜日は仕事へ行かなければなりません。",
+      "accepted": [
+        "まいしゅうにちようびはしごとへいかなければなりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎週 (まいしゅう) = setiap minggu; 日曜日 (にちようび) = hari Minggu; 仕事 (しごと) = pekerjaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなければなりません — Harus / wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + ければなりません。行かない → 行かなければなりません。Bentuk alternatif yang juga sering dipakai: Vなければいけません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎週",
+          "kana": "まいしゅう",
+          "meaning": "setiap minggu"
+        },
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        }
+      ]
+    },
+    {
+      "id": "b17-008",
+      "patternKey": "nakereba-narimasen",
+      "prompt": "Setiap hari saya harus mengulang pelajaran di rumah.",
+      "answer": "毎日家で復習しなければなりません。",
+      "accepted": [
+        "まいにちいえでふくしゅうしなければなりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎日 (まいにち) = setiap hari; 復習 (ふくしゅう) = mengulang pelajaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなければなりません — Harus / wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + ければなりません。行かない → 行かなければなりません。Bentuk alternatif yang juga sering dipakai: Vなければいけません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "復習",
+          "kana": "ふくしゅう",
+          "meaning": "mengulang pelajaran"
+        }
+      ]
+    },
+    {
+      "id": "b17-009",
+      "patternKey": "nakereba-narimasen",
+      "prompt": "Saya harus pergi ke stasiun paling lambat jam tujuh besok pagi.",
+      "answer": "明日の朝七時までに駅へ行かなければなりません。",
+      "accepted": [
+        "あしたのあさしちじまでにえきへいかなければなりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日の朝 (あしたのあさ) = besok pagi; 七時 (しちじ) = jam tujuh; 駅 (えき) = stasiun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなければなりません — Harus / wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + ければなりません。行かない → 行かなければなりません。Bentuk alternatif yang juga sering dipakai: Vなければいけません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日の朝",
+          "kana": "あしたのあさ",
+          "meaning": "besok pagi"
+        },
+        {
+          "kanji": "七時",
+          "kana": "しちじ",
+          "meaning": "jam tujuh"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        }
+      ]
+    },
+    {
+      "id": "b17-010",
+      "patternKey": "nakereba-narimasen",
+      "prompt": "Setiap hari saya harus memberi makan anjing.",
+      "answer": "毎日犬にえさをやらなければなりません。",
+      "accepted": [
+        "まいにちいぬにえさをやらなければなりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 犬 (いぬ) = anjing; えさ = pakan; やります = memberi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなければなりません — Harus / wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + ければなりません。行かない → 行かなければなりません。Bentuk alternatif yang juga sering dipakai: Vなければいけません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "えさ",
+          "kana": "えさ",
+          "meaning": "pakan"
+        },
+        {
+          "kanji": "やります",
+          "kana": "やります",
+          "meaning": "memberi"
+        }
+      ]
+    },
+    {
+      "id": "b17-011",
+      "patternKey": "nakutemo-ii-desu",
+      "prompt": "Hari ini tidak perlu mandi.",
+      "answer": "今日はお風呂に入らなくてもいいです。",
+      "accepted": [
+        "きょうはおふろにはいらなくてもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お風呂 (おふろ) = bak mandi/mandi; 入ります (はいります) = masuk/berendam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなくてもいいです — Tidak perlu / tidak wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + くてもいいです。行かない → 行かなくてもいいです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お風呂",
+          "kana": "おふろ",
+          "meaning": "bak mandi/mandi"
+        },
+        {
+          "kanji": "入ります",
+          "kana": "はいります",
+          "meaning": "masuk/berendam"
+        }
+      ]
+    },
+    {
+      "id": "b17-012",
+      "patternKey": "nakutemo-ii-desu",
+      "prompt": "Laporannya tidak perlu dikumpulkan besok.",
+      "answer": "レポートは明日出さなくてもいいです。",
+      "accepted": [
+        "れぽーとはあしたださなくてもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レポート = laporan; 出します (だします) = menyerahkan/mengumpulkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなくてもいいです — Tidak perlu / tidak wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + くてもいいです。行かない → 行かなくてもいいです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "出します",
+          "kana": "だします",
+          "meaning": "menyerahkan/mengumpulkan"
+        }
+      ]
+    },
+    {
+      "id": "b17-013",
+      "patternKey": "nakutemo-ii-desu",
+      "prompt": "Akhir pekan tidak perlu bangun pagi.",
+      "answer": "週末は早起きしなくてもいいです。",
+      "accepted": [
+        "しゅうまつははやおきしなくてもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 早起き (はやおき) = bangun pagi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなくてもいいです — Tidak perlu / tidak wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + くてもいいです。行かない → 行かなくてもいいです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "早起き",
+          "kana": "はやおき",
+          "meaning": "bangun pagi"
+        }
+      ]
+    },
+    {
+      "id": "b17-014",
+      "patternKey": "nakutemo-ii-desu",
+      "prompt": "Soal ini tidak perlu dijawab.",
+      "answer": "この問題は答えなくてもいいです。",
+      "accepted": [
+        "このもんだいはこたえなくてもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 問題 (もんだい) = soal; 答えます (こたえます) = menjawab."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなくてもいいです — Tidak perlu / tidak wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + くてもいいです。行かない → 行かなくてもいいです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "soal"
+        },
+        {
+          "kanji": "答えます",
+          "kana": "こたえます",
+          "meaning": "menjawab"
+        }
+      ]
+    },
+    {
+      "id": "b17-015",
+      "patternKey": "nakutemo-ii-desu",
+      "prompt": "Tidak perlu pergi terburu-buru.",
+      "answer": "急いで行かなくてもいいです。",
+      "accepted": [
+        "いそいでいかなくてもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 急ぎます (いそぎます) = bergegas; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vなくてもいいです — Tidak perlu / tidak wajib melakukan V. kata kerja bentuk ない → hilangkan い terakhir + くてもいいです。行かない → 行かなくてもいいです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "急ぎます",
+          "kana": "いそぎます",
+          "meaning": "bergegas"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b17-016",
+      "patternKey": "n-wa-toritate",
+      "prompt": "Ayah saya tidak minum alkohol, tetapi merokok.",
+      "answer": "父はお酒は飲みませんが、たばこは吸います。",
+      "accepted": [
+        "ちちはおさけはのみませんが、たばこはすいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お酒 (おさけ) = alkohol/minuman keras; たばこ = rokok; 吸います (すいます) = menghisap/merokok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は（取り立て・対比） — Mengenai N, ... / N (berbeda dengan hal lain), .... kata/topik yang ingin dibatasi atau dibandingkan + は + keterangan/predikat。Pola umum: Nは + kalimat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お酒",
+          "kana": "おさけ",
+          "meaning": "alkohol/minuman keras"
+        },
+        {
+          "kanji": "たばこ",
+          "kana": "たばこ",
+          "meaning": "rokok"
+        },
+        {
+          "kanji": "吸います",
+          "kana": "すいます",
+          "meaning": "menghisap/merokok"
+        }
+      ]
+    },
+    {
+      "id": "b17-017",
+      "patternKey": "n-wa-toritate",
+      "prompt": "Di toko ini ramennya enak, tetapi kari-nya tidak enak.",
+      "answer": "この店はラーメンはおいしいですが、カレーはおいしくないです。",
+      "accepted": [
+        "このみせはらーめんはおいしいですが、かれーはおいしくないです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ラーメン = ramen; カレー = kari; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は（取り立て・対比） — Mengenai N, ... / N (berbeda dengan hal lain), .... kata/topik yang ingin dibatasi atau dibandingkan + は + keterangan/predikat。Pola umum: Nは + kalimat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ラーメン",
+          "kana": "ラーメン",
+          "meaning": "ramen"
+        },
+        {
+          "kanji": "カレー",
+          "kana": "カレー",
+          "meaning": "kari"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b17-018",
+      "patternKey": "n-wa-toritate",
+      "prompt": "Hari Minggu saya bersih-bersih, tetapi tidak mencuci pakaian.",
+      "answer": "日曜日は掃除しますが、洗濯はしません。",
+      "accepted": [
+        "にちようびはそうじしますが、せんたくはしません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 掃除 (そうじ) = bersih-bersih; 洗濯 (せんたく) = mencuci pakaian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は（取り立て・対比） — Mengenai N, ... / N (berbeda dengan hal lain), .... kata/topik yang ingin dibatasi atau dibandingkan + は + keterangan/predikat。Pola umum: Nは + kalimat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "掃除",
+          "kana": "そうじ",
+          "meaning": "bersih-bersih"
+        },
+        {
+          "kanji": "洗濯",
+          "kana": "せんたく",
+          "meaning": "mencuci pakaian"
+        }
+      ]
+    },
+    {
+      "id": "b17-019",
+      "patternKey": "n-wa-toritate",
+      "prompt": "Ibu tidak minum alkohol, tetapi suka makanan manis.",
+      "answer": "母はお酒は飲みませんが、甘いものは好きです。",
+      "accepted": [
+        "はははおさけはのみませんが、あまいものはすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 甘い (あまい) = manis; 好き (すき) = suka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は（取り立て・対比） — Mengenai N, ... / N (berbeda dengan hal lain), .... kata/topik yang ingin dibatasi atau dibandingkan + は + keterangan/predikat。Pola umum: Nは + kalimat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "甘い",
+          "kana": "あまい",
+          "meaning": "manis"
+        },
+        {
+          "kanji": "好き",
+          "kana": "すき",
+          "meaning": "suka"
+        }
+      ]
+    },
+    {
+      "id": "b17-020",
+      "patternKey": "n-wa-toritate",
+      "prompt": "Saya jarang menonton TV, tetapi sering menonton film.",
+      "answer": "テレビはあまり見ませんが、映画はよく見ます。",
+      "accepted": [
+        "てれびはあまりみませんが、えいがはよくみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: テレビ = TV; あまり = tidak terlalu/jarang; 映画 (えいが) = film."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は（取り立て・対比） — Mengenai N, ... / N (berbeda dengan hal lain), .... kata/topik yang ingin dibatasi atau dibandingkan + は + keterangan/predikat。Pola umum: Nは + kalimat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "テレビ",
+          "kana": "テレビ",
+          "meaning": "TV"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "tidak terlalu/jarang"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        }
+      ]
+    },
+    {
+      "id": "b17-021",
+      "patternKey": "made-ni",
+      "prompt": "Tolong selesaikan PR paling lambat hari Rabu.",
+      "answer": "水曜日までに宿題を終わらせてください。",
+      "accepted": [
+        "すいようびまでにしゅくだいをおわらせてください。",
+        "しゅくだいをすいようびまでにおわらせてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水曜日 (すいようび) = hari Rabu; 宿題 (しゅくだい) = PR; 終わらせます (おわらせます) = menyelesaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: batas waktu までに — Paling lambat ... / sebelum batas waktu .... batas waktu + までに + tindakan yang harus selesai。Bandingkan: まで = sampai (titik akhir); までに = paling lambat pada/sebelum batas waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水曜日",
+          "kana": "すいようび",
+          "meaning": "hari Rabu"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "終わらせます",
+          "kana": "おわらせます",
+          "meaning": "menyelesaikan"
+        }
+      ]
+    },
+    {
+      "id": "b17-022",
+      "patternKey": "made-ni",
+      "prompt": "Tolong telepon paling lambat besok sore.",
+      "answer": "明日の夕方までに電話してください。",
+      "accepted": [
+        "あしたのゆうがたまでにでんわしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夕方 (ゆうがた) = sore; 電話 (でんわ) = telepon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: batas waktu までに — Paling lambat ... / sebelum batas waktu .... batas waktu + までに + tindakan yang harus selesai。Bandingkan: まで = sampai (titik akhir); までに = paling lambat pada/sebelum batas waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夕方",
+          "kana": "ゆうがた",
+          "meaning": "sore"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        }
+      ]
+    },
+    {
+      "id": "b17-023",
+      "patternKey": "made-ni",
+      "prompt": "Tolong bayar sewa paling lambat tanggal sepuluh bulan depan.",
+      "answer": "来月の十日までに家賃を払ってください。",
+      "accepted": [
+        "らいげつのとおかまでにやちんをはらってください。",
+        "やちんをらいげつのとおかまでにはらってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来月 (らいげつ) = bulan depan; 十日 (とおか) = tanggal sepuluh; 家賃 (やちん) = sewa rumah; 払います (はらいます) = membayar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: batas waktu までに — Paling lambat ... / sebelum batas waktu .... batas waktu + までに + tindakan yang harus selesai。Bandingkan: まで = sampai (titik akhir); までに = paling lambat pada/sebelum batas waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "十日",
+          "kana": "とおか",
+          "meaning": "tanggal sepuluh"
+        },
+        {
+          "kanji": "家賃",
+          "kana": "やちん",
+          "meaning": "sewa rumah"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        }
+      ]
+    },
+    {
+      "id": "b17-024",
+      "patternKey": "made-ni",
+      "prompt": "Tolong periksa dokumen ini paling lambat hari Kamis.",
+      "answer": "木曜日までにこの書類を確認してください。",
+      "accepted": [
+        "もくようびまでにこのしょるいをかくにんしてください。",
+        "このしょるいをもくようびまでにかくにんしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 木曜日 (もくようび) = hari Kamis; 書類 (しょるい) = dokumen; 確認 (かくにん) = pemeriksaan/konfirmasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: batas waktu までに — Paling lambat ... / sebelum batas waktu .... batas waktu + までに + tindakan yang harus selesai。Bandingkan: まで = sampai (titik akhir); までに = paling lambat pada/sebelum batas waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "木曜日",
+          "kana": "もくようび",
+          "meaning": "hari Kamis"
+        },
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "pemeriksaan/konfirmasi"
+        }
+      ]
+    },
+    {
+      "id": "b17-025",
+      "patternKey": "made-ni",
+      "prompt": "Tolong ajukan visa paling lambat hari Jumat minggu depan.",
+      "answer": "来週の金曜日までにビザを申し込んでください。",
+      "accepted": [
+        "らいしゅうのきんようびまでにびざをもうしこんでください。",
+        "びざをらいしゅうのきんようびまでにもうしこんでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 金曜日 (きんようび) = hari Jumat; ビザ = visa; 申し込みます (もうしこみます) = mendaftar/mengajukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: batas waktu までに — Paling lambat ... / sebelum batas waktu .... batas waktu + までに + tindakan yang harus selesai。Bandingkan: まで = sampai (titik akhir); までに = paling lambat pada/sebelum batas waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "金曜日",
+          "kana": "きんようび",
+          "meaning": "hari Jumat"
+        },
+        {
+          "kanji": "ビザ",
+          "kana": "ビザ",
+          "meaning": "visa"
+        },
+        {
+          "kanji": "申し込みます",
+          "kana": "もうしこみます",
+          "meaning": "mendaftar/mengajukan"
+        }
+      ]
+    },
+    {
+      "id": "b17-026",
+      "patternKey": "naide-tanpa",
+      "prompt": "Saya pergi keluar tanpa membawa payung.",
+      "answer": "傘を持たないで、出かけました。",
+      "accepted": [
+        "かさをもたないで、でかけました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 傘 (かさ) = payung; 持ちます (もちます) = membawa; 出かけます (でかけます) = pergi keluar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V. kata kerja bentuk ない → tambahkan で + tindakan utama。Contoh: 食べない → 食べないで + 出かけます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        },
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "pergi keluar"
+        }
+      ]
+    },
+    {
+      "id": "b17-027",
+      "patternKey": "naide-tanpa",
+      "prompt": "Saya tidur tanpa menyalakan AC.",
+      "answer": "エアコンをつけないで、寝ました。",
+      "accepted": [
+        "えあこんをつけないで、ねました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エアコン = AC; つけます = menyalakan; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V. kata kerja bentuk ない → tambahkan で + tindakan utama。Contoh: 食べない → 食べないで + 出かけます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "AC"
+        },
+        {
+          "kanji": "つけます",
+          "kana": "つけます",
+          "meaning": "menyalakan"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b17-028",
+      "patternKey": "naide-tanpa",
+      "prompt": "Saya keluar kamar tanpa berkata apa-apa.",
+      "answer": "何も言わないで、部屋を出ました。",
+      "accepted": [
+        "なにもいわないで、へやをでました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 何も (なにも) = apa-apa pun; 言います (いいます) = berkata; 部屋 (へや) = kamar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V. kata kerja bentuk ない → tambahkan で + tindakan utama。Contoh: 食べない → 食べないで + 出かけます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "何も",
+          "kana": "なにも",
+          "meaning": "apa-apa pun"
+        },
+        {
+          "kanji": "言います",
+          "kana": "いいます",
+          "meaning": "berkata"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        }
+      ]
+    },
+    {
+      "id": "b17-029",
+      "patternKey": "naide-tanpa",
+      "prompt": "Saya keluar rumah tanpa mengunci pintu.",
+      "answer": "鍵をかけないで、家を出ました。",
+      "accepted": [
+        "かぎをかけないで、いえをでました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍵 (かぎ) = kunci; かけます = mengunci; 家 (いえ) = rumah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V. kata kerja bentuk ない → tambahkan で + tindakan utama。Contoh: 食べない → 食べないで + 出かけます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "かけます",
+          "kana": "かけます",
+          "meaning": "mengunci"
+        },
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        }
+      ]
+    },
+    {
+      "id": "b17-030",
+      "patternKey": "naide-tanpa",
+      "prompt": "Saya mengerjakan PR tanpa menonton TV.",
+      "answer": "テレビを見ないで、宿題をしました。",
+      "accepted": [
+        "てれびをみないで、しゅくだいをしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: テレビ = TV; 宿題 (しゅくだい) = PR."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V. kata kerja bentuk ない → tambahkan で + tindakan utama。Contoh: 食べない → 食べないで + 出かけます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "テレビ",
+          "kana": "テレビ",
+          "meaning": "TV"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        }
+      ]
+    }
+  ]
+}

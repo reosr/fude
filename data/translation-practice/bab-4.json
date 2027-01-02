@@ -1,0 +1,1192 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 4,
+  "title": "Waktu dan Rutinitas",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "jam-desu": 5,
+      "hari-desu": 5,
+      "kara-made-desu": 5,
+      "jam-ni-vmasu": 5,
+      "kara-made-vmasu": 5,
+      "bentuk-vmasu": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "jam-desu",
+      "label": "今 ～時 ～分です",
+      "grammarIndex": 0,
+      "sourcePattern": "今 ～時 ～分です — Sekarang pukul ..."
+    },
+    {
+      "key": "hari-desu",
+      "label": "N は [hari dalam minggu] です",
+      "grammarIndex": 1,
+      "sourcePattern": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?"
+    },
+    {
+      "key": "kara-made-desu",
+      "label": "N は [waktu buka/tutup] から [waktu] までです",
+      "grammarIndex": 2,
+      "sourcePattern": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai ..."
+    },
+    {
+      "key": "jam-ni-vmasu",
+      "label": "[Jam] に Vます",
+      "grammarIndex": 3,
+      "sourcePattern": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu"
+    },
+    {
+      "key": "kara-made-vmasu",
+      "label": "[Jam mulai] から [jam selesai] まで Vます",
+      "grammarIndex": 4,
+      "sourcePattern": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai ..."
+    },
+    {
+      "key": "bentuk-vmasu",
+      "label": "Vます／Vません／Vました／Vませんでした",
+      "grammarIndex": 5,
+      "sourcePattern": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b4-001",
+      "patternKey": "jam-desu",
+      "prompt": "Sekarang pukul tujuh lewat dua puluh menit.",
+      "answer": "今、七時二十分です。",
+      "accepted": [
+        "いま、しちじにじゅっぷんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今 (いま) = sekarang; 七時 (しちじ) = pukul tujuh; 二十分 (にじゅっぷん) = dua puluh menit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "今 ～時 ～分です — Sekarang pukul .... 1. Menyebutkan jam tanpa menit[angka jam] + 時（じ）+ です。2. Menyebutkan jam beserta menit[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "七時",
+          "kana": "しちじ",
+          "meaning": "pukul tujuh"
+        },
+        {
+          "kanji": "二十分",
+          "kana": "にじゅっぷん",
+          "meaning": "dua puluh menit"
+        }
+      ]
+    },
+    {
+      "id": "b4-002",
+      "patternKey": "jam-desu",
+      "prompt": "Ujian dimulai pukul 10.45 pagi.",
+      "answer": "試験は午前十時四十五分です。",
+      "accepted": [
+        "しけんはごぜんじゅうじよんじゅうごふんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 午前 (ごぜん) = pagi/AM; 四十五分 (よんじゅうごふん) = empat puluh lima menit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "今 ～時 ～分です — Sekarang pukul .... 1. Menyebutkan jam tanpa menit[angka jam] + 時（じ）+ です。2. Menyebutkan jam beserta menit[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "午前",
+          "kana": "ごぜん",
+          "meaning": "pagi/AM"
+        },
+        {
+          "kanji": "四十五分",
+          "kana": "よんじゅうごふん",
+          "meaning": "empat puluh lima menit"
+        }
+      ]
+    },
+    {
+      "id": "b4-003",
+      "patternKey": "jam-desu",
+      "prompt": "Konser dimulai pukul 4.40 sore.",
+      "answer": "コンサートは午後四時四十分です。",
+      "accepted": [
+        "こんさーとはごごよじよんじゅっぷんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コンサート = konser; 午後 (ごご) = sore/PM; 四十分 (よんじゅっぷん) = empat puluh menit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "今 ～時 ～分です — Sekarang pukul .... 1. Menyebutkan jam tanpa menit[angka jam] + 時（じ）+ です。2. Menyebutkan jam beserta menit[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コンサート",
+          "kana": "コンサート",
+          "meaning": "konser"
+        },
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "sore/PM"
+        },
+        {
+          "kanji": "四十分",
+          "kana": "よんじゅっぷん",
+          "meaning": "empat puluh menit"
+        }
+      ]
+    },
+    {
+      "id": "b4-004",
+      "patternKey": "jam-desu",
+      "prompt": "Sekarang pukul setengah sembilan malam.",
+      "answer": "今、午後九時半です。",
+      "accepted": [
+        "いま、ごごくじはんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今 (いま) = sekarang; 午後 (ごご) = malam/PM; 九時半 (くじはん) = pukul setengah sepuluh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "今 ～時 ～分です — Sekarang pukul .... 1. Menyebutkan jam tanpa menit[angka jam] + 時（じ）+ です。2. Menyebutkan jam beserta menit[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "malam/PM"
+        },
+        {
+          "kanji": "九時半",
+          "kana": "くじはん",
+          "meaning": "pukul setengah sepuluh"
+        }
+      ]
+    },
+    {
+      "id": "b4-005",
+      "patternKey": "jam-desu",
+      "prompt": "Sekarang pukul empat lewat dua puluh lima menit.",
+      "answer": "今、四時二十五分です。",
+      "accepted": [
+        "いま、よじにじゅうごふんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今 (いま) = sekarang; 四時 (よじ) = pukul empat; 二十五分 (にじゅうごふん) = dua puluh lima menit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "今 ～時 ～分です — Sekarang pukul .... 1. Menyebutkan jam tanpa menit[angka jam] + 時（じ）+ です。2. Menyebutkan jam beserta menit[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "四時",
+          "kana": "よじ",
+          "meaning": "pukul empat"
+        },
+        {
+          "kanji": "二十五分",
+          "kana": "にじゅうごふん",
+          "meaning": "dua puluh lima menit"
+        }
+      ]
+    },
+    {
+      "id": "b4-006",
+      "patternKey": "hari-desu",
+      "prompt": "Lusa adalah hari Kamis.",
+      "answer": "あさっては木曜日です。",
+      "accepted": [
+        "あさってはもくようびです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: あさって = lusa; 木曜日 (もくようび) = hari Kamis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?. [Hari/topik] + は + [nama hari] + です。Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "あさって",
+          "kana": "あさって",
+          "meaning": "lusa"
+        },
+        {
+          "kanji": "木曜日",
+          "kana": "もくようび",
+          "meaning": "hari Kamis"
+        }
+      ]
+    },
+    {
+      "id": "b4-007",
+      "patternKey": "hari-desu",
+      "prompt": "Tanggal 4 Oktober jatuh pada hari Jumat.",
+      "answer": "十月四日は金曜日です。",
+      "accepted": [
+        "じゅうがつよっかはきんようびです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 十月 (じゅうがつ) = Oktober; 四日 (よっか) = tanggal 4; 金曜日 (きんようび) = hari Jumat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?. [Hari/topik] + は + [nama hari] + です。Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "十月",
+          "kana": "じゅうがつ",
+          "meaning": "Oktober"
+        },
+        {
+          "kanji": "四日",
+          "kana": "よっか",
+          "meaning": "tanggal 4"
+        },
+        {
+          "kanji": "金曜日",
+          "kana": "きんようび",
+          "meaning": "hari Jumat"
+        }
+      ]
+    },
+    {
+      "id": "b4-008",
+      "patternKey": "hari-desu",
+      "prompt": "Tanggal 1 Mei jatuh pada hari apa?",
+      "answer": "五月一日は何曜日ですか。",
+      "accepted": [
+        "ごがつついたちはなんようびですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 五月 (ごがつ) = Mei; 一日 (ついたち) = tanggal 1; 何曜日 (なんようび) = hari apa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?. [Hari/topik] + は + [nama hari] + です。Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "五月",
+          "kana": "ごがつ",
+          "meaning": "Mei"
+        },
+        {
+          "kanji": "一日",
+          "kana": "ついたち",
+          "meaning": "tanggal 1"
+        },
+        {
+          "kanji": "何曜日",
+          "kana": "なんようび",
+          "meaning": "hari apa"
+        }
+      ]
+    },
+    {
+      "id": "b4-009",
+      "patternKey": "hari-desu",
+      "prompt": "Ujian bahasa Jepang hari Rabu.",
+      "answer": "日本語の試験は水曜日です。",
+      "accepted": [
+        "にほんごのしけんはすいようびです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 試験 (しけん) = ujian; 水曜日 (すいようび) = hari Rabu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?. [Hari/topik] + は + [nama hari] + です。Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "水曜日",
+          "kana": "すいようび",
+          "meaning": "hari Rabu"
+        }
+      ]
+    },
+    {
+      "id": "b4-010",
+      "patternKey": "hari-desu",
+      "prompt": "Rapat guru hari Sabtu.",
+      "answer": "先生の会議は土曜日です。",
+      "accepted": [
+        "せんせいのかいぎはどようびです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 会議 (かいぎ) = rapat; 土曜日 (どようび) = hari Sabtu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?. [Hari/topik] + は + [nama hari] + です。Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "土曜日",
+          "kana": "どようび",
+          "meaning": "hari Sabtu"
+        }
+      ]
+    },
+    {
+      "id": "b4-011",
+      "patternKey": "kara-made-desu",
+      "prompt": "Kantor pos buka dari pukul delapan pagi sampai pukul enam sore.",
+      "answer": "郵便局は午前八時から午後六時までです。",
+      "accepted": [
+        "ゆうびんきょくはごぜんはちじからごごろくじまでです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 郵便局 (ゆうびんきょく) = kantor pos; 午前 (ごぜん) = pagi/AM; 午後 (ごご) = sore/PM."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai .... [Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。から = mulai dari; まで = sampai dengan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "郵便局",
+          "kana": "ゆうびんきょく",
+          "meaning": "kantor pos"
+        },
+        {
+          "kanji": "午前",
+          "kana": "ごぜん",
+          "meaning": "pagi/AM"
+        },
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "sore/PM"
+        }
+      ]
+    },
+    {
+      "id": "b4-012",
+      "patternKey": "kara-made-desu",
+      "prompt": "Restoran itu buka sampai pukul sepuluh malam.",
+      "answer": "あのレストランは夜十時までです。",
+      "accepted": [
+        "あのれすとらんはよるじゅうじまでです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 夜 (よる) = malam; 十時 (じゅうじ) = pukul sepuluh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai .... [Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。から = mulai dari; まで = sampai dengan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "十時",
+          "kana": "じゅうじ",
+          "meaning": "pukul sepuluh"
+        }
+      ]
+    },
+    {
+      "id": "b4-013",
+      "patternKey": "kara-made-desu",
+      "prompt": "Perpustakaan sekolah buka dari pukul setengah delapan sampai pukul setengah lima.",
+      "answer": "学校の図書館は七時半から四時半までです。",
+      "accepted": [
+        "がっこうのとしょかんはしちじはんからよじはんまでです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; 図書館 (としょかん) = perpustakaan; 七時半 (しちじはん) = pukul setengah delapan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai .... [Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。から = mulai dari; まで = sampai dengan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "七時半",
+          "kana": "しちじはん",
+          "meaning": "pukul setengah delapan"
+        }
+      ]
+    },
+    {
+      "id": "b4-014",
+      "patternKey": "kara-made-desu",
+      "prompt": "Toko buku buka dari pukul sebelas sampai pukul tujuh malam.",
+      "answer": "本屋は十一時から夜七時までです。",
+      "accepted": [
+        "ほんやはじゅういちじからよるしちじまでです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本屋 (ほんや) = toko buku; 十一時 (じゅういちじ) = pukul sebelas; 夜七時 (よるしちじ) = pukul tujuh malam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai .... [Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。から = mulai dari; まで = sampai dengan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本屋",
+          "kana": "ほんや",
+          "meaning": "toko buku"
+        },
+        {
+          "kanji": "十一時",
+          "kana": "じゅういちじ",
+          "meaning": "pukul sebelas"
+        },
+        {
+          "kanji": "夜七時",
+          "kana": "よるしちじ",
+          "meaning": "pukul tujuh malam"
+        }
+      ]
+    },
+    {
+      "id": "b4-015",
+      "patternKey": "kara-made-desu",
+      "prompt": "Kantor buka dari pukul sembilan pagi sampai pukul lima sore.",
+      "answer": "事務所は午前九時から午後五時までです。",
+      "accepted": [
+        "じむしょはごぜんくじからごごごじまでです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 事務所 (じむしょ) = kantor; 午前九時 (ごぜんくじ) = pukul sembilan pagi; 午後五時 (ごごごじ) = pukul lima sore."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai .... [Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。から = mulai dari; まで = sampai dengan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "事務所",
+          "kana": "じむしょ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "午前九時",
+          "kana": "ごぜんくじ",
+          "meaning": "pukul sembilan pagi"
+        },
+        {
+          "kanji": "午後五時",
+          "kana": "ごごごじ",
+          "meaning": "pukul lima sore"
+        }
+      ]
+    },
+    {
+      "id": "b4-016",
+      "patternKey": "jam-ni-vmasu",
+      "prompt": "Ayah pulang ke rumah pukul delapan malam.",
+      "answer": "父は夜八時に帰ります。",
+      "accepted": [
+        "ちちはよるはちじにかえります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 夜八時 (よるはちじ) = pukul delapan malam; 帰ります (かえります) = pulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu. [Waktu spesifik: jam] + に + [kata kerja bentuk ます]。Contoh: 六時 + に + 起きます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "夜八時",
+          "kana": "よるはちじ",
+          "meaning": "pukul delapan malam"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        }
+      ]
+    },
+    {
+      "id": "b4-017",
+      "patternKey": "jam-ni-vmasu",
+      "prompt": "Kakak perempuan saya pergi ke kantor pukul tujuh pagi.",
+      "answer": "姉は朝七時に会社へ行きます。",
+      "accepted": [
+        "あねはあさしちじにかいしゃへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 朝七時 (あさしちじ) = pukul tujuh pagi; 会社 (かいしゃ) = kantor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu. [Waktu spesifik: jam] + に + [kata kerja bentuk ます]。Contoh: 六時 + に + 起きます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "朝七時",
+          "kana": "あさしちじ",
+          "meaning": "pukul tujuh pagi"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        }
+      ]
+    },
+    {
+      "id": "b4-018",
+      "patternKey": "jam-ni-vmasu",
+      "prompt": "Kami makan siang pukul dua belas lewat lima belas menit.",
+      "answer": "私たちは十二時十五分に昼ごはんを食べます。",
+      "accepted": [
+        "わたしたちはじゅうにじじゅうごふんにひるごはんをたべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 十二時十五分 (じゅうにじじゅうごふん) = pukul 12.15; 昼ごはん (ひるごはん) = makan siang; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu. [Waktu spesifik: jam] + に + [kata kerja bentuk ます]。Contoh: 六時 + に + 起きます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "十二時十五分",
+          "kana": "じゅうにじじゅうごふん",
+          "meaning": "pukul 12.15"
+        },
+        {
+          "kanji": "昼ごはん",
+          "kana": "ひるごはん",
+          "meaning": "makan siang"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b4-019",
+      "patternKey": "jam-ni-vmasu",
+      "prompt": "Adik laki-laki saya tidur pukul sembilan malam.",
+      "answer": "弟は夜九時に寝ます。",
+      "accepted": [
+        "おとうとはよるくじにねます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 夜九時 (よるくじ) = pukul sembilan malam; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu. [Waktu spesifik: jam] + に + [kata kerja bentuk ます]。Contoh: 六時 + に + 起きます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "夜九時",
+          "kana": "よるくじ",
+          "meaning": "pukul sembilan malam"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b4-020",
+      "patternKey": "jam-ni-vmasu",
+      "prompt": "Saya membaca buku pukul delapan malam setiap hari.",
+      "answer": "毎晩八時に本を読みます。",
+      "accepted": [
+        "まいばんはちじにほんをよみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎晩 (まいばん) = setiap malam; 八時 (はちじ) = pukul delapan; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu. [Waktu spesifik: jam] + に + [kata kerja bentuk ます]。Contoh: 六時 + に + 起きます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎晩",
+          "kana": "まいばん",
+          "meaning": "setiap malam"
+        },
+        {
+          "kanji": "八時",
+          "kana": "はちじ",
+          "meaning": "pukul delapan"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b4-021",
+      "patternKey": "kara-made-vmasu",
+      "prompt": "Saya belajar dari pukul tujuh malam sampai pukul sepuluh malam.",
+      "answer": "私は夜七時から十時まで勉強します。",
+      "accepted": [
+        "わたしはよるしちじからじゅうじまでべんきょうします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜七時 (よるしちじ) = pukul tujuh malam; 十時 (じゅうじ) = pukul sepuluh; 勉強します (べんきょうします) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai .... [Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜七時",
+          "kana": "よるしちじ",
+          "meaning": "pukul tujuh malam"
+        },
+        {
+          "kanji": "十時",
+          "kana": "じゅうじ",
+          "meaning": "pukul sepuluh"
+        },
+        {
+          "kanji": "勉強します",
+          "kana": "べんきょうします",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b4-022",
+      "patternKey": "kara-made-vmasu",
+      "prompt": "Karyawan toko itu bekerja dari pukul sepuluh pagi sampai pukul delapan malam.",
+      "answer": "あの店の店員は午前十時から夜八時まで働きます。",
+      "accepted": [
+        "あのみせのてんいんはごぜんじゅうじからよるはちじまではたらきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店員 (てんいん) = karyawan toko; 午前十時 (ごぜんじゅうじ) = pukul sepuluh pagi; 働きます (はたらきます) = bekerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai .... [Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店員",
+          "kana": "てんいん",
+          "meaning": "karyawan toko"
+        },
+        {
+          "kanji": "午前十時",
+          "kana": "ごぜんじゅうじ",
+          "meaning": "pukul sepuluh pagi"
+        },
+        {
+          "kanji": "働きます",
+          "kana": "はたらきます",
+          "meaning": "bekerja"
+        }
+      ]
+    },
+    {
+      "id": "b4-023",
+      "patternKey": "kara-made-vmasu",
+      "prompt": "Kami berlatih sepak bola dari pukul tiga sampai pukul lima sore.",
+      "answer": "私たちは午後三時から五時までサッカーを練習します。",
+      "accepted": [
+        "わたしたちはごごさんじからごじまでさっかーをれんしゅうします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 午後三時 (ごごさんじ) = pukul tiga sore; サッカー = sepak bola; 練習します (れんしゅうします) = berlatih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai .... [Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "午後三時",
+          "kana": "ごごさんじ",
+          "meaning": "pukul tiga sore"
+        },
+        {
+          "kanji": "サッカー",
+          "kana": "サッカー",
+          "meaning": "sepak bola"
+        },
+        {
+          "kanji": "練習します",
+          "kana": "れんしゅうします",
+          "meaning": "berlatih"
+        }
+      ]
+    },
+    {
+      "id": "b4-024",
+      "patternKey": "kara-made-vmasu",
+      "prompt": "Paman saya mengajar di sekolah dari pukul delapan pagi sampai pukul dua siang.",
+      "answer": "叔父は学校で朝八時から二時まで教えます。",
+      "accepted": [
+        "おじはがっこうであさはちじからにじまでおしえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 叔父 (おじ) = paman; 学校 (がっこう) = sekolah; 教えます (おしえます) = mengajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai .... [Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "叔父",
+          "kana": "おじ",
+          "meaning": "paman"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "mengajar"
+        }
+      ]
+    },
+    {
+      "id": "b4-025",
+      "patternKey": "kara-made-vmasu",
+      "prompt": "Setiap Jumat saya bermain tenis dari pukul empat sampai pukul enam sore.",
+      "answer": "毎週金曜日、午後四時から六時までテニスをします。",
+      "accepted": [
+        "まいしゅうきんようび、ごごよじからろくじまでてにすをします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎週金曜日 (まいしゅうきんようび) = setiap hari Jumat; 午後四時 (ごごよじ) = pukul empat sore; テニス = tenis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai .... [Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎週金曜日",
+          "kana": "まいしゅうきんようび",
+          "meaning": "setiap hari Jumat"
+        },
+        {
+          "kanji": "午後四時",
+          "kana": "ごごよじ",
+          "meaning": "pukul empat sore"
+        },
+        {
+          "kanji": "テニス",
+          "kana": "テニス",
+          "meaning": "tenis"
+        }
+      ]
+    },
+    {
+      "id": "b4-026",
+      "patternKey": "bentuk-vmasu",
+      "prompt": "Saya minum kopi setiap pagi.",
+      "answer": "毎朝コーヒーを飲みます。",
+      "accepted": [
+        "まいあさこーひーをのみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎朝 (まいあさ) = setiap pagi; コーヒー = kopi; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau. Positif sekarang/kebiasaan/masa depan: [pangkal kata kerja] + ます。Negatif: [pangkal kata kerja] + ません。Positif lampau: [pangkal kata kerja] + ました。Negatif lampau: [pangkal kata kerja] + ませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b4-027",
+      "patternKey": "bentuk-vmasu",
+      "prompt": "Minggu depan saya tidak pergi ke sekolah.",
+      "answer": "来週は学校へ行きません。",
+      "accepted": [
+        "らいしゅうはがっこうへいきません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 学校 (がっこう) = sekolah; 行きません (いきません) = tidak pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau. Positif sekarang/kebiasaan/masa depan: [pangkal kata kerja] + ます。Negatif: [pangkal kata kerja] + ません。Positif lampau: [pangkal kata kerja] + ました。Negatif lampau: [pangkal kata kerja] + ませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "行きません",
+          "kana": "いきません",
+          "meaning": "tidak pergi"
+        }
+      ]
+    },
+    {
+      "id": "b4-028",
+      "patternKey": "bentuk-vmasu",
+      "prompt": "Kemarin saya bertemu teman di stasiun.",
+      "answer": "昨日、駅で友達に会いました。",
+      "accepted": [
+        "きのう、えきでともだちにあいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 駅 (えき) = stasiun; 会いました (あいました) = bertemu (lampau)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau. Positif sekarang/kebiasaan/masa depan: [pangkal kata kerja] + ます。Negatif: [pangkal kata kerja] + ません。Positif lampau: [pangkal kata kerja] + ました。Negatif lampau: [pangkal kata kerja] + ませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "会いました",
+          "kana": "あいました",
+          "meaning": "bertemu (lampau)"
+        }
+      ]
+    },
+    {
+      "id": "b4-029",
+      "patternKey": "bentuk-vmasu",
+      "prompt": "Kemarin saya tidak menonton film.",
+      "answer": "昨日、映画を見ませんでした。",
+      "accepted": [
+        "きのう、えいがをみませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 映画 (えいが) = film; 見ませんでした (みませんでした) = tidak menonton (lampau)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau. Positif sekarang/kebiasaan/masa depan: [pangkal kata kerja] + ます。Negatif: [pangkal kata kerja] + ません。Positif lampau: [pangkal kata kerja] + ました。Negatif lampau: [pangkal kata kerja] + ませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "見ませんでした",
+          "kana": "みませんでした",
+          "meaning": "tidak menonton (lampau)"
+        }
+      ]
+    },
+    {
+      "id": "b4-030",
+      "patternKey": "bentuk-vmasu",
+      "prompt": "Adik perempuan saya tidak makan nasi.",
+      "answer": "妹はごはんを食べません。",
+      "accepted": [
+        "いもうとはごはんをたべません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; ごはん = nasi/makanan; 食べません (たべません) = tidak makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau. Positif sekarang/kebiasaan/masa depan: [pangkal kata kerja] + ます。Negatif: [pangkal kata kerja] + ません。Positif lampau: [pangkal kata kerja] + ました。Negatif lampau: [pangkal kata kerja] + ませんでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "ごはん",
+          "kana": "ごはん",
+          "meaning": "nasi/makanan"
+        },
+        {
+          "kanji": "食べません",
+          "kana": "たべません",
+          "meaning": "tidak makan"
+        }
+      ]
+    }
+  ]
+}

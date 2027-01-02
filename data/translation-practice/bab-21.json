@@ -1,0 +1,1202 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 21,
+  "title": "Pendapat, Dugaan, dan Kutipan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "to-omoimasu-dugaan": 5,
+      "to-omoimasu-pendapat": 5,
+      "to-iimasu": 5,
+      "deshou-konfirmasi": 5,
+      "n-tsuite": 5,
+      "wa-ga-review": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "to-omoimasu-dugaan",
+      "label": "〈普通形〉と 思います（dugaan）",
+      "grammarIndex": 0,
+      "sourcePattern": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya ..."
+    },
+    {
+      "key": "to-omoimasu-pendapat",
+      "label": "〈普通形〉と 思います（pendapat）",
+      "grammarIndex": 1,
+      "sourcePattern": "〈普通形〉と 思います（pendapat／opini） — Bagaimana pendapat tentang ...? / Saya berpendapat ..."
+    },
+    {
+      "key": "to-iimasu",
+      "label": "「文」／〈普通形〉と 言います",
+      "grammarIndex": 2,
+      "sourcePattern": "「文」／〈普通形〉と 言います（mengutip ucapan） — Mengatakan bahwa ... / berkata, “...”"
+    },
+    {
+      "key": "deshou-konfirmasi",
+      "label": "〈普通形〉でしょう？（meminta persetujuan）",
+      "grammarIndex": 3,
+      "sourcePattern": "〈普通形〉でしょう？（meminta persetujuan） — ..., bukan? / ..., kan?"
+    },
+    {
+      "key": "n-tsuite",
+      "label": "N について",
+      "grammarIndex": 4,
+      "sourcePattern": "【Ungkapan pendukung】N について — Tentang/mengenai N"
+    },
+    {
+      "key": "wa-ga-review",
+      "label": "KB1 は KB2 が Adj／V",
+      "grammarIndex": 5,
+      "sourcePattern": "【Ulasan pelajaran sebelumnya】KB1 は KB2 が Adj／V — Untuk KB1, bagian KB2 bersifat ... / Untuk KB1, KB2 ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b21-001",
+      "patternKey": "to-omoimasu-dugaan",
+      "prompt": "Saya pikir besok cuaca akan membaik.",
+      "answer": "明日は天気がよくなると思います。",
+      "accepted": [
+        "あしたはてんきがよくなるとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 天気 (てんき) = cuaca; よくなります = menjadi baik; 思います (おもいます) = berpikir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya .... Kalimat bentuk biasa + と + 思います。• Kata kerja: 行く／行かない／行った／行かなかった + と思います。• [KS-i]: 高い／高くない／高かった／高くなかった + と思います。• [KS-na]: 便利だ／便利じゃない／便利だった／便利じゃなかった + と思います。• Kata benda: 学生だ／学生じゃない／学生だった／学生じゃなかった + と思います。Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "天気",
+          "kana": "てんき",
+          "meaning": "cuaca"
+        },
+        {
+          "kanji": "よくなります",
+          "kana": "よくなります",
+          "meaning": "menjadi baik"
+        },
+        {
+          "kanji": "思います",
+          "kana": "おもいます",
+          "meaning": "berpikir"
+        }
+      ]
+    },
+    {
+      "id": "b21-002",
+      "patternKey": "to-omoimasu-dugaan",
+      "prompt": "Saya rasa dia tidak akan lulus ujian.",
+      "answer": "彼は試験に合格しないと思います。",
+      "accepted": [
+        "かれはしけんにごうかくしないとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 試験 (しけん) = ujian; 合格 (ごうかく) = lulus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya .... Kalimat bentuk biasa + と + 思います。• Kata kerja: 行く／行かない／行った／行かなかった + と思います。• [KS-i]: 高い／高くない／高かった／高くなかった + と思います。• [KS-na]: 便利だ／便利じゃない／便利だった／便利じゃなかった + と思います。• Kata benda: 学生だ／学生じゃない／学生だった／学生じゃなかった + と思います。Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "合格",
+          "kana": "ごうかく",
+          "meaning": "lulus"
+        }
+      ]
+    },
+    {
+      "id": "b21-003",
+      "patternKey": "to-omoimasu-dugaan",
+      "prompt": "Saya rasa minggu lalu tidak terlalu sibuk.",
+      "answer": "先週はあまり忙しくなかったと思います。",
+      "accepted": [
+        "せんしゅうはあまりいそがしくなかったとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; あまり = tidak terlalu; 忙しい (いそがしい) = sibuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya .... Kalimat bentuk biasa + と + 思います。• Kata kerja: 行く／行かない／行った／行かなかった + と思います。• [KS-i]: 高い／高くない／高かった／高くなかった + と思います。• [KS-na]: 便利だ／便利じゃない／便利だった／便利じゃなかった + と思います。• Kata benda: 学生だ／学生じゃない／学生だった／学生じゃなかった + と思います。Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "tidak terlalu"
+        },
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        }
+      ]
+    },
+    {
+      "id": "b21-004",
+      "patternKey": "to-omoimasu-dugaan",
+      "prompt": "Saya pikir tempat itu aman.",
+      "answer": "あの場所は安全だと思います。",
+      "accepted": [
+        "あのばしょはあんぜんだとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 場所 (ばしょ) = tempat; 安全 (あんぜん) = aman; 思います (おもいます) = berpikir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya .... Kalimat bentuk biasa + と + 思います。• Kata kerja: 行く／行かない／行った／行かなかった + と思います。• [KS-i]: 高い／高くない／高かった／高くなかった + と思います。• [KS-na]: 便利だ／便利じゃない／便利だった／便利じゃなかった + と思います。• Kata benda: 学生だ／学生じゃない／学生だった／学生じゃなかった + と思います。Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "場所",
+          "kana": "ばしょ",
+          "meaning": "tempat"
+        },
+        {
+          "kanji": "安全",
+          "kana": "あんぜん",
+          "meaning": "aman"
+        },
+        {
+          "kanji": "思います",
+          "kana": "おもいます",
+          "meaning": "berpikir"
+        }
+      ]
+    },
+    {
+      "id": "b21-005",
+      "patternKey": "to-omoimasu-dugaan",
+      "prompt": "Saya rasa dulu tempat itu bukan bank.",
+      "answer": "昔、あそこは銀行じゃなかったと思います。",
+      "accepted": [
+        "むかし、あそこはぎんこうじゃなかったとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昔 (むかし) = dahulu; 銀行 (ぎんこう) = bank; 思います (おもいます) = berpikir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya .... Kalimat bentuk biasa + と + 思います。• Kata kerja: 行く／行かない／行った／行かなかった + と思います。• [KS-i]: 高い／高くない／高かった／高くなかった + と思います。• [KS-na]: 便利だ／便利じゃない／便利だった／便利じゃなかった + と思います。• Kata benda: 学生だ／学生じゃない／学生だった／学生じゃなかった + と思います。Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昔",
+          "kana": "むかし",
+          "meaning": "dahulu"
+        },
+        {
+          "kanji": "銀行",
+          "kana": "ぎんこう",
+          "meaning": "bank"
+        },
+        {
+          "kanji": "思います",
+          "kana": "おもいます",
+          "meaning": "berpikir"
+        }
+      ]
+    },
+    {
+      "id": "b21-006",
+      "patternKey": "to-omoimasu-pendapat",
+      "prompt": "Saya berpendapat bahwa belajar bahasa Jepang menyenangkan.",
+      "answer": "日本語の勉強は楽しいと思います。",
+      "accepted": [
+        "にほんごのべんきょうはたのしいとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 勉強 (べんきょう) = belajar; 楽しい (たのしい) = menyenangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（pendapat／opini） — Bagaimana pendapat tentang ...? / Saya berpendapat .... Topik + について + どう 思いますか。Jawaban: (subjek) + [pendapat dalam bentuk biasa] + と 思います。Untuk menyatakan setuju: わたしも そう 思います。Untuk tidak setuju: わたしは そう 思いません／そうは 思いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        },
+        {
+          "kanji": "楽しい",
+          "kana": "たのしい",
+          "meaning": "menyenangkan"
+        }
+      ]
+    },
+    {
+      "id": "b21-007",
+      "patternKey": "to-omoimasu-pendapat",
+      "prompt": "Saya pikir buku ini lebih bagus daripada filmnya.",
+      "answer": "この本は映画よりいいと思います。",
+      "accepted": [
+        "このほんはえいがよりいいとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; 映画 (えいが) = film; いい = bagus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（pendapat／opini） — Bagaimana pendapat tentang ...? / Saya berpendapat .... Topik + について + どう 思いますか。Jawaban: (subjek) + [pendapat dalam bentuk biasa] + と 思います。Untuk menyatakan setuju: わたしも そう 思います。Untuk tidak setuju: わたしは そう 思いません／そうは 思いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "いい",
+          "kana": "いい",
+          "meaning": "bagus"
+        }
+      ]
+    },
+    {
+      "id": "b21-008",
+      "patternKey": "to-omoimasu-pendapat",
+      "prompt": "Saya berpendapat harga barang di kota ini mahal.",
+      "answer": "この町の物価は高いと思います。",
+      "accepted": [
+        "このまちのぶっかはたかいとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 物価 (ぶっか) = harga barang; 高い (たかい) = mahal/tinggi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（pendapat／opini） — Bagaimana pendapat tentang ...? / Saya berpendapat .... Topik + について + どう 思いますか。Jawaban: (subjek) + [pendapat dalam bentuk biasa] + と 思います。Untuk menyatakan setuju: わたしも そう 思います。Untuk tidak setuju: わたしは そう 思いません／そうは 思いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "物価",
+          "kana": "ぶっか",
+          "meaning": "harga barang"
+        },
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal/tinggi"
+        }
+      ]
+    },
+    {
+      "id": "b21-009",
+      "patternKey": "to-omoimasu-pendapat",
+      "prompt": "Saya pikir lebih baik berjalan kaki daripada naik mobil.",
+      "answer": "車に乗るより歩いたほうがいいと思います。",
+      "accepted": [
+        "くるまにのるよりあるいたほうがいいとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 車 (くるま) = mobil; 乗ります (のります) = naik; 歩きます (あるきます) = berjalan kaki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（pendapat／opini） — Bagaimana pendapat tentang ...? / Saya berpendapat .... Topik + について + どう 思いますか。Jawaban: (subjek) + [pendapat dalam bentuk biasa] + と 思います。Untuk menyatakan setuju: わたしも そう 思います。Untuk tidak setuju: わたしは そう 思いません／そうは 思いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "naik"
+        },
+        {
+          "kanji": "歩きます",
+          "kana": "あるきます",
+          "meaning": "berjalan kaki"
+        }
+      ]
+    },
+    {
+      "id": "b21-010",
+      "patternKey": "to-omoimasu-pendapat",
+      "prompt": "Menurut saya, film itu tidak begitu menarik.",
+      "answer": "あの映画はあまりおもしろくないと思います。",
+      "accepted": [
+        "あのえいがはあまりおもしろくないとおもいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; あまり = kurang/tidak terlalu; おもしろい = menarik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉と 思います（pendapat／opini） — Bagaimana pendapat tentang ...? / Saya berpendapat .... Topik + について + どう 思いますか。Jawaban: (subjek) + [pendapat dalam bentuk biasa] + と 思います。Untuk menyatakan setuju: わたしも そう 思います。Untuk tidak setuju: わたしは そう 思いません／そうは 思いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "あまり",
+          "kana": "あまり",
+          "meaning": "kurang/tidak terlalu"
+        },
+        {
+          "kanji": "おもしろい",
+          "kana": "おもしろい",
+          "meaning": "menarik"
+        }
+      ]
+    },
+    {
+      "id": "b21-011",
+      "patternKey": "to-iimasu",
+      "prompt": "Ibu berkata agar saya tidak lupa membawa topi.",
+      "answer": "母は「帽子を忘れないでください」と言いました。",
+      "accepted": [
+        "ははは「ぼうしをわすれないでください」といいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 帽子 (ぼうし) = topi; 忘れます (わすれます) = lupa; 言います (いいます) = mengatakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "「文」／〈普通形〉と 言います（mengutip ucapan） — Mengatakan bahwa ... / berkata, “...”. Kutipan langsung: orang + は + 「ucapan persis seperti aslinya」 + と 言います／言いました。Kutipan tidak langsung: orang + は + [isi ucapan dalam bentuk biasa] + と 言います／言いました。Menanyakan isi ucapan: orang + は + 何と 言いましたか。Jika penerima disebutkan: orang + は + penerima + に + ... と 言いました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "帽子",
+          "kana": "ぼうし",
+          "meaning": "topi"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        },
+        {
+          "kanji": "言います",
+          "kana": "いいます",
+          "meaning": "mengatakan"
+        }
+      ]
+    },
+    {
+      "id": "b21-012",
+      "patternKey": "to-iimasu",
+      "prompt": "Teman berkata bahwa dia akan pindah ke Osaka bulan depan.",
+      "answer": "友達は来月大阪に引っ越すと言いました。",
+      "accepted": [
+        "ともだちはらいげつおおさかにひっこすといいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 来月 (らいげつ) = bulan depan; 大阪 (おおさか) = Osaka; 引っ越します (ひっこします) = pindah rumah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "「文」／〈普通形〉と 言います（mengutip ucapan） — Mengatakan bahwa ... / berkata, “...”. Kutipan langsung: orang + は + 「ucapan persis seperti aslinya」 + と 言います／言いました。Kutipan tidak langsung: orang + は + [isi ucapan dalam bentuk biasa] + と 言います／言いました。Menanyakan isi ucapan: orang + は + 何と 言いましたか。Jika penerima disebutkan: orang + は + penerima + に + ... と 言いました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        },
+        {
+          "kanji": "引っ越します",
+          "kana": "ひっこします",
+          "meaning": "pindah rumah"
+        }
+      ]
+    },
+    {
+      "id": "b21-013",
+      "patternKey": "to-iimasu",
+      "prompt": "Dia berkata bahwa kemarin sangat sibuk.",
+      "answer": "彼は昨日とても忙しかったと言いました。",
+      "accepted": [
+        "かれはきのうとてもいそがしかったといいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 昨日 (きのう) = kemarin; 忙しい (いそがしい) = sibuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "「文」／〈普通形〉と 言います（mengutip ucapan） — Mengatakan bahwa ... / berkata, “...”. Kutipan langsung: orang + は + 「ucapan persis seperti aslinya」 + と 言います／言いました。Kutipan tidak langsung: orang + は + [isi ucapan dalam bentuk biasa] + と 言います／言いました。Menanyakan isi ucapan: orang + は + 何と 言いましたか。Jika penerima disebutkan: orang + は + penerima + に + ... と 言いました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        }
+      ]
+    },
+    {
+      "id": "b21-014",
+      "patternKey": "to-iimasu",
+      "prompt": "Dia berkata bahwa pekerjaan itu mudah.",
+      "answer": "彼はその仕事は簡単だと言いました。",
+      "accepted": [
+        "かれはそのしごとはかんたんだといいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 簡単 (かんたん) = mudah/sederhana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "「文」／〈普通形〉と 言います（mengutip ucapan） — Mengatakan bahwa ... / berkata, “...”. Kutipan langsung: orang + は + 「ucapan persis seperti aslinya」 + と 言います／言いました。Kutipan tidak langsung: orang + は + [isi ucapan dalam bentuk biasa] + と 言います／言いました。Menanyakan isi ucapan: orang + は + 何と 言いましたか。Jika penerima disebutkan: orang + は + penerima + に + ... と 言いました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "簡単",
+          "kana": "かんたん",
+          "meaning": "mudah/sederhana"
+        }
+      ]
+    },
+    {
+      "id": "b21-015",
+      "patternKey": "to-iimasu",
+      "prompt": "Apa kata manajer tentang rencana itu?",
+      "answer": "部長はその計画について何と言いましたか。",
+      "accepted": [
+        "ぶちょうはそのけいかくについてなんといいましたか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = manajer/kepala bagian; 計画 (けいかく) = rencana; 何 (なん) = apa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "「文」／〈普通形〉と 言います（mengutip ucapan） — Mengatakan bahwa ... / berkata, “...”. Kutipan langsung: orang + は + 「ucapan persis seperti aslinya」 + と 言います／言いました。Kutipan tidak langsung: orang + は + [isi ucapan dalam bentuk biasa] + と 言います／言いました。Menanyakan isi ucapan: orang + は + 何と 言いましたか。Jika penerima disebutkan: orang + は + penerima + に + ... と 言いました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "manajer/kepala bagian"
+        },
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "何",
+          "kana": "なん",
+          "meaning": "apa"
+        }
+      ]
+    },
+    {
+      "id": "b21-016",
+      "patternKey": "deshou-konfirmasi",
+      "prompt": "Kamu sudah makan, kan?",
+      "answer": "もうご飯を食べたでしょう。",
+      "accepted": [
+        "もうごはんをたべたでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ご飯 (ごはん) = nasi/makanan; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉でしょう？（meminta persetujuan） — ..., bukan? / ..., kan?. Kata kerja bentuk biasa + でしょう？[KS-i] bentuk biasa + でしょう？[KS-na] + でしょう？（tanpa だ）Kata benda + でしょう？（tanpa だ）Biasanya diucapkan dengan intonasi naik di akhir.Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; [KS-i] かった／くなかった + でしょう？; [KS-na]／N だった／じゃなかった + でしょう？."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ご飯",
+          "kana": "ごはん",
+          "meaning": "nasi/makanan"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b21-017",
+      "patternKey": "deshou-konfirmasi",
+      "prompt": "Dia pasti sudah tahu berita itu, kan?",
+      "answer": "彼はもうそのニュースを知っているでしょう。",
+      "accepted": [
+        "かれはもうそのにゅーすをしっているでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; ニュース = berita; 知ります (しります) = mengetahui."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉でしょう？（meminta persetujuan） — ..., bukan? / ..., kan?. Kata kerja bentuk biasa + でしょう？[KS-i] bentuk biasa + でしょう？[KS-na] + でしょう？（tanpa だ）Kata benda + でしょう？（tanpa だ）Biasanya diucapkan dengan intonasi naik di akhir.Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; [KS-i] かった／くなかった + でしょう？; [KS-na]／N だった／じゃなかった + でしょう？."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "ニュース",
+          "kana": "ニュース",
+          "meaning": "berita"
+        },
+        {
+          "kanji": "知ります",
+          "kana": "しります",
+          "meaning": "mengetahui"
+        }
+      ]
+    },
+    {
+      "id": "b21-018",
+      "patternKey": "deshou-konfirmasi",
+      "prompt": "Pesta ulang tahunnya meriah, kan?",
+      "answer": "誕生日パーティーはにぎやかだったでしょう。",
+      "accepted": [
+        "たんじょうびぱーてぃーはにぎやかだったでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誕生日 (たんじょうび) = ulang tahun; パーティー = pesta; にぎやか = meriah/ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉でしょう？（meminta persetujuan） — ..., bukan? / ..., kan?. Kata kerja bentuk biasa + でしょう？[KS-i] bentuk biasa + でしょう？[KS-na] + でしょう？（tanpa だ）Kata benda + でしょう？（tanpa だ）Biasanya diucapkan dengan intonasi naik di akhir.Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; [KS-i] かった／くなかった + でしょう？; [KS-na]／N だった／じゃなかった + でしょう？."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誕生日",
+          "kana": "たんじょうび",
+          "meaning": "ulang tahun"
+        },
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "meriah/ramai"
+        }
+      ]
+    },
+    {
+      "id": "b21-019",
+      "patternKey": "deshou-konfirmasi",
+      "prompt": "Anak itu belum tidur, kan?",
+      "answer": "子どもはまだ寝ていないでしょう。",
+      "accepted": [
+        "こどもはまだねていないでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子ども (こども) = anak; まだ = belum/masih; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉でしょう？（meminta persetujuan） — ..., bukan? / ..., kan?. Kata kerja bentuk biasa + でしょう？[KS-i] bentuk biasa + でしょう？[KS-na] + でしょう？（tanpa だ）Kata benda + でしょう？（tanpa だ）Biasanya diucapkan dengan intonasi naik di akhir.Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; [KS-i] かった／くなかった + でしょう？; [KS-na]／N だった／じゃなかった + でしょう？."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "まだ",
+          "kana": "まだ",
+          "meaning": "belum/masih"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b21-020",
+      "patternKey": "deshou-konfirmasi",
+      "prompt": "Kantor tutup pada hari Minggu, kan?",
+      "answer": "日曜日は会社が休みでしょう。",
+      "accepted": [
+        "にちようびはかいしゃがやすみでしょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日曜日 (にちようび) = hari Minggu; 会社 (かいしゃ) = kantor; 休み (やすみ) = libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "〈普通形〉でしょう？（meminta persetujuan） — ..., bukan? / ..., kan?. Kata kerja bentuk biasa + でしょう？[KS-i] bentuk biasa + でしょう？[KS-na] + でしょう？（tanpa だ）Kata benda + でしょう？（tanpa だ）Biasanya diucapkan dengan intonasi naik di akhir.Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; [KS-i] かった／くなかった + でしょう？; [KS-na]／N だった／じゃなかった + でしょう？."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        }
+      ]
+    },
+    {
+      "id": "b21-021",
+      "patternKey": "n-tsuite",
+      "prompt": "Kami berdiskusi tentang rencana pernikahan.",
+      "answer": "私たちは結婚式について話し合いました。",
+      "accepted": [
+        "わたしたちはけっこんしきについてはなしあいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 結婚式 (けっこんしき) = pesta pernikahan; 話し合います (はなしあいます) = berdiskusi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】N について — Tentang/mengenai N. Topik / kata benda + について + kata kerja seperti 話します・調べます・考えます。Untuk bertanya pendapat: N + について + どう 思いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "結婚式",
+          "kana": "けっこんしき",
+          "meaning": "pesta pernikahan"
+        },
+        {
+          "kanji": "話し合います",
+          "kana": "はなしあいます",
+          "meaning": "berdiskusi"
+        }
+      ]
+    },
+    {
+      "id": "b21-022",
+      "patternKey": "n-tsuite",
+      "prompt": "Saya ingin bertanya kepada guru tentang cara menghafal kanji.",
+      "answer": "先生に漢字の覚え方について聞きたいです。",
+      "accepted": [
+        "せんせいにかんじのおぼえかたについてききたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 漢字 (かんじ) = kanji; 覚え方 (おぼえかた) = cara menghafal; 聞きます (ききます) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】N について — Tentang/mengenai N. Topik / kata benda + について + kata kerja seperti 話します・調べます・考えます。Untuk bertanya pendapat: N + について + どう 思いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "漢字",
+          "kana": "かんじ",
+          "meaning": "kanji"
+        },
+        {
+          "kanji": "覚え方",
+          "kana": "おぼえかた",
+          "meaning": "cara menghafal"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "bertanya"
+        }
+      ]
+    },
+    {
+      "id": "b21-023",
+      "patternKey": "n-tsuite",
+      "prompt": "Saya akan mempresentasikan tentang masalah sampah.",
+      "answer": "ごみ問題について発表します。",
+      "accepted": [
+        "ごみもんだいについてはっぴょうします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ごみ = sampah; 問題 (もんだい) = masalah; 発表 (はっぴょう) = presentasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】N について — Tentang/mengenai N. Topik / kata benda + について + kata kerja seperti 話します・調べます・考えます。Untuk bertanya pendapat: N + について + どう 思いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ごみ",
+          "kana": "ごみ",
+          "meaning": "sampah"
+        },
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "masalah"
+        },
+        {
+          "kanji": "発表",
+          "kana": "はっぴょう",
+          "meaning": "presentasi"
+        }
+      ]
+    },
+    {
+      "id": "b21-024",
+      "patternKey": "n-tsuite",
+      "prompt": "Kami berdiskusi tentang rencana liburan musim panas.",
+      "answer": "私たちは夏休みの旅行について相談しました。",
+      "accepted": [
+        "わたしたちはなつやすみのりょこうについてそうだんしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夏休み (なつやすみ) = libur musim panas; 旅行 (りょこう) = perjalanan; 相談 (そうだん) = diskusi/konsultasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】N について — Tentang/mengenai N. Topik / kata benda + について + kata kerja seperti 話します・調べます・考えます。Untuk bertanya pendapat: N + について + どう 思いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夏休み",
+          "kana": "なつやすみ",
+          "meaning": "libur musim panas"
+        },
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "相談",
+          "kana": "そうだん",
+          "meaning": "diskusi/konsultasi"
+        }
+      ]
+    },
+    {
+      "id": "b21-025",
+      "patternKey": "n-tsuite",
+      "prompt": "Saya bertanya kepada staf kedutaan tentang visa.",
+      "answer": "大使館の人にビザについて聞きました。",
+      "accepted": [
+        "たいしかんのひとにびざについてききました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大使館 (たいしかん) = kedutaan; ビザ = visa; 聞きます (ききます) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】N について — Tentang/mengenai N. Topik / kata benda + について + kata kerja seperti 話します・調べます・考えます。Untuk bertanya pendapat: N + について + どう 思いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大使館",
+          "kana": "たいしかん",
+          "meaning": "kedutaan"
+        },
+        {
+          "kanji": "ビザ",
+          "kana": "ビザ",
+          "meaning": "visa"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "bertanya"
+        }
+      ]
+    },
+    {
+      "id": "b21-026",
+      "patternKey": "wa-ga-review",
+      "prompt": "Kuda memiliki kaki yang cepat.",
+      "answer": "馬は足が速いです。",
+      "accepted": [
+        "うまはあしがはやいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 馬 (うま) = kuda; 足 (あし) = kaki; 速い (はやい) = cepat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ulasan pelajaran sebelumnya】KB1 は KB2 が Adj／V — Untuk KB1, bagian KB2 bersifat ... / Untuk KB1, KB2 .... Topik + は + bagian／hal yang dijelaskan + が + kata sifat／kata kerja。は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "馬",
+          "kana": "うま",
+          "meaning": "kuda"
+        },
+        {
+          "kanji": "足",
+          "kana": "あし",
+          "meaning": "kaki"
+        },
+        {
+          "kanji": "速い",
+          "kana": "はやい",
+          "meaning": "cepat"
+        }
+      ]
+    },
+    {
+      "id": "b21-027",
+      "patternKey": "wa-ga-review",
+      "prompt": "Desa itu memiliki udara yang bersih.",
+      "answer": "あの村は空気がきれいです。",
+      "accepted": [
+        "あのむらはくうきがきれいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 村 (むら) = desa; 空気 (くうき) = udara; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ulasan pelajaran sebelumnya】KB1 は KB2 が Adj／V — Untuk KB1, bagian KB2 bersifat ... / Untuk KB1, KB2 .... Topik + は + bagian／hal yang dijelaskan + が + kata sifat／kata kerja。は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "村",
+          "kana": "むら",
+          "meaning": "desa"
+        },
+        {
+          "kanji": "空気",
+          "kana": "くうき",
+          "meaning": "udara"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b21-028",
+      "patternKey": "wa-ga-review",
+      "prompt": "Kakak laki-laki saya berperawakan tinggi.",
+      "answer": "兄は背が高いです。",
+      "accepted": [
+        "あにはせがたかいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 背 (せ) = tinggi badan; 高い (たかい) = tinggi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ulasan pelajaran sebelumnya】KB1 は KB2 が Adj／V — Untuk KB1, bagian KB2 bersifat ... / Untuk KB1, KB2 .... Topik + は + bagian／hal yang dijelaskan + が + kata sifat／kata kerja。は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "背",
+          "kana": "せ",
+          "meaning": "tinggi badan"
+        },
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "tinggi"
+        }
+      ]
+    },
+    {
+      "id": "b21-029",
+      "patternKey": "wa-ga-review",
+      "prompt": "Saya memiliki banyak teman di Jepang.",
+      "answer": "私は日本に友達が多いです。",
+      "accepted": [
+        "わたしはにほんにともだちがおおいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本 (にほん) = Jepang; 友達 (ともだち) = teman; 多い (おおい) = banyak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ulasan pelajaran sebelumnya】KB1 は KB2 が Adj／V — Untuk KB1, bagian KB2 bersifat ... / Untuk KB1, KB2 .... Topik + は + bagian／hal yang dijelaskan + が + kata sifat／kata kerja。は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本",
+          "kana": "にほん",
+          "meaning": "Jepang"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "多い",
+          "kana": "おおい",
+          "meaning": "banyak"
+        }
+      ]
+    },
+    {
+      "id": "b21-030",
+      "patternKey": "wa-ga-review",
+      "prompt": "Saya bisa memasak masakan Italia.",
+      "answer": "私はイタリア料理が作れます。",
+      "accepted": [
+        "わたしはいたりありょうりがつくれます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: イタリア = Italia; 料理 (りょうり) = masakan; 作れます (つくれます) = bisa membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ulasan pelajaran sebelumnya】KB1 は KB2 が Adj／V — Untuk KB1, bagian KB2 bersifat ... / Untuk KB1, KB2 .... Topik + は + bagian／hal yang dijelaskan + が + kata sifat／kata kerja。は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "イタリア",
+          "kana": "イタリア",
+          "meaning": "Italia"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "作れます",
+          "kana": "つくれます",
+          "meaning": "bisa membuat"
+        }
+      ]
+    }
+  ]
+}

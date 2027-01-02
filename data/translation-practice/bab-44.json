@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 44,
+  "title": "Terlalu, Mudah atau Sulit, dan Mengubah Keadaan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "sugimasu": 6,
+      "yasui-nikui": 6,
+      "ku-ni-suru": 6,
+      "ni-suru": 6,
+      "mitai-ni": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "sugimasu",
+      "label": "Vます／KS + すぎます",
+      "grammarIndex": 0,
+      "sourcePattern": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu ..."
+    },
+    {
+      "key": "yasui-nikui",
+      "label": "Vます + やすい／にくい",
+      "grammarIndex": 1,
+      "sourcePattern": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan"
+    },
+    {
+      "key": "ku-ni-suru",
+      "label": "KS く／に + します",
+      "grammarIndex": 2,
+      "sourcePattern": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi ..."
+    },
+    {
+      "key": "ni-suru",
+      "label": "N に します",
+      "grammarIndex": 3,
+      "sourcePattern": "N に します（memilih/menetapkan pilihan） — Memilih atau memutuskan N"
+    },
+    {
+      "key": "mitai-ni",
+      "label": "N みたいに してください",
+      "grammarIndex": 4,
+      "sourcePattern": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b44-001",
+      "patternKey": "sugimasu",
+      "prompt": "Kemarin saya makan terlalu banyak di pesta.",
+      "answer": "昨日のパーティーで食べすぎました。",
+      "accepted": [
+        "きのうのぱーてぃーでたべすぎました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; パーティー = pesta; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu .... Kata kerja: Vます → hilangkan ます + すぎます。[KS-i]: hilangkan い + すぎます。例: 高い → 高すぎます。[KS-na]: tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。Pengecualian: いい → よすぎます (bentuk dasar よい)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b44-002",
+      "patternKey": "sugimasu",
+      "prompt": "Sepatu ini terlalu mahal sehingga tidak bisa saya beli.",
+      "answer": "この靴は高すぎて、買えませんでした。",
+      "accepted": [
+        "このくつはたかすぎて、かえませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 靴 (くつ) = sepatu; 高い (たかい) = mahal; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu .... Kata kerja: Vます → hilangkan ます + すぎます。[KS-i]: hilangkan い + すぎます。例: 高い → 高すぎます。[KS-na]: tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。Pengecualian: いい → よすぎます (bentuk dasar よい)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b44-003",
+      "patternKey": "sugimasu",
+      "prompt": "Karena minum kopi terlalu banyak, malamnya saya tidak bisa tidur.",
+      "answer": "コーヒーを飲みすぎて、夜眠れませんでした。",
+      "accepted": [
+        "こーひーをのみすぎて、よるねむれませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 飲みます (のみます) = minum; 夜 (よる) = malam; 眠ります (ねむります) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu .... Kata kerja: Vます → hilangkan ます + すぎます。[KS-i]: hilangkan い + すぎます。例: 高い → 高すぎます。[KS-na]: tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。Pengecualian: いい → よすぎます (bentuk dasar よい)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "眠ります",
+          "kana": "ねむります",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b44-004",
+      "patternKey": "sugimasu",
+      "prompt": "Karena terlalu banyak bicara, tenggorokan saya jadi sakit.",
+      "answer": "話しすぎて、喉が痛くなりました。",
+      "accepted": [
+        "はなしすぎて、のどがいたくなりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 話します (はなします) = berbicara; 喉 (のど) = tenggorokan; 痛い (いたい) = sakit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu .... Kata kerja: Vます → hilangkan ます + すぎます。[KS-i]: hilangkan い + すぎます。例: 高い → 高すぎます。[KS-na]: tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。Pengecualian: いい → よすぎます (bentuk dasar よい)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "話します",
+          "kana": "はなします",
+          "meaning": "berbicara"
+        },
+        {
+          "kanji": "喉",
+          "kana": "のど",
+          "meaning": "tenggorokan"
+        },
+        {
+          "kanji": "痛い",
+          "kana": "いたい",
+          "meaning": "sakit"
+        }
+      ]
+    },
+    {
+      "id": "b44-005",
+      "patternKey": "sugimasu",
+      "prompt": "Kopi ini terlalu pekat, jadi saya minta air putih.",
+      "answer": "このコーヒーは濃すぎたので、水を頼みました。",
+      "accepted": [
+        "このこーひーはこすぎたので、みずをたのみました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コーヒー = kopi; 濃い (こい) = pekat; 水 (みず) = air putih; 頼みます (たのみます) = memesan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu .... Kata kerja: Vます → hilangkan ます + すぎます。[KS-i]: hilangkan い + すぎます。例: 高い → 高すぎます。[KS-na]: tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。Pengecualian: いい → よすぎます (bentuk dasar よい)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "濃い",
+          "kana": "こい",
+          "meaning": "pekat"
+        },
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air putih"
+        },
+        {
+          "kanji": "頼みます",
+          "kana": "たのみます",
+          "meaning": "memesan"
+        }
+      ]
+    },
+    {
+      "id": "b44-006",
+      "patternKey": "sugimasu",
+      "prompt": "Adik saya menonton TV terlalu lama sampai lupa PR.",
+      "answer": "弟はテレビを見すぎて、宿題を忘れました。",
+      "accepted": [
+        "おとうとはてれびをみすぎて、しゅくだいをわすれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 見ます (みます) = menonton; 宿題 (しゅくだい) = pekerjaan rumah; 忘れます (わすれます) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu .... Kata kerja: Vます → hilangkan ます + すぎます。[KS-i]: hilangkan い + すぎます。例: 高い → 高すぎます。[KS-na]: tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。Pengecualian: いい → よすぎます (bentuk dasar よい)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "pekerjaan rumah"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b44-007",
+      "patternKey": "yasui-nikui",
+      "prompt": "Kamus ini mudah dipakai karena hurufnya besar.",
+      "answer": "この辞書は字が大きくて、引きやすいです。",
+      "accepted": [
+        "このじしょはじがおおきくて、ひきやすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 辞書 (じしょ) = kamus; 字 (じ) = huruf; 大きい (おおきい) = besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan. Kata kerja bentuk ます → hilangkan ます + やすい／にくい。例: 読みます → 読みやすい／読みます → 読みにくい。Hasil gabungan berubah seperti [KS-i]: 読みやすくない／読みやすかった／読みやすくて。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "字",
+          "kana": "じ",
+          "meaning": "huruf"
+        },
+        {
+          "kanji": "大きい",
+          "kana": "おおきい",
+          "meaning": "besar"
+        }
+      ]
+    },
+    {
+      "id": "b44-008",
+      "patternKey": "yasui-nikui",
+      "prompt": "Lantai kamar mandi mudah licin, jadi berhati-hatilah.",
+      "answer": "お風呂場の床は滑りやすいので、気をつけてください。",
+      "accepted": [
+        "おふろばのゆかはすべりやすいので、きをつけてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お風呂場 (おふろば) = kamar mandi; 床 (ゆか) = lantai; 滑ります (すべります) = terpeleset; 気をつけます (きをつけます) = berhati-hati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan. Kata kerja bentuk ます → hilangkan ます + やすい／にくい。例: 読みます → 読みやすい／読みます → 読みにくい。Hasil gabungan berubah seperti [KS-i]: 読みやすくない／読みやすかった／読みやすくて。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お風呂場",
+          "kana": "おふろば",
+          "meaning": "kamar mandi"
+        },
+        {
+          "kanji": "床",
+          "kana": "ゆか",
+          "meaning": "lantai"
+        },
+        {
+          "kanji": "滑ります",
+          "kana": "すべります",
+          "meaning": "terpeleset"
+        },
+        {
+          "kanji": "気をつけます",
+          "kana": "きをつけます",
+          "meaning": "berhati-hati"
+        }
+      ]
+    },
+    {
+      "id": "b44-009",
+      "patternKey": "yasui-nikui",
+      "prompt": "Ponsel ini sulit digunakan karena tombolnya kecil.",
+      "answer": "この携帯はボタンが小さくて、使いにくいです。",
+      "accepted": [
+        "このけいたいはぼたんがちいさくて、つかいにくいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 携帯 (けいたい) = ponsel; ボタン = tombol; 小さい (ちいさい) = kecil; 使います (つかいます) = memakai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan. Kata kerja bentuk ます → hilangkan ます + やすい／にくい。例: 読みます → 読みやすい／読みます → 読みにくい。Hasil gabungan berubah seperti [KS-i]: 読みやすくない／読みやすかった／読みやすくて。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "ボタン",
+          "kana": "ボタン",
+          "meaning": "tombol"
+        },
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "使います",
+          "kana": "つかいます",
+          "meaning": "memakai"
+        }
+      ]
+    },
+    {
+      "id": "b44-010",
+      "patternKey": "yasui-nikui",
+      "prompt": "Obat pahit ini sulit diminum oleh anak-anak.",
+      "answer": "この苦い薬は子どもには飲みにくいです。",
+      "accepted": [
+        "このにがいきすりはこどもにはのみにくいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 苦い (にがい) = pahit; 薬 (くすり) = obat; 子ども (こども) = anak-anak; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan. Kata kerja bentuk ます → hilangkan ます + やすい／にくい。例: 読みます → 読みやすい／読みます → 読みにくい。Hasil gabungan berubah seperti [KS-i]: 読みやすくない／読みやすかった／読みやすくて。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "苦い",
+          "kana": "にがい",
+          "meaning": "pahit"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak-anak"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b44-011",
+      "patternKey": "yasui-nikui",
+      "prompt": "Buku panduan ini mudah dipahami karena banyak gambarnya.",
+      "answer": "この案内書は絵が多くて、分かりやすいです。",
+      "accepted": [
+        "このあんないしょはえがおおくて、わかりやすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 案内書 (あんないしょ) = buku panduan; 絵 (え) = gambar; 多い (おおい) = banyak; 分かります (わかります) = memahami."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan. Kata kerja bentuk ます → hilangkan ます + やすい／にくい。例: 読みます → 読みやすい／読みます → 読みにくい。Hasil gabungan berubah seperti [KS-i]: 読みやすくない／読みやすかった／読みやすくて。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "案内書",
+          "kana": "あんないしょ",
+          "meaning": "buku panduan"
+        },
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "gambar"
+        },
+        {
+          "kanji": "多い",
+          "kana": "おおい",
+          "meaning": "banyak"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "memahami"
+        }
+      ]
+    },
+    {
+      "id": "b44-012",
+      "patternKey": "yasui-nikui",
+      "prompt": "Sepatu ini ringan dan mudah dipakai untuk berlari.",
+      "answer": "この靴は軽くて、走りやすいです。",
+      "accepted": [
+        "このくつはかるくて、はしりやすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 靴 (くつ) = sepatu; 軽い (かるい) = ringan; 走ります (はしります) = berlari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan. Kata kerja bentuk ます → hilangkan ます + やすい／にくい。例: 読みます → 読みやすい／読みます → 読みにくい。Hasil gabungan berubah seperti [KS-i]: 読みやすくない／読みやすかった／読みやすくて。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "軽い",
+          "kana": "かるい",
+          "meaning": "ringan"
+        },
+        {
+          "kanji": "走ります",
+          "kana": "はしります",
+          "meaning": "berlari"
+        }
+      ]
+    },
+    {
+      "id": "b44-013",
+      "patternKey": "ku-ni-suru",
+      "prompt": "Tolong buat ruang tamu lebih terang.",
+      "answer": "リビングをもう少し明るくしてください。",
+      "accepted": [
+        "りびんぐをもうすこしあかるくしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: リビング = ruang tamu; 明るい (あかるい) = terang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi .... [KS-i]: hilangkan い + くします。例: 小さい → 小さくします。[KS-na]: hilangkan な, tambahkan にします。例: 静かな → 静かにします。Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "リビング",
+          "kana": "リビング",
+          "meaning": "ruang tamu"
+        },
+        {
+          "kanji": "明るい",
+          "kana": "あかるい",
+          "meaning": "terang"
+        }
+      ]
+    },
+    {
+      "id": "b44-014",
+      "patternKey": "ku-ni-suru",
+      "prompt": "Saya ingin membuat dapur lebih bersih.",
+      "answer": "台所をきれいにしたいです。",
+      "accepted": [
+        "だいどころをきれいにしたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 台所 (だいどころ) = dapur; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi .... [KS-i]: hilangkan い + くします。例: 小さい → 小さくします。[KS-na]: hilangkan な, tambahkan にします。例: 静かな → 静かにします。Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b44-015",
+      "patternKey": "ku-ni-suru",
+      "prompt": "Tolong buat kalimat ini lebih pendek.",
+      "answer": "この文をもっと短くしてください。",
+      "accepted": [
+        "このぶんをもっとみじかくしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 文 (ぶん) = kalimat; 短い (みじかい) = pendek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi .... [KS-i]: hilangkan い + くします。例: 小さい → 小さくします。[KS-na]: hilangkan な, tambahkan にします。例: 静かな → 静かにします。Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "文",
+          "kana": "ぶん",
+          "meaning": "kalimat"
+        },
+        {
+          "kanji": "短い",
+          "kana": "みじかい",
+          "meaning": "pendek"
+        }
+      ]
+    },
+    {
+      "id": "b44-016",
+      "patternKey": "ku-ni-suru",
+      "prompt": "Tolong naikkan sedikit suhu AC.",
+      "answer": "エアコンの温度を少し高くしてください。",
+      "accepted": [
+        "えあこんのおんどをすこしたかくしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エアコン = AC; 温度 (おんど) = suhu; 高く (たかく) = tinggi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi .... [KS-i]: hilangkan い + くします。例: 小さい → 小さくします。[KS-na]: hilangkan な, tambahkan にします。例: 静かな → 静かにします。Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "AC"
+        },
+        {
+          "kanji": "温度",
+          "kana": "おんど",
+          "meaning": "suhu"
+        },
+        {
+          "kanji": "高く",
+          "kana": "たかく",
+          "meaning": "tinggi"
+        }
+      ]
+    },
+    {
+      "id": "b44-017",
+      "patternKey": "ku-ni-suru",
+      "prompt": "Ibu memotong rambut adik laki-laki cukup pendek.",
+      "answer": "母は弟の髪をかなり短くしました。",
+      "accepted": [
+        "はははおとうとのかみをかなりみじかくしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 弟 (おとうと) = adik laki-laki; 髪 (かみ) = rambut; 短い (みじかい) = pendek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi .... [KS-i]: hilangkan い + くします。例: 小さい → 小さくします。[KS-na]: hilangkan な, tambahkan にします。例: 静かな → 静かにします。Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "髪",
+          "kana": "かみ",
+          "meaning": "rambut"
+        },
+        {
+          "kanji": "短い",
+          "kana": "みじかい",
+          "meaning": "pendek"
+        }
+      ]
+    },
+    {
+      "id": "b44-018",
+      "patternKey": "ku-ni-suru",
+      "prompt": "Tolong buat soal ini lebih mudah.",
+      "answer": "この問題をもっと簡単にしてください。",
+      "accepted": [
+        "このもんだいをもっとかんたんにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 問題 (もんだい) = soal; 簡単 (かんたん) = mudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi .... [KS-i]: hilangkan い + くします。例: 小さい → 小さくします。[KS-na]: hilangkan な, tambahkan にします。例: 静かな → 静かにします。Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "soal"
+        },
+        {
+          "kanji": "簡単",
+          "kana": "かんたん",
+          "meaning": "mudah"
+        }
+      ]
+    },
+    {
+      "id": "b44-019",
+      "patternKey": "ni-suru",
+      "prompt": "Untuk minuman saya pilih teh.",
+      "answer": "飲み物はお茶にします。",
+      "accepted": [
+        "のみものはおちゃにします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 飲み物 (のみもの) = minuman; お茶 (おちゃ) = teh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に します（memilih/menetapkan pilihan） — Memilih atau memutuskan N. Pembicara + は + pilihan (kata benda) + に + します。Pertanyaan pilihan: 何にしますか。Jika memilih ukuran/jenis: NをNにします, misalnya コーヒーをホットにします (minta kopi panas)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "飲み物",
+          "kana": "のみもの",
+          "meaning": "minuman"
+        },
+        {
+          "kanji": "お茶",
+          "kana": "おちゃ",
+          "meaning": "teh"
+        }
+      ]
+    },
+    {
+      "id": "b44-020",
+      "patternKey": "ni-suru",
+      "prompt": "Untuk makan malam saya memilih pasta.",
+      "answer": "晩ご飯はパスタにしました。",
+      "accepted": [
+        "ばんごはんはぱすたにしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 晩ご飯 (ばんごはん) = makan malam; パスタ = pasta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に します（memilih/menetapkan pilihan） — Memilih atau memutuskan N. Pembicara + は + pilihan (kata benda) + に + します。Pertanyaan pilihan: 何にしますか。Jika memilih ukuran/jenis: NをNにします, misalnya コーヒーをホットにします (minta kopi panas)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        },
+        {
+          "kanji": "パスタ",
+          "kana": "パスタ",
+          "meaning": "pasta"
+        }
+      ]
+    },
+    {
+      "id": "b44-021",
+      "patternKey": "ni-suru",
+      "prompt": "Saya memilih kamar di lantai atas.",
+      "answer": "上の階の部屋にしました。",
+      "accepted": [
+        "うえのかいのへやにしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 上 (うえ) = atas; 階 (かい) = lantai; 部屋 (へや) = kamar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に します（memilih/menetapkan pilihan） — Memilih atau memutuskan N. Pembicara + は + pilihan (kata benda) + に + します。Pertanyaan pilihan: 何にしますか。Jika memilih ukuran/jenis: NをNにします, misalnya コーヒーをホットにします (minta kopi panas)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "上",
+          "kana": "うえ",
+          "meaning": "atas"
+        },
+        {
+          "kanji": "階",
+          "kana": "かい",
+          "meaning": "lantai"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        }
+      ]
+    },
+    {
+      "id": "b44-022",
+      "patternKey": "ni-suru",
+      "prompt": "Untuk ukuran sepatu, saya pilih 26.",
+      "answer": "靴のサイズは26にします。",
+      "accepted": [
+        "くつのさいずはにじゅうろくにします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 靴 (くつ) = sepatu; サイズ = ukuran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に します（memilih/menetapkan pilihan） — Memilih atau memutuskan N. Pembicara + は + pilihan (kata benda) + に + します。Pertanyaan pilihan: 何にしますか。Jika memilih ukuran/jenis: NをNにします, misalnya コーヒーをホットにします (minta kopi panas)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "サイズ",
+          "kana": "サイズ",
+          "meaning": "ukuran"
+        }
+      ]
+    },
+    {
+      "id": "b44-023",
+      "patternKey": "ni-suru",
+      "prompt": "Untuk sarapan saya pilih nasi.",
+      "answer": "朝はご飯にします。",
+      "accepted": [
+        "あさはごはんにします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 朝 (あさ) = pagi; ご飯 (ごはん) = nasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に します（memilih/menetapkan pilihan） — Memilih atau memutuskan N. Pembicara + は + pilihan (kata benda) + に + します。Pertanyaan pilihan: 何にしますか。Jika memilih ukuran/jenis: NをNにします, misalnya コーヒーをホットにします (minta kopi panas)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "朝",
+          "kana": "あさ",
+          "meaning": "pagi"
+        },
+        {
+          "kanji": "ご飯",
+          "kana": "ごはん",
+          "meaning": "nasi"
+        }
+      ]
+    },
+    {
+      "id": "b44-024",
+      "patternKey": "ni-suru",
+      "prompt": "Untuk warna bajunya, saya pilih biru.",
+      "answer": "服の色は青にします。",
+      "accepted": [
+        "ふくのいろはあおにします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 服 (ふく) = baju; 色 (いろ) = warna; 青 (あお) = biru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に します（memilih/menetapkan pilihan） — Memilih atau memutuskan N. Pembicara + は + pilihan (kata benda) + に + します。Pertanyaan pilihan: 何にしますか。Jika memilih ukuran/jenis: NをNにします, misalnya コーヒーをホットにします (minta kopi panas)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "服",
+          "kana": "ふく",
+          "meaning": "baju"
+        },
+        {
+          "kanji": "色",
+          "kana": "いろ",
+          "meaning": "warna"
+        },
+        {
+          "kanji": "青",
+          "kana": "あお",
+          "meaning": "biru"
+        }
+      ]
+    },
+    {
+      "id": "b44-025",
+      "patternKey": "mitai-ni",
+      "prompt": "Tolong lipat kertas ini seperti bangau.",
+      "answer": "この紙を鶴みたいに折ってください。",
+      "accepted": [
+        "このかみをつるみたいにおってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 紙 (かみ) = kertas; 鶴 (つる) = bangau; 折ります (おります) = melipat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N. Contoh/acuan + みたいに + してください。Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "紙",
+          "kana": "かみ",
+          "meaning": "kertas"
+        },
+        {
+          "kanji": "鶴",
+          "kana": "つる",
+          "meaning": "bangau"
+        },
+        {
+          "kanji": "折ります",
+          "kana": "おります",
+          "meaning": "melipat"
+        }
+      ]
+    },
+    {
+      "id": "b44-026",
+      "patternKey": "mitai-ni",
+      "prompt": "Tolong susun meja seperti di katalog.",
+      "answer": "カタログみたいに並べてください。",
+      "accepted": [
+        "かたろぐみたいにならべてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カタログ = katalog; 並べます (ならべます) = menyusun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N. Contoh/acuan + みたいに + してください。Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カタログ",
+          "kana": "カタログ",
+          "meaning": "katalog"
+        },
+        {
+          "kanji": "並べます",
+          "kana": "ならべます",
+          "meaning": "menyusun"
+        }
+      ]
+    },
+    {
+      "id": "b44-027",
+      "patternKey": "mitai-ni",
+      "prompt": "Tolong buat kue ini seperti kue di toko terkenal.",
+      "answer": "有名な店のケーキみたいに作ってください。",
+      "accepted": [
+        "ゆうめいなみせのけーきみたいにつくってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 有名 (ゆうめい) = terkenal; 店 (みせ) = toko; ケーキ = kue; 作ります (つくります) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N. Contoh/acuan + みたいに + してください。Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "terkenal"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        }
+      ]
+    },
+    {
+      "id": "b44-028",
+      "patternKey": "mitai-ni",
+      "prompt": "Tolong buat halaman seperti hutan kecil.",
+      "answer": "庭を小さな森みたいにしてください。",
+      "accepted": [
+        "にわをちいさなもりみたいにしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 庭 (にわ) = halaman; 小さい (ちいさい) = kecil; 森 (もり) = hutan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N. Contoh/acuan + みたいに + してください。Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "halaman"
+        },
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "森",
+          "kana": "もり",
+          "meaning": "hutan"
+        }
+      ]
+    },
+    {
+      "id": "b44-029",
+      "patternKey": "mitai-ni",
+      "prompt": "Saya ingin bisa berenang cepat seperti atlet.",
+      "answer": "選手みたいに速く泳ぎたいです。",
+      "accepted": [
+        "せんしゅみたいにはやくおよぎたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 選手 (せんしゅ) = atlet; 速い (はやい) = cepat; 泳ぎます (およぎます) = berenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N. Contoh/acuan + みたいに + してください。Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "選手",
+          "kana": "せんしゅ",
+          "meaning": "atlet"
+        },
+        {
+          "kanji": "速い",
+          "kana": "はやい",
+          "meaning": "cepat"
+        },
+        {
+          "kanji": "泳ぎます",
+          "kana": "およぎます",
+          "meaning": "berenang"
+        }
+      ]
+    },
+    {
+      "id": "b44-030",
+      "patternKey": "mitai-ni",
+      "prompt": "Saya ingin menyanyi seperti penyanyi.",
+      "answer": "歌手みたいに歌いたいです。",
+      "accepted": [
+        "かしゅみたいにうたいたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 歌手 (かしゅ) = penyanyi; 歌います (うたいます) = menyanyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N. Contoh/acuan + みたいに + してください。Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "歌手",
+          "kana": "かしゅ",
+          "meaning": "penyanyi"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "menyanyi"
+        }
+      ]
+    }
+  ]
+}

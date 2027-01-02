@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 63,
+  "title": "Kosakata N3 5: Sifat, Penalaran, dan Masyarakat",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Kata penghubung dan alur penjelasan",
+      "grammarIndex": 0,
+      "sourcePattern": "Kata penghubung dan alur penjelasan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Lingkungan dan kehidupan",
+      "grammarIndex": 1,
+      "sourcePattern": "Lingkungan dan kehidupan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Sifat, kepribadian, dan keadaan",
+      "grammarIndex": 2,
+      "sourcePattern": "Sifat, kepribadian, dan keadaan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Pemerintahan, masyarakat, dan aturan",
+      "grammarIndex": 3,
+      "sourcePattern": "Pemerintahan, masyarakat, dan aturan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Kata penghubung dan susunan pendapat",
+      "grammarIndex": 4,
+      "sourcePattern": "Kata penghubung dan susunan pendapat"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Benda, lingkungan, dan persiapan",
+      "grammarIndex": 5,
+      "sourcePattern": "Benda, lingkungan, dan persiapan"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Kegiatan, perubahan, dan hasil",
+      "grammarIndex": 6,
+      "sourcePattern": "Kegiatan, perubahan, dan hasil"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Jumlah, tingkat, dan perbandingan",
+      "grammarIndex": 7,
+      "sourcePattern": "Jumlah, tingkat, dan perbandingan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b63-001",
+      "patternKey": "lesson-0",
+      "prompt": "Nilainya nol, yaitu tidak ada satu pun jawaban benar. Karena itu dia memutuskan belajar lagi.",
+      "answer": "点数はゼロ、すなわち一問も正解がなかった。そこで彼はもう一度勉強することにした。",
+      "accepted": [
+        "てんすうはぜろ、すなわちいちもんもせいかいがなかった。そこでかれはもういちどべんきょうすることにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: すなわち = yaitu; そこで = karena itu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pernyataan awal]。すなわち + [Penjelasan ulang] + ということだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "すなわち",
+          "kana": "すなわち",
+          "meaning": "yaitu"
+        },
+        {
+          "kanji": "そこで",
+          "kana": "そこで",
+          "meaning": "karena itu"
+        }
+      ]
+    },
+    {
+      "id": "b63-002",
+      "patternKey": "lesson-0",
+      "prompt": "Meskipun hujan deras, apakah pertandingan tetap dilakukan, atau dibatalkan?",
+      "answer": "雨がひどくても、それでも試合をするのか、それとも中止なのか。",
+      "accepted": [
+        "あめがひどくても、それでもしあいをするのか、それともちゅうしなのか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: それでも = meskipun begitu; それとも = atau."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pernyataan awal]。すなわち + [Penjelasan ulang] + ということだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "それでも",
+          "kana": "それでも",
+          "meaning": "meskipun begitu"
+        },
+        {
+          "kanji": "それとも",
+          "kana": "それとも",
+          "meaning": "atau"
+        }
+      ]
+    },
+    {
+      "id": "b63-003",
+      "patternKey": "lesson-1",
+      "prompt": "Karena kehilangan habitat, makhluk hidup yang terancam punah bertambah.",
+      "answer": "生息地を失い、絶滅する生物が増えている。",
+      "accepted": [
+        "せいそくちをうしない、ぜつめつするせいぶつがふえている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 生物 (せいぶつ) = makhluk hidup; 絶滅する (ぜつめつする) = punah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "生物（せいぶつ／makhluk hidup）の + 種類（しゅるい／jenis）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "生物",
+          "kana": "せいぶつ",
+          "meaning": "makhluk hidup"
+        },
+        {
+          "kanji": "絶滅する",
+          "kana": "ぜつめつする",
+          "meaning": "punah"
+        }
+      ]
+    },
+    {
+      "id": "b63-004",
+      "patternKey": "lesson-1",
+      "prompt": "Dia menghemat air dan berusaha menjaga dapur tetap bersih.",
+      "answer": "水を節約し、台所を清潔に保つようにしている。",
+      "accepted": [
+        "みずをせつやくし、だいどころをせいけつにたもつようにしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 節約する (せつやくする) = menghemat; 清潔 (せいけつ) = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "生物（せいぶつ／makhluk hidup）の + 種類（しゅるい／jenis）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "節約する",
+          "kana": "せつやくする",
+          "meaning": "menghemat"
+        },
+        {
+          "kanji": "清潔",
+          "kana": "せいけつ",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b63-005",
+      "patternKey": "lesson-2",
+      "prompt": "Dia berkepribadian tenang tetapi punya daya pengamatan yang tajam.",
+      "answer": "彼は穏やかな性格だが、鋭い観察力を持っている。",
+      "accepted": [
+        "かれはおだやかなせいかくだが、するどいかんさつりょくをもっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 性格 (せいかく) = kepribadian; 鋭い (するどい) = tajam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 性格（せいかく／kepribadian）が + 明るい（あかるい／ceria）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "性格",
+          "kana": "せいかく",
+          "meaning": "kepribadian"
+        },
+        {
+          "kanji": "鋭い",
+          "kana": "するどい",
+          "meaning": "tajam"
+        }
+      ]
+    },
+    {
+      "id": "b63-006",
+      "patternKey": "lesson-2",
+      "prompt": "Untuk melatih jiwa, dia menghindari kemewahan dan hidup sederhana.",
+      "answer": "精神を鍛えるため、贅沢を避けて質素に暮らしている。",
+      "accepted": [
+        "せいしんをきたえるため、ぜいたくをさけてしっそにくらしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 精神 (せいしん) = jiwa; 贅沢 (ぜいたく) = kemewahan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Topik] は + 性格（せいかく／kepribadian）が + 明るい（あかるい／ceria）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "精神",
+          "kana": "せいしん",
+          "meaning": "jiwa"
+        },
+        {
+          "kanji": "贅沢",
+          "kana": "ぜいたく",
+          "meaning": "kemewahan"
+        }
+      ]
+    },
+    {
+      "id": "b63-007",
+      "patternKey": "lesson-3",
+      "prompt": "Pemerintah membatasi impor dengan aturan baru.",
+      "answer": "政府が新しい規則で輸入を制限する。",
+      "accepted": [
+        "せいふがあたらしいきそくでゆにゅうをせいげんする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 政府 (せいふ) = pemerintah; 制限する (せいげんする) = membatasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "政府（せいふ／pemerintah）が + [Isi pengumuman] を + 発表する（はっぴょうする／mengumumkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "政府",
+          "kana": "せいふ",
+          "meaning": "pemerintah"
+        },
+        {
+          "kanji": "制限する",
+          "kana": "せいげんする",
+          "meaning": "membatasi"
+        }
+      ]
+    },
+    {
+      "id": "b63-008",
+      "patternKey": "lesson-3",
+      "prompt": "Perhatian masyarakat umum menyebar ke seluruh negeri.",
+      "answer": "世間の注目が全国に広がった。",
+      "accepted": [
+        "せけんのちゅうもくがぜんこくにひろがった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 世間 (せけん) = masyarakat umum; 全国 (ぜんこく) = seluruh negeri."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "政府（せいふ／pemerintah）が + [Isi pengumuman] を + 発表する（はっぴょうする／mengumumkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "世間",
+          "kana": "せけん",
+          "meaning": "masyarakat umum"
+        },
+        {
+          "kanji": "全国",
+          "kana": "ぜんこく",
+          "meaning": "seluruh negeri"
+        }
+      ]
+    },
+    {
+      "id": "b63-009",
+      "patternKey": "lesson-4",
+      "prompt": "Pendapat masing-masing berbeda. Tetapi kesimpulannya sama.",
+      "answer": "それぞれ意見は違う。だけど、結論は同じだった。",
+      "accepted": [
+        "それぞれいけんはちがう。だけど、けつろんはおなじだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: それぞれ = masing-masing; だけど = tetapi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Masalah/keadaan]。そこで + [Tindakan atau solusi]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "それぞれ",
+          "kana": "それぞれ",
+          "meaning": "masing-masing"
+        },
+        {
+          "kanji": "だけど",
+          "kana": "だけど",
+          "meaning": "tetapi"
+        }
+      ]
+    },
+    {
+      "id": "b63-010",
+      "patternKey": "lesson-4",
+      "prompt": "Saya membeli roti, susu, dan juga telur. Saya lupa memastikan harga masing-masing.",
+      "answer": "パンと牛乳、それと卵を買った。それぞれの値段を確かめ忘れた。",
+      "accepted": [
+        "ぱんとぎゅうにゅう、それとたまごをかった。それぞれのねだんをたしかめわすれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: それと = dan juga; それぞれ = masing-masing."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Masalah/keadaan]。そこで + [Tindakan atau solusi]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "それと",
+          "kana": "それと",
+          "meaning": "dan juga"
+        },
+        {
+          "kanji": "それぞれ",
+          "kana": "それぞれ",
+          "meaning": "masing-masing"
+        }
+      ]
+    },
+    {
+      "id": "b63-011",
+      "patternKey": "lesson-5",
+      "prompt": "Di laboratorium itu tersedia alat pengukur yang baru.",
+      "answer": "研究所には新しい測定装置が備えてある。",
+      "accepted": [
+        "けんきゅうじょにはあたらしいそくていそうちがそなえてある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 装置 (そうち) = perangkat; 備える (そなえる) = melengkapi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/lembaga] は + 災害（さいがい／bencana）に + 備える（そなえる／bersiap menghadapi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "装置",
+          "kana": "そうち",
+          "meaning": "perangkat"
+        },
+        {
+          "kanji": "備える",
+          "kana": "そなえる",
+          "meaning": "melengkapi"
+        }
+      ]
+    },
+    {
+      "id": "b63-012",
+      "patternKey": "lesson-5",
+      "prompt": "Pencemaran atmosfer menyebar sampai ke benua lain.",
+      "answer": "大気の汚れが別の大陸にまで広がっている。",
+      "accepted": [
+        "たいきのよごれがべつのたいりくにまでひろがっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大気 (たいき) = atmosfer; 大陸 (たいりく) = benua."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/lembaga] は + 災害（さいがい／bencana）に + 備える（そなえる／bersiap menghadapi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大気",
+          "kana": "たいき",
+          "meaning": "atmosfer"
+        },
+        {
+          "kanji": "大陸",
+          "kana": "たいりく",
+          "meaning": "benua"
+        }
+      ]
+    },
+    {
+      "id": "b63-013",
+      "patternKey": "lesson-6",
+      "prompt": "Pohon di halaman tumbuh besar setiap kali saya menuangkan air.",
+      "answer": "庭の木は水を注ぐたびに大きく育った。",
+      "accepted": [
+        "にわのきはみずをそそぐたびにおおきくそだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 育つ (そだつ) = tumbuh; 注ぐ (そそぐ) = menuangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (tempat)] で + [Kata Benda (tanaman)] が + 育つ（そだつ／tumbuh）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "育つ",
+          "kana": "そだつ",
+          "meaning": "tumbuh"
+        },
+        {
+          "kanji": "注ぐ",
+          "kana": "そそぐ",
+          "meaning": "menuangkan"
+        }
+      ]
+    },
+    {
+      "id": "b63-014",
+      "patternKey": "lesson-6",
+      "prompt": "Dia diam-diam memastikan kunci pintu.",
+      "answer": "彼はドアの鍵をそっと確かめた。",
+      "accepted": [
+        "かれはどあのかぎをそっとたしかめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: そっと = diam-diam; 確かめる (たしかめる) = memastikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (tempat)] で + [Kata Benda (tanaman)] が + 育つ（そだつ／tumbuh）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "そっと",
+          "kana": "そっと",
+          "meaning": "diam-diam"
+        },
+        {
+          "kanji": "確かめる",
+          "kana": "たしかめる",
+          "meaning": "memastikan"
+        }
+      ]
+    },
+    {
+      "id": "b63-015",
+      "patternKey": "lesson-7",
+      "prompt": "Kereta itu melaju dengan kecepatan yang cukup tinggi.",
+      "answer": "その列車は相当な速度で走っている。",
+      "accepted": [
+        "そのれっしゃはそうとうなそくどではしっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 相当 (そうとう) = cukup; 速度 (そくど) = kecepatan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "相当（そうとう／cukup besar atau cukup banyak）な + 時間（じかん／waktu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "相当",
+          "kana": "そうとう",
+          "meaning": "cukup"
+        },
+        {
+          "kanji": "速度",
+          "kana": "そくど",
+          "meaning": "kecepatan"
+        }
+      ]
+    },
+    {
+      "id": "b63-016",
+      "patternKey": "lesson-7",
+      "prompt": "Sebagian besar pekerjaan sudah selesai, tetapi memakan waktu yang cukup lama.",
+      "answer": "仕事の大半は終わったが、相当な時間がかかった。",
+      "accepted": [
+        "しごとのたいはんはおわったが、そうとうなじかんがかかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大半 (たいはん) = sebagian besar; 相当 (そうとう) = cukup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "相当（そうとう／cukup besar atau cukup banyak）な + 時間（じかん／waktu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大半",
+          "kana": "たいはん",
+          "meaning": "sebagian besar"
+        },
+        {
+          "kanji": "相当",
+          "kana": "そうとう",
+          "meaning": "cukup"
+        }
+      ]
+    }
+  ]
+}

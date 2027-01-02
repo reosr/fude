@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 67,
+  "title": "Kosakata N3 9: Kegiatan, Budaya, dan Masyarakat",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Masyarakat dan pekerjaan",
+      "grammarIndex": 0,
+      "sourcePattern": "Masyarakat dan pekerjaan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Budaya dan kebiasaan",
+      "grammarIndex": 1,
+      "sourcePattern": "Budaya dan kebiasaan"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Masyarakat, kekuasaan, dan ideologi",
+      "grammarIndex": 2,
+      "sourcePattern": "Masyarakat, kekuasaan, dan ideologi"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Alam, lingkungan, dan sumber daya",
+      "grammarIndex": 3,
+      "sourcePattern": "Alam, lingkungan, dan sumber daya"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Seni, pemikiran, dan karya tulis",
+      "grammarIndex": 4,
+      "sourcePattern": "Seni, pemikiran, dan karya tulis"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Tindakan, proses, dan waktu",
+      "grammarIndex": 5,
+      "sourcePattern": "Tindakan, proses, dan waktu"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Makanan, persediaan, dan perpindahan",
+      "grammarIndex": 6,
+      "sourcePattern": "Makanan, persediaan, dan perpindahan"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Kata keterangan dan penghubung",
+      "grammarIndex": 7,
+      "sourcePattern": "Kata keterangan dan penghubung"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b67-001",
+      "patternKey": "lesson-0",
+      "prompt": "Parlemen membuat undang-undang yang melarang diskriminasi.",
+      "answer": "議会は差別することを禁じる法律を作った。",
+      "accepted": [
+        "ぎかいはさべつすることをきんじるほうりつをつくった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 議会 (ぎかい) = parlemen; 差別する (さべつする) = mendiskriminasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak/anggota dewan] は + [Topik] について + 議会（ぎかい／dewan atau parlemen）で + 話し合う（はなしあう／membahas bersama）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "議会",
+          "kana": "ぎかい",
+          "meaning": "parlemen"
+        },
+        {
+          "kanji": "差別する",
+          "kana": "さべつする",
+          "meaning": "mendiskriminasi"
+        }
+      ]
+    },
+    {
+      "id": "b67-002",
+      "patternKey": "lesson-0",
+      "prompt": "Para petani bekerja di ladang untuk merawat tanaman pangan.",
+      "answer": "農家は畑で作業して作物を育てている。",
+      "accepted": [
+        "のうかははたけでさぎょうしてさくもつをそだてている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 作業する (さぎょうする) = bekerja; 作物 (さくもつ) = tanaman pangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak/anggota dewan] は + [Topik] について + 議会（ぎかい／dewan atau parlemen）で + 話し合う（はなしあう／membahas bersama）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "作業する",
+          "kana": "さぎょうする",
+          "meaning": "bekerja"
+        },
+        {
+          "kanji": "作物",
+          "kana": "さくもつ",
+          "meaning": "tanaman pangan"
+        }
+      ]
+    },
+    {
+      "id": "b67-003",
+      "patternKey": "lesson-1",
+      "prompt": "Dia menggubah lagu sambil duduk di meja makan.",
+      "answer": "彼は食卓で歌を作曲していた。",
+      "accepted": [
+        "かれはしょくたくでうたをさっきょくしていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食卓 (しょくたく) = meja makan; 作曲する (さっきょくする) = menggubah musik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 映画（えいが／film）のために + 音楽（おんがく／musik）を + 作曲する（さっきょくする／menggubah musik）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食卓",
+          "kana": "しょくたく",
+          "meaning": "meja makan"
+        },
+        {
+          "kanji": "作曲する",
+          "kana": "さっきょくする",
+          "meaning": "menggubah musik"
+        }
+      ]
+    },
+    {
+      "id": "b67-004",
+      "patternKey": "lesson-1",
+      "prompt": "Saya belajar tata krama di meja makan dari nenek.",
+      "answer": "食卓での作法を祖母に教わった。",
+      "accepted": [
+        "しょくたくでのさほうをそぼにおそわった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 作法 (さほう) = tata krama; 食卓 (しょくたく) = meja makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 映画（えいが／film）のために + 音楽（おんがく／musik）を + 作曲する（さっきょくする／menggubah musik）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "作法",
+          "kana": "さほう",
+          "meaning": "tata krama"
+        },
+        {
+          "kanji": "食卓",
+          "kana": "しょくたく",
+          "meaning": "meja makan"
+        }
+      ]
+    },
+    {
+      "id": "b67-005",
+      "patternKey": "lesson-2",
+      "prompt": "Pada masa itu agama menguasai kehidupan masyarakat.",
+      "answer": "その時代、宗教が人々の生活を支配していた。",
+      "accepted": [
+        "そのじだい、しゅうきょうがひとびとのせいかつをしはいしていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宗教 (しゅうきょう) = agama; 支配する (しはいする) = menguasai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Negara/pihak] は + [Wilayah] を + 支配する（しはいする／menguasai atau memerintah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宗教",
+          "kana": "しゅうきょう",
+          "meaning": "agama"
+        },
+        {
+          "kanji": "支配する",
+          "kana": "しはいする",
+          "meaning": "menguasai"
+        }
+      ]
+    },
+    {
+      "id": "b67-006",
+      "patternKey": "lesson-2",
+      "prompt": "Negara bagian itu mengusung prinsip pemerintahan sendiri.",
+      "answer": "その州は自治の主義を掲げている。",
+      "accepted": [
+        "そのしゅうはじちのしゅぎをかかげている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 州 (しゅう) = negara bagian; 主義 (しゅぎ) = prinsip."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Negara/pihak] は + [Wilayah] を + 支配する（しはいする／menguasai atau memerintah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "州",
+          "kana": "しゅう",
+          "meaning": "negara bagian"
+        },
+        {
+          "kanji": "主義",
+          "kana": "しゅぎ",
+          "meaning": "prinsip"
+        }
+      ]
+    },
+    {
+      "id": "b67-007",
+      "patternKey": "lesson-3",
+      "prompt": "Di dekat gurun, menumbuhkan rumput halaman itu sulit.",
+      "answer": "砂漠の近くでは芝生を育てるのは難しい。",
+      "accepted": [
+        "さばくのちかくではしばふをそだてるのはむずかしい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 砂漠 (さばく) = gurun; 芝生 (しばふ) = rumput halaman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda] に + 霜（しも／embun beku）が + 降りる（おりる／turun atau terbentuk）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "砂漠",
+          "kana": "さばく",
+          "meaning": "gurun"
+        },
+        {
+          "kanji": "芝生",
+          "kana": "しばふ",
+          "meaning": "rumput halaman"
+        }
+      ]
+    },
+    {
+      "id": "b67-008",
+      "patternKey": "lesson-3",
+      "prompt": "Pada pagi yang dingin, embun beku muncul di ladang, dan di kamar batu bara dibakar.",
+      "answer": "寒い朝、畑に霜が付き、部屋では石炭を燃やした。",
+      "accepted": [
+        "さむいあさ、はたけにしもがつき、へやではせきたんをもやした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 霜 (しも) = embun beku; 石炭 (せきたん) = batu bara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/benda] に + 霜（しも／embun beku）が + 降りる（おりる／turun atau terbentuk）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "霜",
+          "kana": "しも",
+          "meaning": "embun beku"
+        },
+        {
+          "kanji": "石炭",
+          "kana": "せきたん",
+          "meaning": "batu bara"
+        }
+      ]
+    },
+    {
+      "id": "b67-009",
+      "patternKey": "lesson-4",
+      "prompt": "Penyair itu menerbitkan buku yang merangkum puisi-puisi lama.",
+      "answer": "その詩人が古い詩をまとめた書物を出版した。",
+      "accepted": [
+        "そのしじんがふるいうたをまとめたしょもつをしゅっぱんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 詩人 (しじん) = penyair; 書物 (しょもつ) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang/penulis] は + [考え・思想] を + 表す（あらわす／mengungkapkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "詩人",
+          "kana": "しじん",
+          "meaning": "penyair"
+        },
+        {
+          "kanji": "書物",
+          "kana": "しょもつ",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b67-010",
+      "patternKey": "lesson-4",
+      "prompt": "Aktris itu menyampaikan pemikirannya melalui film.",
+      "answer": "その女優は映画を通して自分の思想を伝えた。",
+      "accepted": [
+        "そのじょゆうはえいがをつうしてじぶんのしそうをつたえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 女優 (じょゆう) = aktris; 思想 (しそう) = pemikiran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Orang/penulis] は + [考え・思想] を + 表す（あらわす／mengungkapkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "女優",
+          "kana": "じょゆう",
+          "meaning": "aktris"
+        },
+        {
+          "kanji": "思想",
+          "kana": "しそう",
+          "meaning": "pemikiran"
+        }
+      ]
+    },
+    {
+      "id": "b67-011",
+      "patternKey": "lesson-5",
+      "prompt": "Tiga tahun berlalu sejak dia meninggalkan kampung halamannya.",
+      "answer": "彼が故郷を去ってから三年が経った。",
+      "accepted": [
+        "かれがこきょうをさってからさんねんがたった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 去る (さる) = meninggalkan; 経つ (たつ) = berlalu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Waktu/masa] が + 経つ（たつ／berlalu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "去る",
+          "kana": "さる",
+          "meaning": "meninggalkan"
+        },
+        {
+          "kanji": "経つ",
+          "kana": "たつ",
+          "meaning": "berlalu"
+        }
+      ]
+    },
+    {
+      "id": "b67-012",
+      "patternKey": "lesson-5",
+      "prompt": "Jumlah peserta mencapai seratus orang, tetapi dia tidak menyalahkan siapa pun.",
+      "answer": "参加者が百人に達したが、彼は誰も責めなかった。",
+      "accepted": [
+        "さんかしゃがひゃくにんにたっしたが、かれはだれもせめなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 達する (たっする) = mencapai; 責める (せめる) = menyalahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Waktu/masa] が + 経つ（たつ／berlalu）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "達する",
+          "kana": "たっする",
+          "meaning": "mencapai"
+        },
+        {
+          "kanji": "責める",
+          "kana": "せめる",
+          "meaning": "menyalahkan"
+        }
+      ]
+    },
+    {
+      "id": "b67-013",
+      "patternKey": "lesson-6",
+      "prompt": "Untuk perjalanan itu kami menyiapkan persediaan pangan dan makanan.",
+      "answer": "旅行のために食糧と食物を用意した。",
+      "accepted": [
+        "りょこうのためにしょくりょうとしょくもつをよういした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 食糧 (しょくりょう) = persediaan pangan; 食物 (しょくもつ) = makanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[地方（ちほう／daerah）] から + 上京する（じょうきょうする／pergi ke Tokyo dari daerah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "食糧",
+          "kana": "しょくりょう",
+          "meaning": "persediaan pangan"
+        },
+        {
+          "kanji": "食物",
+          "kana": "しょくもつ",
+          "meaning": "makanan"
+        }
+      ]
+    },
+    {
+      "id": "b67-014",
+      "patternKey": "lesson-6",
+      "prompt": "Sebelum pergi ke Tokyo, nenek mengemas persediaan pangan untuk saya.",
+      "answer": "上京する前に、祖母が食糧を箱に詰めてくれた。",
+      "accepted": [
+        "じょうきょうするまえに、そぼがしょくりょうをはこにつめてくれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 上京する (じょうきょうする) = pergi ke Tokyo; 食糧 (しょくりょう) = persediaan pangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[地方（ちほう／daerah）] から + 上京する（じょうきょうする／pergi ke Tokyo dari daerah）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "上京する",
+          "kana": "じょうきょうする",
+          "meaning": "pergi ke Tokyo"
+        },
+        {
+          "kanji": "食糧",
+          "kana": "しょくりょう",
+          "meaning": "persediaan pangan"
+        }
+      ]
+    },
+    {
+      "id": "b67-015",
+      "patternKey": "lesson-7",
+      "prompt": "Selesai lebih cepat dari rencana. Namun, waktunya masih sangat banyak.",
+      "answer": "予定より早く終わった。だが、時間はまだたっぷりある。",
+      "accepted": [
+        "よていよりはやくおわった。だが、じかんはまだたっぷりある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: だが = namun; たっぷり = banyak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "さて、+ [Topik/kegiatan berikutnya] + を + 始めましょう（はじめましょう／mari mulai）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "だが",
+          "kana": "だが",
+          "meaning": "namun"
+        },
+        {
+          "kanji": "たっぷり",
+          "kana": "たっぷり",
+          "meaning": "banyak"
+        }
+      ]
+    },
+    {
+      "id": "b67-016",
+      "patternKey": "lesson-7",
+      "prompt": "Baiklah, mari beralih ke soal berikutnya. Meskipun salah, jangan khawatir.",
+      "answer": "さて、次の問題に移りましょう。たとえ間違えても気にしないでください。",
+      "accepted": [
+        "さて、つぎのもんだいにうつりましょう。たとえまちがえてもきにしないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: さて = baiklah; たとえ = sekalipun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "さて、+ [Topik/kegiatan berikutnya] + を + 始めましょう（はじめましょう／mari mulai）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "さて",
+          "kana": "さて",
+          "meaning": "baiklah"
+        },
+        {
+          "kanji": "たとえ",
+          "kana": "たとえ",
+          "meaning": "sekalipun"
+        }
+      ]
+    }
+  ]
+}

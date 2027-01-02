@@ -1,0 +1,1120 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 29,
+  "title": "Keadaan Hasil dan Kata Kerja Berpasangan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "ga-te-imasu": 6,
+      "wa-te-imasu": 6,
+      "te-shimaimasu": 6,
+      "te-shimaimashita": 6,
+      "tadoushi-jidoushi": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "ga-te-imasu",
+      "label": "N が Vて います（keadaan hasil）",
+      "grammarIndex": 0,
+      "sourcePattern": "N が Vて います（keadaan hasil／自動詞） — N dalam keadaan sudah V / N menjadi ... dan masih begitu"
+    },
+    {
+      "key": "wa-te-imasu",
+      "label": "N は Vて います（topik）",
+      "grammarIndex": 1,
+      "sourcePattern": "N は Vて います（menjadikan keadaan hasil sebagai topik） — Kalau mengenai N, keadaannya ..."
+    },
+    {
+      "key": "te-shimaimasu",
+      "label": "Vて しまいます（menuntaskan）",
+      "grammarIndex": 2,
+      "sourcePattern": "Vて しまいます／Vて しまいました（menyelesaikan sampai tuntas） — Menyelesaikan V sepenuhnya / terlanjur selesai V"
+    },
+    {
+      "key": "te-shimaimashita",
+      "label": "Vて しまいました（penyesalan）",
+      "grammarIndex": 3,
+      "sourcePattern": "Vて しまいました（kejadian tidak diinginkan／penyesalan） — Terlanjur V / tidak sengaja V / sayangnya sudah V"
+    },
+    {
+      "key": "tadoushi-jidoushi",
+      "label": "Transitif dan intransitif",
+      "grammarIndex": 4,
+      "sourcePattern": "【Penjelasan pendukung】Transitif dan intransitif (他動詞（たどうし）・自動詞（じどうし）) — Membedakan tindakan yang dilakukan pada objek dan perubahan yang terjadi pada subjek"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b29-001",
+      "patternKey": "ga-te-imasu",
+      "prompt": "Gelas itu sudah pecah.",
+      "answer": "コップが割れています。",
+      "accepted": [
+        "こっぷがわれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コップ = gelas; 割れます (われます) = pecah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて います（keadaan hasil／自動詞） — N dalam keadaan sudah V / N menjadi ... dan masih begitu. Benda/hal yang berubah + が + kata kerja intransitif bentuk て + います。Contoh pasangan: 窓が開きます → 窓が開いています; 電気が消えます → 電気が消えています。ている di sini menyatakan keadaan setelah perubahan, bukan proses yang sedang dikerjakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コップ",
+          "kana": "コップ",
+          "meaning": "gelas"
+        },
+        {
+          "kanji": "割れます",
+          "kana": "われます",
+          "meaning": "pecah"
+        }
+      ]
+    },
+    {
+      "id": "b29-002",
+      "patternKey": "ga-te-imasu",
+      "prompt": "Payung itu patah.",
+      "answer": "傘が折れています。",
+      "accepted": [
+        "かさがおれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 傘 (かさ) = payung; 折れます (おれます) = patah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて います（keadaan hasil／自動詞） — N dalam keadaan sudah V / N menjadi ... dan masih begitu. Benda/hal yang berubah + が + kata kerja intransitif bentuk て + います。Contoh pasangan: 窓が開きます → 窓が開いています; 電気が消えます → 電気が消えています。ている di sini menyatakan keadaan setelah perubahan, bukan proses yang sedang dikerjakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        },
+        {
+          "kanji": "折れます",
+          "kana": "おれます",
+          "meaning": "patah"
+        }
+      ]
+    },
+    {
+      "id": "b29-003",
+      "patternKey": "ga-te-imasu",
+      "prompt": "Kantong baju ini sudah robek.",
+      "answer": "この服のポケットが破れています。",
+      "accepted": [
+        "このふくのぽけっとがやぶれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 服 (ふく) = baju; ポケット = kantong; 破れます (やぶれます) = robek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて います（keadaan hasil／自動詞） — N dalam keadaan sudah V / N menjadi ... dan masih begitu. Benda/hal yang berubah + が + kata kerja intransitif bentuk て + います。Contoh pasangan: 窓が開きます → 窓が開いています; 電気が消えます → 電気が消えています。ている di sini menyatakan keadaan setelah perubahan, bukan proses yang sedang dikerjakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "服",
+          "kana": "ふく",
+          "meaning": "baju"
+        },
+        {
+          "kanji": "ポケット",
+          "kana": "ポケット",
+          "meaning": "kantong"
+        },
+        {
+          "kanji": "破れます",
+          "kana": "やぶれます",
+          "meaning": "robek"
+        }
+      ]
+    },
+    {
+      "id": "b29-004",
+      "patternKey": "ga-te-imasu",
+      "prompt": "Lampu kamar masih menyala.",
+      "answer": "部屋の電気がついています。",
+      "accepted": [
+        "へやのでんきがついています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 電気 (でんき) = lampu/listrik; つきます = menyala."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて います（keadaan hasil／自動詞） — N dalam keadaan sudah V / N menjadi ... dan masih begitu. Benda/hal yang berubah + が + kata kerja intransitif bentuk て + います。Contoh pasangan: 窓が開きます → 窓が開いています; 電気が消えます → 電気が消えています。ている di sini menyatakan keadaan setelah perubahan, bukan proses yang sedang dikerjakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "電気",
+          "kana": "でんき",
+          "meaning": "lampu/listrik"
+        },
+        {
+          "kanji": "つきます",
+          "kana": "つきます",
+          "meaning": "menyala"
+        }
+      ]
+    },
+    {
+      "id": "b29-005",
+      "patternKey": "ga-te-imasu",
+      "prompt": "Pintu pagar sudah terkunci.",
+      "answer": "門に鍵が掛かっています。",
+      "accepted": [
+        "もんにかぎがかかっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 門 (もん) = pintu pagar/gerbang; 鍵 (かぎ) = kunci; 掛かります (かかります) = terkunci/terpasang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて います（keadaan hasil／自動詞） — N dalam keadaan sudah V / N menjadi ... dan masih begitu. Benda/hal yang berubah + が + kata kerja intransitif bentuk て + います。Contoh pasangan: 窓が開きます → 窓が開いています; 電気が消えます → 電気が消えています。ている di sini menyatakan keadaan setelah perubahan, bukan proses yang sedang dikerjakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "門",
+          "kana": "もん",
+          "meaning": "pintu pagar/gerbang"
+        },
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "掛かります",
+          "kana": "かかります",
+          "meaning": "terkunci/terpasang"
+        }
+      ]
+    },
+    {
+      "id": "b29-006",
+      "patternKey": "ga-te-imasu",
+      "prompt": "Baju ini sudah kotor.",
+      "answer": "服が汚れています。",
+      "accepted": [
+        "ふくがよごれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 服 (ふく) = baju; 汚れます (よごれます) = kotor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N が Vて います（keadaan hasil／自動詞） — N dalam keadaan sudah V / N menjadi ... dan masih begitu. Benda/hal yang berubah + が + kata kerja intransitif bentuk て + います。Contoh pasangan: 窓が開きます → 窓が開いています; 電気が消えます → 電気が消えています。ている di sini menyatakan keadaan setelah perubahan, bukan proses yang sedang dikerjakan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "服",
+          "kana": "ふく",
+          "meaning": "baju"
+        },
+        {
+          "kanji": "汚れます",
+          "kana": "よごれます",
+          "meaning": "kotor"
+        }
+      ]
+    },
+    {
+      "id": "b29-007",
+      "patternKey": "wa-te-imasu",
+      "prompt": "Jalan ini sudah kotor, tetapi taman itu bersih.",
+      "answer": "この道は汚れていますが、公園はきれいです。",
+      "accepted": [
+        "このみちはよごれていますが、こうえんはきれいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalan; 公園 (こうえん) = taman; きれい = bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて います（menjadikan keadaan hasil sebagai topik） — Kalau mengenai N, keadaannya .... Kata benda + は + kata kerja intransitif bentuk て + います。Gunakan は ketika benda sudah menjadi topik atau sedang dibandingkan; gunakan が ketika memperkenalkan benda/keadaan sebagai informasi baru."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        }
+      ]
+    },
+    {
+      "id": "b29-008",
+      "patternKey": "wa-te-imasu",
+      "prompt": "Bus itu masih berhenti di halte.",
+      "answer": "バスはまだ停留所に止まっています。",
+      "accepted": [
+        "ばすはまだていりゅうじょにとまっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: バス = bus; 停留所 (ていりゅうじょ) = halte; 止まります (とまります) = berhenti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて います（menjadikan keadaan hasil sebagai topik） — Kalau mengenai N, keadaannya .... Kata benda + は + kata kerja intransitif bentuk て + います。Gunakan は ketika benda sudah menjadi topik atau sedang dibandingkan; gunakan が ketika memperkenalkan benda/keadaan sebagai informasi baru."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "バス",
+          "kana": "バス",
+          "meaning": "bus"
+        },
+        {
+          "kanji": "停留所",
+          "kana": "ていりゅうじょ",
+          "meaning": "halte"
+        },
+        {
+          "kanji": "止まります",
+          "kana": "とまります",
+          "meaning": "berhenti"
+        }
+      ]
+    },
+    {
+      "id": "b29-009",
+      "patternKey": "wa-te-imasu",
+      "prompt": "Pendingin ruangan itu sudah rusak.",
+      "answer": "そのエアコンは壊れています。",
+      "accepted": [
+        "そのえあこんはこわれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エアコン = pendingin ruangan; 壊れます (こわれます) = rusak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて います（menjadikan keadaan hasil sebagai topik） — Kalau mengenai N, keadaannya .... Kata benda + は + kata kerja intransitif bentuk て + います。Gunakan は ketika benda sudah menjadi topik atau sedang dibandingkan; gunakan が ketika memperkenalkan benda/keadaan sebagai informasi baru."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "pendingin ruangan"
+        },
+        {
+          "kanji": "壊れます",
+          "kana": "こわれます",
+          "meaning": "rusak"
+        }
+      ]
+    },
+    {
+      "id": "b29-010",
+      "patternKey": "wa-te-imasu",
+      "prompt": "Ponsel itu sudah mati, tetapi lampu kamar masih menyala.",
+      "answer": "携帯の電源は切れていますが、部屋の電気はついています。",
+      "accepted": [
+        "けいたいのでんげんはきれていますが、へやのでんきはついています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 携帯 (けいたい) = ponsel; 電源 (でんげん) = daya/listrik; 切れます (きれます) = habis/mati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて います（menjadikan keadaan hasil sebagai topik） — Kalau mengenai N, keadaannya .... Kata benda + は + kata kerja intransitif bentuk て + います。Gunakan は ketika benda sudah menjadi topik atau sedang dibandingkan; gunakan が ketika memperkenalkan benda/keadaan sebagai informasi baru."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "電源",
+          "kana": "でんげん",
+          "meaning": "daya/listrik"
+        },
+        {
+          "kanji": "切れます",
+          "kana": "きれます",
+          "meaning": "habis/mati"
+        }
+      ]
+    },
+    {
+      "id": "b29-011",
+      "patternKey": "wa-te-imasu",
+      "prompt": "Poster itu sudah lepas dari dinding.",
+      "answer": "ポスターは壁から外れています。",
+      "accepted": [
+        "ぽすたーはかべからはずれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ポスター = poster; 壁 (かべ) = dinding; 外れます (はずれます) = terlepas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて います（menjadikan keadaan hasil sebagai topik） — Kalau mengenai N, keadaannya .... Kata benda + は + kata kerja intransitif bentuk て + います。Gunakan は ketika benda sudah menjadi topik atau sedang dibandingkan; gunakan が ketika memperkenalkan benda/keadaan sebagai informasi baru."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ポスター",
+          "kana": "ポスター",
+          "meaning": "poster"
+        },
+        {
+          "kanji": "壁",
+          "kana": "かべ",
+          "meaning": "dinding"
+        },
+        {
+          "kanji": "外れます",
+          "kana": "はずれます",
+          "meaning": "terlepas"
+        }
+      ]
+    },
+    {
+      "id": "b29-012",
+      "patternKey": "wa-te-imasu",
+      "prompt": "Lampu lobi sudah padam.",
+      "answer": "ロビーの明かりは消えています。",
+      "accepted": [
+        "ろびーのあかりはきえています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ロビー = lobi; 明かり (あかり) = lampu/cahaya; 消えます (きえます) = padam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は Vて います（menjadikan keadaan hasil sebagai topik） — Kalau mengenai N, keadaannya .... Kata benda + は + kata kerja intransitif bentuk て + います。Gunakan は ketika benda sudah menjadi topik atau sedang dibandingkan; gunakan が ketika memperkenalkan benda/keadaan sebagai informasi baru."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ロビー",
+          "kana": "ロビー",
+          "meaning": "lobi"
+        },
+        {
+          "kanji": "明かり",
+          "kana": "あかり",
+          "meaning": "lampu/cahaya"
+        },
+        {
+          "kanji": "消えます",
+          "kana": "きえます",
+          "meaning": "padam"
+        }
+      ]
+    },
+    {
+      "id": "b29-013",
+      "patternKey": "te-shimaimasu",
+      "prompt": "Saya akan menyelesaikan PR matematika sebelum makan malam.",
+      "answer": "晩ご飯の前に数学の宿題をやってしまいます。",
+      "accepted": [
+        "ばんごはんのまえにすうがくのしゅくだいをやってしまいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 数学 (すうがく) = matematika; 宿題 (しゅくだい) = PR; やります = mengerjakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいます／Vて しまいました（menyelesaikan sampai tuntas） — Menyelesaikan V sepenuhnya / terlanjur selesai V. Kata kerja bentuk て + しまいます（menuntaskan tindakan／akan selesai）。Kata kerja bentuk て + しまいました（sudah selesai／dapat menyatakan penyesalan jika konteksnya tidak diinginkan）。Bentuk percakapan akrab: ～てしまう → ～ちゃう; ～でしまう → ～じゃう."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "数学",
+          "kana": "すうがく",
+          "meaning": "matematika"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "やります",
+          "kana": "やります",
+          "meaning": "mengerjakan"
+        }
+      ]
+    },
+    {
+      "id": "b29-014",
+      "patternKey": "te-shimaimasu",
+      "prompt": "Saya akan menghabiskan kue ini sebelum basi.",
+      "answer": "このケーキは腐る前に食べてしまいます。",
+      "accepted": [
+        "このけーきはくさるまえにたべてしまいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 腐ります (くさります) = basi/membusuk; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいます／Vて しまいました（menyelesaikan sampai tuntas） — Menyelesaikan V sepenuhnya / terlanjur selesai V. Kata kerja bentuk て + しまいます（menuntaskan tindakan／akan selesai）。Kata kerja bentuk て + しまいました（sudah selesai／dapat menyatakan penyesalan jika konteksnya tidak diinginkan）。Bentuk percakapan akrab: ～てしまう → ～ちゃう; ～でしまう → ～じゃう."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "腐ります",
+          "kana": "くさります",
+          "meaning": "basi/membusuk"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b29-015",
+      "patternKey": "te-shimaimasu",
+      "prompt": "Saya sudah memfotokopi semua dokumen ini.",
+      "answer": "この書類は全部コピーしてしまいました。",
+      "accepted": [
+        "このしょるいはぜんぶこぴーしてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 書類 (しょるい) = dokumen; 全部 (ぜんぶ) = semua; コピー = memfotokopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいます／Vて しまいました（menyelesaikan sampai tuntas） — Menyelesaikan V sepenuhnya / terlanjur selesai V. Kata kerja bentuk て + しまいます（menuntaskan tindakan／akan selesai）。Kata kerja bentuk て + しまいました（sudah selesai／dapat menyatakan penyesalan jika konteksnya tidak diinginkan）。Bentuk percakapan akrab: ～てしまう → ～ちゃう; ～でしまう → ～じゃう."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "全部",
+          "kana": "ぜんぶ",
+          "meaning": "semua"
+        },
+        {
+          "kanji": "コピー",
+          "kana": "コピー",
+          "meaning": "memfotokopi"
+        }
+      ]
+    },
+    {
+      "id": "b29-016",
+      "patternKey": "te-shimaimasu",
+      "prompt": "Saya sudah menulis semua kartu tahun baru.",
+      "answer": "年賀状を全部書いてしまいました。",
+      "accepted": [
+        "ねんがじょうをぜんぶかいてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 年賀状 (ねんがじょう) = kartu tahun baru; 書きます (かきます) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいます／Vて しまいました（menyelesaikan sampai tuntas） — Menyelesaikan V sepenuhnya / terlanjur selesai V. Kata kerja bentuk て + しまいます（menuntaskan tindakan／akan selesai）。Kata kerja bentuk て + しまいました（sudah selesai／dapat menyatakan penyesalan jika konteksnya tidak diinginkan）。Bentuk percakapan akrab: ～てしまう → ～ちゃう; ～でしまう → ～じゃう."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "年賀状",
+          "kana": "ねんがじょう",
+          "meaning": "kartu tahun baru"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b29-017",
+      "patternKey": "te-shimaimasu",
+      "prompt": "Saya akan membereskan kamar sebelum tamu datang.",
+      "answer": "お客さんが来る前に部屋を片づけてしまいます。",
+      "accepted": [
+        "おきゃくさんがくるまえにへやをかたづけてしまいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客さん (おきゃくさん) = tamu; 片づけます (かたづけます) = membereskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいます／Vて しまいました（menyelesaikan sampai tuntas） — Menyelesaikan V sepenuhnya / terlanjur selesai V. Kata kerja bentuk て + しまいます（menuntaskan tindakan／akan selesai）。Kata kerja bentuk て + しまいました（sudah selesai／dapat menyatakan penyesalan jika konteksnya tidak diinginkan）。Bentuk percakapan akrab: ～てしまう → ～ちゃう; ～でしまう → ～じゃう."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客さん",
+          "kana": "おきゃくさん",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "片づけます",
+          "kana": "かたづけます",
+          "meaning": "membereskan"
+        }
+      ]
+    },
+    {
+      "id": "b29-018",
+      "patternKey": "te-shimaimasu",
+      "prompt": "Saya sudah mengganti lampu kamar.",
+      "answer": "部屋の電球を取り替えてしまいました。",
+      "accepted": [
+        "へやのでんきゅうをとりかえてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電球 (でんきゅう) = bola lampu; 取り替えます (とりかえます) = mengganti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいます／Vて しまいました（menyelesaikan sampai tuntas） — Menyelesaikan V sepenuhnya / terlanjur selesai V. Kata kerja bentuk て + しまいます（menuntaskan tindakan／akan selesai）。Kata kerja bentuk て + しまいました（sudah selesai／dapat menyatakan penyesalan jika konteksnya tidak diinginkan）。Bentuk percakapan akrab: ～てしまう → ～ちゃう; ～でしまう → ～じゃう."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電球",
+          "kana": "でんきゅう",
+          "meaning": "bola lampu"
+        },
+        {
+          "kanji": "取り替えます",
+          "kana": "とりかえます",
+          "meaning": "mengganti"
+        }
+      ]
+    },
+    {
+      "id": "b29-019",
+      "patternKey": "te-shimaimashita",
+      "prompt": "Saya tidak sengaja merusak jam tangan kakak perempuan.",
+      "answer": "姉の時計を壊してしまいました。",
+      "accepted": [
+        "あねのとけいをこわしてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 時計 (とけい) = jam tangan; 壊します (こわします) = merusak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいました（kejadian tidak diinginkan／penyesalan） — Terlanjur V / tidak sengaja V / sayangnya sudah V. Kata kerja bentuk て + しまいました。Kata bantu konteks seperti うっかり／間違えて dapat memperjelas bahwa kejadian terjadi tanpa sengaja. Bentuk percakapan akrab: ～てしまった → ～ちゃった; ～でしまった → ～じゃった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "時計",
+          "kana": "とけい",
+          "meaning": "jam tangan"
+        },
+        {
+          "kanji": "壊します",
+          "kana": "こわします",
+          "meaning": "merusak"
+        }
+      ]
+    },
+    {
+      "id": "b29-020",
+      "patternKey": "te-shimaimashita",
+      "prompt": "Saya lupa membawa kartu identitas.",
+      "answer": "身分証を持ってくるのを忘れてしまいました。",
+      "accepted": [
+        "みぶんしょうをもってくるのをわすれてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 身分証 (みぶんしょう) = kartu identitas; 忘れます (わすれます) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいました（kejadian tidak diinginkan／penyesalan） — Terlanjur V / tidak sengaja V / sayangnya sudah V. Kata kerja bentuk て + しまいました。Kata bantu konteks seperti うっかり／間違えて dapat memperjelas bahwa kejadian terjadi tanpa sengaja. Bentuk percakapan akrab: ～てしまった → ～ちゃった; ～でしまった → ～じゃった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "身分証",
+          "kana": "みぶんしょう",
+          "meaning": "kartu identitas"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b29-021",
+      "patternKey": "te-shimaimashita",
+      "prompt": "Saya tidak sengaja menumpahkan air ke buku catatan.",
+      "answer": "ノートに水をこぼしてしまいました。",
+      "accepted": [
+        "のーとにみずをこぼしてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水 (みず) = air; こぼします = menumpahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいました（kejadian tidak diinginkan／penyesalan） — Terlanjur V / tidak sengaja V / sayangnya sudah V. Kata kerja bentuk て + しまいました。Kata bantu konteks seperti うっかり／間違えて dapat memperjelas bahwa kejadian terjadi tanpa sengaja. Bentuk percakapan akrab: ～てしまった → ～ちゃった; ～でしまった → ～じゃった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        },
+        {
+          "kanji": "こぼします",
+          "kana": "こぼします",
+          "meaning": "menumpahkan"
+        }
+      ]
+    },
+    {
+      "id": "b29-022",
+      "patternKey": "te-shimaimashita",
+      "prompt": "Saya salah mengirim pesan ke orang lain.",
+      "answer": "間違えて違う人にメッセージを送ってしまいました。",
+      "accepted": [
+        "まちがえてちがうひとにめっせーじをおくってしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 間違えて (まちがえて) = salah/keliru; 違う (ちがう) = berbeda/lain; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいました（kejadian tidak diinginkan／penyesalan） — Terlanjur V / tidak sengaja V / sayangnya sudah V. Kata kerja bentuk て + しまいました。Kata bantu konteks seperti うっかり／間違えて dapat memperjelas bahwa kejadian terjadi tanpa sengaja. Bentuk percakapan akrab: ～てしまった → ～ちゃった; ～でしまった → ～じゃった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "間違えて",
+          "kana": "まちがえて",
+          "meaning": "salah/keliru"
+        },
+        {
+          "kanji": "違う",
+          "kana": "ちがう",
+          "meaning": "berbeda/lain"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b29-023",
+      "patternKey": "te-shimaimashita",
+      "prompt": "Saya salah mengingat waktu janji.",
+      "answer": "待ち合わせの時間を間違えてしまいました。",
+      "accepted": [
+        "まちあわせのじかんをまちがえてしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 待ち合わせ (まちあわせ) = janji bertemu; 時間 (じかん) = waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいました（kejadian tidak diinginkan／penyesalan） — Terlanjur V / tidak sengaja V / sayangnya sudah V. Kata kerja bentuk て + しまいました。Kata bantu konteks seperti うっかり／間違えて dapat memperjelas bahwa kejadian terjadi tanpa sengaja. Bentuk percakapan akrab: ～てしまった → ～ちゃった; ～でしまった → ～じゃった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "待ち合わせ",
+          "kana": "まちあわせ",
+          "meaning": "janji bertemu"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        }
+      ]
+    },
+    {
+      "id": "b29-024",
+      "patternKey": "te-shimaimashita",
+      "prompt": "Saya tidak sengaja mematahkan pensil pinjaman teman.",
+      "answer": "友達に借りた鉛筆を折ってしまいました。",
+      "accepted": [
+        "ともだちにかりたえんぴつをおってしまいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 借ります (かります) = meminjam; 鉛筆 (えんぴつ) = pensil; 折ります (おります) = mematahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて しまいました（kejadian tidak diinginkan／penyesalan） — Terlanjur V / tidak sengaja V / sayangnya sudah V. Kata kerja bentuk て + しまいました。Kata bantu konteks seperti うっかり／間違えて dapat memperjelas bahwa kejadian terjadi tanpa sengaja. Bentuk percakapan akrab: ～てしまった → ～ちゃった; ～でしまった → ～じゃった."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "借ります",
+          "kana": "かります",
+          "meaning": "meminjam"
+        },
+        {
+          "kanji": "鉛筆",
+          "kana": "えんぴつ",
+          "meaning": "pensil"
+        },
+        {
+          "kanji": "折ります",
+          "kana": "おります",
+          "meaning": "mematahkan"
+        }
+      ]
+    },
+    {
+      "id": "b29-025",
+      "patternKey": "tadoushi-jidoushi",
+      "prompt": "Anak itu mengotori dinding dengan tangan.",
+      "answer": "子どもが手で壁を汚しました。",
+      "accepted": [
+        "こどもがてでかべをよごしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手 (て) = tangan; 壁 (かべ) = dinding; 汚します (よごします) = mengotori."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Penjelasan pendukung】Transitif dan intransitif (他動詞（たどうし）・自動詞（じどうし）) — Membedakan tindakan yang dilakukan pada objek dan perubahan yang terjadi pada subjek. Transitif (他動詞): pelaku + は + benda + を + verba transitif。Intransitif (自動詞): benda yang berubah + が + verba intransitif。Pasangan harus dipelajari per kata; jangan mengira semua pasangan selalu memiliki perubahan bentuk yang sama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手",
+          "kana": "て",
+          "meaning": "tangan"
+        },
+        {
+          "kanji": "壁",
+          "kana": "かべ",
+          "meaning": "dinding"
+        },
+        {
+          "kanji": "汚します",
+          "kana": "よごします",
+          "meaning": "mengotori"
+        }
+      ]
+    },
+    {
+      "id": "b29-026",
+      "patternKey": "tadoushi-jidoushi",
+      "prompt": "Adik laki-laki memecahkan piring.",
+      "answer": "弟がお皿を割りました。",
+      "accepted": [
+        "おとうとがおさらをわりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お皿 (おさら) = piring; 割ります (わります) = memecahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Penjelasan pendukung】Transitif dan intransitif (他動詞（たどうし）・自動詞（じどうし）) — Membedakan tindakan yang dilakukan pada objek dan perubahan yang terjadi pada subjek. Transitif (他動詞): pelaku + は + benda + を + verba transitif。Intransitif (自動詞): benda yang berubah + が + verba intransitif。Pasangan harus dipelajari per kata; jangan mengira semua pasangan selalu memiliki perubahan bentuk yang sama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お皿",
+          "kana": "おさら",
+          "meaning": "piring"
+        },
+        {
+          "kanji": "割ります",
+          "kana": "わります",
+          "meaning": "memecahkan"
+        }
+      ]
+    },
+    {
+      "id": "b29-027",
+      "patternKey": "tadoushi-jidoushi",
+      "prompt": "Karena angin, daun-daun berjatuhan.",
+      "answer": "風で木の葉が落ちました。",
+      "accepted": [
+        "かぜでこのはがおちました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 風 (かぜ) = angin; 木の葉 (このは) = daun pohon; 落ちます (おちます) = jatuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Penjelasan pendukung】Transitif dan intransitif (他動詞（たどうし）・自動詞（じどうし）) — Membedakan tindakan yang dilakukan pada objek dan perubahan yang terjadi pada subjek. Transitif (他動詞): pelaku + は + benda + を + verba transitif。Intransitif (自動詞): benda yang berubah + が + verba intransitif。Pasangan harus dipelajari per kata; jangan mengira semua pasangan selalu memiliki perubahan bentuk yang sama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "風",
+          "kana": "かぜ",
+          "meaning": "angin"
+        },
+        {
+          "kanji": "木の葉",
+          "kana": "このは",
+          "meaning": "daun pohon"
+        },
+        {
+          "kanji": "落ちます",
+          "kana": "おちます",
+          "meaning": "jatuh"
+        }
+      ]
+    },
+    {
+      "id": "b29-028",
+      "patternKey": "tadoushi-jidoushi",
+      "prompt": "Seseorang mematikan lampu lorong.",
+      "answer": "誰かが廊下の電気を消しました。",
+      "accepted": [
+        "だれかがろうかのでんきをけしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誰か (だれか) = seseorang; 廊下 (ろうか) = lorong/koridor; 消します (けします) = mematikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Penjelasan pendukung】Transitif dan intransitif (他動詞（たどうし）・自動詞（じどうし）) — Membedakan tindakan yang dilakukan pada objek dan perubahan yang terjadi pada subjek. Transitif (他動詞): pelaku + は + benda + を + verba transitif。Intransitif (自動詞): benda yang berubah + が + verba intransitif。Pasangan harus dipelajari per kata; jangan mengira semua pasangan selalu memiliki perubahan bentuk yang sama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誰か",
+          "kana": "だれか",
+          "meaning": "seseorang"
+        },
+        {
+          "kanji": "廊下",
+          "kana": "ろうか",
+          "meaning": "lorong/koridor"
+        },
+        {
+          "kanji": "消します",
+          "kana": "けします",
+          "meaning": "mematikan"
+        }
+      ]
+    },
+    {
+      "id": "b29-029",
+      "patternKey": "tadoushi-jidoushi",
+      "prompt": "Karena angin kencang, pohon di depan jatuh.",
+      "answer": "強い風で前の木が倒れました。",
+      "accepted": [
+        "つよいかぜでまえのきがたおれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 倒れます (たおれます) = jatuh/roboh; 木 (き) = pohon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Penjelasan pendukung】Transitif dan intransitif (他動詞（たどうし）・自動詞（じどうし）) — Membedakan tindakan yang dilakukan pada objek dan perubahan yang terjadi pada subjek. Transitif (他動詞): pelaku + は + benda + を + verba transitif。Intransitif (自動詞): benda yang berubah + が + verba intransitif。Pasangan harus dipelajari per kata; jangan mengira semua pasangan selalu memiliki perubahan bentuk yang sama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "倒れます",
+          "kana": "たおれます",
+          "meaning": "jatuh/roboh"
+        },
+        {
+          "kanji": "木",
+          "kana": "き",
+          "meaning": "pohon"
+        }
+      ]
+    },
+    {
+      "id": "b29-030",
+      "patternKey": "tadoushi-jidoushi",
+      "prompt": "Ibu menyalakan lampu dapur.",
+      "answer": "母が台所の電気をつけました。",
+      "accepted": [
+        "ははがだいどころのでんきをつけました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 台所 (だいどころ) = dapur; つけます = menyalakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Penjelasan pendukung】Transitif dan intransitif (他動詞（たどうし）・自動詞（じどうし）) — Membedakan tindakan yang dilakukan pada objek dan perubahan yang terjadi pada subjek. Transitif (他動詞): pelaku + は + benda + を + verba transitif。Intransitif (自動詞): benda yang berubah + が + verba intransitif。Pasangan harus dipelajari per kata; jangan mengira semua pasangan selalu memiliki perubahan bentuk yang sama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "つけます",
+          "kana": "つけます",
+          "meaning": "menyalakan"
+        }
+      ]
+    }
+  ]
+}

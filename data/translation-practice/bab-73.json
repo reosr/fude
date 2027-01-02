@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 73,
+  "title": "Kosakata N3 15: Perangkat Digital, Komunikasi, dan Media",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 3,
+      "lesson-2": 3,
+      "lesson-3": 3,
+      "lesson-4": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Layar, baterai, pengaturan, dan penyimpanan data",
+      "grammarIndex": 0,
+      "sourcePattern": "Layar, baterai, pengaturan, dan penyimpanan data"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Sinyal, komunikasi, dan koneksi",
+      "grammarIndex": 1,
+      "sourcePattern": "Sinyal, komunikasi, dan koneksi"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Perbaikan dan pengoperasian perangkat",
+      "grammarIndex": 2,
+      "sourcePattern": "Perbaikan dan pengoperasian perangkat"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Pencarian, input, dan pertukaran data",
+      "grammarIndex": 3,
+      "sourcePattern": "Pencarian, input, dan pertukaran data"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Audio, video, dan kualitas media",
+      "grammarIndex": 4,
+      "sourcePattern": "Audio, video, dan kualitas media"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b73-001",
+      "patternKey": "lesson-0",
+      "prompt": "Karena baterainya tinggal sedikit, layarnya menjadi gelap.",
+      "answer": "電池が少ないので、画面が暗くなった。",
+      "accepted": [
+        "でんちがすくないので、がめんがくらくなった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電池 (でんち) = baterai; 画面 (がめん) = layar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 画面（がめん／layar）を + 確認する（かくにんする／memeriksa）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電池",
+          "kana": "でんち",
+          "meaning": "baterai"
+        },
+        {
+          "kanji": "画面",
+          "kana": "がめん",
+          "meaning": "layar"
+        }
+      ]
+    },
+    {
+      "id": "b73-002",
+      "patternKey": "lesson-0",
+      "prompt": "Dia mengubah pengaturan agar fungsi itu bisa digunakan.",
+      "answer": "機能を使えるように設定を変えた。",
+      "accepted": [
+        "きのうをつかえるようにせっていをかえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機能 (きのう) = fungsi; 設定 (せってい) = pengaturan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 画面（がめん／layar）を + 確認する（かくにんする／memeriksa）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機能",
+          "kana": "きのう",
+          "meaning": "fungsi"
+        },
+        {
+          "kanji": "設定",
+          "kana": "せってい",
+          "meaning": "pengaturan"
+        }
+      ]
+    },
+    {
+      "id": "b73-003",
+      "patternKey": "lesson-0",
+      "prompt": "Dia mencari cara menyimpan data pada model perangkat ini.",
+      "answer": "この機種にデータを保存する方法を調べた。",
+      "accepted": [
+        "このきしゅにでーたをほぞんするほうほうをしらべた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機種 (きしゅ) = model perangkat; 保存 (ほぞん) = penyimpanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 画面（がめん／layar）を + 確認する（かくにんする／memeriksa）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機種",
+          "kana": "きしゅ",
+          "meaning": "model perangkat"
+        },
+        {
+          "kanji": "保存",
+          "kana": "ほぞん",
+          "meaning": "penyimpanan"
+        }
+      ]
+    },
+    {
+      "id": "b73-004",
+      "patternKey": "lesson-1",
+      "prompt": "Di gunung sinyalnya lemah sehingga komunikasi terputus.",
+      "answer": "山では電波が弱く、通信が途切れた。",
+      "accepted": [
+        "やまではでんぱがよわく、つうしんがとぎれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電波 (でんぱ) = sinyal; 通信 (つうしん) = komunikasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "通信（つうしん／komunikasi）が + 不安定（ふあんてい／tidak stabil）に + なる（menjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電波",
+          "kana": "でんぱ",
+          "meaning": "sinyal"
+        },
+        {
+          "kanji": "通信",
+          "kana": "つうしん",
+          "meaning": "komunikasi"
+        }
+      ]
+    },
+    {
+      "id": "b73-005",
+      "patternKey": "lesson-1",
+      "prompt": "Dia menghubungkan perangkat pribadinya ke jaringan kantor.",
+      "answer": "自分の端末を会社のネットワークに接続した。",
+      "accepted": [
+        "じぶんのたんまつをかいしゃのねっとわーくにせつぞくした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 端末 (たんまつ) = perangkat; 接続する (せつぞくする) = menghubungkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "通信（つうしん／komunikasi）が + 不安定（ふあんてい／tidak stabil）に + なる（menjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "端末",
+          "kana": "たんまつ",
+          "meaning": "perangkat"
+        },
+        {
+          "kanji": "接続する",
+          "kana": "せつぞくする",
+          "meaning": "menghubungkan"
+        }
+      ]
+    },
+    {
+      "id": "b73-006",
+      "patternKey": "lesson-1",
+      "prompt": "Sebelum rapat, semua peralatan diisi daya terlebih dahulu.",
+      "answer": "会議の前に、すべての機器を充電しておいた。",
+      "accepted": [
+        "かいぎのまえに、すべてのききをじゅうでんしておいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機器 (きき) = peralatan; 充電する (じゅうでんする) = mengisi daya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "通信（つうしん／komunikasi）が + 不安定（ふあんてい／tidak stabil）に + なる（menjadi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機器",
+          "kana": "きき",
+          "meaning": "peralatan"
+        },
+        {
+          "kanji": "充電する",
+          "kana": "じゅうでんする",
+          "meaning": "mengisi daya"
+        }
+      ]
+    },
+    {
+      "id": "b73-007",
+      "patternKey": "lesson-2",
+      "prompt": "Setelah diperbaiki, komputer bisa dinyalakan lagi.",
+      "answer": "修理したあと、パソコンが再び起動するようになった。",
+      "accepted": [
+        "しゅうりしたあと、ぱそこんがふたたびきどうするようになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 修理 (しゅうり) = perbaikan; 起動する (きどうする) = menyalakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + パソコン／アプリを + 起動する（きどうする／menyalakan atau menjalankan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "修理",
+          "kana": "しゅうり",
+          "meaning": "perbaikan"
+        },
+        {
+          "kanji": "起動する",
+          "kana": "きどうする",
+          "meaning": "menyalakan"
+        }
+      ]
+    },
+    {
+      "id": "b73-008",
+      "patternKey": "lesson-2",
+      "prompt": "Setelah menghentikan aplikasi, dia memasang perangkat yang baru.",
+      "answer": "アプリを停止してから、新しい機器を取り付けた。",
+      "accepted": [
+        "あぷりをていししてから、あたらしいききをとりつけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 停止する (ていしする) = menghentikan; 取り付ける (とりつける) = memasang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + パソコン／アプリを + 起動する（きどうする／menyalakan atau menjalankan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "停止する",
+          "kana": "ていしする",
+          "meaning": "menghentikan"
+        },
+        {
+          "kanji": "取り付ける",
+          "kana": "とりつける",
+          "meaning": "memasang"
+        }
+      ]
+    },
+    {
+      "id": "b73-009",
+      "patternKey": "lesson-2",
+      "prompt": "Dia melepas bagian yang rusak lalu memutuskan membawanya untuk diperbaiki.",
+      "answer": "故障した部分を取り外して修理に出すことにした。",
+      "accepted": [
+        "こしょうしたぶぶんをとりはずしてしゅうりにだすことにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 取り外す (とりはずす) = melepas; 修理 (しゅうり) = perbaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + パソコン／アプリを + 起動する（きどうする／menyalakan atau menjalankan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "取り外す",
+          "kana": "とりはずす",
+          "meaning": "melepas"
+        },
+        {
+          "kanji": "修理",
+          "kana": "しゅうり",
+          "meaning": "perbaikan"
+        }
+      ]
+    },
+    {
+      "id": "b73-010",
+      "patternKey": "lesson-3",
+      "prompt": "Lewat aplikasi berbagi, dia mengirimkan berkas kepada semua orang.",
+      "answer": "彼は共有アプリで全員にファイルを送信した。",
+      "accepted": [
+        "かれはきょうゆうあぷりでぜんいんにふぁいるをそうしんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 共有する (きょうゆうする) = berbagi; 送信する (そうしんする) = mengirimkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 情報（じょうほう／informasi）を + 検索する（けんさくする／mencari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "共有する",
+          "kana": "きょうゆうする",
+          "meaning": "berbagi"
+        },
+        {
+          "kanji": "送信する",
+          "kana": "そうしんする",
+          "meaning": "mengirimkan"
+        }
+      ]
+    },
+    {
+      "id": "b73-011",
+      "patternKey": "lesson-3",
+      "prompt": "Setelah menerima email, dia langsung menghapusnya.",
+      "answer": "メールを受信したあと、すぐに削除した。",
+      "accepted": [
+        "めーるをじゅしんしたあと、すぐにさくじょした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 受信する (じゅしんする) = menerima; 削除する (さくじょする) = menghapus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 情報（じょうほう／informasi）を + 検索する（けんさくする／mencari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "受信する",
+          "kana": "じゅしんする",
+          "meaning": "menerima"
+        },
+        {
+          "kanji": "削除する",
+          "kana": "さくじょする",
+          "meaning": "menghapus"
+        }
+      ]
+    },
+    {
+      "id": "b73-012",
+      "patternKey": "lesson-3",
+      "prompt": "Dia memasukkan kata kunci, mencari, lalu menyimpan data yang ditemukan.",
+      "answer": "キーワードを入力して検索し、見つけたデータを保存した。",
+      "accepted": [
+        "きーわーどをにゅうりょくしてけんさくし、みつけたでーたをほぞんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 入力する (にゅうりょくする) = memasukkan data; 検索する (けんさくする) = mencari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 情報（じょうほう／informasi）を + 検索する（けんさくする／mencari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "入力する",
+          "kana": "にゅうりょくする",
+          "meaning": "memasukkan data"
+        },
+        {
+          "kanji": "検索する",
+          "kana": "けんさくする",
+          "meaning": "mencari"
+        }
+      ]
+    },
+    {
+      "id": "b73-013",
+      "patternKey": "lesson-4",
+      "prompt": "Video itu bagus, tetapi kualitas gambarnya buruk.",
+      "answer": "あの映像はきれいだが、画質が悪い。",
+      "accepted": [
+        "あのえいぞうはきれいだが、がしつがわるい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映像 (えいぞう) = video; 画質 (がしつ) = kualitas gambar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penonton] は + 映像（えいぞう／video atau rekaman visual）を + 見る（みる／melihat atau menonton）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映像",
+          "kana": "えいぞう",
+          "meaning": "video"
+        },
+        {
+          "kanji": "画質",
+          "kana": "がしつ",
+          "meaning": "kualitas gambar"
+        }
+      ]
+    },
+    {
+      "id": "b73-014",
+      "patternKey": "lesson-4",
+      "prompt": "Dia merekam suara guru lalu mendengarkannya lagi nanti.",
+      "answer": "先生の音声を録音して、後で聞き直した。",
+      "accepted": [
+        "せんせいのおんせいをろくおんして、あとでききなおした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 音声 (おんせい) = suara; 録音する (ろくおんする) = merekam suara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penonton] は + 映像（えいぞう／video atau rekaman visual）を + 見る（みる／melihat atau menonton）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "音声",
+          "kana": "おんせい",
+          "meaning": "suara"
+        },
+        {
+          "kanji": "録音する",
+          "kana": "ろくおんする",
+          "meaning": "merekam suara"
+        }
+      ]
+    },
+    {
+      "id": "b73-015",
+      "patternKey": "lesson-4",
+      "prompt": "Dia merekam acara TV lalu memutarnya kembali pada malam hari.",
+      "answer": "テレビ番組を録画して、夜に再生した。",
+      "accepted": [
+        "てれびばんぐみをろくがして、よるにさいせいした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 録画する (ろくがする) = merekam video; 再生する (さいせいする) = memutar kembali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penonton] は + 映像（えいぞう／video atau rekaman visual）を + 見る（みる／melihat atau menonton）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "録画する",
+          "kana": "ろくがする",
+          "meaning": "merekam video"
+        },
+        {
+          "kanji": "再生する",
+          "kana": "さいせいする",
+          "meaning": "memutar kembali"
+        }
+      ]
+    }
+  ]
+}

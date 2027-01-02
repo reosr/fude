@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 78,
+  "title": "Kosakata N3 20: Lingkungan, Energi, dan Bencana Alam",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 3,
+      "lesson-2": 2,
+      "lesson-3": 3,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Pencemaran, limbah, dan ekosistem",
+      "grammarIndex": 0,
+      "sourcePattern": "Pencemaran, limbah, dan ekosistem"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Penghematan sumber daya dan perubahan iklim",
+      "grammarIndex": 1,
+      "sourcePattern": "Penghematan sumber daya dan perubahan iklim"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Cuaca ekstrem dan bencana alam",
+      "grammarIndex": 2,
+      "sourcePattern": "Cuaca ekstrem dan bencana alam"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Korban bencana, bantuan, dan pemulihan",
+      "grammarIndex": 3,
+      "sourcePattern": "Korban bencana, bantuan, dan pemulihan"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Pembangkit listrik dan energi terbarukan",
+      "grammarIndex": 4,
+      "sourcePattern": "Pembangkit listrik dan energi terbarukan"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Penghematan dan pengelolaan sumber daya sehari-hari",
+      "grammarIndex": 5,
+      "sourcePattern": "Penghematan dan pengelolaan sumber daya sehari-hari"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b78-001",
+      "patternKey": "lesson-0",
+      "prompt": "Kerusakan lingkungan mengancam ekosistem sungai.",
+      "answer": "環境破壊が川の生態系を脅かしている。",
+      "accepted": [
+        "かんきょうはかいがかわのせいたいけいをおびやかしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 環境破壊 (かんきょうはかい) = kerusakan lingkungan; 生態系 (せいたいけい) = ekosistem."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyebab] によって + 環境破壊（かんきょうはかい／kerusakan lingkungan）が + 進む（すすむ／berlangsung atau meluas）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "環境破壊",
+          "kana": "かんきょうはかい",
+          "meaning": "kerusakan lingkungan"
+        },
+        {
+          "kanji": "生態系",
+          "kana": "せいたいけい",
+          "meaning": "ekosistem"
+        }
+      ]
+    },
+    {
+      "id": "b78-002",
+      "patternKey": "lesson-0",
+      "prompt": "Pabrik-pabrik menyebabkan pencemaran udara dan pencemaran kualitas air.",
+      "answer": "工場が大気汚染と水質汚染を引き起こした。",
+      "accepted": [
+        "こうじょうがたいきおせんとすいしつおせんをひきおこした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大気汚染 (たいきおせん) = pencemaran udara; 水質汚染 (すいしつおせん) = pencemaran kualitas air."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyebab] によって + 環境破壊（かんきょうはかい／kerusakan lingkungan）が + 進む（すすむ／berlangsung atau meluas）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大気汚染",
+          "kana": "たいきおせん",
+          "meaning": "pencemaran udara"
+        },
+        {
+          "kanji": "水質汚染",
+          "kana": "すいしつおせん",
+          "meaning": "pencemaran kualitas air"
+        }
+      ]
+    },
+    {
+      "id": "b78-003",
+      "patternKey": "lesson-0",
+      "prompt": "Limbah yang dibuang ke sungai memperparah pencemaran kualitas air.",
+      "answer": "川に捨てられた廃棄物で水質汚染が悪化した。",
+      "accepted": [
+        "かわにすてられたはいきぶつですいしつおせんがあっかした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 廃棄物 (はいきぶつ) = limbah; 水質汚染 (すいしつおせん) = pencemaran kualitas air."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Penyebab] によって + 環境破壊（かんきょうはかい／kerusakan lingkungan）が + 進む（すすむ／berlangsung atau meluas）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "廃棄物",
+          "kana": "はいきぶつ",
+          "meaning": "limbah"
+        },
+        {
+          "kanji": "水質汚染",
+          "kana": "すいしつおせん",
+          "meaning": "pencemaran kualitas air"
+        }
+      ]
+    },
+    {
+      "id": "b78-004",
+      "patternKey": "lesson-1",
+      "prompt": "Menggunakan kembali barang bekas berkaitan dengan penghematan energi.",
+      "answer": "物の再利用を進めることは省エネルギーにつながる。",
+      "accepted": [
+        "もののさいりようをすすめることはしょうえねるぎーにつながる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 再利用 (さいりよう) = penggunaan kembali; 省エネルギー (しょうエネルギー) = penghematan energi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Zat] の + 排出量（はいしゅつりょう／jumlah emisi）を + 減らす（へらす／mengurangi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "再利用",
+          "kana": "さいりよう",
+          "meaning": "penggunaan kembali"
+        },
+        {
+          "kanji": "省エネルギー",
+          "kana": "しょうエネルギー",
+          "meaning": "penghematan energi"
+        }
+      ]
+    },
+    {
+      "id": "b78-005",
+      "patternKey": "lesson-1",
+      "prompt": "Jumlah emisi karbon dioksida terus meningkat setiap tahun.",
+      "answer": "二酸化炭素の排出量が毎年増え続けている。",
+      "accepted": [
+        "にさんかたんそのはいしゅつりょうがまいとしふえつづけている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 二酸化炭素 (にさんかたんそ) = karbon dioksida; 排出量 (はいしゅつりょう) = jumlah emisi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Zat] の + 排出量（はいしゅつりょう／jumlah emisi）を + 減らす（へらす／mengurangi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "二酸化炭素",
+          "kana": "にさんかたんそ",
+          "meaning": "karbon dioksida"
+        },
+        {
+          "kanji": "排出量",
+          "kana": "はいしゅつりょう",
+          "meaning": "jumlah emisi"
+        }
+      ]
+    },
+    {
+      "id": "b78-006",
+      "patternKey": "lesson-1",
+      "prompt": "Jika jumlah emisi tidak dikurangi, pemanasan global akan semakin parah.",
+      "answer": "排出量を減らさなければ、地球温暖化はさらに進む。",
+      "accepted": [
+        "はいしゅつりょうをへらさなければ、ちきゅうおんだんかはさらにすすむ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 排出量 (はいしゅつりょう) = jumlah emisi; 地球温暖化 (ちきゅうおんだんか) = pemanasan global."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Zat] の + 排出量（はいしゅつりょう／jumlah emisi）を + 減らす（へらす／mengurangi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "排出量",
+          "kana": "はいしゅつりょう",
+          "meaning": "jumlah emisi"
+        },
+        {
+          "kanji": "地球温暖化",
+          "kana": "ちきゅうおんだんか",
+          "meaning": "pemanasan global"
+        }
+      ]
+    },
+    {
+      "id": "b78-007",
+      "patternKey": "lesson-2",
+      "prompt": "Akibat cuaca ekstrem, banjir terjadi di berbagai daerah.",
+      "answer": "異常気象の影響で、各地で洪水が起きた。",
+      "accepted": [
+        "いじょうきしょうのえいきょうで、かくちでこうずいがおきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 異常気象 (いじょうきしょう) = cuaca ekstrem; 洪水 (こうずい) = banjir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Peristiwa] が + 発生する（はっせいする／terjadi atau muncul）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "異常気象",
+          "kana": "いじょうきしょう",
+          "meaning": "cuaca ekstrem"
+        },
+        {
+          "kanji": "洪水",
+          "kana": "こうずい",
+          "meaning": "banjir"
+        }
+      ]
+    },
+    {
+      "id": "b78-008",
+      "patternKey": "lesson-2",
+      "prompt": "Setelah gunung berapi meletus, tanah longsor terjadi di lereng.",
+      "answer": "火山が噴火したあと、斜面で土砂崩れが起きた。",
+      "accepted": [
+        "かざんがふんかしたあと、しゃめんでどしゃくずれがおきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 噴火 (ふんか) = letusan; 土砂崩れ (どしゃくずれ) = tanah longsor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Peristiwa] が + 発生する（はっせいする／terjadi atau muncul）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "噴火",
+          "kana": "ふんか",
+          "meaning": "letusan"
+        },
+        {
+          "kanji": "土砂崩れ",
+          "kana": "どしゃくずれ",
+          "meaning": "tanah longsor"
+        }
+      ]
+    },
+    {
+      "id": "b78-009",
+      "patternKey": "lesson-3",
+      "prompt": "Para korban bencana pindah ke tempat pengungsian yang dibuka di sekolah.",
+      "answer": "被災者は学校に開かれた避難所へ移った。",
+      "accepted": [
+        "ひさいしゃはがっこうにひらかれたひなんじょへうつった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 被災者 (ひさいしゃ) = korban bencana; 避難所 (ひなんじょ) = tempat pengungsian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemerintah/petugas] は + 道路（どうろ／jalan）を + 復旧する（ふっきゅうする／memulihkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "被災者",
+          "kana": "ひさいしゃ",
+          "meaning": "korban bencana"
+        },
+        {
+          "kanji": "避難所",
+          "kana": "ひなんじょ",
+          "meaning": "tempat pengungsian"
+        }
+      ]
+    },
+    {
+      "id": "b78-010",
+      "patternKey": "lesson-3",
+      "prompt": "Setelah bantuan darurat tiba, jalan yang rusak dipulihkan.",
+      "answer": "救援物資が届いたあと、壊れた道路を復旧した。",
+      "accepted": [
+        "きゅうえんぶっしがとどいたあと、こわれたどうろをふっきゅうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 救援 (きゅうえん) = bantuan darurat; 復旧する (ふっきゅうする) = memulihkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemerintah/petugas] は + 道路（どうろ／jalan）を + 復旧する（ふっきゅうする／memulihkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "救援",
+          "kana": "きゅうえん",
+          "meaning": "bantuan darurat"
+        },
+        {
+          "kanji": "復旧する",
+          "kana": "ふっきゅうする",
+          "meaning": "memulihkan"
+        }
+      ]
+    },
+    {
+      "id": "b78-011",
+      "patternKey": "lesson-3",
+      "prompt": "Seiring kotanya membangun kembali, kehidupan para korban bencana pun pulih.",
+      "answer": "町が復興するにつれて、被災者の生活も戻っていった。",
+      "accepted": [
+        "まちがふっこうするにつれて、ひさいしゃのせいかつをもどっていった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 復興する (ふっこうする) = membangun kembali; 被災者 (ひさいしゃ) = korban bencana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemerintah/petugas] は + 道路（どうろ／jalan）を + 復旧する（ふっきゅうする／memulihkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "復興する",
+          "kana": "ふっこうする",
+          "meaning": "membangun kembali"
+        },
+        {
+          "kanji": "被災者",
+          "kana": "ひさいしゃ",
+          "meaning": "korban bencana"
+        }
+      ]
+    },
+    {
+      "id": "b78-012",
+      "patternKey": "lesson-4",
+      "prompt": "Di daerah ini, tenaga surya dan tenaga angin dimanfaatkan untuk pembangkit listrik.",
+      "answer": "この地域では太陽光と風力を利用して発電している。",
+      "accepted": [
+        "このちいきではたいようこうとふうりょくをりようしてはつでんしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 太陽光 (たいようこう) = tenaga surya; 風力 (ふうりょく) = tenaga angin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak/instansi] は + 太陽光（たいようこう／tenaga surya）などを + 利用する（りようする／memanfaatkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "太陽光",
+          "kana": "たいようこう",
+          "meaning": "tenaga surya"
+        },
+        {
+          "kanji": "風力",
+          "kana": "ふうりょく",
+          "meaning": "tenaga angin"
+        }
+      ]
+    },
+    {
+      "id": "b78-013",
+      "patternKey": "lesson-4",
+      "prompt": "Pembangkit listrik dengan energi terbarukan menghasilkan sebagian besar tenaga listrik.",
+      "answer": "再生可能エネルギーによる発電が、電力の大部分を生み出している。",
+      "accepted": [
+        "さいせいかのうえねるぎーによるはつでんが、でんりょくのだいぶぶんをうみだしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 再生可能エネルギー (さいせいかのうエネルギー) = energi terbarukan; 電力 (でんりょく) = tenaga listrik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pihak/instansi] は + 太陽光（たいようこう／tenaga surya）などを + 利用する（りようする／memanfaatkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "再生可能エネルギー",
+          "kana": "さいせいかのうエネルギー",
+          "meaning": "energi terbarukan"
+        },
+        {
+          "kanji": "電力",
+          "kana": "でんりょく",
+          "meaning": "tenaga listrik"
+        }
+      ]
+    },
+    {
+      "id": "b78-014",
+      "patternKey": "lesson-5",
+      "prompt": "Di rumah, dia menghemat listrik sekaligus menghemat air setiap hari.",
+      "answer": "家では毎日、節電するとともに節水している。",
+      "accepted": [
+        "いえではまいにち、せつでんするとともにせっすいしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 節電する (せつでんする) = menghemat listrik; 節水する (せっすいする) = menghemat air."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/rumah tangga/lembaga] は + 節電する（せつでんする／menghemat listrik）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "節電する",
+          "kana": "せつでんする",
+          "meaning": "menghemat listrik"
+        },
+        {
+          "kanji": "節水する",
+          "kana": "せっすいする",
+          "meaning": "menghemat air"
+        }
+      ]
+    },
+    {
+      "id": "b78-015",
+      "patternKey": "lesson-5",
+      "prompt": "Setiap rumah tangga memilah sampah, lalu kota mengumpulkannya kembali.",
+      "answer": "各家庭がごみを分別し、市がそれを回収する。",
+      "accepted": [
+        "かくかていがごみをぶんべつし、しがそれをかいしゅうする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 分別する (ぶんべつする) = memilah; 回収する (かいしゅうする) = mengumpulkan kembali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/rumah tangga/lembaga] は + 節電する（せつでんする／menghemat listrik）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "分別する",
+          "kana": "ぶんべつする",
+          "meaning": "memilah"
+        },
+        {
+          "kanji": "回収する",
+          "kana": "かいしゅうする",
+          "meaning": "mengumpulkan kembali"
+        }
+      ]
+    },
+    {
+      "id": "b78-016",
+      "patternKey": "lesson-5",
+      "prompt": "Upaya mengolah kembali barang bekas yang dikumpulkan semakin meluas.",
+      "answer": "回収した物を再資源化する取り組みが広がっている。",
+      "accepted": [
+        "かいしゅうしたものをさいしげんかするとりくみがひろがっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 回収する (かいしゅうする) = mengumpulkan kembali; 再資源化する (さいしげんかする) = mengolah kembali menjadi sumber daya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/rumah tangga/lembaga] は + 節電する（せつでんする／menghemat listrik）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "回収する",
+          "kana": "かいしゅうする",
+          "meaning": "mengumpulkan kembali"
+        },
+        {
+          "kanji": "再資源化する",
+          "kana": "さいしげんかする",
+          "meaning": "mengolah kembali menjadi sumber daya"
+        }
+      ]
+    }
+  ]
+}

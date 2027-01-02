@@ -1,0 +1,1160 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 15,
+  "title": "Izin, Larangan, dan Keadaan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "temo-ii-desu-ka": 6,
+      "te-wa-ikemasen": 6,
+      "te-imasu-joutai": 6,
+      "te-imasu-shigoto": 6,
+      "shitte-imasu": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "temo-ii-desu-ka",
+      "label": "Vてもいいですか／Vてもいいです",
+      "grammarIndex": 0,
+      "sourcePattern": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V"
+    },
+    {
+      "key": "te-wa-ikemasen",
+      "label": "Vてはいけません",
+      "grammarIndex": 1,
+      "sourcePattern": "Vてはいけません（larangan） — Tidak boleh melakukan V"
+    },
+    {
+      "key": "te-imasu-joutai",
+      "label": "Vています（keadaan hasil）",
+      "grammarIndex": 2,
+      "sourcePattern": "Vています（keadaan hasil yang masih berlaku） — Berada dalam keadaan ... sebagai hasil suatu perubahan"
+    },
+    {
+      "key": "te-imasu-shigoto",
+      "label": "Vています（kebiasaan dan pekerjaan）",
+      "grammarIndex": 3,
+      "sourcePattern": "Vています（kebiasaan dan pekerjaan） — Bekerja atau melakukan kegiatan secara rutin"
+    },
+    {
+      "key": "shitte-imasu",
+      "label": "N を知っています／知りません",
+      "grammarIndex": 4,
+      "sourcePattern": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b15-001",
+      "patternKey": "temo-ii-desu-ka",
+      "prompt": "Bolehkah saya membuka jendela ini?",
+      "answer": "この窓を開けてもいいですか。",
+      "accepted": [
+        "このまどをあけてもいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓 (まど) = jendela; 開けます (あけます) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V. meminta izin: kata kerja bentuk て + も + いいですか。memberi izin: kata kerja bentuk て + も + いいです／いいですよ。menolak dengan halus: すみません、ちょっと...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "membuka"
+        }
+      ]
+    },
+    {
+      "id": "b15-002",
+      "patternKey": "temo-ii-desu-ka",
+      "prompt": "Bolehkah saya pulang cepat hari ini?",
+      "answer": "今日は早く帰ってもいいですか。",
+      "accepted": [
+        "きょうははやくかえってもいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今日 (きょう) = hari ini; 早く (はやく) = cepat/lebih awal; 帰ります (かえります) = pulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V. meminta izin: kata kerja bentuk て + も + いいですか。memberi izin: kata kerja bentuk て + も + いいです／いいですよ。menolak dengan halus: すみません、ちょっと...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今日",
+          "kana": "きょう",
+          "meaning": "hari ini"
+        },
+        {
+          "kanji": "早く",
+          "kana": "はやく",
+          "meaning": "cepat/lebih awal"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        }
+      ]
+    },
+    {
+      "id": "b15-003",
+      "patternKey": "temo-ii-desu-ka",
+      "prompt": "Bolehkah saya menaruh barang bawaan di sini?",
+      "answer": "ここに荷物を置いてもいいですか。",
+      "accepted": [
+        "ここにもつをおいてもいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 荷物 (にもつ) = barang bawaan; 置きます (おきます) = menaruh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V. meminta izin: kata kerja bentuk て + も + いいですか。memberi izin: kata kerja bentuk て + も + いいです／いいですよ。menolak dengan halus: すみません、ちょっと...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang bawaan"
+        },
+        {
+          "kanji": "置きます",
+          "kana": "おきます",
+          "meaning": "menaruh"
+        }
+      ]
+    },
+    {
+      "id": "b15-004",
+      "patternKey": "temo-ii-desu-ka",
+      "prompt": "Bolehkah saya memfotokopi bahan ini?",
+      "answer": "この資料をコピーしてもいいですか。",
+      "accepted": [
+        "このしりょうをこぴーしてもいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 資料 (しりょう) = bahan/data; コピー = fotokopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V. meminta izin: kata kerja bentuk て + も + いいですか。memberi izin: kata kerja bentuk て + も + いいです／いいですよ。menolak dengan halus: すみません、ちょっと...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "資料",
+          "kana": "しりょう",
+          "meaning": "bahan/data"
+        },
+        {
+          "kanji": "コピー",
+          "kana": "コピー",
+          "meaning": "fotokopi"
+        }
+      ]
+    },
+    {
+      "id": "b15-005",
+      "patternKey": "temo-ii-desu-ka",
+      "prompt": "Bolehkah saya meminta peta ini?",
+      "answer": "この地図をもらってもいいですか。",
+      "accepted": [
+        "このちずをもらってもいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地図 (ちず) = peta; もらいます = menerima/meminta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V. meminta izin: kata kerja bentuk て + も + いいですか。memberi izin: kata kerja bentuk て + も + いいです／いいですよ。menolak dengan halus: すみません、ちょっと...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "もらいます",
+          "kana": "もらいます",
+          "meaning": "menerima/meminta"
+        }
+      ]
+    },
+    {
+      "id": "b15-006",
+      "patternKey": "temo-ii-desu-ka",
+      "prompt": "Bolehkah saya istirahat sebentar di sini?",
+      "answer": "ここで少し休んでもいいですか。",
+      "accepted": [
+        "ここですこしやすんでもいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 少し (すこし) = sebentar/sedikit; 休みます (やすみます) = beristirahat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V. meminta izin: kata kerja bentuk て + も + いいですか。memberi izin: kata kerja bentuk て + も + いいです／いいですよ。menolak dengan halus: すみません、ちょっと...。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sebentar/sedikit"
+        },
+        {
+          "kanji": "休みます",
+          "kana": "やすみます",
+          "meaning": "beristirahat"
+        }
+      ]
+    },
+    {
+      "id": "b15-007",
+      "patternKey": "te-wa-ikemasen",
+      "prompt": "Tidak boleh bermain bola di sini.",
+      "answer": "ここでボール遊びをしてはいけません。",
+      "accepted": [
+        "ここでぼーるあそびをしてはいけません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ボール = bola; 遊び (あそび) = bermain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてはいけません（larangan） — Tidak boleh melakukan V. kata kerja bentuk て + は + いけません。Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ボール",
+          "kana": "ボール",
+          "meaning": "bola"
+        },
+        {
+          "kanji": "遊び",
+          "kana": "あそび",
+          "meaning": "bermain"
+        }
+      ]
+    },
+    {
+      "id": "b15-008",
+      "patternKey": "te-wa-ikemasen",
+      "prompt": "Tidak boleh memasukkan ikan ke kolam ini.",
+      "answer": "この池に魚を入れてはいけません。",
+      "accepted": [
+        "このいけにさかなをいれてはいけません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 池 (いけ) = kolam; 魚 (さかな) = ikan; 入れます (いれます) = memasukkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてはいけません（larangan） — Tidak boleh melakukan V. kata kerja bentuk て + は + いけません。Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "池",
+          "kana": "いけ",
+          "meaning": "kolam"
+        },
+        {
+          "kanji": "魚",
+          "kana": "さかな",
+          "meaning": "ikan"
+        },
+        {
+          "kanji": "入れます",
+          "kana": "いれます",
+          "meaning": "memasukkan"
+        }
+      ]
+    },
+    {
+      "id": "b15-009",
+      "patternKey": "te-wa-ikemasen",
+      "prompt": "Tidak boleh membuang sampah di lorong.",
+      "answer": "廊下にゴミを捨ててはいけません。",
+      "accepted": [
+        "ろうかにごみをすててはいけません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 廊下 (ろうか) = lorong; ゴミ = sampah; 捨てます (すてます) = membuang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてはいけません（larangan） — Tidak boleh melakukan V. kata kerja bentuk て + は + いけません。Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "廊下",
+          "kana": "ろうか",
+          "meaning": "lorong"
+        },
+        {
+          "kanji": "ゴミ",
+          "kana": "ゴミ",
+          "meaning": "sampah"
+        },
+        {
+          "kanji": "捨てます",
+          "kana": "すてます",
+          "meaning": "membuang"
+        }
+      ]
+    },
+    {
+      "id": "b15-010",
+      "patternKey": "te-wa-ikemasen",
+      "prompt": "Tidak boleh menyentuh mesin ini seenaknya.",
+      "answer": "この機械を勝手に触ってはいけません。",
+      "accepted": [
+        "このきかいをかってにさわってはいけません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機械 (きかい) = mesin; 勝手に (かってに) = seenaknya/semaunya; 触ります (さわります) = menyentuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてはいけません（larangan） — Tidak boleh melakukan V. kata kerja bentuk て + は + いけません。Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機械",
+          "kana": "きかい",
+          "meaning": "mesin"
+        },
+        {
+          "kanji": "勝手に",
+          "kana": "かってに",
+          "meaning": "seenaknya/semaunya"
+        },
+        {
+          "kanji": "触ります",
+          "kana": "さわります",
+          "meaning": "menyentuh"
+        }
+      ]
+    },
+    {
+      "id": "b15-011",
+      "patternKey": "te-wa-ikemasen",
+      "prompt": "Tidak boleh membaca surat orang lain.",
+      "answer": "人の手紙を読んではいけません。",
+      "accepted": [
+        "ひとのてがみをよんではいけません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 人 (ひと) = orang; 手紙 (てがみ) = surat; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてはいけません（larangan） — Tidak boleh melakukan V. kata kerja bentuk て + は + いけません。Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        },
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b15-012",
+      "patternKey": "te-wa-ikemasen",
+      "prompt": "Tidak boleh makan makanan di perpustakaan.",
+      "answer": "図書館で食べ物を食べてはいけません。",
+      "accepted": [
+        "としょかんでたべものをたべてはいけません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 食べ物 (たべもの) = makanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてはいけません（larangan） — Tidak boleh melakukan V. kata kerja bentuk て + は + いけません。Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "食べ物",
+          "kana": "たべもの",
+          "meaning": "makanan"
+        }
+      ]
+    },
+    {
+      "id": "b15-013",
+      "patternKey": "te-imasu-joutai",
+      "prompt": "Lampu dapur menyala.",
+      "answer": "台所の電気はついています。",
+      "accepted": [
+        "だいどころのでんきはついています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 台所 (だいどころ) = dapur; 電気 (でんき) = lampu/listrik; つきます = menyala."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（keadaan hasil yang masih berlaku） — Berada dalam keadaan ... sebagai hasil suatu perubahan. kata kerja bentuk て + います。Subjek/topik + は + keterangan + Vて + います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "電気",
+          "kana": "でんき",
+          "meaning": "lampu/listrik"
+        },
+        {
+          "kanji": "つきます",
+          "kana": "つきます",
+          "meaning": "menyala"
+        }
+      ]
+    },
+    {
+      "id": "b15-014",
+      "patternKey": "te-imasu-joutai",
+      "prompt": "Toko ini masih buka.",
+      "answer": "この店はまだ開いています。",
+      "accepted": [
+        "このみせはまだあいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; まだ = masih; 開きます (あきます) = terbuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（keadaan hasil yang masih berlaku） — Berada dalam keadaan ... sebagai hasil suatu perubahan. kata kerja bentuk て + います。Subjek/topik + は + keterangan + Vて + います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "まだ",
+          "kana": "まだ",
+          "meaning": "masih"
+        },
+        {
+          "kanji": "開きます",
+          "kana": "あきます",
+          "meaning": "terbuka"
+        }
+      ]
+    },
+    {
+      "id": "b15-015",
+      "patternKey": "te-imasu-joutai",
+      "prompt": "Adik laki-laki saya sekarang tinggal di Tokyo.",
+      "answer": "弟は今、東京に住んでいます。",
+      "accepted": [
+        "おとうとはいま、とうきょうにすんでいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 今 (いま) = sekarang; 東京 (とうきょう) = Tokyo; 住みます (すみます) = tinggal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（keadaan hasil yang masih berlaku） — Berada dalam keadaan ... sebagai hasil suatu perubahan. kata kerja bentuk て + います。Subjek/topik + は + keterangan + Vて + います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "東京",
+          "kana": "とうきょう",
+          "meaning": "Tokyo"
+        },
+        {
+          "kanji": "住みます",
+          "kana": "すみます",
+          "meaning": "tinggal"
+        }
+      ]
+    },
+    {
+      "id": "b15-016",
+      "patternKey": "te-imasu-joutai",
+      "prompt": "Kakak laki-laki saya sudah menikah.",
+      "answer": "兄はもう結婚しています。",
+      "accepted": [
+        "あにはもうけっこんしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; もう = sudah; 結婚 (けっこん) = menikah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（keadaan hasil yang masih berlaku） — Berada dalam keadaan ... sebagai hasil suatu perubahan. kata kerja bentuk て + います。Subjek/topik + は + keterangan + Vて + います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "もう",
+          "kana": "もう",
+          "meaning": "sudah"
+        },
+        {
+          "kanji": "結婚",
+          "kana": "けっこん",
+          "meaning": "menikah"
+        }
+      ]
+    },
+    {
+      "id": "b15-017",
+      "patternKey": "te-imasu-joutai",
+      "prompt": "Di kursi ada kucing duduk.",
+      "answer": "椅子に猫が座っています。",
+      "accepted": [
+        "いすにねこがすわっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 椅子 (いす) = kursi; 猫 (ねこ) = kucing; 座ります (すわります) = duduk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（keadaan hasil yang masih berlaku） — Berada dalam keadaan ... sebagai hasil suatu perubahan. kata kerja bentuk て + います。Subjek/topik + は + keterangan + Vて + います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "猫",
+          "kana": "ねこ",
+          "meaning": "kucing"
+        },
+        {
+          "kanji": "座ります",
+          "kana": "すわります",
+          "meaning": "duduk"
+        }
+      ]
+    },
+    {
+      "id": "b15-018",
+      "patternKey": "te-imasu-joutai",
+      "prompt": "Sepeda saya rusak.",
+      "answer": "私の自転車は壊れています。",
+      "accepted": [
+        "わたしのじてんしゃはこわれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 壊れます (こわれます) = rusak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（keadaan hasil yang masih berlaku） — Berada dalam keadaan ... sebagai hasil suatu perubahan. kata kerja bentuk て + います。Subjek/topik + は + keterangan + Vて + います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "壊れます",
+          "kana": "こわれます",
+          "meaning": "rusak"
+        }
+      ]
+    },
+    {
+      "id": "b15-019",
+      "patternKey": "te-imasu-shigoto",
+      "prompt": "Kakak laki-laki saya bekerja di perusahaan Jepang.",
+      "answer": "兄は日本の会社で働いています。",
+      "accepted": [
+        "あにはにほんのかいしゃではたらいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 会社 (かいしゃ) = perusahaan; 働きます (はたらきます) = bekerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（kebiasaan dan pekerjaan） — Bekerja atau melakukan kegiatan secara rutin. orang/topik + は + tempat (で) + kata kerja bentuk て + います。Untuk pekerjaan, lokasi kerja biasanya ditandai で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        },
+        {
+          "kanji": "働きます",
+          "kana": "はたらきます",
+          "meaning": "bekerja"
+        }
+      ]
+    },
+    {
+      "id": "b15-020",
+      "patternKey": "te-imasu-shigoto",
+      "prompt": "Saya berlatih piano setiap hari Minggu.",
+      "answer": "私は毎週日曜日にピアノを練習しています。",
+      "accepted": [
+        "わたしはまいしゅうにちようびにぴあのをれんしゅうしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎週 (まいしゅう) = setiap minggu; 日曜日 (にちようび) = hari Minggu; ピアノ = piano; 練習 (れんしゅう) = latihan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（kebiasaan dan pekerjaan） — Bekerja atau melakukan kegiatan secara rutin. orang/topik + は + tempat (で) + kata kerja bentuk て + います。Untuk pekerjaan, lokasi kerja biasanya ditandai で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎週",
+          "kana": "まいしゅう",
+          "meaning": "setiap minggu"
+        },
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        },
+        {
+          "kanji": "練習",
+          "kana": "れんしゅう",
+          "meaning": "latihan"
+        }
+      ]
+    },
+    {
+      "id": "b15-021",
+      "patternKey": "te-imasu-shigoto",
+      "prompt": "Adik perempuan saya mengajar bahasa Inggris di SMA.",
+      "answer": "妹は高校で英語を教えています。",
+      "accepted": [
+        "いもうとはこうこうでえいごをおしえています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 高校 (こうこう) = SMA; 英語 (えいご) = bahasa Inggris; 教えます (おしえます) = mengajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（kebiasaan dan pekerjaan） — Bekerja atau melakukan kegiatan secara rutin. orang/topik + は + tempat (で) + kata kerja bentuk て + います。Untuk pekerjaan, lokasi kerja biasanya ditandai で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "高校",
+          "kana": "こうこう",
+          "meaning": "SMA"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "mengajar"
+        }
+      ]
+    },
+    {
+      "id": "b15-022",
+      "patternKey": "te-imasu-shigoto",
+      "prompt": "Ayah berjalan-jalan di taman setiap pagi.",
+      "answer": "父は毎朝公園を散歩しています。",
+      "accepted": [
+        "ちちはまいあさこうえんをさんぽしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 毎朝 (まいあさ) = setiap pagi; 公園 (こうえん) = taman; 散歩 (さんぽ) = jalan-jalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（kebiasaan dan pekerjaan） — Bekerja atau melakukan kegiatan secara rutin. orang/topik + は + tempat (で) + kata kerja bentuk て + います。Untuk pekerjaan, lokasi kerja biasanya ditandai で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "散歩",
+          "kana": "さんぽ",
+          "meaning": "jalan-jalan"
+        }
+      ]
+    },
+    {
+      "id": "b15-023",
+      "patternKey": "te-imasu-shigoto",
+      "prompt": "Saya bekerja di toko roti dekat stasiun.",
+      "answer": "私は駅の近くのパン屋で働いています。",
+      "accepted": [
+        "わたしはえきのちかくのぱんやではたらいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 近く (ちかく) = dekat; パン屋 (ぱんや) = toko roti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（kebiasaan dan pekerjaan） — Bekerja atau melakukan kegiatan secara rutin. orang/topik + は + tempat (で) + kata kerja bentuk て + います。Untuk pekerjaan, lokasi kerja biasanya ditandai で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "パン屋",
+          "kana": "ぱんや",
+          "meaning": "toko roti"
+        }
+      ]
+    },
+    {
+      "id": "b15-024",
+      "patternKey": "te-imasu-shigoto",
+      "prompt": "Ibu menonton TV setiap malam.",
+      "answer": "母は毎晩テレビを見ています。",
+      "accepted": [
+        "はははまいばんてれびをみています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 毎晩 (まいばん) = setiap malam; テレビ = TV."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vています（kebiasaan dan pekerjaan） — Bekerja atau melakukan kegiatan secara rutin. orang/topik + は + tempat (で) + kata kerja bentuk て + います。Untuk pekerjaan, lokasi kerja biasanya ditandai で."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "毎晩",
+          "kana": "まいばん",
+          "meaning": "setiap malam"
+        },
+        {
+          "kanji": "テレビ",
+          "kana": "テレビ",
+          "meaning": "TV"
+        }
+      ]
+    },
+    {
+      "id": "b15-025",
+      "patternKey": "shitte-imasu",
+      "prompt": "Saya tahu namanya.",
+      "answer": "私は彼の名前を知っています。",
+      "accepted": [
+        "わたしはかれのなまえをしっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 名前 (なまえ) = nama; 知ります (しります) = mengetahui/mengenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu. pertanyaan: N + を + 知っていますか。jawaban positif: はい、知っています。jawaban negatif: いいえ、知りません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        },
+        {
+          "kanji": "知ります",
+          "kana": "しります",
+          "meaning": "mengetahui/mengenal"
+        }
+      ]
+    },
+    {
+      "id": "b15-026",
+      "patternKey": "shitte-imasu",
+      "prompt": "Apakah kamu tahu restoran itu?",
+      "answer": "あのレストランを知っていますか。",
+      "accepted": [
+        "あのれすとらんをしっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 知ります (しります) = mengetahui/mengenal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu. pertanyaan: N + を + 知っていますか。jawaban positif: はい、知っています。jawaban negatif: いいえ、知りません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "知ります",
+          "kana": "しります",
+          "meaning": "mengetahui/mengenal"
+        }
+      ]
+    },
+    {
+      "id": "b15-027",
+      "patternKey": "shitte-imasu",
+      "prompt": "Dia (perempuan) tidak tahu ulang tahun saya.",
+      "answer": "彼女は私の誕生日を知りません。",
+      "accepted": [
+        "かのじょはわたしのたんじょうびをしりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼女 (かのじょ) = dia (perempuan); 誕生日 (たんじょうび) = ulang tahun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu. pertanyaan: N + を + 知っていますか。jawaban positif: はい、知っています。jawaban negatif: いいえ、知りません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼女",
+          "kana": "かのじょ",
+          "meaning": "dia (perempuan)"
+        },
+        {
+          "kanji": "誕生日",
+          "kana": "たんじょうび",
+          "meaning": "ulang tahun"
+        }
+      ]
+    },
+    {
+      "id": "b15-028",
+      "patternKey": "shitte-imasu",
+      "prompt": "Apakah kamu tahu taman terkenal di kota ini?",
+      "answer": "この町の有名な公園を知っていますか。",
+      "accepted": [
+        "このまちのゆうめいなこうえんをしっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 有名 (ゆうめい) = terkenal; 公園 (こうえん) = taman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu. pertanyaan: N + を + 知っていますか。jawaban positif: はい、知っています。jawaban negatif: いいえ、知りません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "有名",
+          "kana": "ゆうめい",
+          "meaning": "terkenal"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        }
+      ]
+    },
+    {
+      "id": "b15-029",
+      "patternKey": "shitte-imasu",
+      "prompt": "Saya tidak tahu nama guru baru.",
+      "answer": "私は新しい先生の名前を知りません。",
+      "accepted": [
+        "わたしはあたらしいせんせいのなまえをしりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新しい (あたらしい) = baru; 先生 (せんせい) = guru; 名前 (なまえ) = nama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu. pertanyaan: N + を + 知っていますか。jawaban positif: はい、知っています。jawaban negatif: いいえ、知りません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新しい",
+          "kana": "あたらしい",
+          "meaning": "baru"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        }
+      ]
+    },
+    {
+      "id": "b15-030",
+      "patternKey": "shitte-imasu",
+      "prompt": "Kakak perempuan saya tahu nama toko itu.",
+      "answer": "姉はその店の名前を知っています。",
+      "accepted": [
+        "あねはそのみせのなまえをしっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 店 (みせ) = toko; 名前 (なまえ) = nama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu. pertanyaan: N + を + 知っていますか。jawaban positif: はい、知っています。jawaban negatif: いいえ、知りません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        }
+      ]
+    }
+  ]
+}

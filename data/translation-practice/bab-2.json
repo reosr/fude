@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 2,
+  "title": "Benda dan Kepemilikan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "kore-sore-are": 5,
+      "pilihan-ka": 5,
+      "no-jenis": 5,
+      "no-kepemilikan": 5,
+      "kb2-no-desu": 5,
+      "kono-no-desu": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "kore-sore-are",
+      "label": "これ／それ／あれ は N です",
+      "grammarIndex": 0,
+      "sourcePattern": "これ／それ／あれ は N です — Menunjuk benda"
+    },
+    {
+      "key": "pilihan-ka",
+      "label": "KB1 ですか、KB2 ですか",
+      "grammarIndex": 1,
+      "sourcePattern": "KB1 ですか、KB2 ですか — Menanyakan pilihan"
+    },
+    {
+      "key": "no-jenis",
+      "label": "KB1 の KB2 (jenis/isi)",
+      "grammarIndex": 2,
+      "sourcePattern": "KB1 の KB2（jenis atau isi） — Menjelaskan jenis atau isi benda"
+    },
+    {
+      "key": "no-kepemilikan",
+      "label": "KB1 の KB2 (kepemilikan)",
+      "grammarIndex": 3,
+      "sourcePattern": "KB1 の KB2（kepemilikan） — Menyatakan kepemilikan"
+    },
+    {
+      "key": "kb2-no-desu",
+      "label": "KB1 は KB2 のです",
+      "grammarIndex": 4,
+      "sourcePattern": "KB1 は KB2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda"
+    },
+    {
+      "key": "kono-no-desu",
+      "label": "この／その／あの N は KB2 のです",
+      "grammarIndex": 5,
+      "sourcePattern": "この／その／あの N は KB2 のです — Menyebutkan pemilik benda"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b2-001",
+      "patternKey": "kore-sore-are",
+      "prompt": "Ini pulpen.",
+      "answer": "これはペンです。",
+      "accepted": [
+        "これはぺんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: これ = ini; ペン = pulpen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "これ／それ／あれ は N です — Menunjuk benda. [Benda dekat pembicara] + は + N + です。→ これ[Benda dekat lawan bicara] + は + N + です。→ それ[Benda jauh dari keduanya] + は + N + です。→ あれ"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "これ",
+          "kana": "これ",
+          "meaning": "ini"
+        },
+        {
+          "kanji": "ペン",
+          "kana": "ペン",
+          "meaning": "pulpen"
+        }
+      ]
+    },
+    {
+      "id": "b2-002",
+      "patternKey": "kore-sore-are",
+      "prompt": "Itu majalah.",
+      "answer": "それは雑誌です。",
+      "accepted": [
+        "それはざっしです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: それ = itu; 雑誌 (ざっし) = majalah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "これ／それ／あれ は N です — Menunjuk benda. [Benda dekat pembicara] + は + N + です。→ これ[Benda dekat lawan bicara] + は + N + です。→ それ[Benda jauh dari keduanya] + は + N + です。→ あれ"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "それ",
+          "kana": "それ",
+          "meaning": "itu"
+        },
+        {
+          "kanji": "雑誌",
+          "kana": "ざっし",
+          "meaning": "majalah"
+        }
+      ]
+    },
+    {
+      "id": "b2-003",
+      "patternKey": "kore-sore-are",
+      "prompt": "Itu rumah.",
+      "answer": "あれは家です。",
+      "accepted": [
+        "あれはいえです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: あれ = itu (jauh); 家 (いえ) = rumah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "これ／それ／あれ は N です — Menunjuk benda. [Benda dekat pembicara] + は + N + です。→ これ[Benda dekat lawan bicara] + は + N + です。→ それ[Benda jauh dari keduanya] + は + N + です。→ あれ"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "あれ",
+          "kana": "あれ",
+          "meaning": "itu (jauh)"
+        },
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        }
+      ]
+    },
+    {
+      "id": "b2-004",
+      "patternKey": "kore-sore-are",
+      "prompt": "Ini foto.",
+      "answer": "これは写真です。",
+      "accepted": [
+        "これはしゃしんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: これ = ini; 写真 (しゃしん) = foto."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "これ／それ／あれ は N です — Menunjuk benda. [Benda dekat pembicara] + は + N + です。→ これ[Benda dekat lawan bicara] + は + N + です。→ それ[Benda jauh dari keduanya] + は + N + です。→ あれ"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "これ",
+          "kana": "これ",
+          "meaning": "ini"
+        },
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        }
+      ]
+    },
+    {
+      "id": "b2-005",
+      "patternKey": "kore-sore-are",
+      "prompt": "Itu payung.",
+      "answer": "それは傘です。",
+      "accepted": [
+        "それはかさです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: それ = itu; 傘 (かさ) = payung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "これ／それ／あれ は N です — Menunjuk benda. [Benda dekat pembicara] + は + N + です。→ これ[Benda dekat lawan bicara] + は + N + です。→ それ[Benda jauh dari keduanya] + は + N + です。→ あれ"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "それ",
+          "kana": "それ",
+          "meaning": "itu"
+        },
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        }
+      ]
+    },
+    {
+      "id": "b2-006",
+      "patternKey": "pilihan-ka",
+      "prompt": "Ini pensil atau pulpen? — Pulpen.",
+      "answer": "これは鉛筆ですか、ペンですか。ペンです。",
+      "accepted": [
+        "これはえんぴつですか、ぺんですか。ぺんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鉛筆 (えんぴつ) = pensil; ペン = pulpen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 ですか、KB2 ですか — Menanyakan pilihan. [Benda/topik] + は + [pilihan KB1] + ですか、+ [pilihan KB2] + ですか。Jawaban: [pilihan yang benar] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鉛筆",
+          "kana": "えんぴつ",
+          "meaning": "pensil"
+        },
+        {
+          "kanji": "ペン",
+          "kana": "ペン",
+          "meaning": "pulpen"
+        }
+      ]
+    },
+    {
+      "id": "b2-007",
+      "patternKey": "pilihan-ka",
+      "prompt": "Itu majalah atau koran? — Koran.",
+      "answer": "それは雑誌ですか、新聞ですか。新聞です。",
+      "accepted": [
+        "それはざっしですか、しんぶんですか。しんぶんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雑誌 (ざっし) = majalah; 新聞 (しんぶん) = koran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 ですか、KB2 ですか — Menanyakan pilihan. [Benda/topik] + は + [pilihan KB1] + ですか、+ [pilihan KB2] + ですか。Jawaban: [pilihan yang benar] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雑誌",
+          "kana": "ざっし",
+          "meaning": "majalah"
+        },
+        {
+          "kanji": "新聞",
+          "kana": "しんぶん",
+          "meaning": "koran"
+        }
+      ]
+    },
+    {
+      "id": "b2-008",
+      "patternKey": "pilihan-ka",
+      "prompt": "Ini peta atau majalah? — Peta.",
+      "answer": "これは地図ですか、雑誌ですか。地図です。",
+      "accepted": [
+        "これはちずですか、ざっしですか。ちずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地図 (ちず) = peta; 雑誌 (ざっし) = majalah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 ですか、KB2 ですか — Menanyakan pilihan. [Benda/topik] + は + [pilihan KB1] + ですか、+ [pilihan KB2] + ですか。Jawaban: [pilihan yang benar] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "雑誌",
+          "kana": "ざっし",
+          "meaning": "majalah"
+        }
+      ]
+    },
+    {
+      "id": "b2-009",
+      "patternKey": "pilihan-ka",
+      "prompt": "Itu sepeda atau mobil? — Mobil.",
+      "answer": "それは自転車ですか、車ですか。車です。",
+      "accepted": [
+        "それはじてんしゃですか、くるまですか。くるまです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 車 (くるま) = mobil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 ですか、KB2 ですか — Menanyakan pilihan. [Benda/topik] + は + [pilihan KB1] + ですか、+ [pilihan KB2] + ですか。Jawaban: [pilihan yang benar] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        }
+      ]
+    },
+    {
+      "id": "b2-010",
+      "patternKey": "pilihan-ka",
+      "prompt": "Ini jam atau radio? — Jam.",
+      "answer": "これは時計ですか、ラジオですか。時計です。",
+      "accepted": [
+        "これはとけいですか、らじおですか。とけいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時計 (とけい) = jam; ラジオ = radio."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 ですか、KB2 ですか — Menanyakan pilihan. [Benda/topik] + は + [pilihan KB1] + ですか、+ [pilihan KB2] + ですか。Jawaban: [pilihan yang benar] + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時計",
+          "kana": "とけい",
+          "meaning": "jam"
+        },
+        {
+          "kanji": "ラジオ",
+          "kana": "ラジオ",
+          "meaning": "radio"
+        }
+      ]
+    },
+    {
+      "id": "b2-011",
+      "patternKey": "no-jenis",
+      "prompt": "Itu buku tentang sejarah.",
+      "answer": "あれは歴史の本です。",
+      "accepted": [
+        "あれはれきしのほんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 歴史 (れきし) = sejarah; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（jenis atau isi） — Menjelaskan jenis atau isi benda. [Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。Contoh: 日本語 + の + 本。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "歴史",
+          "kana": "れきし",
+          "meaning": "sejarah"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b2-012",
+      "patternKey": "no-jenis",
+      "prompt": "Ini majalah tentang musik.",
+      "answer": "これは音楽の雑誌です。",
+      "accepted": [
+        "これはおんがくのざっしです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 音楽 (おんがく) = musik; 雑誌 (ざっし) = majalah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（jenis atau isi） — Menjelaskan jenis atau isi benda. [Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。Contoh: 日本語 + の + 本。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "音楽",
+          "kana": "おんがく",
+          "meaning": "musik"
+        },
+        {
+          "kanji": "雑誌",
+          "kana": "ざっし",
+          "meaning": "majalah"
+        }
+      ]
+    },
+    {
+      "id": "b2-013",
+      "patternKey": "no-jenis",
+      "prompt": "Ini kamus bahasa Korea.",
+      "answer": "これは韓国語の辞書です。",
+      "accepted": [
+        "これはかんこくごのじしょです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 韓国語 (かんこくご) = bahasa Korea; 辞書 (じしょ) = kamus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（jenis atau isi） — Menjelaskan jenis atau isi benda. [Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。Contoh: 日本語 + の + 本。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "韓国語",
+          "kana": "かんこくご",
+          "meaning": "bahasa Korea"
+        },
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        }
+      ]
+    },
+    {
+      "id": "b2-014",
+      "patternKey": "no-jenis",
+      "prompt": "Itu buku tentang matematika.",
+      "answer": "あれは数学の本です。",
+      "accepted": [
+        "あれはすうがくのほんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 数学 (すうがく) = matematika; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（jenis atau isi） — Menjelaskan jenis atau isi benda. [Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。Contoh: 日本語 + の + 本。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "数学",
+          "kana": "すうがく",
+          "meaning": "matematika"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b2-015",
+      "patternKey": "no-jenis",
+      "prompt": "Ini buku resep masakan Indonesia.",
+      "answer": "これはインドネシア料理の本です。",
+      "accepted": [
+        "これはいんどねしありょうりのほんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: インドネシア = Indonesia; 料理 (りょうり) = masakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（jenis atau isi） — Menjelaskan jenis atau isi benda. [Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。Contoh: 日本語 + の + 本。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "インドネシア",
+          "kana": "インドネシア",
+          "meaning": "Indonesia"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        }
+      ]
+    },
+    {
+      "id": "b2-016",
+      "patternKey": "no-kepemilikan",
+      "prompt": "Buku ini kepunyaan ayah.",
+      "answer": "これは父の本です。",
+      "accepted": [
+        "これはちちのほんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（kepemilikan） — Menyatakan kepemilikan. [Pemilik/orang] + の + [benda milik orang tersebut]。Dalam kalimat: [Benda] + は + [pemilik] + の + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b2-017",
+      "patternKey": "no-kepemilikan",
+      "prompt": "Siapa pemilik radio ini?",
+      "answer": "このラジオは誰のラジオですか。",
+      "accepted": [
+        "このらじおはだれのらじおですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ラジオ = radio; 誰 (だれ) = siapa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（kepemilikan） — Menyatakan kepemilikan. [Pemilik/orang] + の + [benda milik orang tersebut]。Dalam kalimat: [Benda] + は + [pemilik] + の + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ラジオ",
+          "kana": "ラジオ",
+          "meaning": "radio"
+        },
+        {
+          "kanji": "誰",
+          "kana": "だれ",
+          "meaning": "siapa"
+        }
+      ]
+    },
+    {
+      "id": "b2-018",
+      "patternKey": "no-kepemilikan",
+      "prompt": "Ini jam tangan milik kakek.",
+      "answer": "これは祖父の腕時計です。",
+      "accepted": [
+        "これはそふのうでどけいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祖父 (そふ) = kakek; 腕時計 (うでどけい) = jam tangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（kepemilikan） — Menyatakan kepemilikan. [Pemilik/orang] + の + [benda milik orang tersebut]。Dalam kalimat: [Benda] + は + [pemilik] + の + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祖父",
+          "kana": "そふ",
+          "meaning": "kakek"
+        },
+        {
+          "kanji": "腕時計",
+          "kana": "うでどけい",
+          "meaning": "jam tangan"
+        }
+      ]
+    },
+    {
+      "id": "b2-019",
+      "patternKey": "no-kepemilikan",
+      "prompt": "Itu sepeda milik adik perempuan saya.",
+      "answer": "あれは妹の自転車です。",
+      "accepted": [
+        "あれはいもうとのじてんしゃです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 自転車 (じてんしゃ) = sepeda."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（kepemilikan） — Menyatakan kepemilikan. [Pemilik/orang] + の + [benda milik orang tersebut]。Dalam kalimat: [Benda] + は + [pemilik] + の + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        }
+      ]
+    },
+    {
+      "id": "b2-020",
+      "patternKey": "no-kepemilikan",
+      "prompt": "Ini foto milik teman saya.",
+      "answer": "これは友達の写真です。",
+      "accepted": [
+        "これはともだちのしゃしんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 写真 (しゃしん) = foto."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の KB2（kepemilikan） — Menyatakan kepemilikan. [Pemilik/orang] + の + [benda milik orang tersebut]。Dalam kalimat: [Benda] + は + [pemilik] + の + です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        }
+      ]
+    },
+    {
+      "id": "b2-021",
+      "patternKey": "kb2-no-desu",
+      "prompt": "Tas ini milik guru.",
+      "answer": "この鞄は先生のです。",
+      "accepted": [
+        "このかばんはせんせいのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鞄 (かばん) = tas; 先生 (せんせい) = guru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda. [Benda/topik] + は + [pemilik] + の + です。Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        }
+      ]
+    },
+    {
+      "id": "b2-022",
+      "patternKey": "kb2-no-desu",
+      "prompt": "Sepeda itu milik siapa?",
+      "answer": "その自転車は誰のですか。",
+      "accepted": [
+        "そのじてんしゃはだれのですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 誰 (だれ) = siapa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda. [Benda/topik] + は + [pemilik] + の + です。Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "誰",
+          "kana": "だれ",
+          "meaning": "siapa"
+        }
+      ]
+    },
+    {
+      "id": "b2-023",
+      "patternKey": "kb2-no-desu",
+      "prompt": "Kamera ini milik ayah saya.",
+      "answer": "このカメラは父のです。",
+      "accepted": [
+        "このかめらはちちのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カメラ = kamera; 父 (ちち) = ayah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda. [Benda/topik] + は + [pemilik] + の + です。Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        }
+      ]
+    },
+    {
+      "id": "b2-024",
+      "patternKey": "kb2-no-desu",
+      "prompt": "Buku itu milik kakek.",
+      "answer": "その本は祖父のです。",
+      "accepted": [
+        "そのほんはそふのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; 祖父 (そふ) = kakek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda. [Benda/topik] + は + [pemilik] + の + です。Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "祖父",
+          "kana": "そふ",
+          "meaning": "kakek"
+        }
+      ]
+    },
+    {
+      "id": "b2-025",
+      "patternKey": "kb2-no-desu",
+      "prompt": "Jam tangan ini milik kakak perempuan saya.",
+      "answer": "この腕時計は姉のです。",
+      "accepted": [
+        "このうでどけいはあねのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 腕時計 (うでどけい) = jam tangan; 姉 (あね) = kakak perempuan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 は KB2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda. [Benda/topik] + は + [pemilik] + の + です。Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "腕時計",
+          "kana": "うでどけい",
+          "meaning": "jam tangan"
+        },
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        }
+      ]
+    },
+    {
+      "id": "b2-026",
+      "patternKey": "kono-no-desu",
+      "prompt": "Payung itu milik adik laki-laki saya.",
+      "answer": "その傘は弟のです。",
+      "accepted": [
+        "そのかさはおとうとのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 傘 (かさ) = payung; 弟 (おとうと) = adik laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "この／その／あの N は KB2 のです — Menyebutkan pemilik benda. [この／その／あの] + [kata benda] + は + [pemilik] + の + です。Contoh: この + 本 + は + 私 + の + です。Ingat: この／その／あの harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        },
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b2-027",
+      "patternKey": "kono-no-desu",
+      "prompt": "Kamera di sana itu milik siapa?",
+      "answer": "あのカメラは誰のですか。",
+      "accepted": [
+        "あのかめらはだれのですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カメラ = kamera; 誰 (だれ) = siapa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "この／その／あの N は KB2 のです — Menyebutkan pemilik benda. [この／その／あの] + [kata benda] + は + [pemilik] + の + です。Contoh: この + 本 + は + 私 + の + です。Ingat: この／その／あの harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        },
+        {
+          "kanji": "誰",
+          "kana": "だれ",
+          "meaning": "siapa"
+        }
+      ]
+    },
+    {
+      "id": "b2-028",
+      "patternKey": "kono-no-desu",
+      "prompt": "Buku di sana itu milik adik perempuan saya.",
+      "answer": "あの本は妹のです。",
+      "accepted": [
+        "あのほんはいもうとのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; 妹 (いもうと) = adik perempuan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "この／その／あの N は KB2 のです — Menyebutkan pemilik benda. [この／その／あの] + [kata benda] + は + [pemilik] + の + です。Contoh: この + 本 + は + 私 + の + です。Ingat: この／その／あの harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        }
+      ]
+    },
+    {
+      "id": "b2-029",
+      "patternKey": "kono-no-desu",
+      "prompt": "Tas ini milik kakak laki-laki saya.",
+      "answer": "この鞄は兄のです。",
+      "accepted": [
+        "このかばんはあにのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鞄 (かばん) = tas; 兄 (あに) = kakak laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "この／その／あの N は KB2 のです — Menyebutkan pemilik benda. [この／その／あの] + [kata benda] + は + [pemilik] + の + です。Contoh: この + 本 + は + 私 + の + です。Ingat: この／その／あの harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b2-030",
+      "patternKey": "kono-no-desu",
+      "prompt": "Sepeda di sana itu milik ibu saya.",
+      "answer": "あの自転車は母のです。",
+      "accepted": [
+        "あのじてんしゃはははのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 母 (はは) = ibu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "この／その／あの N は KB2 のです — Menyebutkan pemilik benda. [この／その／あの] + [kata benda] + は + [pemilik] + の + です。Contoh: この + 本 + は + 私 + の + です。Ingat: この／その／あの harus langsung diikuti kata benda."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        }
+      ]
+    }
+  ]
+}

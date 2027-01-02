@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 59,
+  "title": "Kosakata N3 1: Kehidupan dan Aktivitas",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Perasaan dan hubungan",
+      "grammarIndex": 0,
+      "sourcePattern": "Perasaan dan hubungan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Mengenali masalah",
+      "grammarIndex": 1,
+      "sourcePattern": "Mengenali masalah"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Benda rumah tangga dan benda sehari-hari",
+      "grammarIndex": 2,
+      "sourcePattern": "Benda rumah tangga dan benda sehari-hari"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Alam, cuaca, dan sumber daya",
+      "grammarIndex": 3,
+      "sourcePattern": "Alam, cuaca, dan sumber daya"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Keluarga, orang, dan makhluk hidup",
+      "grammarIndex": 4,
+      "sourcePattern": "Keluarga, orang, dan makhluk hidup"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Kegiatan, perpindahan, dan proses",
+      "grammarIndex": 5,
+      "sourcePattern": "Kegiatan, perpindahan, dan proses"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Kesehatan, tubuh, dan layanan",
+      "grammarIndex": 6,
+      "sourcePattern": "Kesehatan, tubuh, dan layanan"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Konsep, informasi, dan komunikasi",
+      "grammarIndex": 7,
+      "sourcePattern": "Konsep, informasi, dan komunikasi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b59-001",
+      "patternKey": "lesson-0",
+      "prompt": "Nenek menunjukkan senyuman penuh kasih sayang kepada cucunya.",
+      "answer": "祖母は孫に愛情のこもった笑顔を見せた。",
+      "accepted": [
+        "そぼはまごにあいじょうのこもったえがおをみせた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 愛情 (あいじょう) = kasih sayang; 笑顔 (えがお) = senyuman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + [Kata Benda (penerima)] に + 愛情（あいじょう／kasih sayang）を + 注ぐ（そそぐ／mencurahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "愛情",
+          "kana": "あいじょう",
+          "meaning": "kasih sayang"
+        },
+        {
+          "kanji": "笑顔",
+          "kana": "えがお",
+          "meaning": "senyuman"
+        }
+      ]
+    },
+    {
+      "id": "b59-002",
+      "patternKey": "lesson-0",
+      "prompt": "Saya berjabat tangan dengan orang yang baru ditemui lalu mengobrol dengan akrab.",
+      "answer": "初対面の人と握手をして、楽しくおしゃべりした。",
+      "accepted": [
+        "しょたいめんのひととあくしゅをして、たのしくおしゃべりした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 握手する (あくしゅする) = berjabat tangan; おしゃべりする = mengobrol."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + [Kata Benda (penerima)] に + 愛情（あいじょう／kasih sayang）を + 注ぐ（そそぐ／mencurahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "握手する",
+          "kana": "あくしゅする",
+          "meaning": "berjabat tangan"
+        },
+        {
+          "kanji": "おしゃべりする",
+          "kana": "おしゃべりする",
+          "meaning": "mengobrol"
+        }
+      ]
+    },
+    {
+      "id": "b59-003",
+      "patternKey": "lesson-1",
+      "prompt": "Ada kesalahan pada laporan, dan ditemukan angka yang tidak normal.",
+      "answer": "報告書に誤りがあり、異常な数値が見つかった。",
+      "accepted": [
+        "ほうこくしょにあやまりがあり、いじょうなすうちがみつかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 誤り (あやまり) = kesalahan; 異常 (いじょう) = tidak normal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (tempat/benda yang diperiksa)] に + [Kata Benda (masalah/keadaan)] が + 見つかる（みつかる／ditemukan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "誤り",
+          "kana": "あやまり",
+          "meaning": "kesalahan"
+        },
+        {
+          "kanji": "異常",
+          "kana": "いじょう",
+          "meaning": "tidak normal"
+        }
+      ]
+    },
+    {
+      "id": "b59-004",
+      "patternKey": "lesson-1",
+      "prompt": "Pabrik melanggar aturan dan mencemari sungai.",
+      "answer": "工場が規則に違反して川を汚染した。",
+      "accepted": [
+        "こうじょうがきそくにいはんしてかわをおせんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 違反する (いはんする) = melanggar; 汚染する (おせんする) = mencemari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (tempat/benda yang diperiksa)] に + [Kata Benda (masalah/keadaan)] が + 見つかる（みつかる／ditemukan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "違反する",
+          "kana": "いはんする",
+          "meaning": "melanggar"
+        },
+        {
+          "kanji": "汚染する",
+          "kana": "おせんする",
+          "meaning": "mencemari"
+        }
+      ]
+    },
+    {
+      "id": "b59-005",
+      "patternKey": "lesson-2",
+      "prompt": "Saya menyetrika baju lalu menjahit lubangnya.",
+      "answer": "シャツにアイロンをかけて、穴を縫った。",
+      "accepted": [
+        "しゃつにあいろんをかけて、あなをぬった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: アイロン = setrika listrik; 穴 (あな) = lubang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pakaian)] に + アイロン（setrika）を + かける。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "アイロン",
+          "kana": "アイロン",
+          "meaning": "setrika listrik"
+        },
+        {
+          "kanji": "穴",
+          "kana": "あな",
+          "meaning": "lubang"
+        }
+      ]
+    },
+    {
+      "id": "b59-006",
+      "patternKey": "lesson-2",
+      "prompt": "Saya tanpa sengaja menumpahkan minyak di atas papan.",
+      "answer": "板の上に油をこぼしてしまった。",
+      "accepted": [
+        "いたのうえにあぶらをこぼしてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 油 (あぶら) = minyak; 板 (いた) = papan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pakaian)] に + アイロン（setrika）を + かける。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "油",
+          "kana": "あぶら",
+          "meaning": "minyak"
+        },
+        {
+          "kanji": "板",
+          "kana": "いた",
+          "meaning": "papan"
+        }
+      ]
+    },
+    {
+      "id": "b59-007",
+      "patternKey": "lesson-3",
+      "prompt": "Karena badai kuat, tanaman padi tumbang.",
+      "answer": "強い嵐で稲が倒れてしまった。",
+      "accepted": [
+        "つよいあらしでいねがたおれてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 嵐 (あらし) = badai; 稲 (いね) = tanaman padi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (cairan/minuman)] に + 泡（あわ／buih）が + 立つ（たつ／terbentuk）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "嵐",
+          "kana": "あらし",
+          "meaning": "badai"
+        },
+        {
+          "kanji": "稲",
+          "kana": "いね",
+          "meaning": "tanaman padi"
+        }
+      ]
+    },
+    {
+      "id": "b59-008",
+      "patternKey": "lesson-3",
+      "prompt": "Air mata air itu bersih dan berbuih.",
+      "answer": "泉の水はきれいで、泡が立っていた。",
+      "accepted": [
+        "いずみのみずはきれいで、あわがたっていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 泉 (いずみ) = mata air; 泡 (あわ) = buih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (cairan/minuman)] に + 泡（あわ／buih）が + 立つ（たつ／terbentuk）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "泉",
+          "kana": "いずみ",
+          "meaning": "mata air"
+        },
+        {
+          "kanji": "泡",
+          "kana": "あわ",
+          "meaning": "buih"
+        }
+      ]
+    },
+    {
+      "id": "b59-009",
+      "patternKey": "lesson-4",
+      "prompt": "Sekeluarga pergi berkunjung ke rumah sepupu.",
+      "answer": "一家で従兄弟の家に遊びに行った。",
+      "accepted": [
+        "いっかでいとこのいえにあそびにいった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一家 (いっか) = sekeluarga; 従兄弟 (いとこ) = sepupu laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (keluarga/kelompok)] で + 出かける（でかける／pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一家",
+          "kana": "いっか",
+          "meaning": "sekeluarga"
+        },
+        {
+          "kanji": "従兄弟",
+          "kana": "いとこ",
+          "meaning": "sepupu laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b59-010",
+      "patternKey": "lesson-4",
+      "prompt": "Di peternakan saya memberi makan sapi dan juga melihat kelinci.",
+      "answer": "農場で牛に餌をやり、兎も見た。",
+      "accepted": [
+        "のうじょうでうしにえさをやり、うさぎもみた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 牛 (うし) = sapi; 兎 (うさぎ) = kelinci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (keluarga/kelompok)] で + 出かける（でかける／pergi keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "牛",
+          "kana": "うし",
+          "meaning": "sapi"
+        },
+        {
+          "kanji": "兎",
+          "kana": "うさぎ",
+          "meaning": "kelinci"
+        }
+      ]
+    },
+    {
+      "id": "b59-011",
+      "patternKey": "lesson-5",
+      "prompt": "Saya buru-buru menyeberangi jalan lalu berpindah ke tempat lain.",
+      "answer": "急いで道路を横断して、別の場所へ移動した。",
+      "accepted": [
+        "いそいでどうろをおうだんして、べつのばしょへいどうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 横断する (おうだんする) = menyeberangi; 移動する (いどうする) = berpindah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 道路（どうろ／jalan raya）を + 横断する（おうだんする／menyeberangi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "横断する",
+          "kana": "おうだんする",
+          "meaning": "menyeberangi"
+        },
+        {
+          "kanji": "移動する",
+          "kana": "いどうする",
+          "meaning": "berpindah"
+        }
+      ]
+    },
+    {
+      "id": "b59-012",
+      "patternKey": "lesson-5",
+      "prompt": "Saya mengutip data ke laporan lalu mencetaknya dengan rapi.",
+      "answer": "レポートに資料を引用して、きれいに印刷した。",
+      "accepted": [
+        "れぽーとにしりょうをいんようして、きれいにいんさつした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引用する (いんようする) = mengutip; 印刷する (いんさつする) = mencetak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 道路（どうろ／jalan raya）を + 横断する（おうだんする／menyeberangi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引用する",
+          "kana": "いんようする",
+          "meaning": "mengutip"
+        },
+        {
+          "kanji": "印刷する",
+          "kana": "いんさつする",
+          "meaning": "mencetak"
+        }
+      ]
+    },
+    {
+      "id": "b59-013",
+      "patternKey": "lesson-6",
+      "prompt": "Karena ada rasa sakit hebat, saya diperiksa di lembaga medis.",
+      "answer": "ひどい痛みがあるので、医療機関で見てもらった。",
+      "accepted": [
+        "ひどいいたみがあるので、いりょうきかんでみてもらった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 痛み (いたみ) = rasa sakit; 医療 (いりょう) = layanan medis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + [Kata Benda (bagian tubuh)] に + 痛み（いたみ／rasa sakit）が + ある。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "痛み",
+          "kana": "いたみ",
+          "meaning": "rasa sakit"
+        },
+        {
+          "kanji": "医療",
+          "kana": "いりょう",
+          "meaning": "layanan medis"
+        }
+      ]
+    },
+    {
+      "id": "b59-014",
+      "patternKey": "lesson-6",
+      "prompt": "Setelah makan makanan bergizi, sakitnya sedikit berkurang.",
+      "answer": "栄養のある食事をとって、痛みが少し和らいだ。",
+      "accepted": [
+        "えいようのあるしょくじをとって、いたみがすこしやわらいだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 栄養 (えいよう) = gizi; 痛み (いたみ) = rasa sakit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + [Kata Benda (bagian tubuh)] に + 痛み（いたみ／rasa sakit）が + ある。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "栄養",
+          "kana": "えいよう",
+          "meaning": "gizi"
+        },
+        {
+          "kanji": "痛み",
+          "kana": "いたみ",
+          "meaning": "rasa sakit"
+        }
+      ]
+    },
+    {
+      "id": "b59-015",
+      "patternKey": "lesson-7",
+      "prompt": "Saya menggunakan segala cara untuk menyampaikan perasaan kepada dia.",
+      "answer": "あらゆる方法を使って、彼に気持ちを伝えた。",
+      "accepted": [
+        "あらゆるほうほうをつかって、かれにきもちをつたえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: あらゆる = segala; 伝える (つたえる) = menyampaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (penyampai)] は + [Kata Benda (penerima)] に + [Kata Benda (isi/pesan)] を + 伝える（つたえる／menyampaikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "あらゆる",
+          "kana": "あらゆる",
+          "meaning": "segala"
+        },
+        {
+          "kanji": "伝える",
+          "kana": "つたえる",
+          "meaning": "menyampaikan"
+        }
+      ]
+    },
+    {
+      "id": "b59-016",
+      "patternKey": "lesson-7",
+      "prompt": "Saya menghafal nomor telepon lalu memberitahukannya kepada teman.",
+      "answer": "電話番号を暗記して、友達に伝えた。",
+      "accepted": [
+        "でんわばんごうをあんきして、ともだちにつたえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 暗記する (あんきする) = menghafal; 伝える (つたえる) = menyampaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (penyampai)] は + [Kata Benda (penerima)] に + [Kata Benda (isi/pesan)] を + 伝える（つたえる／menyampaikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "暗記する",
+          "kana": "あんきする",
+          "meaning": "menghafal"
+        },
+        {
+          "kanji": "伝える",
+          "kana": "つたえる",
+          "meaning": "menyampaikan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1563 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 56,
+  "title": "N3 Bunpou 6: Sikap, Konsesi, dan Prasyarat",
+  "summary": {
+    "questionCount": 45,
+    "byPattern": {
+      "nagara-mo": 5,
+      "you-to-shinai": 5,
+      "tsumori-de": 5,
+      "te-goran": 5,
+      "te-miseru": 5,
+      "nai-koto-ni-wa": 5,
+      "ni-shitemo": 5,
+      "to-shitemo": 5,
+      "te-bakari-iru": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "nagara-mo",
+      "label": "～ながらも",
+      "grammarIndex": 0,
+      "sourcePattern": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun ..."
+    },
+    {
+      "key": "you-to-shinai",
+      "label": "～ようとしない",
+      "grammarIndex": 1,
+      "sourcePattern": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan ..."
+    },
+    {
+      "key": "tsumori-de",
+      "label": "～つもりで／～つもりだった",
+      "grammarIndex": 2,
+      "sourcePattern": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai ..."
+    },
+    {
+      "key": "te-goran",
+      "label": "～てごらん",
+      "grammarIndex": 3,
+      "sourcePattern": "Kata Kerja bentuk-て + ごらん — cobalah ..."
+    },
+    {
+      "key": "te-miseru",
+      "label": "～てみせる",
+      "grammarIndex": 4,
+      "sourcePattern": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat)"
+    },
+    {
+      "key": "nai-koto-ni-wa",
+      "label": "～ないことには",
+      "grammarIndex": 5,
+      "sourcePattern": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak ..."
+    },
+    {
+      "key": "ni-shitemo",
+      "label": "～にしても",
+      "grammarIndex": 6,
+      "sourcePattern": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika ..."
+    },
+    {
+      "key": "to-shitemo",
+      "label": "～としても",
+      "grammarIndex": 7,
+      "sourcePattern": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya ..."
+    },
+    {
+      "key": "te-bakari-iru",
+      "label": "～てばかりいる",
+      "grammarIndex": 8,
+      "sourcePattern": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b56-001",
+      "patternKey": "nagara-mo",
+      "prompt": "Meskipun tinggal jauh dari stasiun, dia tetap bersepeda ke kantor setiap hari.",
+      "answer": "駅から遠いながらも、彼は毎日自転車で会社へ通っている。",
+      "accepted": [
+        "えきからとおいながらも、かれはまいにちじてんしゃでかいしゃへかよっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 通う (かよう) = pergi rutin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun .... [Kata Kerja bentuk-ます tanpa ます] + ながらも。[Kata Sifat-い] + ながらも。[Kata Benda／KS-な] + でありながらも。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "通う",
+          "kana": "かよう",
+          "meaning": "pergi rutin"
+        }
+      ]
+    },
+    {
+      "id": "b56-002",
+      "patternKey": "nagara-mo",
+      "prompt": "Meskipun masih pelajar, dia sudah membuka usaha kecil.",
+      "answer": "学生でありながらも、彼はもう小さな店を開いている。",
+      "accepted": [
+        "がくせいでありながらも、かれはもうちいさなみせをひらいている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学生 (がくせい) = pelajar; 店 (みせ) = toko."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun .... [Kata Kerja bentuk-ます tanpa ます] + ながらも。[Kata Sifat-い] + ながらも。[Kata Benda／KS-な] + でありながらも。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "pelajar"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        }
+      ]
+    },
+    {
+      "id": "b56-003",
+      "patternKey": "nagara-mo",
+      "prompt": "Meskipun harganya mahal, banyak orang tetap membelinya.",
+      "answer": "値段が高いながらも、たくさんの人が買っている。",
+      "accepted": [
+        "ねだんがたかいながらも、たくさんのひとがかっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 値段 (ねだん) = harga; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun .... [Kata Kerja bentuk-ます tanpa ます] + ながらも。[Kata Sifat-い] + ながらも。[Kata Benda／KS-な] + でありながらも。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b56-004",
+      "patternKey": "nagara-mo",
+      "prompt": "Meskipun hujan turun deras, pertandingan tetap berlanjut.",
+      "answer": "雨が激しく降りながらも、試合は続いた。",
+      "accepted": [
+        "あめがはげしくふりながらも、しあいはつづいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 激しい (はげしい) = deras; 続く (つづく) = berlanjut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun .... [Kata Kerja bentuk-ます tanpa ます] + ながらも。[Kata Sifat-い] + ながらも。[Kata Benda／KS-な] + でありながらも。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "激しい",
+          "kana": "はげしい",
+          "meaning": "deras"
+        },
+        {
+          "kanji": "続く",
+          "kana": "つづく",
+          "meaning": "berlanjut"
+        }
+      ]
+    },
+    {
+      "id": "b56-005",
+      "patternKey": "nagara-mo",
+      "prompt": "Meskipun masih pemula, dia aktif berbicara dalam bahasa Jepang.",
+      "answer": "初心者でありながらも、彼は積極的に日本語で話す。",
+      "accepted": [
+        "しょしんしゃでありながらも、かれはせっきょくてきににほんごではなす。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 初心者 (しょしんしゃ) = pemula; 積極的 (せっきょくてき) = aktif."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun .... [Kata Kerja bentuk-ます tanpa ます] + ながらも。[Kata Sifat-い] + ながらも。[Kata Benda／KS-な] + でありながらも。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "初心者",
+          "kana": "しょしんしゃ",
+          "meaning": "pemula"
+        },
+        {
+          "kanji": "積極的",
+          "kana": "せっきょくてき",
+          "meaning": "aktif"
+        }
+      ]
+    },
+    {
+      "id": "b56-006",
+      "patternKey": "you-to-shinai",
+      "prompt": "Adik tidak mau membereskan mainannya sendiri.",
+      "answer": "弟は自分のおもちゃを片付けようとしない。",
+      "accepted": [
+        "おとうとはじぶんのおもちゃをかたづけようとしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: おもちゃ = mainan; 片付ける (かたづける) = membereskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan .... [Kata Kerja bentuk volisional／kehendak] + としない。Contoh: 食べる → 食べよう + としない → 食べようとしない。Contoh lain: 読む → 読もうとしない。Bentuk lampau negatif: ～ようとしなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "おもちゃ",
+          "kana": "おもちゃ",
+          "meaning": "mainan"
+        },
+        {
+          "kanji": "片付ける",
+          "kana": "かたづける",
+          "meaning": "membereskan"
+        }
+      ]
+    },
+    {
+      "id": "b56-007",
+      "patternKey": "you-to-shinai",
+      "prompt": "Dia tidak mau mendengarkan nasihat orang tua.",
+      "answer": "彼は親のアドバイスを聞こうとしない。",
+      "accepted": [
+        "かれはおやのあどばいすをきこうとしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 親 (おや) = orang tua; アドバイス = nasihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan .... [Kata Kerja bentuk volisional／kehendak] + としない。Contoh: 食べる → 食べよう + としない → 食べようとしない。Contoh lain: 読む → 読もうとしない。Bentuk lampau negatif: ～ようとしなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "親",
+          "kana": "おや",
+          "meaning": "orang tua"
+        },
+        {
+          "kanji": "アドバイス",
+          "kana": "アドバイス",
+          "meaning": "nasihat"
+        }
+      ]
+    },
+    {
+      "id": "b56-008",
+      "patternKey": "you-to-shinai",
+      "prompt": "Meskipun hujan, kucing itu tidak mau masuk ke kandangnya.",
+      "answer": "猫は雨の日でも小屋に入ろうとしない。",
+      "accepted": [
+        "ねこはあめのひでもこやにはいろうとしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 猫 (ねこ) = kucing; 小屋 (こや) = kandang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan .... [Kata Kerja bentuk volisional／kehendak] + としない。Contoh: 食べる → 食べよう + としない → 食べようとしない。Contoh lain: 読む → 読もうとしない。Bentuk lampau negatif: ～ようとしなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "猫",
+          "kana": "ねこ",
+          "meaning": "kucing"
+        },
+        {
+          "kanji": "小屋",
+          "kana": "こや",
+          "meaning": "kandang"
+        }
+      ]
+    },
+    {
+      "id": "b56-009",
+      "patternKey": "you-to-shinai",
+      "prompt": "Tamu itu tidak mau mencoba makanan pedas.",
+      "answer": "お客さんは辛い料理を食べようとしない。",
+      "accepted": [
+        "おきゃくさんはからいりょうりをたべようとしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お客さん (おきゃくさん) = tamu; 辛い (からい) = pedas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan .... [Kata Kerja bentuk volisional／kehendak] + としない。Contoh: 食べる → 食べよう + としない → 食べようとしない。Contoh lain: 読む → 読もうとしない。Bentuk lampau negatif: ～ようとしなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お客さん",
+          "kana": "おきゃくさん",
+          "meaning": "tamu"
+        },
+        {
+          "kanji": "辛い",
+          "kana": "からい",
+          "meaning": "pedas"
+        }
+      ]
+    },
+    {
+      "id": "b56-010",
+      "patternKey": "you-to-shinai",
+      "prompt": "Segala macam sudah dijelaskan, tetapi dia tetap tidak mau mengerti.",
+      "answer": "いくら説明しても、彼は理解しようとしない。",
+      "accepted": [
+        "いくらせつめいしても、かれはりかいしようとしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 説明 (せつめい) = penjelasan; 理解 (りかい) = mengerti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kehendak + としない — tidak mau / enggan .... [Kata Kerja bentuk volisional／kehendak] + としない。Contoh: 食べる → 食べよう + としない → 食べようとしない。Contoh lain: 読む → 読もうとしない。Bentuk lampau negatif: ～ようとしなかった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "説明",
+          "kana": "せつめい",
+          "meaning": "penjelasan"
+        },
+        {
+          "kanji": "理解",
+          "kana": "りかい",
+          "meaning": "mengerti"
+        }
+      ]
+    },
+    {
+      "id": "b56-011",
+      "patternKey": "tsumori-de",
+      "prompt": "Saya mengira sudah mematikan AC, tetapi ternyata masih menyala.",
+      "answer": "エアコンを消したつもりだったが、まだついていた。",
+      "accepted": [
+        "えあこんをけしたつもりだったが、まだついていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エアコン = AC; 消す (けす) = mematikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai .... Mengira sudah melakukan: [Kata Kerja bentuk-た] + つもりだった。Bertindak dengan anggapan: [Kata Kerja bentuk-た] + つもりで + [tindakan]。Maksud sebagai sesuatu: [Kata Benda] + の + つもりで／つもりだった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "AC"
+        },
+        {
+          "kanji": "消す",
+          "kana": "けす",
+          "meaning": "mematikan"
+        }
+      ]
+    },
+    {
+      "id": "b56-012",
+      "patternKey": "tsumori-de",
+      "prompt": "Saya bermaksud menasihatinya dengan baik, tetapi dia marah.",
+      "answer": "親切のつもりで注意したが、相手は怒ってしまった。",
+      "accepted": [
+        "しんせつのつもりでちゅういしたが、あいてはおこってしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 親切 (しんせつ) = kebaikan; 注意 (ちゅうい) = menasihati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai .... Mengira sudah melakukan: [Kata Kerja bentuk-た] + つもりだった。Bertindak dengan anggapan: [Kata Kerja bentuk-た] + つもりで + [tindakan]。Maksud sebagai sesuatu: [Kata Benda] + の + つもりで／つもりだった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "親切",
+          "kana": "しんせつ",
+          "meaning": "kebaikan"
+        },
+        {
+          "kanji": "注意",
+          "kana": "ちゅうい",
+          "meaning": "menasihati"
+        }
+      ]
+    },
+    {
+      "id": "b56-013",
+      "patternKey": "tsumori-de",
+      "prompt": "Saya mengira sudah mengunci pintu, tetapi pintunya masih terbuka.",
+      "answer": "ドアの鍵をかけたつもりだったが、開いていた。",
+      "accepted": [
+        "どあのかぎをかけたつもりだったが、あいていた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍵 (かぎ) = kunci; 開く (あく) = terbuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai .... Mengira sudah melakukan: [Kata Kerja bentuk-た] + つもりだった。Bertindak dengan anggapan: [Kata Kerja bentuk-た] + つもりで + [tindakan]。Maksud sebagai sesuatu: [Kata Benda] + の + つもりで／つもりだった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "開く",
+          "kana": "あく",
+          "meaning": "terbuka"
+        }
+      ]
+    },
+    {
+      "id": "b56-014",
+      "patternKey": "tsumori-de",
+      "prompt": "Saya mengira sudah menyerahkan laporan, tetapi lupa membawanya.",
+      "answer": "レポートを出したつもりだったが、家に忘れてきた。",
+      "accepted": [
+        "れぽーとをだしたつもりだったが、いえにわすれてきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レポート = laporan; 忘れる (わすれる) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai .... Mengira sudah melakukan: [Kata Kerja bentuk-た] + つもりだった。Bertindak dengan anggapan: [Kata Kerja bentuk-た] + つもりで + [tindakan]。Maksud sebagai sesuatu: [Kata Benda] + の + つもりで／つもりだった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "忘れる",
+          "kana": "わすれる",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b56-015",
+      "patternKey": "tsumori-de",
+      "prompt": "Saya membeli bunga dengan anggapan sebagai kejutan untuk ibu.",
+      "answer": "母へのサプライズのつもりで、花を買った。",
+      "accepted": [
+        "ははへのさぷらいずのつもりで、はなをかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 花 (はな) = bunga; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai .... Mengira sudah melakukan: [Kata Kerja bentuk-た] + つもりだった。Bertindak dengan anggapan: [Kata Kerja bentuk-た] + つもりで + [tindakan]。Maksud sebagai sesuatu: [Kata Benda] + の + つもりで／つもりだった。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "花",
+          "kana": "はな",
+          "meaning": "bunga"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b56-016",
+      "patternKey": "te-goran",
+      "prompt": "Coba tulis namamu di sini.",
+      "answer": "ここに名前を書いてごらん。",
+      "accepted": [
+        "ここになまえをかいてごらん。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 名前 (なまえ) = nama; 書く (かく) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ごらん — cobalah .... [Kata Kerja bentuk-て] + ごらん。Bentuk yang lebih tegas: ～てごらんなさい（lebih bernada perintah; sering digunakan oleh orang yang lebih tua/atasan kepada yang lebih muda/bawahan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        },
+        {
+          "kanji": "書く",
+          "kana": "かく",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b56-017",
+      "patternKey": "te-goran",
+      "prompt": "Coba telepon dia sekarang.",
+      "answer": "今すぐ彼に電話してごらん。",
+      "accepted": [
+        "いますぐかれにでんわしてごらん。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電話 (でんわ) = telepon; 今 (いま) = sekarang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ごらん — cobalah .... [Kata Kerja bentuk-て] + ごらん。Bentuk yang lebih tegas: ～てごらんなさい（lebih bernada perintah; sering digunakan oleh orang yang lebih tua/atasan kepada yang lebih muda/bawahan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        }
+      ]
+    },
+    {
+      "id": "b56-018",
+      "patternKey": "te-goran",
+      "prompt": "Kalau bingung, coba tanyakan pada guru.",
+      "answer": "困ったら、先生に聞いてごらん。",
+      "accepted": [
+        "こまったら、せんせいにきいてごらん。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先生 (せんせい) = guru; 聞く (きく) = bertanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ごらん — cobalah .... [Kata Kerja bentuk-て] + ごらん。Bentuk yang lebih tegas: ～てごらんなさい（lebih bernada perintah; sering digunakan oleh orang yang lebih tua/atasan kepada yang lebih muda/bawahan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "聞く",
+          "kana": "きく",
+          "meaning": "bertanya"
+        }
+      ]
+    },
+    {
+      "id": "b56-019",
+      "patternKey": "te-goran",
+      "prompt": "Coba buka jendela ini, pasti sejuk.",
+      "answer": "この窓を開けてごらん。きっと涼しいよ。",
+      "accepted": [
+        "このまどをあけてごらん。きっとすずしいよ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓 (まど) = jendela; 涼しい (すずしい) = sejuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ごらん — cobalah .... [Kata Kerja bentuk-て] + ごらん。Bentuk yang lebih tegas: ～てごらんなさい（lebih bernada perintah; sering digunakan oleh orang yang lebih tua/atasan kepada yang lebih muda/bawahan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "涼しい",
+          "kana": "すずしい",
+          "meaning": "sejuk"
+        }
+      ]
+    },
+    {
+      "id": "b56-020",
+      "patternKey": "te-goran",
+      "prompt": "Coba baca kalimat ini dengan suara keras.",
+      "answer": "この文を声に出して読んでごらん。",
+      "accepted": [
+        "このぶんをこえにだしてよんでごらん。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 文 (ぶん) = kalimat; 声 (こえ) = suara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ごらん — cobalah .... [Kata Kerja bentuk-て] + ごらん。Bentuk yang lebih tegas: ～てごらんなさい（lebih bernada perintah; sering digunakan oleh orang yang lebih tua/atasan kepada yang lebih muda/bawahan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "文",
+          "kana": "ぶん",
+          "meaning": "kalimat"
+        },
+        {
+          "kanji": "声",
+          "kana": "こえ",
+          "meaning": "suara"
+        }
+      ]
+    },
+    {
+      "id": "b56-021",
+      "patternKey": "te-miseru",
+      "prompt": "Saya pasti akan memenangkan lomba maraton itu.",
+      "answer": "私はあのマラソン大会で必ず優勝してみせる。",
+      "accepted": [
+        "わたしはあのまらそんたいかいでかならずゆうしょうしてみせる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大会 (たいかい) = lomba; 優勝 (ゆうしょう) = juara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat). [Kata Kerja bentuk-て] + みせる。Makna demonstrasi: 書く → 書いてみせる (memperlihatkan dengan menulis).Makna tekad: 合格する → 合格してみせる (pasti akan lulus; akan kubuktikan).Bentuk lampau: ～てみせた／～てみせました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大会",
+          "kana": "たいかい",
+          "meaning": "lomba"
+        },
+        {
+          "kanji": "優勝",
+          "kana": "ゆうしょう",
+          "meaning": "juara"
+        }
+      ]
+    },
+    {
+      "id": "b56-022",
+      "patternKey": "te-miseru",
+      "prompt": "Saya akan menyelesaikan pekerjaan ini sebelum libur apa pun yang terjadi.",
+      "answer": "どんなに時間がなくても、この仕事は休みまでに終わらせてみせる。",
+      "accepted": [
+        "どんなにじかんがなくても、このしごとはやすみまでにおわらせてみせる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時間 (じかん) = waktu; 終わらせる (おわらせる) = menyelesaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat). [Kata Kerja bentuk-て] + みせる。Makna demonstrasi: 書く → 書いてみせる (memperlihatkan dengan menulis).Makna tekad: 合格する → 合格してみせる (pasti akan lulus; akan kubuktikan).Bentuk lampau: ～てみせた／～てみせました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "kanji": "終わらせる",
+          "kana": "おわらせる",
+          "meaning": "menyelesaikan"
+        }
+      ]
+    },
+    {
+      "id": "b56-023",
+      "patternKey": "te-miseru",
+      "prompt": "Dia bermain gitar di depan semua orang untuk memperlihatkannya.",
+      "answer": "彼はみんなの前でギターを弾いてみせた。",
+      "accepted": [
+        "かれはみんなのまえでぎたーをひいてみせた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ギター = gitar; 弾く (ひく) = bermain (alat musik)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat). [Kata Kerja bentuk-て] + みせる。Makna demonstrasi: 書く → 書いてみせる (memperlihatkan dengan menulis).Makna tekad: 合格する → 合格してみせる (pasti akan lulus; akan kubuktikan).Bentuk lampau: ～てみせた／～てみせました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ギター",
+          "kana": "ギター",
+          "meaning": "gitar"
+        },
+        {
+          "kanji": "弾く",
+          "kana": "ひく",
+          "meaning": "bermain (alat musik)"
+        }
+      ]
+    },
+    {
+      "id": "b56-024",
+      "patternKey": "te-miseru",
+      "prompt": "Saya pasti akan membesarkan toko keluarga ini.",
+      "answer": "この家族の店を、必ず大きくしてみせる。",
+      "accepted": [
+        "このかぞくのみせを、かならずおおきくしてみせる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家族 (かぞく) = keluarga; 店 (みせ) = toko."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat). [Kata Kerja bentuk-て] + みせる。Makna demonstrasi: 書く → 書いてみせる (memperlihatkan dengan menulis).Makna tekad: 合格する → 合格してみせる (pasti akan lulus; akan kubuktikan).Bentuk lampau: ～てみせた／～てみせました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        }
+      ]
+    },
+    {
+      "id": "b56-025",
+      "patternKey": "te-miseru",
+      "prompt": "Apa pun yang dikatakan orang, saya akan mewujudkan impian saya.",
+      "answer": "周りに何を言われても、自分の夢を必ず実現してみせる。",
+      "accepted": [
+        "まわりになにをいわれても、じぶんのゆめをかならずじつげんしてみせる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夢 (ゆめ) = impian; 実現 (じつげん) = mewujudkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat). [Kata Kerja bentuk-て] + みせる。Makna demonstrasi: 書く → 書いてみせる (memperlihatkan dengan menulis).Makna tekad: 合格する → 合格してみせる (pasti akan lulus; akan kubuktikan).Bentuk lampau: ～てみせた／～てみせました。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夢",
+          "kana": "ゆめ",
+          "meaning": "impian"
+        },
+        {
+          "kanji": "実現",
+          "kana": "じつげん",
+          "meaning": "mewujudkan"
+        }
+      ]
+    },
+    {
+      "id": "b56-026",
+      "patternKey": "nai-koto-ni-wa",
+      "prompt": "Kalau belum membaca sampai akhir, tidak tahu apakah ceritanya menarik.",
+      "answer": "最後まで読んでみないことには、面白いかどうかわからない。",
+      "accepted": [
+        "さいごまでよんでみないことには、おもしろいかどうかわからない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 最後 (さいご) = akhir; 面白い (おもしろい) = menarik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak .... [Kata Kerja bentuk-ない] + ことには + [hasil negatif].Contoh: 見てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、分からない（わからない／tidak akan tahu atau bisa memastikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "最後",
+          "kana": "さいご",
+          "meaning": "akhir"
+        },
+        {
+          "kanji": "面白い",
+          "kana": "おもしろい",
+          "meaning": "menarik"
+        }
+      ]
+    },
+    {
+      "id": "b56-027",
+      "patternKey": "nai-koto-ni-wa",
+      "prompt": "Kalau belum tinggal di sana, tidak akan mengerti kenyamanan kota itu.",
+      "answer": "一度住んでみないことには、その町の良さはわからない。",
+      "accepted": [
+        "いちどすんでみないことには、そのまちのよさはわからない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一度 (いちど) = sekali; 町 (まち) = kota."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak .... [Kata Kerja bentuk-ない] + ことには + [hasil negatif].Contoh: 見てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、分からない（わからない／tidak akan tahu atau bisa memastikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一度",
+          "kana": "いちど",
+          "meaning": "sekali"
+        },
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        }
+      ]
+    },
+    {
+      "id": "b56-028",
+      "patternKey": "nai-koto-ni-wa",
+      "prompt": "Kalau belum mencoba sendiri, tidak tahu seberapa sulit pekerjaan itu.",
+      "answer": "自分でやってみないことには、この仕事の大変さはわからない。",
+      "accepted": [
+        "じぶんでやってみないことには、このしごとのたいへんさはわからない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大変さ (たいへんさ) = kesulitan; 仕事 (しごと) = pekerjaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak .... [Kata Kerja bentuk-ない] + ことには + [hasil negatif].Contoh: 見てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、分からない（わからない／tidak akan tahu atau bisa memastikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大変さ",
+          "kana": "たいへんさ",
+          "meaning": "kesulitan"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        }
+      ]
+    },
+    {
+      "id": "b56-029",
+      "patternKey": "nai-koto-ni-wa",
+      "prompt": "Kalau belum bertanya kepada orang yang bersangkutan, tidak bisa memastikan tanggalnya.",
+      "answer": "担当の人に聞いてみないことには、日付ははっきりしない。",
+      "accepted": [
+        "たんとうのひとにきいてみないことには、ひづけははっきりしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 担当 (たんとう) = penanggung jawab; 日付 (ひづけ) = tanggal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak .... [Kata Kerja bentuk-ない] + ことには + [hasil negatif].Contoh: 見てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、分からない（わからない／tidak akan tahu atau bisa memastikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "担当",
+          "kana": "たんとう",
+          "meaning": "penanggung jawab"
+        },
+        {
+          "kanji": "日付",
+          "kana": "ひづけ",
+          "meaning": "tanggal"
+        }
+      ]
+    },
+    {
+      "id": "b56-030",
+      "patternKey": "nai-koto-ni-wa",
+      "prompt": "Kalau belum melihat lokasi, tidak bisa memutuskan apakah akan membeli rumah.",
+      "answer": "家を実際に見ないことには、買うかどうか決められない。",
+      "accepted": [
+        "いえをじっさいにみないことには、かうかどうかきめられない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家 (いえ) = rumah; 決める (きめる) = memutuskan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-ない + ことには ... ない — tanpa ... tidak .... [Kata Kerja bentuk-ない] + ことには + [hasil negatif].Contoh: 見てみない（みてみない／sebelum mencoba melihat atau memeriksa）ことには、分からない（わからない／tidak akan tahu atau bisa memastikan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "決める",
+          "kana": "きめる",
+          "meaning": "memutuskan"
+        }
+      ]
+    },
+    {
+      "id": "b56-031",
+      "patternKey": "ni-shitemo",
+      "prompt": "Sekalipun lewat telepon atau email, sebaiknya membalas dengan cepat.",
+      "answer": "電話にしても、メールにしても、返事は早くしたほうがいい。",
+      "accepted": [
+        "でんわにしても、めーるにしても、へんじははやくしたほうがいい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電話 (でんわ) = telepon; 返事 (へんじ) = balasan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika .... [Kata Kerja bentuk biasa] + にしても。[Kata Sifat-い bentuk biasa] + にしても。[Kata Benda] + にしても。Gunakan pola ini untuk mengakui suatu keadaan atau kemungkinan, lalu menyatakan bahwa penilaian berikutnya tetap berlaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "返事",
+          "kana": "へんじ",
+          "meaning": "balasan"
+        }
+      ]
+    },
+    {
+      "id": "b56-032",
+      "patternKey": "ni-shitemo",
+      "prompt": "Sekalipun masih belum berpengalaman, sebaiknya jangan takut mencoba.",
+      "answer": "経験が浅いにしても、挑戦する前にあきらめるべきではない。",
+      "accepted": [
+        "けいけんがあさいにしても、ちょうせんするまえにあきらめるべきではない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 経験 (けいけん) = pengalaman; 挑戦 (ちょうせん) = mencoba."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika .... [Kata Kerja bentuk biasa] + にしても。[Kata Sifat-い bentuk biasa] + にしても。[Kata Benda] + にしても。Gunakan pola ini untuk mengakui suatu keadaan atau kemungkinan, lalu menyatakan bahwa penilaian berikutnya tetap berlaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "経験",
+          "kana": "けいけん",
+          "meaning": "pengalaman"
+        },
+        {
+          "kanji": "挑戦",
+          "kana": "ちょうせん",
+          "meaning": "mencoba"
+        }
+      ]
+    },
+    {
+      "id": "b56-033",
+      "patternKey": "ni-shitemo",
+      "prompt": "Sekalipun itu kesalahan kecil, tetap sebaiknya minta maaf.",
+      "answer": "小さなミスにしても、謝るべきだ。",
+      "accepted": [
+        "ちいさなみすにしても、あやまるべきだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ミス = kesalahan; 謝る (あやまる) = minta maaf."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika .... [Kata Kerja bentuk biasa] + にしても。[Kata Sifat-い bentuk biasa] + にしても。[Kata Benda] + にしても。Gunakan pola ini untuk mengakui suatu keadaan atau kemungkinan, lalu menyatakan bahwa penilaian berikutnya tetap berlaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ミス",
+          "kana": "ミス",
+          "meaning": "kesalahan"
+        },
+        {
+          "kanji": "謝る",
+          "kana": "あやまる",
+          "meaning": "minta maaf"
+        }
+      ]
+    },
+    {
+      "id": "b56-034",
+      "patternKey": "ni-shitemo",
+      "prompt": "Sekalipun sedang di luar negeri, dia tetap mencari masakan Indonesia.",
+      "answer": "海外にいるにしても、インドネシアの料理が恋しくなる。",
+      "accepted": [
+        "かいがいにいるにしても、いんどねしあのりょうりがこいしくなる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 海外 (かいがい) = luar negeri; 恋しい (こいしい) = rindu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika .... [Kata Kerja bentuk biasa] + にしても。[Kata Sifat-い bentuk biasa] + にしても。[Kata Benda] + にしても。Gunakan pola ini untuk mengakui suatu keadaan atau kemungkinan, lalu menyatakan bahwa penilaian berikutnya tetap berlaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "恋しい",
+          "kana": "こいしい",
+          "meaning": "rindu"
+        }
+      ]
+    },
+    {
+      "id": "b56-035",
+      "patternKey": "ni-shitemo",
+      "prompt": "Sekalipun latihan berat, jangan sampai melupakan istirahat.",
+      "answer": "練習が大変にしても、休むことを忘れてはいけない。",
+      "accepted": [
+        "れんしゅうがたいへんにしても、やすむことをわすれてはいけない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 練習 (れんしゅう) = latihan; 忘れる (わすれる) = melupakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika .... [Kata Kerja bentuk biasa] + にしても。[Kata Sifat-い bentuk biasa] + にしても。[Kata Benda] + にしても。Gunakan pola ini untuk mengakui suatu keadaan atau kemungkinan, lalu menyatakan bahwa penilaian berikutnya tetap berlaku."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "練習",
+          "kana": "れんしゅう",
+          "meaning": "latihan"
+        },
+        {
+          "kanji": "忘れる",
+          "kana": "わすれる",
+          "meaning": "melupakan"
+        }
+      ]
+    },
+    {
+      "id": "b56-036",
+      "patternKey": "to-shitemo",
+      "prompt": "Sekalipun gajinya naik, saya tidak ingin bekerja di perusahaan ini.",
+      "answer": "たとえ給料が上がるとしても、この会社では働きたくない。",
+      "accepted": [
+        "たとえきゅうりょうがあがるとしても、このかいしゃではたらきたくない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 給料 (きゅうりょう) = gaji; 働く (はたらく) = bekerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya .... Kata Kerja／Kata Sifat-い: [bentuk biasa] + としても。Kata Benda／KS-な: [bentuk だ] + としても。Penekanan: たとえ／仮に + [kalimat] + としても。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "給料",
+          "kana": "きゅうりょう",
+          "meaning": "gaji"
+        },
+        {
+          "kanji": "働く",
+          "kana": "はたらく",
+          "meaning": "bekerja"
+        }
+      ]
+    },
+    {
+      "id": "b56-037",
+      "patternKey": "to-shitemo",
+      "prompt": "Sekalipun dia menolak, saya berniat melanjutkan rencana ini.",
+      "answer": "彼が反対だとしても、私はこの計画を進めるつもりだ。",
+      "accepted": [
+        "かれがはんたいだとしても、わたしはこのけいかくをすすめるつもりだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 反対 (はんたい) = menolak; 計画 (けいかく) = rencana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya .... Kata Kerja／Kata Sifat-い: [bentuk biasa] + としても。Kata Benda／KS-な: [bentuk だ] + としても。Penekanan: たとえ／仮に + [kalimat] + としても。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "反対",
+          "kana": "はんたい",
+          "meaning": "menolak"
+        },
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        }
+      ]
+    },
+    {
+      "id": "b56-038",
+      "patternKey": "to-shitemo",
+      "prompt": "Sekalipun ini toko murah, kalau rasanya tidak enak saya tidak akan pergi lagi.",
+      "answer": "安い店だとしても、味が悪ければ二度と行かない。",
+      "accepted": [
+        "やすいみせだとしても、あじがわるければにどといかない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 味 (あじ) = rasa; 二度と (にどと) = tidak akan lagi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya .... Kata Kerja／Kata Sifat-い: [bentuk biasa] + としても。Kata Benda／KS-な: [bentuk だ] + としても。Penekanan: たとえ／仮に + [kalimat] + としても。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "味",
+          "kana": "あじ",
+          "meaning": "rasa"
+        },
+        {
+          "kanji": "二度と",
+          "kana": "にどと",
+          "meaning": "tidak akan lagi"
+        }
+      ]
+    },
+    {
+      "id": "b56-039",
+      "patternKey": "to-shitemo",
+      "prompt": "Sekalipun hari libur, saya bangun pada jam yang sama seperti biasa.",
+      "answer": "休みだとしても、朝はいつもと同じ時間に起きる。",
+      "accepted": [
+        "やすみだとしても、あさはいつもとおなじじかんにおきる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休み (やすみ) = libur; 同じ (おなじ) = sama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya .... Kata Kerja／Kata Sifat-い: [bentuk biasa] + としても。Kata Benda／KS-な: [bentuk だ] + としても。Penekanan: たとえ／仮に + [kalimat] + としても。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        },
+        {
+          "kanji": "同じ",
+          "kana": "おなじ",
+          "meaning": "sama"
+        }
+      ]
+    },
+    {
+      "id": "b56-040",
+      "patternKey": "to-shitemo",
+      "prompt": "Sekalipun akan gagal, saya ingin mencoba sekali.",
+      "answer": "たとえ失敗するとしても、一度は挑戦したい。",
+      "accepted": [
+        "たとえしっぱいするとしても、いちどはちょうせんしたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 失敗 (しっぱい) = gagal; 挑戦 (ちょうせん) = mencoba."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya .... Kata Kerja／Kata Sifat-い: [bentuk biasa] + としても。Kata Benda／KS-な: [bentuk だ] + としても。Penekanan: たとえ／仮に + [kalimat] + としても。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "失敗",
+          "kana": "しっぱい",
+          "meaning": "gagal"
+        },
+        {
+          "kanji": "挑戦",
+          "kana": "ちょうせん",
+          "meaning": "mencoba"
+        }
+      ]
+    },
+    {
+      "id": "b56-041",
+      "patternKey": "te-bakari-iru",
+      "prompt": "Dia terus-menerus hanya melihat ponsel sepanjang hari.",
+      "answer": "彼は一日中スマホを見てばかりいる。",
+      "accepted": [
+        "かれはいちにちじゅうすまほをみてばかりいる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一日中 (いちにちじゅう) = sepanjang hari; スマホ = ponsel."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya .... [Kata Kerja bentuk-て] + ばかりいる。Bentuk lampau: [Kata Kerja bentuk-て] + ばかりいた。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一日中",
+          "kana": "いちにちじゅう",
+          "meaning": "sepanjang hari"
+        },
+        {
+          "kanji": "スマホ",
+          "kana": "スマホ",
+          "meaning": "ponsel"
+        }
+      ]
+    },
+    {
+      "id": "b56-042",
+      "patternKey": "te-bakari-iru",
+      "prompt": "Adik perempuan saya terus-menerus menonton TV dan tidak belajar.",
+      "answer": "妹はテレビを見てばかりいて、勉強しない。",
+      "accepted": [
+        "いもうとはてれびをみてばかりいて、べんきょうしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya .... [Kata Kerja bentuk-て] + ばかりいる。Bentuk lampau: [Kata Kerja bentuk-て] + ばかりいた。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b56-043",
+      "patternKey": "te-bakari-iru",
+      "prompt": "Akhir pekan dia hanya tidur di sofa terus dan tidak keluar rumah.",
+      "answer": "週末はソファで寝てばかりいて、外へ出ない。",
+      "accepted": [
+        "しゅうまつはそふぁでねてばかりいて、そとへでない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ソファ = sofa; 外 (そと) = luar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya .... [Kata Kerja bentuk-て] + ばかりいる。Bentuk lampau: [Kata Kerja bentuk-て] + ばかりいた。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ソファ",
+          "kana": "ソファ",
+          "meaning": "sofa"
+        },
+        {
+          "kanji": "外",
+          "kana": "そと",
+          "meaning": "luar"
+        }
+      ]
+    },
+    {
+      "id": "b56-044",
+      "patternKey": "te-bakari-iru",
+      "prompt": "Anjing ini terus-menerus menggonggong ribut.",
+      "answer": "この犬はうるさく吠えてばかりいる。",
+      "accepted": [
+        "このいぬはうるさくほえてばかりいる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 犬 (いぬ) = anjing; 吠える (ほえる) = menggonggong."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya .... [Kata Kerja bentuk-て] + ばかりいる。Bentuk lampau: [Kata Kerja bentuk-て] + ばかりいた。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "吠える",
+          "kana": "ほえる",
+          "meaning": "menggonggong"
+        }
+      ]
+    },
+    {
+      "id": "b56-045",
+      "patternKey": "te-bakari-iru",
+      "prompt": "Dia terus-menerus minum alkohol dan tidak berolahraga.",
+      "answer": "彼はお酒を飲んでばかりいて、運動をしない。",
+      "accepted": [
+        "かれはおさけをのんでばかりいて、うんどうをしない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お酒 (おさけ) = alkohol; 運動 (うんどう) = olahraga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk-て + ばかりいる — terus-menerus hanya .... [Kata Kerja bentuk-て] + ばかりいる。Bentuk lampau: [Kata Kerja bentuk-て] + ばかりいた。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お酒",
+          "kana": "おさけ",
+          "meaning": "alkohol"
+        },
+        {
+          "kanji": "運動",
+          "kana": "うんどう",
+          "meaning": "olahraga"
+        }
+      ]
+    }
+  ]
+}

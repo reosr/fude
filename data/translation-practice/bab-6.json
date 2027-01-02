@@ -1,0 +1,1304 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 6,
+  "title": "Kegiatan dan Objek",
+  "summary": {
+    "questionCount": 35,
+    "byPattern": {
+      "n-o-vmasu": 5,
+      "n-o-shimasu": 5,
+      "tempat-de-vmasu": 5,
+      "masen-ka": 5,
+      "mashou": 5,
+      "sorekara": 5,
+      "tanya-mo-negatif": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "n-o-vmasu",
+      "label": "N を Vます／何をしますか",
+      "grammarIndex": 0,
+      "sourcePattern": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?"
+    },
+    {
+      "key": "n-o-shimasu",
+      "label": "N を します",
+      "grammarIndex": 1,
+      "sourcePattern": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan"
+    },
+    {
+      "key": "tempat-de-vmasu",
+      "label": "Tempat で Vます",
+      "grammarIndex": 2,
+      "sourcePattern": "Tempat で Vます — Melakukan kegiatan di suatu tempat"
+    },
+    {
+      "key": "masen-ka",
+      "label": "Vませんか",
+      "grammarIndex": 3,
+      "sourcePattern": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?"
+    },
+    {
+      "key": "mashou",
+      "label": "Vましょう",
+      "grammarIndex": 4,
+      "sourcePattern": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo ..."
+    },
+    {
+      "key": "sorekara",
+      "label": "それから",
+      "grammarIndex": 5,
+      "sourcePattern": "それから（mengurutkan kegiatan） — Setelah itu / kemudian"
+    },
+    {
+      "key": "tanya-mo-negatif",
+      "label": "Kata tanya + も + predikat negatif",
+      "grammarIndex": 6,
+      "sourcePattern": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b6-001",
+      "patternKey": "n-o-vmasu",
+      "prompt": "Saya minum teh setiap pagi.",
+      "answer": "毎朝お茶を飲みます。",
+      "accepted": [
+        "まいあさおちゃをのみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎朝 (まいあさ) = setiap pagi; お茶 (おちゃ) = teh; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?. [Objek langsung] + を + [kata kerja transitif bentuk ます]。Pertanyaan: [Orang/topik] + は + 何を + しますか。を ditulis を dan dibaca o sebagai partikel objek."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎朝",
+          "kana": "まいあさ",
+          "meaning": "setiap pagi"
+        },
+        {
+          "kanji": "お茶",
+          "kana": "おちゃ",
+          "meaning": "teh"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b6-002",
+      "patternKey": "n-o-vmasu",
+      "prompt": "Ayah membaca koran.",
+      "answer": "父は新聞を読みます。",
+      "accepted": [
+        "ちちはしんぶんをよみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 新聞 (しんぶん) = koran; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?. [Objek langsung] + を + [kata kerja transitif bentuk ます]。Pertanyaan: [Orang/topik] + は + 何を + しますか。を ditulis を dan dibaca o sebagai partikel objek."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "新聞",
+          "kana": "しんぶん",
+          "meaning": "koran"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b6-003",
+      "patternKey": "n-o-vmasu",
+      "prompt": "Kakak perempuan saya membeli sayur.",
+      "answer": "姉は野菜を買います。",
+      "accepted": [
+        "あねはやさいをかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 野菜 (やさい) = sayur; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?. [Objek langsung] + を + [kata kerja transitif bentuk ます]。Pertanyaan: [Orang/topik] + は + 何を + しますか。を ditulis を dan dibaca o sebagai partikel objek."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "野菜",
+          "kana": "やさい",
+          "meaning": "sayur"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b6-004",
+      "patternKey": "n-o-vmasu",
+      "prompt": "Apa yang dilakukan adik perempuanmu?",
+      "answer": "妹さんは何をしますか。",
+      "accepted": [
+        "いもうとさんはなにをしますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹さん (いもうとさん) = adik perempuan (orang lain); 何 (なに) = apa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?. [Objek langsung] + を + [kata kerja transitif bentuk ます]。Pertanyaan: [Orang/topik] + は + 何を + しますか。を ditulis を dan dibaca o sebagai partikel objek."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹さん",
+          "kana": "いもうとさん",
+          "meaning": "adik perempuan (orang lain)"
+        },
+        {
+          "kanji": "何",
+          "kana": "なに",
+          "meaning": "apa"
+        }
+      ]
+    },
+    {
+      "id": "b6-005",
+      "patternKey": "n-o-vmasu",
+      "prompt": "Saya makan ikan dan sayur.",
+      "answer": "魚と野菜を食べます。",
+      "accepted": [
+        "さかなとやさいをたべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 魚 (さかな) = ikan; 野菜 (やさい) = sayur; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?. [Objek langsung] + を + [kata kerja transitif bentuk ます]。Pertanyaan: [Orang/topik] + は + 何を + しますか。を ditulis を dan dibaca o sebagai partikel objek."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "魚",
+          "kana": "さかな",
+          "meaning": "ikan"
+        },
+        {
+          "kanji": "野菜",
+          "kana": "やさい",
+          "meaning": "sayur"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b6-006",
+      "patternKey": "n-o-shimasu",
+      "prompt": "Minggu depan saya berenang bersama kakak.",
+      "answer": "来週、姉と水泳をします。",
+      "accepted": [
+        "らいしゅう、あねとすいえいをします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 姉 (あね) = kakak perempuan; 水泳 (すいえい) = renang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan. [Kata benda yang menyatakan kegiatan/aktivitas] + を + します。Untuk kegiatan lampau: [N] + を + しました。Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "水泳",
+          "kana": "すいえい",
+          "meaning": "renang"
+        }
+      ]
+    },
+    {
+      "id": "b6-007",
+      "patternKey": "n-o-shimasu",
+      "prompt": "Setiap hari Sabtu saya bermain bulu tangkis.",
+      "answer": "土曜日にバドミントンをします。",
+      "accepted": [
+        "どようびにばどみんとんをします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 土曜日 (どようび) = hari Sabtu; バドミントン = bulu tangkis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan. [Kata benda yang menyatakan kegiatan/aktivitas] + を + します。Untuk kegiatan lampau: [N] + を + しました。Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "土曜日",
+          "kana": "どようび",
+          "meaning": "hari Sabtu"
+        },
+        {
+          "kanji": "バドミントン",
+          "kana": "バドミントン",
+          "meaning": "bulu tangkis"
+        }
+      ]
+    },
+    {
+      "id": "b6-008",
+      "patternKey": "n-o-shimasu",
+      "prompt": "Kemarin saya mengadakan pesta.",
+      "answer": "昨日、パーティーをしました。",
+      "accepted": [
+        "きのう、ぱーてぃーをしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; パーティー = pesta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan. [Kata benda yang menyatakan kegiatan/aktivitas] + を + します。Untuk kegiatan lampau: [N] + を + しました。Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        }
+      ]
+    },
+    {
+      "id": "b6-009",
+      "patternKey": "n-o-shimasu",
+      "prompt": "Saya kadang berkaraoke.",
+      "answer": "時々カラオケをします。",
+      "accepted": [
+        "ときどきからおけをします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時々 (ときどき) = kadang-kadang; カラオケ = karaoke."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan. [Kata benda yang menyatakan kegiatan/aktivitas] + を + します。Untuk kegiatan lampau: [N] + を + しました。Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時々",
+          "kana": "ときどき",
+          "meaning": "kadang-kadang"
+        },
+        {
+          "kanji": "カラオケ",
+          "kana": "カラオケ",
+          "meaning": "karaoke"
+        }
+      ]
+    },
+    {
+      "id": "b6-010",
+      "patternKey": "n-o-shimasu",
+      "prompt": "Adik laki-laki saya bermain bisbol setiap hari.",
+      "answer": "弟は毎日野球をします。",
+      "accepted": [
+        "おとうとはまいにちやきゅうをします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 毎日 (まいにち) = setiap hari; 野球 (やきゅう) = bisbol."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan. [Kata benda yang menyatakan kegiatan/aktivitas] + を + します。Untuk kegiatan lampau: [N] + を + しました。Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "野球",
+          "kana": "やきゅう",
+          "meaning": "bisbol"
+        }
+      ]
+    },
+    {
+      "id": "b6-011",
+      "patternKey": "tempat-de-vmasu",
+      "prompt": "Saya membeli buku di toko itu.",
+      "answer": "あの店で本を買います。",
+      "accepted": [
+        "あのみせでほんをかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 本 (ほん) = buku; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat で Vます — Melakukan kegiatan di suatu tempat. (Orang/topik, jika disebut) + は + [tempat berlangsungnya aktivitas] + で + (objek, jika ada) + を + [kata kerja aktivitas]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b6-012",
+      "patternKey": "tempat-de-vmasu",
+      "prompt": "Ibu memasak di dapur.",
+      "answer": "母は台所で料理をします。",
+      "accepted": [
+        "はははだいどころでりょうりをします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 台所 (だいどころ) = dapur; 料理 (りょうり) = masakan/memasak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat で Vます — Melakukan kegiatan di suatu tempat. (Orang/topik, jika disebut) + は + [tempat berlangsungnya aktivitas] + で + (objek, jika ada) + を + [kata kerja aktivitas]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan/memasak"
+        }
+      ]
+    },
+    {
+      "id": "b6-013",
+      "patternKey": "tempat-de-vmasu",
+      "prompt": "Saya bertemu teman di stasiun.",
+      "answer": "駅で友達に会います。",
+      "accepted": [
+        "えきでともだちにあいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 友達 (ともだち) = teman; 会います (あいます) = bertemu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat で Vます — Melakukan kegiatan di suatu tempat. (Orang/topik, jika disebut) + は + [tempat berlangsungnya aktivitas] + で + (objek, jika ada) + を + [kata kerja aktivitas]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "会います",
+          "kana": "あいます",
+          "meaning": "bertemu"
+        }
+      ]
+    },
+    {
+      "id": "b6-014",
+      "patternKey": "tempat-de-vmasu",
+      "prompt": "Kemarin saya belajar bahasa Jepang di kamar.",
+      "answer": "昨日、部屋で日本語を勉強しました。",
+      "accepted": [
+        "きのう、へやでにほんごをべんきょうしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 日本語 (にほんご) = bahasa Jepang; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat で Vます — Melakukan kegiatan di suatu tempat. (Orang/topik, jika disebut) + は + [tempat berlangsungnya aktivitas] + で + (objek, jika ada) + を + [kata kerja aktivitas]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b6-015",
+      "patternKey": "tempat-de-vmasu",
+      "prompt": "Kami makan malam di restoran.",
+      "answer": "レストランで晩ごはんを食べます。",
+      "accepted": [
+        "れすとらんでばんごはんをたべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 晩ごはん (ばんごはん) = makan malam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat で Vます — Melakukan kegiatan di suatu tempat. (Orang/topik, jika disebut) + は + [tempat berlangsungnya aktivitas] + で + (objek, jika ada) + を + [kata kerja aktivitas]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "晩ごはん",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        }
+      ]
+    },
+    {
+      "id": "b6-016",
+      "patternKey": "masen-ka",
+      "prompt": "Apakah kamu mau pergi ke Kyoto akhir pekan ini?",
+      "answer": "週末、京都へ行きませんか。",
+      "accepted": [
+        "しゅうまつ、きょうとへいきませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 京都 (きょうと) = Kyoto; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?. [Kata kerja pangkal ます] + ません + か。Contoh perubahan: 行きます → 行きませんか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "京都",
+          "kana": "きょうと",
+          "meaning": "Kyoto"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b6-017",
+      "patternKey": "masen-ka",
+      "prompt": "Apakah kamu mau pergi makan malam bersama?",
+      "answer": "晩ごはんを食べに行きませんか。",
+      "accepted": [
+        "ばんごはんをたべにいきませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 晩ごはん (ばんごはん) = makan malam; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?. [Kata kerja pangkal ます] + ません + か。Contoh perubahan: 行きます → 行きませんか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "晩ごはん",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b6-018",
+      "patternKey": "masen-ka",
+      "prompt": "Maukah kamu menonton film di rumah saya?",
+      "answer": "私の家で映画を見ませんか。",
+      "accepted": [
+        "わたしのいえでえいがをみませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家 (いえ) = rumah; 映画 (えいが) = film; 見ます (みます) = menonton."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?. [Kata kerja pangkal ます] + ません + か。Contoh perubahan: 行きます → 行きませんか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        }
+      ]
+    },
+    {
+      "id": "b6-019",
+      "patternKey": "masen-ka",
+      "prompt": "Maukah kamu minum kopi di kedai itu?",
+      "answer": "あの喫茶店でコーヒーを飲みませんか。",
+      "accepted": [
+        "あのきっさてんでこーひーをのみませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 喫茶店 (きっさてん) = kedai kopi; コーヒー = kopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?. [Kata kerja pangkal ます] + ません + か。Contoh perubahan: 行きます → 行きませんか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "喫茶店",
+          "kana": "きっさてん",
+          "meaning": "kedai kopi"
+        },
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        }
+      ]
+    },
+    {
+      "id": "b6-020",
+      "patternKey": "masen-ka",
+      "prompt": "Maukah kamu ikut pergi ke pesta?",
+      "answer": "パーティーへ行きませんか。",
+      "accepted": [
+        "ぱーてぃーへいきませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: パーティー = pesta; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?. [Kata kerja pangkal ます] + ません + か。Contoh perubahan: 行きます → 行きませんか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b6-021",
+      "patternKey": "mashou",
+      "prompt": "Mari kita minum teh.",
+      "answer": "お茶を飲みましょう。",
+      "accepted": [
+        "おちゃをのみましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お茶 (おちゃ) = teh; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo .... [Kata kerja pangkal ます] + ましょう。Contoh perubahan: 食べます → 食べましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お茶",
+          "kana": "おちゃ",
+          "meaning": "teh"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b6-022",
+      "patternKey": "mashou",
+      "prompt": "Ayo pergi ke festival malam ini.",
+      "answer": "今夜、祭りへ行きましょう。",
+      "accepted": [
+        "こんや、まつりへいきましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今夜 (こんや) = malam ini; 祭り (まつり) = festival."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo .... [Kata kerja pangkal ます] + ましょう。Contoh perubahan: 食べます → 食べましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "祭り",
+          "kana": "まつり",
+          "meaning": "festival"
+        }
+      ]
+    },
+    {
+      "id": "b6-023",
+      "patternKey": "mashou",
+      "prompt": "Mari kita belajar bahasa Jepang di kelas.",
+      "answer": "教室で日本語を勉強しましょう。",
+      "accepted": [
+        "きょうしつでにほんごをべんきょうしましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 教室 (きょうしつ) = kelas/ruang kelas; 日本語 (にほんご) = bahasa Jepang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo .... [Kata kerja pangkal ます] + ましょう。Contoh perubahan: 食べます → 食べましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "教室",
+          "kana": "きょうしつ",
+          "meaning": "kelas/ruang kelas"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        }
+      ]
+    },
+    {
+      "id": "b6-024",
+      "patternKey": "mashou",
+      "prompt": "Mari kita membeli hadiah untuk ibu.",
+      "answer": "母にプレゼントを買いましょう。",
+      "accepted": [
+        "ははにぷれぜんとをかいましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; プレゼント = hadiah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo .... [Kata kerja pangkal ます] + ましょう。Contoh perubahan: 食べます → 食べましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "hadiah"
+        }
+      ]
+    },
+    {
+      "id": "b6-025",
+      "patternKey": "mashou",
+      "prompt": "Ayo bermain tenis di sekolah.",
+      "answer": "学校でテニスをしましょう。",
+      "accepted": [
+        "がっこうでてにすをしましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学校 (がっこう) = sekolah; テニス = tenis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo .... [Kata kerja pangkal ます] + ましょう。Contoh perubahan: 食べます → 食べましょう。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "テニス",
+          "kana": "テニス",
+          "meaning": "tenis"
+        }
+      ]
+    },
+    {
+      "id": "b6-026",
+      "patternKey": "sorekara",
+      "prompt": "Saya minum kopi. Setelah itu, saya membaca buku.",
+      "answer": "コーヒーを飲みます。それから、本を読みます。",
+      "accepted": [
+        "こーひーをのみます。それから、ほんをよみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コーヒー = kopi; それから = setelah itu; 本 (ほん) = buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それから（mengurutkan kegiatan） — Setelah itu / kemudian. Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "それから",
+          "kana": "それから",
+          "meaning": "setelah itu"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        }
+      ]
+    },
+    {
+      "id": "b6-027",
+      "patternKey": "sorekara",
+      "prompt": "Saya mengerjakan PR. Setelah itu, saya menonton film.",
+      "answer": "宿題をします。それから、映画を見ます。",
+      "accepted": [
+        "しゅくだいをします。それから、えいがをみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿題 (しゅくだい) = PR; 映画 (えいが) = film."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それから（mengurutkan kegiatan） — Setelah itu / kemudian. Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        }
+      ]
+    },
+    {
+      "id": "b6-028",
+      "patternKey": "sorekara",
+      "prompt": "Saya bangun pagi. Setelah itu, saya minum jus.",
+      "answer": "朝、起きます。それから、ジュースを飲みます。",
+      "accepted": [
+        "あさ、おきます。それから、じゅーすをのみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 朝 (あさ) = pagi; 起きます (おきます) = bangun; ジュース = jus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それから（mengurutkan kegiatan） — Setelah itu / kemudian. Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "朝",
+          "kana": "あさ",
+          "meaning": "pagi"
+        },
+        {
+          "kanji": "起きます",
+          "kana": "おきます",
+          "meaning": "bangun"
+        },
+        {
+          "kanji": "ジュース",
+          "kana": "ジュース",
+          "meaning": "jus"
+        }
+      ]
+    },
+    {
+      "id": "b6-029",
+      "patternKey": "sorekara",
+      "prompt": "Saya membeli tiket. Setelah itu, saya pergi ke konser.",
+      "answer": "切符を買います。それから、コンサートへ行きます。",
+      "accepted": [
+        "きっぷをかいます。それから、こんさーとへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 切符 (きっぷ) = tiket; コンサート = konser."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それから（mengurutkan kegiatan） — Setelah itu / kemudian. Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "切符",
+          "kana": "きっぷ",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "コンサート",
+          "kana": "コンサート",
+          "meaning": "konser"
+        }
+      ]
+    },
+    {
+      "id": "b6-030",
+      "patternKey": "sorekara",
+      "prompt": "Saya berolahraga. Setelah itu, saya minum air.",
+      "answer": "運動します。それから、水を飲みます。",
+      "accepted": [
+        "うんどうします。それから、みずをのみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 運動 (うんどう) = olahraga; 水 (みず) = air."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それから（mengurutkan kegiatan） — Setelah itu / kemudian. Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "運動",
+          "kana": "うんどう",
+          "meaning": "olahraga"
+        },
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        }
+      ]
+    },
+    {
+      "id": "b6-031",
+      "patternKey": "tanya-mo-negatif",
+      "prompt": "Saya tidak membeli apa pun di toko itu.",
+      "answer": "あの店では何も買いませんでした。",
+      "accepted": [
+        "あのみせではなにもかいませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 何も (なにも) = apa pun; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun. 何も + kata kerja negatif = tidak melakukan/memiliki apa pun。どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。だれも + いません／いませんでした = tidak ada seorang pun。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "何も",
+          "kana": "なにも",
+          "meaning": "apa pun"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b6-032",
+      "patternKey": "tanya-mo-negatif",
+      "prompt": "Selama libur musim panas, saya tidak ke mana-mana.",
+      "answer": "私は夏休みにどこへも行きません。",
+      "accepted": [
+        "わたしはなつやすみにどこへもいきません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夏休み (なつやすみ) = libur musim panas; どこへも = ke mana pun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun. 何も + kata kerja negatif = tidak melakukan/memiliki apa pun。どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。だれも + いません／いませんでした = tidak ada seorang pun。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夏休み",
+          "kana": "なつやすみ",
+          "meaning": "libur musim panas"
+        },
+        {
+          "kanji": "どこへも",
+          "kana": "どこへも",
+          "meaning": "ke mana pun"
+        }
+      ]
+    },
+    {
+      "id": "b6-033",
+      "patternKey": "tanya-mo-negatif",
+      "prompt": "Saya tidak bertemu siapa pun.",
+      "answer": "だれにも会いませんでした。",
+      "accepted": [
+        "だれにもあいませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: だれにも = siapa pun; 会います (あいます) = bertemu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun. 何も + kata kerja negatif = tidak melakukan/memiliki apa pun。どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。だれも + いません／いませんでした = tidak ada seorang pun。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "だれにも",
+          "kana": "だれにも",
+          "meaning": "siapa pun"
+        },
+        {
+          "kanji": "会います",
+          "kana": "あいます",
+          "meaning": "bertemu"
+        }
+      ]
+    },
+    {
+      "id": "b6-034",
+      "patternKey": "tanya-mo-negatif",
+      "prompt": "Selama libur saya tidak melakukan apa pun.",
+      "answer": "休みの間、何もしませんでした。",
+      "accepted": [
+        "やすみのあいだ、なにもしませんでした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休み (やすみ) = libur; 間 (あいだ) = selama/selama periode; 何も (なにも) = apa pun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun. 何も + kata kerja negatif = tidak melakukan/memiliki apa pun。どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。だれも + いません／いませんでした = tidak ada seorang pun。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        },
+        {
+          "kanji": "間",
+          "kana": "あいだ",
+          "meaning": "selama/selama periode"
+        },
+        {
+          "kanji": "何も",
+          "kana": "なにも",
+          "meaning": "apa pun"
+        }
+      ]
+    },
+    {
+      "id": "b6-035",
+      "patternKey": "tanya-mo-negatif",
+      "prompt": "Tas saya tidak berisi apa-apa.",
+      "answer": "私のかばんの中には何もありません。",
+      "accepted": [
+        "わたしのかばんのなかにはなにもありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: かばん = tas; 中 (なか) = dalam; 何も (なにも) = apa pun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun. 何も + kata kerja negatif = tidak melakukan/memiliki apa pun。どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。だれも + いません／いませんでした = tidak ada seorang pun。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "かばん",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "中",
+          "kana": "なか",
+          "meaning": "dalam"
+        },
+        {
+          "kanji": "何も",
+          "kana": "なにも",
+          "meaning": "apa pun"
+        }
+      ]
+    }
+  ]
+}

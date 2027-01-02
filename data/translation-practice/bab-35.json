@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 35,
+  "title": "Kondisional Ba dan Nara",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "ba-jouken": 6,
+      "nakereba": 6,
+      "ks-nara": 6,
+      "ba-ii-desu-ka": 6,
+      "ba-hodo": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "ba-jouken",
+      "label": "V条件形（ば）",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】V条件形（Vば）、～ — Jika V, maka ..."
+    },
+    {
+      "key": "nakereba",
+      "label": "Vない + なければ",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】Vない形 + なければ、～（syarat negatif） — Jika tidak V, maka ..."
+    },
+    {
+      "key": "ks-nara",
+      "label": "KS ければ／なら／N なら",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau ..."
+    },
+    {
+      "key": "ba-ii-desu-ka",
+      "label": "疑問詞 + Vば + いいですか",
+      "grammarIndex": 3,
+      "sourcePattern": "【文型4】疑問詞 + V条件形 + いいですか — Apa/sebaiknya bagaimana ...? / Bagaimana kalau ...?"
+    },
+    {
+      "key": "ba-hodo",
+      "label": "～ば～ほど",
+      "grammarIndex": 4,
+      "sourcePattern": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b35-001",
+      "patternKey": "ba-jouken",
+      "prompt": "Jika minum vitamin ini setiap hari, badan menjadi tidak mudah lelah.",
+      "answer": "このビタミンを毎日飲めば、疲れにくくなります。",
+      "accepted": [
+        "このびたみんをまいにちのめば、つかれにくくなります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ビタミン = vitamin; 毎日 (まいにち) = setiap hari; 飲みます (のみます) = minum; 疲れます (つかれます) = lelah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V条件形（Vば）、～ — Jika V, maka .... Kelompok I: ubah bunyi akhir dari baris う ke baris え + ば。書く→書けば、飲む→飲めば、話す→話せば、買う→買えば、待つ→待てば。Kelompok II: hilangkan る + れば。食べる→食べれば、見る→見れば。Kelompok III: する→すれば、来る（くる）→来れば（くれば）。Untuk membentuk bentuk ば dari bentuk ます: kenali kelompok kata kerja, kembalikan ke bentuk kamus, lalu ikuti aturan kelompok di atas. Bentuk ini bukan sekadar mengganti ます menjadi ば."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ビタミン",
+          "kana": "ビタミン",
+          "meaning": "vitamin"
+        },
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        },
+        {
+          "kanji": "疲れます",
+          "kana": "つかれます",
+          "meaning": "lelah"
+        }
+      ]
+    },
+    {
+      "id": "b35-002",
+      "patternKey": "ba-jouken",
+      "prompt": "Kalau musim panas tiba, festival kembang api dimulai.",
+      "answer": "夏になれば、花火大会が始まります。",
+      "accepted": [
+        "なつになれば、はなびたいかいがはじまります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夏 (なつ) = musim panas; 花火大会 (はなびたいかい) = festival kembang api; 始まります (はじまります) = dimulai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V条件形（Vば）、～ — Jika V, maka .... Kelompok I: ubah bunyi akhir dari baris う ke baris え + ば。書く→書けば、飲む→飲めば、話す→話せば、買う→買えば、待つ→待てば。Kelompok II: hilangkan る + れば。食べる→食べれば、見る→見れば。Kelompok III: する→すれば、来る（くる）→来れば（くれば）。Untuk membentuk bentuk ば dari bentuk ます: kenali kelompok kata kerja, kembalikan ke bentuk kamus, lalu ikuti aturan kelompok di atas. Bentuk ini bukan sekadar mengganti ます menjadi ば."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夏",
+          "kana": "なつ",
+          "meaning": "musim panas"
+        },
+        {
+          "kanji": "花火大会",
+          "kana": "はなびたいかい",
+          "meaning": "festival kembang api"
+        },
+        {
+          "kanji": "始まります",
+          "kana": "はじまります",
+          "meaning": "dimulai"
+        }
+      ]
+    },
+    {
+      "id": "b35-003",
+      "patternKey": "ba-jouken",
+      "prompt": "Jika menekan tombol merah, mesin berhenti.",
+      "answer": "赤いボタンを押せば、機械が止まります。",
+      "accepted": [
+        "あかいぼたんをおせば、きかいがとまります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 赤い (あかい) = merah; ボタン = tombol; 押します (おします) = menekan; 機械 (きかい) = mesin; 止まります (とまります) = berhenti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V条件形（Vば）、～ — Jika V, maka .... Kelompok I: ubah bunyi akhir dari baris う ke baris え + ば。書く→書けば、飲む→飲めば、話す→話せば、買う→買えば、待つ→待てば。Kelompok II: hilangkan る + れば。食べる→食べれば、見る→見れば。Kelompok III: する→すれば、来る（くる）→来れば（くれば）。Untuk membentuk bentuk ば dari bentuk ます: kenali kelompok kata kerja, kembalikan ke bentuk kamus, lalu ikuti aturan kelompok di atas. Bentuk ini bukan sekadar mengganti ます menjadi ば."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "赤い",
+          "kana": "あかい",
+          "meaning": "merah"
+        },
+        {
+          "kanji": "ボタン",
+          "kana": "ボタン",
+          "meaning": "tombol"
+        },
+        {
+          "kanji": "押します",
+          "kana": "おします",
+          "meaning": "menekan"
+        },
+        {
+          "kanji": "機械",
+          "kana": "きかい",
+          "meaning": "mesin"
+        },
+        {
+          "kanji": "止まります",
+          "kana": "とまります",
+          "meaning": "berhenti"
+        }
+      ]
+    },
+    {
+      "id": "b35-004",
+      "patternKey": "ba-jouken",
+      "prompt": "Kalau naik sepeda ke sekolah, waktunya kira-kira lima belas menit.",
+      "answer": "自転車で学校へ行けば、十五分ぐらいです。",
+      "accepted": [
+        "じてんしゃでがっこうへいけば、じゅうごふんぐらいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 学校 (がっこう) = sekolah; 十五分 (じゅうごふん) = lima belas menit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V条件形（Vば）、～ — Jika V, maka .... Kelompok I: ubah bunyi akhir dari baris う ke baris え + ば。書く→書けば、飲む→飲めば、話す→話せば、買う→買えば、待つ→待てば。Kelompok II: hilangkan る + れば。食べる→食べれば、見る→見れば。Kelompok III: する→すれば、来る（くる）→来れば（くれば）。Untuk membentuk bentuk ば dari bentuk ます: kenali kelompok kata kerja, kembalikan ke bentuk kamus, lalu ikuti aturan kelompok di atas. Bentuk ini bukan sekadar mengganti ます menjadi ば."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "学校",
+          "kana": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "kanji": "十五分",
+          "kana": "じゅうごふん",
+          "meaning": "lima belas menit"
+        }
+      ]
+    },
+    {
+      "id": "b35-005",
+      "patternKey": "ba-jouken",
+      "prompt": "Jika membaca buku ini, kamu akan mengerti sejarah Jepang.",
+      "answer": "この本を読めば、日本の歴史が分かります。",
+      "accepted": [
+        "このほんをよめば、にほんのれきしがわかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; 読めます (よめます) = bisa membaca; 歴史 (れきし) = sejarah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V条件形（Vば）、～ — Jika V, maka .... Kelompok I: ubah bunyi akhir dari baris う ke baris え + ば。書く→書けば、飲む→飲めば、話す→話せば、買う→買えば、待つ→待てば。Kelompok II: hilangkan る + れば。食べる→食べれば、見る→見れば。Kelompok III: する→すれば、来る（くる）→来れば（くれば）。Untuk membentuk bentuk ば dari bentuk ます: kenali kelompok kata kerja, kembalikan ke bentuk kamus, lalu ikuti aturan kelompok di atas. Bentuk ini bukan sekadar mengganti ます menjadi ば."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "読めます",
+          "kana": "よめます",
+          "meaning": "bisa membaca"
+        },
+        {
+          "kanji": "歴史",
+          "kana": "れきし",
+          "meaning": "sejarah"
+        }
+      ]
+    },
+    {
+      "id": "b35-006",
+      "patternKey": "ba-jouken",
+      "prompt": "Jika berangkat sekarang, mungkin bisa ikut kereta pertama.",
+      "answer": "今出れば、始発電車に間に合うかもしれません。",
+      "accepted": [
+        "いまでれば、しはつでんしゃにまにあうかもしれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今 (いま) = sekarang; 出ます (でます) = berangkat; 始発電車 (しはつでんしゃ) = kereta pertama; 間に合います (まにあいます) = sempat/ikut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V条件形（Vば）、～ — Jika V, maka .... Kelompok I: ubah bunyi akhir dari baris う ke baris え + ば。書く→書けば、飲む→飲めば、話す→話せば、買う→買えば、待つ→待てば。Kelompok II: hilangkan る + れば。食べる→食べれば、見る→見れば。Kelompok III: する→すれば、来る（くる）→来れば（くれば）。Untuk membentuk bentuk ば dari bentuk ます: kenali kelompok kata kerja, kembalikan ke bentuk kamus, lalu ikuti aturan kelompok di atas. Bentuk ini bukan sekadar mengganti ます menjadi ば."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "出ます",
+          "kana": "でます",
+          "meaning": "berangkat"
+        },
+        {
+          "kanji": "始発電車",
+          "kana": "しはつでんしゃ",
+          "meaning": "kereta pertama"
+        },
+        {
+          "kanji": "間に合います",
+          "kana": "まにあいます",
+          "meaning": "sempat/ikut"
+        }
+      ]
+    },
+    {
+      "id": "b35-007",
+      "patternKey": "nakereba",
+      "prompt": "Jika tidak berolahraga, badan menjadi lemah.",
+      "answer": "運動しなければ、体が弱くなります。",
+      "accepted": [
+        "うんどうしなければ、からだがよわくなります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 運動 (うんどう) = olahraga; 体 (からだ) = badan; 弱い (よわい) = lemah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vない形 + なければ、～（syarat negatif） — Jika tidak V, maka .... Kata kerja bentuk ない, lalu ganti い terakhir menjadi ければ。行かない → 行かなければ。食べない → 食べなければ。しない → しなければ。来ない（こない）→ 来なければ（こなければ）。Rumus: Vなければ + akibat/hasil。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "運動",
+          "kana": "うんどう",
+          "meaning": "olahraga"
+        },
+        {
+          "kanji": "体",
+          "kana": "からだ",
+          "meaning": "badan"
+        },
+        {
+          "kanji": "弱い",
+          "kana": "よわい",
+          "meaning": "lemah"
+        }
+      ]
+    },
+    {
+      "id": "b35-008",
+      "patternKey": "nakereba",
+      "prompt": "Jika tidak segera pergi, toko akan tutup.",
+      "answer": "すぐ出かけなければ、店は閉まってしまいます。",
+      "accepted": [
+        "すぐでかけなければ、みせはしまってしまいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: すぐ = segera; 出かけます (でかけます) = pergi; 店 (みせ) = toko; 閉まります (しまります) = tutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vない形 + なければ、～（syarat negatif） — Jika tidak V, maka .... Kata kerja bentuk ない, lalu ganti い terakhir menjadi ければ。行かない → 行かなければ。食べない → 食べなければ。しない → しなければ。来ない（こない）→ 来なければ（こなければ）。Rumus: Vなければ + akibat/hasil。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "すぐ",
+          "kana": "すぐ",
+          "meaning": "segera"
+        },
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "pergi"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "閉まります",
+          "kana": "しまります",
+          "meaning": "tutup"
+        }
+      ]
+    },
+    {
+      "id": "b35-009",
+      "patternKey": "nakereba",
+      "prompt": "Jika tidak menabung, saya tidak bisa pergi liburan.",
+      "answer": "貯金しなければ、旅行に行けません。",
+      "accepted": [
+        "ちょきんしなければ、りょこうにいけません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 貯金 (ちょきん) = menabung; 旅行 (りょこう) = liburan; 行けます (いけます) = bisa pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vない形 + なければ、～（syarat negatif） — Jika tidak V, maka .... Kata kerja bentuk ない, lalu ganti い terakhir menjadi ければ。行かない → 行かなければ。食べない → 食べなければ。しない → しなければ。来ない（こない）→ 来なければ（こなければ）。Rumus: Vなければ + akibat/hasil。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "貯金",
+          "kana": "ちょきん",
+          "meaning": "menabung"
+        },
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "liburan"
+        },
+        {
+          "kanji": "行けます",
+          "kana": "いけます",
+          "meaning": "bisa pergi"
+        }
+      ]
+    },
+    {
+      "id": "b35-010",
+      "patternKey": "nakereba",
+      "prompt": "Jika tidak minum air cukup, kepala jadi sakit.",
+      "answer": "水を十分飲まなければ、頭が痛くなります。",
+      "accepted": [
+        "みずをじゅうぶんのまなければ、あたまがいたくなります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水 (みず) = air; 十分 (じゅうぶん) = cukup; 頭 (あたま) = kepala; 痛い (いたい) = sakit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vない形 + なければ、～（syarat negatif） — Jika tidak V, maka .... Kata kerja bentuk ない, lalu ganti い terakhir menjadi ければ。行かない → 行かなければ。食べない → 食べなければ。しない → しなければ。来ない（こない）→ 来なければ（こなければ）。Rumus: Vなければ + akibat/hasil。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        },
+        {
+          "kanji": "十分",
+          "kana": "じゅうぶん",
+          "meaning": "cukup"
+        },
+        {
+          "kanji": "頭",
+          "kana": "あたま",
+          "meaning": "kepala"
+        },
+        {
+          "kanji": "痛い",
+          "kana": "いたい",
+          "meaning": "sakit"
+        }
+      ]
+    },
+    {
+      "id": "b35-011",
+      "patternKey": "nakereba",
+      "prompt": "Kalau tidak ada uang, saya akan memasak sendiri.",
+      "answer": "お金がなければ、自分で料理を作ります。",
+      "accepted": [
+        "おかねがなければ、じぶんでりょうりをつくります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お金 (おかね) = uang; 自分 (じぶん) = sendiri; 料理 (りょうり) = masakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vない形 + なければ、～（syarat negatif） — Jika tidak V, maka .... Kata kerja bentuk ない, lalu ganti い terakhir menjadi ければ。行かない → 行かなければ。食べない → 食べなければ。しない → しなければ。来ない（こない）→ 来なければ（こなければ）。Rumus: Vなければ + akibat/hasil。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "自分",
+          "kana": "じぶん",
+          "meaning": "sendiri"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        }
+      ]
+    },
+    {
+      "id": "b35-012",
+      "patternKey": "nakereba",
+      "prompt": "Jika tidak mengantre dengan benar, tidak bisa masuk.",
+      "answer": "きちんと並ばなければ、入れません。",
+      "accepted": [
+        "きちんとならばなければ、はいれません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: きちんと = dengan benar/tertib; 並びます (ならびます) = mengantre; 入れます (はいれます) = bisa masuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】Vない形 + なければ、～（syarat negatif） — Jika tidak V, maka .... Kata kerja bentuk ない, lalu ganti い terakhir menjadi ければ。行かない → 行かなければ。食べない → 食べなければ。しない → しなければ。来ない（こない）→ 来なければ（こなければ）。Rumus: Vなければ + akibat/hasil。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "きちんと",
+          "kana": "きちんと",
+          "meaning": "dengan benar/tertib"
+        },
+        {
+          "kanji": "並びます",
+          "kana": "ならびます",
+          "meaning": "mengantre"
+        },
+        {
+          "kanji": "入れます",
+          "kana": "はいれます",
+          "meaning": "bisa masuk"
+        }
+      ]
+    },
+    {
+      "id": "b35-013",
+      "patternKey": "ks-nara",
+      "prompt": "Kalau suhu ruangan dingin, tolong naikkan pemanas.",
+      "answer": "部屋の温度が低ければ、暖房を強くしてください。",
+      "accepted": [
+        "へやのおんどがひくければ、だんぼうをつよくしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = ruangan; 温度 (おんど) = suhu; 低い (ひくい) = dingin/rendah; 暖房 (だんぼう) = pemanas ruangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau .... [KS-i]: hilangkan い + ければ。安い → 安ければ; いい → よければ (pengecualian).[KS-na]: bentuk dasar + なら。静か → 静かなら; 便利 → 便利なら。Kata benda: N + なら。雨 → 雨なら; 日曜日 → 日曜日なら。Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "ruangan"
+        },
+        {
+          "kanji": "温度",
+          "kana": "おんど",
+          "meaning": "suhu"
+        },
+        {
+          "kanji": "低い",
+          "kana": "ひくい",
+          "meaning": "dingin/rendah"
+        },
+        {
+          "kanji": "暖房",
+          "kana": "だんぼう",
+          "meaning": "pemanas ruangan"
+        }
+      ]
+    },
+    {
+      "id": "b35-014",
+      "patternKey": "ks-nara",
+      "prompt": "Jika soalnya mudah, saya bisa mengerjakan dengan cepat.",
+      "answer": "問題がやさしければ、すぐ解けます。",
+      "accepted": [
+        "もんだいがやさしければ、すぐとけます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 問題 (もんだい) = soal; やさしい = mudah; 解けます (とけます) = bisa menyelesaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau .... [KS-i]: hilangkan い + ければ。安い → 安ければ; いい → よければ (pengecualian).[KS-na]: bentuk dasar + なら。静か → 静かなら; 便利 → 便利なら。Kata benda: N + なら。雨 → 雨なら; 日曜日 → 日曜日なら。Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "soal"
+        },
+        {
+          "kanji": "やさしい",
+          "kana": "やさしい",
+          "meaning": "mudah"
+        },
+        {
+          "kanji": "解けます",
+          "kana": "とけます",
+          "meaning": "bisa menyelesaikan"
+        }
+      ]
+    },
+    {
+      "id": "b35-015",
+      "patternKey": "ks-nara",
+      "prompt": "Kalau mau pergi ke pantai, sebaiknya bawa topi.",
+      "answer": "海岸へ行くなら、帽子を持って行ったほうがいいです。",
+      "accepted": [
+        "かいがんへいくなら、ぼうしをもっていったほうがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 海岸 (かいがん) = pantai; 帽子 (ぼうし) = topi; 持って行きます (もっていきます) = membawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau .... [KS-i]: hilangkan い + ければ。安い → 安ければ; いい → よければ (pengecualian).[KS-na]: bentuk dasar + なら。静か → 静かなら; 便利 → 便利なら。Kata benda: N + なら。雨 → 雨なら; 日曜日 → 日曜日なら。Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "海岸",
+          "kana": "かいがん",
+          "meaning": "pantai"
+        },
+        {
+          "kanji": "帽子",
+          "kana": "ぼうし",
+          "meaning": "topi"
+        },
+        {
+          "kanji": "持って行きます",
+          "kana": "もっていきます",
+          "meaning": "membawa"
+        }
+      ]
+    },
+    {
+      "id": "b35-016",
+      "patternKey": "ks-nara",
+      "prompt": "Kalau kamarnya bersih, saya ingin langsung menyewa.",
+      "answer": "部屋がきれいなら、すぐ借りたいです。",
+      "accepted": [
+        "へやがきれいなら、すぐかりたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; きれい = bersih; 借ります (かります) = menyewa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau .... [KS-i]: hilangkan い + ければ。安い → 安ければ; いい → よければ (pengecualian).[KS-na]: bentuk dasar + なら。静か → 静かなら; 便利 → 便利なら。Kata benda: N + なら。雨 → 雨なら; 日曜日 → 日曜日なら。Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "bersih"
+        },
+        {
+          "kanji": "借ります",
+          "kana": "かります",
+          "meaning": "menyewa"
+        }
+      ]
+    },
+    {
+      "id": "b35-017",
+      "patternKey": "ks-nara",
+      "prompt": "Kalau hari libur nasional, bank dan kantor pos tutup.",
+      "answer": "祝日なら、銀行も郵便局も休みです。",
+      "accepted": [
+        "しゅくじつなら、ぎんこうもゆうびんきょくもやすみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祝日 (しゅくじつ) = hari libur nasional; 銀行 (ぎんこう) = bank; 郵便局 (ゆうびんきょく) = kantor pos; 休み (やすみ) = tutup/libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau .... [KS-i]: hilangkan い + ければ。安い → 安ければ; いい → よければ (pengecualian).[KS-na]: bentuk dasar + なら。静か → 静かなら; 便利 → 便利なら。Kata benda: N + なら。雨 → 雨なら; 日曜日 → 日曜日なら。Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祝日",
+          "kana": "しゅくじつ",
+          "meaning": "hari libur nasional"
+        },
+        {
+          "kanji": "銀行",
+          "kana": "ぎんこう",
+          "meaning": "bank"
+        },
+        {
+          "kanji": "郵便局",
+          "kana": "ゆうびんきょく",
+          "meaning": "kantor pos"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "tutup/libur"
+        }
+      ]
+    },
+    {
+      "id": "b35-018",
+      "patternKey": "ks-nara",
+      "prompt": "Kalau memang dokter, tolong lihat luka ini.",
+      "answer": "医者なら、この傷を見てください。",
+      "accepted": [
+        "いしゃなら、このきずをみてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 医者 (いしゃ) = dokter; 傷 (きず) = luka; 見ます (みます) = melihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau .... [KS-i]: hilangkan い + ければ。安い → 安ければ; いい → よければ (pengecualian).[KS-na]: bentuk dasar + なら。静か → 静かなら; 便利 → 便利なら。Kata benda: N + なら。雨 → 雨なら; 日曜日 → 日曜日なら。Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "医者",
+          "kana": "いしゃ",
+          "meaning": "dokter"
+        },
+        {
+          "kanji": "傷",
+          "kana": "きず",
+          "meaning": "luka"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "melihat"
+        }
+      ]
+    },
+    {
+      "id": "b35-019",
+      "patternKey": "ba-ii-desu-ka",
+      "prompt": "Saya ingin membatalkan reservasi. Bagaimana sebaiknya caranya?",
+      "answer": "予約をキャンセルしたいんですが、どうすればいいですか。",
+      "accepted": [
+        "よやくをきゃんせるしたいんですが、どうすればいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 予約 (よやく) = reservasi; キャンセル = pembatalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】疑問詞 + V条件形 + いいですか — Apa/sebaiknya bagaimana ...? / Bagaimana kalau ...?. どう／何／どこ／いつ + Vば + いいですか。Pola yang sangat umum: どうすればいいですか。Pembentukan Vば mengikuti golongan kata kerja seperti pada 文型1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "reservasi"
+        },
+        {
+          "kanji": "キャンセル",
+          "kana": "キャンセル",
+          "meaning": "pembatalan"
+        }
+      ]
+    },
+    {
+      "id": "b35-020",
+      "patternKey": "ba-ii-desu-ka",
+      "prompt": "Untuk pergi ke pelabuhan, naik apa sebaiknya?",
+      "answer": "港まで何で行けばいいですか。",
+      "accepted": [
+        "みなとまでなにでいけばいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 港 (みなと) = pelabuhan; 何で (なにで) = naik apa/dengan apa; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】疑問詞 + V条件形 + いいですか — Apa/sebaiknya bagaimana ...? / Bagaimana kalau ...?. どう／何／どこ／いつ + Vば + いいですか。Pola yang sangat umum: どうすればいいですか。Pembentukan Vば mengikuti golongan kata kerja seperti pada 文型1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "港",
+          "kana": "みなと",
+          "meaning": "pelabuhan"
+        },
+        {
+          "kanji": "何で",
+          "kana": "なにで",
+          "meaning": "naik apa/dengan apa"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b35-021",
+      "patternKey": "ba-ii-desu-ka",
+      "prompt": "Saya tidak tahu cara mengisi formulir ini. Bagaimana sebaiknya saya menulis?",
+      "answer": "この用紙の書き方が分からないんですが、どう書けばいいですか。",
+      "accepted": [
+        "このようしのかきかたがわからないんですが、どうかけばいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 用紙 (ようし) = formulir; 書き方 (かきかた) = cara menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】疑問詞 + V条件形 + いいですか — Apa/sebaiknya bagaimana ...? / Bagaimana kalau ...?. どう／何／どこ／いつ + Vば + いいですか。Pola yang sangat umum: どうすればいいですか。Pembentukan Vば mengikuti golongan kata kerja seperti pada 文型1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "用紙",
+          "kana": "ようし",
+          "meaning": "formulir"
+        },
+        {
+          "kanji": "書き方",
+          "kana": "かきかた",
+          "meaning": "cara menulis"
+        }
+      ]
+    },
+    {
+      "id": "b35-022",
+      "patternKey": "ba-ii-desu-ka",
+      "prompt": "Kapan sebaiknya saya membayar biaya kursus?",
+      "answer": "学費はいつ払えばいいですか。",
+      "accepted": [
+        "がくひはいつはらえばいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学費 (がくひ) = biaya kursus/sekolah; いつ = kapan; 払います (はらいます) = membayar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】疑問詞 + V条件形 + いいですか — Apa/sebaiknya bagaimana ...? / Bagaimana kalau ...?. どう／何／どこ／いつ + Vば + いいですか。Pola yang sangat umum: どうすればいいですか。Pembentukan Vば mengikuti golongan kata kerja seperti pada 文型1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学費",
+          "kana": "がくひ",
+          "meaning": "biaya kursus/sekolah"
+        },
+        {
+          "kanji": "いつ",
+          "kana": "いつ",
+          "meaning": "kapan"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        }
+      ]
+    },
+    {
+      "id": "b35-023",
+      "patternKey": "ba-ii-desu-ka",
+      "prompt": "Saya ingin berhenti menjadi anggota. Apa yang sebaiknya saya lakukan?",
+      "answer": "会員をやめたいんですが、何をすればいいですか。",
+      "accepted": [
+        "かいいんをやめたいんですが、なにをすればいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会員 (かいいん) = anggota; やめます = berhenti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】疑問詞 + V条件形 + いいですか — Apa/sebaiknya bagaimana ...? / Bagaimana kalau ...?. どう／何／どこ／いつ + Vば + いいですか。Pola yang sangat umum: どうすればいいですか。Pembentukan Vば mengikuti golongan kata kerja seperti pada 文型1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会員",
+          "kana": "かいいん",
+          "meaning": "anggota"
+        },
+        {
+          "kanji": "やめます",
+          "kana": "やめます",
+          "meaning": "berhenti"
+        }
+      ]
+    },
+    {
+      "id": "b35-024",
+      "patternKey": "ba-ii-desu-ka",
+      "prompt": "Kalau ingin naik ke atap gedung, tiket apa yang harus dibeli?",
+      "answer": "屋上に上りたければ、どのチケットを買えばいいですか。",
+      "accepted": [
+        "おくじょうにのぼりたければ、どのちけっとをかえばいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 屋上 (おくじょう) = atap gedung; 上ります (のぼります) = naik; チケット = tiket; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】疑問詞 + V条件形 + いいですか — Apa/sebaiknya bagaimana ...? / Bagaimana kalau ...?. どう／何／どこ／いつ + Vば + いいですか。Pola yang sangat umum: どうすればいいですか。Pembentukan Vば mengikuti golongan kata kerja seperti pada 文型1."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "屋上",
+          "kana": "おくじょう",
+          "meaning": "atap gedung"
+        },
+        {
+          "kanji": "上ります",
+          "kana": "のぼります",
+          "meaning": "naik"
+        },
+        {
+          "kanji": "チケット",
+          "kana": "チケット",
+          "meaning": "tiket"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b35-025",
+      "patternKey": "ba-hodo",
+      "prompt": "Semakin banyak membaca, semakin luas pengetahuanmu.",
+      "answer": "読めば読むほど、知識が広がります。",
+      "accepted": [
+        "よめばよむほど、ちしきがひろがります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 知識 (ちしき) = pengetahuan; 広がります (ひろがります) = meluas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin .... Kata kerja: Vば + V bentuk kamus + ほど。[KS-i]: Aければ + Aい + ほど。[KS-na]: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).Contoh inti: 練習すればするほど、上手になります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "知識",
+          "kana": "ちしき",
+          "meaning": "pengetahuan"
+        },
+        {
+          "kanji": "広がります",
+          "kana": "ひろがります",
+          "meaning": "meluas"
+        }
+      ]
+    },
+    {
+      "id": "b35-026",
+      "patternKey": "ba-hodo",
+      "prompt": "Semakin mahal, semakin bagus kualitasnya.",
+      "answer": "高ければ高いほど、品質がいいです。",
+      "accepted": [
+        "たかければたかいほど、ひんしつがいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高い (たかい) = mahal; 品質 (ひんしつ) = kualitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin .... Kata kerja: Vば + V bentuk kamus + ほど。[KS-i]: Aければ + Aい + ほど。[KS-na]: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).Contoh inti: 練習すればするほど、上手になります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "品質",
+          "kana": "ひんしつ",
+          "meaning": "kualitas"
+        }
+      ]
+    },
+    {
+      "id": "b35-027",
+      "patternKey": "ba-hodo",
+      "prompt": "Semakin banyak berolahraga, semakin sehat badan.",
+      "answer": "運動すればするほど、体が健康になります。",
+      "accepted": [
+        "うんどうすればするほど、からだがけんこうになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 運動 (うんどう) = olahraga; 体 (からだ) = badan; 健康 (けんこう) = sehat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin .... Kata kerja: Vば + V bentuk kamus + ほど。[KS-i]: Aければ + Aい + ほど。[KS-na]: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).Contoh inti: 練習すればするほど、上手になります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "運動",
+          "kana": "うんどう",
+          "meaning": "olahraga"
+        },
+        {
+          "kanji": "体",
+          "kana": "からだ",
+          "meaning": "badan"
+        },
+        {
+          "kanji": "健康",
+          "kana": "けんこう",
+          "meaning": "sehat"
+        }
+      ]
+    },
+    {
+      "id": "b35-028",
+      "patternKey": "ba-hodo",
+      "prompt": "Semakin banyak pengalaman, semakin pandai mengajar.",
+      "answer": "経験があればあるほど、教えるのが上手になります。",
+      "accepted": [
+        "けいけんがあればあるほど、おしえるのがじょうずになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 経験 (けいけん) = pengalaman; 教えます (おしえます) = mengajar; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin .... Kata kerja: Vば + V bentuk kamus + ほど。[KS-i]: Aければ + Aい + ほど。[KS-na]: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).Contoh inti: 練習すればするほど、上手になります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "経験",
+          "kana": "けいけん",
+          "meaning": "pengalaman"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "mengajar"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b35-029",
+      "patternKey": "ba-hodo",
+      "prompt": "Semakin dekat jaraknya, semakin murah ongkosnya.",
+      "answer": "近ければ近いほど、送料が安くなります。",
+      "accepted": [
+        "ちかければちかいほど、そうりょうがやすくなります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 近い (ちかい) = dekat; 送料 (そうりょう) = ongkos kirim; 安い (やすい) = murah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin .... Kata kerja: Vば + V bentuk kamus + ほど。[KS-i]: Aければ + Aい + ほど。[KS-na]: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).Contoh inti: 練習すればするほど、上手になります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "近い",
+          "kana": "ちかい",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "送料",
+          "kana": "そうりょう",
+          "meaning": "ongkos kirim"
+        },
+        {
+          "kanji": "安い",
+          "kana": "やすい",
+          "meaning": "murah"
+        }
+      ]
+    },
+    {
+      "id": "b35-030",
+      "patternKey": "ba-hodo",
+      "prompt": "Semakin banyak orang berkumpul, semakin meriah festivalnya.",
+      "answer": "人が多ければ多いほど、祭りはにぎやかになります。",
+      "accepted": [
+        "ひとがおおければおおいほど、まつりはにぎやかになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 人 (ひと) = orang; 多い (おおい) = banyak; 祭り (まつり) = festival; にぎやか = meriah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin .... Kata kerja: Vば + V bentuk kamus + ほど。[KS-i]: Aければ + Aい + ほど。[KS-na]: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).Contoh inti: 練習すればするほど、上手になります。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "人",
+          "kana": "ひと",
+          "meaning": "orang"
+        },
+        {
+          "kanji": "多い",
+          "kana": "おおい",
+          "meaning": "banyak"
+        },
+        {
+          "kanji": "祭り",
+          "kana": "まつり",
+          "meaning": "festival"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "meriah"
+        }
+      ]
+    }
+  ]
+}

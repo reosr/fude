@@ -1,0 +1,1158 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 19,
+  "title": "Pengalaman dan Perubahan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "vta-kei": 8,
+      "ta-koto-ga-aru": 8,
+      "tari-tari": 7,
+      "ku-narimasu": 7
+    }
+  },
+  "patterns": [
+    {
+      "key": "vta-kei",
+      "label": "Vた形",
+      "grammarIndex": 0,
+      "sourcePattern": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19"
+    },
+    {
+      "key": "ta-koto-ga-aru",
+      "label": "Vたことがあります／ありません",
+      "grammarIndex": 1,
+      "sourcePattern": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V"
+    },
+    {
+      "key": "tari-tari",
+      "label": "Vたり、Vたりします",
+      "grammarIndex": 2,
+      "sourcePattern": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2"
+    },
+    {
+      "key": "ku-narimasu",
+      "label": "KS くなります／になります",
+      "grammarIndex": 3,
+      "sourcePattern": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b19-001",
+      "patternKey": "vta-kei",
+      "prompt": "Tadi malam saya menelepon teman.",
+      "answer": "ゆうべ友達に電話をかけた。",
+      "accepted": [
+        "ゆうべともだちにでんわをかけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ゆうべ = tadi malam; 電話 (でんわ) = telepon; かけます = menelepon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ゆうべ",
+          "kana": "ゆうべ",
+          "meaning": "tadi malam"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "かけます",
+          "kana": "かけます",
+          "meaning": "menelepon"
+        }
+      ]
+    },
+    {
+      "id": "b19-002",
+      "patternKey": "vta-kei",
+      "prompt": "Minggu lalu saya membeli sepatu di toko itu.",
+      "answer": "先週その店で靴を買った。",
+      "accepted": [
+        "せんしゅうそのみせでくつをかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; 店 (みせ) = toko; 靴 (くつ) = sepatu; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b19-003",
+      "patternKey": "vta-kei",
+      "prompt": "Pagi ini saya bangun jam enam.",
+      "answer": "今朝六時に起きた。",
+      "accepted": [
+        "けさろくじにおきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今朝 (けさ) = pagi ini; 六時 (ろくじ) = jam enam; 起きます (おきます) = bangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今朝",
+          "kana": "けさ",
+          "meaning": "pagi ini"
+        },
+        {
+          "kanji": "六時",
+          "kana": "ろくじ",
+          "meaning": "jam enam"
+        },
+        {
+          "kanji": "起きます",
+          "kana": "おきます",
+          "meaning": "bangun"
+        }
+      ]
+    },
+    {
+      "id": "b19-004",
+      "patternKey": "vta-kei",
+      "prompt": "Kemarin siang saya belajar di perpustakaan.",
+      "answer": "昨日の午後図書館で勉強した。",
+      "accepted": [
+        "きのうのごごとしょかんでべんきょうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 午後 (ごご) = siang/sore; 図書館 (としょかん) = perpustakaan; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "午後",
+          "kana": "ごご",
+          "meaning": "siang/sore"
+        },
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b19-005",
+      "patternKey": "vta-kei",
+      "prompt": "Bulan lalu saya pergi bermain ke rumah nenek.",
+      "answer": "先月祖母の家へ遊びに行った。",
+      "accepted": [
+        "せんげつそぼのいえへあそびにいった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先月 (せんげつ) = bulan lalu; 祖母 (そぼ) = nenek; 遊びます (あそびます) = bermain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先月",
+          "kana": "せんげつ",
+          "meaning": "bulan lalu"
+        },
+        {
+          "kanji": "祖母",
+          "kana": "そぼ",
+          "meaning": "nenek"
+        },
+        {
+          "kanji": "遊びます",
+          "kana": "あそびます",
+          "meaning": "bermain"
+        }
+      ]
+    },
+    {
+      "id": "b19-006",
+      "patternKey": "vta-kei",
+      "prompt": "Waktu kecil saya berenang di sungai.",
+      "answer": "子どものころ川で泳いだ。",
+      "accepted": [
+        "こどものころかわでおよいだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子ども (こども) = anak; 川 (かわ) = sungai; 泳ぎます (およぎます) = berenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "川",
+          "kana": "かわ",
+          "meaning": "sungai"
+        },
+        {
+          "kanji": "泳ぎます",
+          "kana": "およぎます",
+          "meaning": "berenang"
+        }
+      ]
+    },
+    {
+      "id": "b19-007",
+      "patternKey": "vta-kei",
+      "prompt": "Tadi malam saya makan kari.",
+      "answer": "ゆうべはカレーを食べた。",
+      "accepted": [
+        "ゆうべはかれーをたべた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カレー = kari; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カレー",
+          "kana": "カレー",
+          "meaning": "kari"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b19-008",
+      "patternKey": "vta-kei",
+      "prompt": "Hari Minggu saya menonton film bersama teman.",
+      "answer": "日曜日に友達と映画を見た。",
+      "accepted": [
+        "にちようびにともだちとえいがをみた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日曜日 (にちようび) = hari Minggu; 友達 (ともだち) = teman; 映画 (えいが) = film; 見ます (みます) = menonton."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vた形（perubahan bentuk kata kerja ke bentuk た） — Bentuk lampau biasa yang menjadi dasar beberapa pola Bab 19. Kelompok I: う・つ・る→った; む・ぶ・ぬ→んだ; く→いた (pengecualian: 行く→行った); ぐ→いだ; す→した。Kelompok II: る→た。Kelompok III: する→した、来る→来た。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        }
+      ]
+    },
+    {
+      "id": "b19-009",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Waktu SMA saya pernah pergi ke Kyoto bersama keluarga.",
+      "answer": "高校のとき家族と京都へ行ったことがあります。",
+      "accepted": [
+        "こうこうのときかぞくとぎょうとへいったことがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高校 (こうこう) = SMA; 家族 (かぞく) = keluarga; 京都 (きょうと) = Kyoto; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高校",
+          "kana": "こうこう",
+          "meaning": "SMA"
+        },
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "京都",
+          "kana": "きょうと",
+          "meaning": "Kyoto"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b19-010",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Saya pernah bermain ski di Hokkaido.",
+      "answer": "北海道でスキーをしたことがあります。",
+      "accepted": [
+        "ほっかいどうですきーをしたことがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 北海道 (ほっかいどう) = Hokkaido; スキー = ski."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "北海道",
+          "kana": "ほっかいどう",
+          "meaning": "Hokkaido"
+        },
+        {
+          "kanji": "スキー",
+          "kana": "スキー",
+          "meaning": "ski"
+        }
+      ]
+    },
+    {
+      "id": "b19-011",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Apakah waktu kecil kamu pernah menunggang gajah?",
+      "answer": "子どものとき象に乗ったことがありますか。",
+      "accepted": [
+        "こどものときぞうにのったことがありますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子ども (こども) = anak; 象 (ぞう) = gajah; 乗ります (のります) = menunggang/naik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "象",
+          "kana": "ぞう",
+          "meaning": "gajah"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "menunggang/naik"
+        }
+      ]
+    },
+    {
+      "id": "b19-012",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Saya pernah belajar bahasa Prancis di universitas.",
+      "answer": "大学でフランス語を勉強したことがあります。",
+      "accepted": [
+        "だいがくでふらんすごをべんきょうしたことがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大学 (だいがく) = universitas; フランス語 (ふらんすご) = bahasa Prancis; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "universitas"
+        },
+        {
+          "kanji": "フランス語",
+          "kana": "ふらんすご",
+          "meaning": "bahasa Prancis"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b19-013",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Saya sama sekali belum pernah naik Shinkansen.",
+      "answer": "新幹線に乗ったことは一度もありません。",
+      "accepted": [
+        "しんかんせんにのったことはいちどもありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新幹線 (しんかんせん) = kereta Shinkansen; 一度も (いちども) = tidak pernah sama sekali; 乗ります (のります) = naik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新幹線",
+          "kana": "しんかんせん",
+          "meaning": "kereta Shinkansen"
+        },
+        {
+          "kanji": "一度も",
+          "kana": "いちども",
+          "meaning": "tidak pernah sama sekali"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "naik"
+        }
+      ]
+    },
+    {
+      "id": "b19-014",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Saya belum pernah naik Menara Tokyo.",
+      "answer": "まだ東京タワーに登ったことがありません。",
+      "accepted": [
+        "まだとうきょうたわーにのぼったことがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 東京タワー (とうきょうたわー) = Menara Tokyo; 登ります (のぼります) = naik/mendaki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "東京タワー",
+          "kana": "とうきょうたわー",
+          "meaning": "Menara Tokyo"
+        },
+        {
+          "kanji": "登ります",
+          "kana": "のぼります",
+          "meaning": "naik/mendaki"
+        }
+      ]
+    },
+    {
+      "id": "b19-015",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Waktu kecil saya pernah memukul drum di festival.",
+      "answer": "子どものとき、お祭りで太鼓をたたいたことがあります。",
+      "accepted": [
+        "こどものとき、おまつりでたいこをたたいたことがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お祭り (おまつり) = festival; 太鼓 (たいこ) = drum; たたきます = memukul."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お祭り",
+          "kana": "おまつり",
+          "meaning": "festival"
+        },
+        {
+          "kanji": "太鼓",
+          "kana": "たいこ",
+          "meaning": "drum"
+        },
+        {
+          "kanji": "たたきます",
+          "kana": "たたきます",
+          "meaning": "memukul"
+        }
+      ]
+    },
+    {
+      "id": "b19-016",
+      "patternKey": "ta-koto-ga-aru",
+      "prompt": "Saya pernah menulis surat kepada teman di luar negeri.",
+      "answer": "外国の友達に手紙を書いたことがあります。",
+      "accepted": [
+        "がいこくのともだちにてがみをかいたことがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 外国 (がいこく) = luar negeri; 手紙 (てがみ) = surat; 書きます (かきます) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたことがあります／Vたことがありません（pengalaman） — Pernah / belum pernah melakukan V. kata kerja bentuk た + ことが + あります。Negatif: kata kerja bentuk た + ことが + ありません。Penegasan “tidak pernah sama sekali”: 一度も + Vたことがありません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "外国",
+          "kana": "がいこく",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "手紙",
+          "kana": "てがみ",
+          "meaning": "surat"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b19-017",
+      "patternKey": "tari-tari",
+      "prompt": "Akhir pekan saya melakukan hal-hal seperti membersihkan kamar dan membaca buku.",
+      "answer": "週末は部屋を掃除したり、本を読んだりします。",
+      "accepted": [
+        "しゅうまつはへやをそうじしたり、ほんをよんだりします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 掃除 (そうじ) = bersih-bersih; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2. kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "掃除",
+          "kana": "そうじ",
+          "meaning": "bersih-bersih"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b19-018",
+      "patternKey": "tari-tari",
+      "prompt": "Kemarin saya melakukan hal-hal seperti mengobrol dengan teman dan bermain game.",
+      "answer": "昨日は友達とおしゃべりをしたり、ゲームをしたりしました。",
+      "accepted": [
+        "きのうはともだちとおしゃべりをしたり、げーむをしたりしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: おしゃべり = mengobrol; ゲーム = permainan/game."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2. kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "おしゃべり",
+          "kana": "おしゃべり",
+          "meaning": "mengobrol"
+        },
+        {
+          "kanji": "ゲーム",
+          "kana": "ゲーム",
+          "meaning": "permainan/game"
+        }
+      ]
+    },
+    {
+      "id": "b19-019",
+      "patternKey": "tari-tari",
+      "prompt": "Pada hari libur saya melakukan hal-hal seperti jalan-jalan dengan anjing dan pergi belanja.",
+      "answer": "休みの日は犬と散歩したり、買い物に行ったりします。",
+      "accepted": [
+        "やすみのひはいぬとさんぽしたり、かいものにいったりします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休みの日 (やすみのひ) = hari libur; 犬 (いぬ) = anjing; 散歩 (さんぽ) = jalan-jalan; 買い物 (かいもの) = belanja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2. kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休みの日",
+          "kana": "やすみのひ",
+          "meaning": "hari libur"
+        },
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "散歩",
+          "kana": "さんぽ",
+          "meaning": "jalan-jalan"
+        },
+        {
+          "kanji": "買い物",
+          "kana": "かいもの",
+          "meaning": "belanja"
+        }
+      ]
+    },
+    {
+      "id": "b19-020",
+      "patternKey": "tari-tari",
+      "prompt": "Tadi pagi saya minum kopi, makan roti, dan sebagainya.",
+      "answer": "今朝はコーヒーを飲んだり、パンを食べたりしました。",
+      "accepted": [
+        "けさはこーひーをのんだり、ぱんをたべたりしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: コーヒー = kopi; パン = roti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2. kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "パン",
+          "kana": "パン",
+          "meaning": "roti"
+        }
+      ]
+    },
+    {
+      "id": "b19-021",
+      "patternKey": "tari-tari",
+      "prompt": "Selama perjalanan saya melakukan hal-hal seperti memotret dan membeli oleh-oleh.",
+      "answer": "旅行中は写真を撮ったり、お土産を買ったりしました。",
+      "accepted": [
+        "りょこうちゅうはしゃしんをとったり、おみやげをかったりしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行中 (りょこうちゅう) = selama perjalanan; 写真 (しゃしん) = foto; お土産 (おみやげ) = oleh-oleh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2. kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行中",
+          "kana": "りょこうちゅう",
+          "meaning": "selama perjalanan"
+        },
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        },
+        {
+          "kanji": "お土産",
+          "kana": "おみやげ",
+          "meaning": "oleh-oleh"
+        }
+      ]
+    },
+    {
+      "id": "b19-022",
+      "patternKey": "tari-tari",
+      "prompt": "Hari Minggu saya melakukan hal-hal seperti bermain di taman dengan anak dan menggambar.",
+      "answer": "日曜日は子どもと公園で遊んだり、絵を描いたりします。",
+      "accepted": [
+        "にちようびはこどもとこうえんであそんだり、えをかいたりします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; 絵 (え) = gambar/lukisan; 描きます (かきます) = menggambar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2. kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "gambar/lukisan"
+        },
+        {
+          "kanji": "描きます",
+          "kana": "かきます",
+          "meaning": "menggambar"
+        }
+      ]
+    },
+    {
+      "id": "b19-023",
+      "patternKey": "tari-tari",
+      "prompt": "Di malam hari saya mendengarkan musik, main internet, dan sebagainya.",
+      "answer": "夜は音楽を聞いたり、インターネットをしたりします。",
+      "accepted": [
+        "よるはおんがくをきいたり、いんたーねっとをしたりします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜 (よる) = malam; 音楽 (おんがく) = musik; インターネット = internet."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vたり、Vたりします／Vたり、Vたりしました — Melakukan hal-hal seperti V1 dan V2. kata kerja 1 bentuk た + り、kata kerja 2 bentuk た + り + します／しました。Bentuk た + り dipakai untuk menyebut beberapa contoh kegiatan; kata kerja akhir menentukan waktu."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "音楽",
+          "kana": "おんがく",
+          "meaning": "musik"
+        },
+        {
+          "kanji": "インターネット",
+          "kana": "インターネット",
+          "meaning": "internet"
+        }
+      ]
+    },
+    {
+      "id": "b19-024",
+      "patternKey": "ku-narimasu",
+      "prompt": "Akhir-akhir ini belajar bahasa Jepang menjadi menyenangkan.",
+      "answer": "最近、日本語の勉強が楽しくなりました。",
+      "accepted": [
+        "さいきん、にほんごのべんきょうがたのしくなりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 最近 (さいきん) = akhir-akhir ini; 勉強 (べんきょう) = belajar; 楽しい (たのしい) = menyenangkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan. [KS-i]: hilangkan い + く + なります (寒い→寒くなります)。[KS-na]: kata sifat + に + なります (元気→元気になります)。Kata benda: N + に + なります (医者→医者になります)。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "最近",
+          "kana": "さいきん",
+          "meaning": "akhir-akhir ini"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        },
+        {
+          "kanji": "楽しい",
+          "kana": "たのしい",
+          "meaning": "menyenangkan"
+        }
+      ]
+    },
+    {
+      "id": "b19-025",
+      "patternKey": "ku-narimasu",
+      "prompt": "Hari-hari ini udara makin panas.",
+      "answer": "だんだん暑くなりました。",
+      "accepted": [
+        "だんだんあつくなりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: だんだん = berangsur-angsur; 暑い (あつい) = panas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan. [KS-i]: hilangkan い + く + なります (寒い→寒くなります)。[KS-na]: kata sifat + に + なります (元気→元気になります)。Kata benda: N + に + なります (医者→医者になります)。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "だんだん",
+          "kana": "だんだん",
+          "meaning": "berangsur-angsur"
+        },
+        {
+          "kanji": "暑い",
+          "kana": "あつい",
+          "meaning": "panas"
+        }
+      ]
+    },
+    {
+      "id": "b19-026",
+      "patternKey": "ku-narimasu",
+      "prompt": "Adik laki-laki saya menjadi mahasiswa.",
+      "answer": "弟は大学生になりました。",
+      "accepted": [
+        "おとうとはだいがくせいになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 大学生 (だいがくせい) = mahasiswa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan. [KS-i]: hilangkan い + く + なります (寒い→寒くなります)。[KS-na]: kata sifat + に + なります (元気→元気になります)。Kata benda: N + に + なります (医者→医者になります)。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "大学生",
+          "kana": "だいがくせい",
+          "meaning": "mahasiswa"
+        }
+      ]
+    },
+    {
+      "id": "b19-027",
+      "patternKey": "ku-narimasu",
+      "prompt": "Daerah ini menjadi praktis.",
+      "answer": "この辺は便利になりました。",
+      "accepted": [
+        "このへんはべんりになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: この辺 (このへん) = daerah ini; 便利 (べんり) = praktis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan. [KS-i]: hilangkan い + く + なります (寒い→寒くなります)。[KS-na]: kata sifat + に + なります (元気→元気になります)。Kata benda: N + に + なります (医者→医者になります)。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "この辺",
+          "kana": "このへん",
+          "meaning": "daerah ini"
+        },
+        {
+          "kanji": "便利",
+          "kana": "べんり",
+          "meaning": "praktis"
+        }
+      ]
+    },
+    {
+      "id": "b19-028",
+      "patternKey": "ku-narimasu",
+      "prompt": "Kamar menjadi terang.",
+      "answer": "部屋が明るくなりました。",
+      "accepted": [
+        "へやがあかるくなりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 明るい (あかるい) = terang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan. [KS-i]: hilangkan い + く + なります (寒い→寒くなります)。[KS-na]: kata sifat + に + なります (元気→元気になります)。Kata benda: N + に + なります (医者→医者になります)。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "明るい",
+          "kana": "あかるい",
+          "meaning": "terang"
+        }
+      ]
+    },
+    {
+      "id": "b19-029",
+      "patternKey": "ku-narimasu",
+      "prompt": "Anak saya sebentar lagi menjadi siswa SMP.",
+      "answer": "子どもはもうすぐ中学生になります。",
+      "accepted": [
+        "こどもはもうすぐちゅうがくせいになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: もうすぐ = sebentar lagi; 中学生 (ちゅうがくせい) = siswa SMP."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan. [KS-i]: hilangkan い + く + なります (寒い→寒くなります)。[KS-na]: kata sifat + に + なります (元気→元気になります)。Kata benda: N + に + なります (医者→医者になります)。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "もうすぐ",
+          "kana": "もうすぐ",
+          "meaning": "sebentar lagi"
+        },
+        {
+          "kanji": "中学生",
+          "kana": "ちゅうがくせい",
+          "meaning": "siswa SMP"
+        }
+      ]
+    },
+    {
+      "id": "b19-030",
+      "patternKey": "ku-narimasu",
+      "prompt": "Hujan berhenti, dan langit menjadi indah.",
+      "answer": "雨がやんで、空がきれいになりました。",
+      "accepted": [
+        "あめがやんで、そらがきれいになりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雨 (あめ) = hujan; やみます = berhenti; 空 (そら) = langit; きれい = indah/bersih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan. [KS-i]: hilangkan い + く + なります (寒い→寒くなります)。[KS-na]: kata sifat + に + なります (元気→元気になります)。Kata benda: N + に + なります (医者→医者になります)。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "やみます",
+          "kana": "やみます",
+          "meaning": "berhenti"
+        },
+        {
+          "kanji": "空",
+          "kana": "そら",
+          "meaning": "langit"
+        },
+        {
+          "kanji": "きれい",
+          "kana": "きれい",
+          "meaning": "indah/bersih"
+        }
+      ]
+    }
+  ]
+}

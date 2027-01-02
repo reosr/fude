@@ -1,0 +1,1135 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 33,
+  "title": "Perintah, Larangan, dan Makna Ungkapan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "meireikei": 6,
+      "kinshi-na": 6,
+      "to-kaite-arimasu": 6,
+      "to-iu-imi": 6,
+      "to-itte-imashita": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "meireikei",
+      "label": "V命令形",
+      "grammarIndex": 0,
+      "sourcePattern": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas)"
+    },
+    {
+      "key": "kinshi-na",
+      "label": "V辞書形 + な",
+      "grammarIndex": 1,
+      "sourcePattern": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas)"
+    },
+    {
+      "key": "to-kaite-arimasu",
+      "label": "「～」と書いてあります／何と読みますか",
+      "grammarIndex": 2,
+      "sourcePattern": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”"
+    },
+    {
+      "key": "to-iu-imi",
+      "label": "N／kalimat + という意味です",
+      "grammarIndex": 3,
+      "sourcePattern": "【文型4】N／kalimat + という意味です — Artinya ... / berarti ..."
+    },
+    {
+      "key": "to-itte-imashita",
+      "label": "普通形 + と言っていました／と伝えていただけませんか",
+      "grammarIndex": 4,
+      "sourcePattern": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b33-001",
+      "patternKey": "meireikei",
+      "prompt": "Cepat bangun. Sudah jam tujuh.",
+      "answer": "早く起きろ。もう七時だぞ。",
+      "accepted": [
+        "はやくおきろ。もうしちじだぞ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 起きます (おきます) = bangun; 七時 (しちじ) = jam tujuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris え: 書く→書け、飲む→飲め、話す→話せ、買う→買え。Kelompok II: ganti る menjadi ろ: 食べる→食べろ、見る→見ろ。Kelompok III: する→しろ、来る（くる）→来い（こい）。Bentuk ini merupakan perubahan dari bentuk kamus, bukan dari bentuk ます. Contoh lain: 行きます→行く→行け。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "起きます",
+          "kana": "おきます",
+          "meaning": "bangun"
+        },
+        {
+          "kanji": "七時",
+          "kana": "しちじ",
+          "meaning": "jam tujuh"
+        }
+      ]
+    },
+    {
+      "id": "b33-002",
+      "patternKey": "meireikei",
+      "prompt": "Bawa buku catatanmu besok.",
+      "answer": "明日ノートを持って来い。",
+      "accepted": [
+        "あしたのーとをもってこい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; ノート = buku catatan; 持ちます (もちます) = membawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris え: 書く→書け、飲む→飲め、話す→話せ、買う→買え。Kelompok II: ganti る menjadi ろ: 食べる→食べろ、見る→見ろ。Kelompok III: する→しろ、来る（くる）→来い（こい）。Bentuk ini merupakan perubahan dari bentuk kamus, bukan dari bentuk ます. Contoh lain: 行きます→行く→行け。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "ノート",
+          "kana": "ノート",
+          "meaning": "buku catatan"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        }
+      ]
+    },
+    {
+      "id": "b33-003",
+      "patternKey": "meireikei",
+      "prompt": "Minumlah obat itu sekarang juga.",
+      "answer": "今すぐあの薬を飲め。",
+      "accepted": [
+        "いますぐあのくすりをのめ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今すぐ (いますぐ) = sekarang juga; 薬 (くすり) = obat; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris え: 書く→書け、飲む→飲め、話す→話せ、買う→買え。Kelompok II: ganti る menjadi ろ: 食べる→食べろ、見る→見ろ。Kelompok III: する→しろ、来る（くる）→来い（こい）。Bentuk ini merupakan perubahan dari bentuk kamus, bukan dari bentuk ます. Contoh lain: 行きます→行く→行け。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今すぐ",
+          "kana": "いますぐ",
+          "meaning": "sekarang juga"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b33-004",
+      "patternKey": "meireikei",
+      "prompt": "Tutup jendela karena angin kencang.",
+      "answer": "風が強いから、窓を閉めろ。",
+      "accepted": [
+        "かぜがつよいから、まどをしめろ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 風 (かぜ) = angin; 窓 (まど) = jendela; 閉めます (しめます) = menutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris え: 書く→書け、飲む→飲め、話す→話せ、買う→買え。Kelompok II: ganti る menjadi ろ: 食べる→食べろ、見る→見ろ。Kelompok III: する→しろ、来る（くる）→来い（こい）。Bentuk ini merupakan perubahan dari bentuk kamus, bukan dari bentuk ます. Contoh lain: 行きます→行く→行け。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "風",
+          "kana": "かぜ",
+          "meaning": "angin"
+        },
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "閉めます",
+          "kana": "しめます",
+          "meaning": "menutup"
+        }
+      ]
+    },
+    {
+      "id": "b33-005",
+      "patternKey": "meireikei",
+      "prompt": "Pergi ke ruang guru sekarang juga.",
+      "answer": "今すぐ職員室へ行け。",
+      "accepted": [
+        "いますぐしょくいんしつへいけ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 職員室 (しょくいんしつ) = ruang guru; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris え: 書く→書け、飲む→飲め、話す→話せ、買う→買え。Kelompok II: ganti る menjadi ろ: 食べる→食べろ、見る→見ろ。Kelompok III: する→しろ、来る（くる）→来い（こい）。Bentuk ini merupakan perubahan dari bentuk kamus, bukan dari bentuk ます. Contoh lain: 行きます→行く→行け。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "職員室",
+          "kana": "しょくいんしつ",
+          "meaning": "ruang guru"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b33-006",
+      "patternKey": "meireikei",
+      "prompt": "Tunggu di sini sebentar.",
+      "answer": "ここで少し待て。",
+      "accepted": [
+        "ここですこしまて。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 少し (すこし) = sebentar; 待ちます (まちます) = menunggu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型1】V命令形（めいれいけい／bentuk perintah） — Lakukan ...! / ...-lah! (perintah tegas). Kelompok I: ubah bunyi akhir bentuk kamus dari baris う ke baris え: 書く→書け、飲む→飲め、話す→話せ、買う→買え。Kelompok II: ganti る menjadi ろ: 食べる→食べろ、見る→見ろ。Kelompok III: する→しろ、来る（くる）→来い（こい）。Bentuk ini merupakan perubahan dari bentuk kamus, bukan dari bentuk ます. Contoh lain: 行きます→行く→行け。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sebentar"
+        },
+        {
+          "kanji": "待ちます",
+          "kana": "まちます",
+          "meaning": "menunggu"
+        }
+      ]
+    },
+    {
+      "id": "b33-007",
+      "patternKey": "kinshi-na",
+      "prompt": "Jangan membuang sampah di jalan ini.",
+      "answer": "この道にごみを捨てるな。",
+      "accepted": [
+        "このみちにごみをすてるな。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalan; ごみ = sampah; 捨てます (すてます) = membuang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas). Kata kerja bentuk kamus + な。Contoh perubahan: 入ります → 入る + な → 入るな; 食べます → 食べる + な → 食べるな; します → する + な → するな。Jangan mengubahnya menjadi bentuk ない + な. Pola larangan langsung ini memakai bentuk kamus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "ごみ",
+          "kana": "ごみ",
+          "meaning": "sampah"
+        },
+        {
+          "kanji": "捨てます",
+          "kana": "すてます",
+          "meaning": "membuang"
+        }
+      ]
+    },
+    {
+      "id": "b33-008",
+      "patternKey": "kinshi-na",
+      "prompt": "Jangan berlari di dalam kelas.",
+      "answer": "教室で走るな。",
+      "accepted": [
+        "きょうしつではしるな。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 教室 (きょうしつ) = kelas; 走ります (はしります) = berlari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas). Kata kerja bentuk kamus + な。Contoh perubahan: 入ります → 入る + な → 入るな; 食べます → 食べる + な → 食べるな; します → する + な → するな。Jangan mengubahnya menjadi bentuk ない + な. Pola larangan langsung ini memakai bentuk kamus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "教室",
+          "kana": "きょうしつ",
+          "meaning": "kelas"
+        },
+        {
+          "kanji": "走ります",
+          "kana": "はしります",
+          "meaning": "berlari"
+        }
+      ]
+    },
+    {
+      "id": "b33-009",
+      "patternKey": "kinshi-na",
+      "prompt": "Jangan lupa membawa kartu identitas.",
+      "answer": "身分証を忘れるな。",
+      "accepted": [
+        "みぶんしょうをわすれるな。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 身分証 (みぶんしょう) = kartu identitas; 忘れます (わすれます) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas). Kata kerja bentuk kamus + な。Contoh perubahan: 入ります → 入る + な → 入るな; 食べます → 食べる + な → 食べるな; します → する + な → するな。Jangan mengubahnya menjadi bentuk ない + な. Pola larangan langsung ini memakai bentuk kamus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "身分証",
+          "kana": "みぶんしょう",
+          "meaning": "kartu identitas"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b33-010",
+      "patternKey": "kinshi-na",
+      "prompt": "Jangan membuka pintu ini tanpa izin.",
+      "answer": "このドアを勝手に開けるな。",
+      "accepted": [
+        "このどあをかってにあけるな。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 勝手 (かって) = tanpa izin; 開けます (あけます) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas). Kata kerja bentuk kamus + な。Contoh perubahan: 入ります → 入る + な → 入るな; 食べます → 食べる + な → 食べるな; します → する + な → するな。Jangan mengubahnya menjadi bentuk ない + な. Pola larangan langsung ini memakai bentuk kamus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "勝手",
+          "kana": "かって",
+          "meaning": "tanpa izin"
+        },
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "membuka"
+        }
+      ]
+    },
+    {
+      "id": "b33-011",
+      "patternKey": "kinshi-na",
+      "prompt": "Jangan menyalakan api di dekat sini.",
+      "answer": "ここで火をつけるな。",
+      "accepted": [
+        "ここでひをつけるな。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 火 (ひ) = api; つけます = menyalakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas). Kata kerja bentuk kamus + な。Contoh perubahan: 入ります → 入る + な → 入るな; 食べます → 食べる + な → 食べるな; します → する + な → するな。Jangan mengubahnya menjadi bentuk ない + な. Pola larangan langsung ini memakai bentuk kamus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "火",
+          "kana": "ひ",
+          "meaning": "api"
+        },
+        {
+          "kanji": "つけます",
+          "kana": "つけます",
+          "meaning": "menyalakan"
+        }
+      ]
+    },
+    {
+      "id": "b33-012",
+      "patternKey": "kinshi-na",
+      "prompt": "Jangan menjawab telepon saat rapat.",
+      "answer": "会議中に電話に出るな。",
+      "accepted": [
+        "かいぎちゅうにでんわにでるな。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 会議中 (かいぎちゅう) = saat rapat; 電話 (でんわ) = telepon; 出ます (でます) = menjawab."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型2】V辞書形 + な（bentuk larangan） — Jangan ...! (larangan tegas). Kata kerja bentuk kamus + な。Contoh perubahan: 入ります → 入る + な → 入るな; 食べます → 食べる + な → 食べるな; します → する + な → するな。Jangan mengubahnya menjadi bentuk ない + な. Pola larangan langsung ini memakai bentuk kamus."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "会議中",
+          "kana": "かいぎちゅう",
+          "meaning": "saat rapat"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "出ます",
+          "kana": "でます",
+          "meaning": "menjawab"
+        }
+      ]
+    },
+    {
+      "id": "b33-013",
+      "patternKey": "to-kaite-arimasu",
+      "prompt": "Di pintu lift tertulis 'hati-hati'.",
+      "answer": "エレベーターの扉に「注意」と書いてあります。",
+      "accepted": [
+        "えれべーたーのとびらに「ちゅうい」とかいてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エレベーター = lift; 扉 (とびら) = pintu; 注意 (ちゅうい) = hati-hati; 書いてあります (かいてあります) = tertulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”. Isi tulisan + と + 書いてあります。Kata/kanji + は + 何と + 読みますか。Jawaban: [bacaan] + と + 読みます。と menandai isi yang tertulis atau bacaan yang disebutkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エレベーター",
+          "kana": "エレベーター",
+          "meaning": "lift"
+        },
+        {
+          "kanji": "扉",
+          "kana": "とびら",
+          "meaning": "pintu"
+        },
+        {
+          "kanji": "注意",
+          "kana": "ちゅうい",
+          "meaning": "hati-hati"
+        },
+        {
+          "kanji": "書いてあります",
+          "kana": "かいてあります",
+          "meaning": "tertulis"
+        }
+      ]
+    },
+    {
+      "id": "b33-014",
+      "patternKey": "to-kaite-arimasu",
+      "prompt": "Di dinding kantor tertulis 'hemat listrik'.",
+      "answer": "会社の壁に「節電」と書いてあります。",
+      "accepted": [
+        "かいしゃのかべに「せつでん」とかいてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 壁 (かべ) = dinding; 節電 (せつでん) = hemat listrik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”. Isi tulisan + と + 書いてあります。Kata/kanji + は + 何と + 読みますか。Jawaban: [bacaan] + と + 読みます。と menandai isi yang tertulis atau bacaan yang disebutkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "壁",
+          "kana": "かべ",
+          "meaning": "dinding"
+        },
+        {
+          "kanji": "節電",
+          "kana": "せつでん",
+          "meaning": "hemat listrik"
+        }
+      ]
+    },
+    {
+      "id": "b33-015",
+      "patternKey": "to-kaite-arimasu",
+      "prompt": "Tulisan di papan nama toko itu dibaca 'Sakura'.",
+      "answer": "あの店の看板は「さくら」と読みます。",
+      "accepted": [
+        "あのみせのかんばんは「さくら」とよみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 看板 (かんばん) = papan nama; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”. Isi tulisan + と + 書いてあります。Kata/kanji + は + 何と + 読みますか。Jawaban: [bacaan] + と + 読みます。と menandai isi yang tertulis atau bacaan yang disebutkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "看板",
+          "kana": "かんばん",
+          "meaning": "papan nama"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b33-016",
+      "patternKey": "to-kaite-arimasu",
+      "prompt": "Kanji pada rambu itu dibaca 'tomare'.",
+      "answer": "あの標識の漢字は「とまれ」と読みます。",
+      "accepted": [
+        "あのひょうしきのかんじは「とまれ」とよみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 標識 (ひょうしき) = rambu; 漢字 (かんじ) = kanji; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”. Isi tulisan + と + 書いてあります。Kata/kanji + は + 何と + 読みますか。Jawaban: [bacaan] + と + 読みます。と menandai isi yang tertulis atau bacaan yang disebutkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "標識",
+          "kana": "ひょうしき",
+          "meaning": "rambu"
+        },
+        {
+          "kanji": "漢字",
+          "kana": "かんじ",
+          "meaning": "kanji"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b33-017",
+      "patternKey": "to-kaite-arimasu",
+      "prompt": "Di papan pengumuman tertulis 'libur tanggal 3'.",
+      "answer": "掲示板に「三日休み」と書いてあります。",
+      "accepted": [
+        "けいじばんに「みっかやすみ」とかいてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 掲示板 (けいじばん) = papan pengumuman; 三日 (みっか) = tanggal tiga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”. Isi tulisan + と + 書いてあります。Kata/kanji + は + 何と + 読みますか。Jawaban: [bacaan] + と + 読みます。と menandai isi yang tertulis atau bacaan yang disebutkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "掲示板",
+          "kana": "けいじばん",
+          "meaning": "papan pengumuman"
+        },
+        {
+          "kanji": "三日",
+          "kana": "みっか",
+          "meaning": "tanggal tiga"
+        }
+      ]
+    },
+    {
+      "id": "b33-018",
+      "patternKey": "to-kaite-arimasu",
+      "prompt": "Di botol obat tertulis 'setelah makan'.",
+      "answer": "薬の瓶に「食後」と書いてあります。",
+      "accepted": [
+        "くすりのびんに「しょくご」とかいてあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; 瓶 (びん) = botol; 食後 (しょくご) = setelah makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型3】「～」と 書いてあります／何と 読みますか — Tertulis “...” / dibaca “...”. Isi tulisan + と + 書いてあります。Kata/kanji + は + 何と + 読みますか。Jawaban: [bacaan] + と + 読みます。と menandai isi yang tertulis atau bacaan yang disebutkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "瓶",
+          "kana": "びん",
+          "meaning": "botol"
+        },
+        {
+          "kanji": "食後",
+          "kana": "しょくご",
+          "meaning": "setelah makan"
+        }
+      ]
+    },
+    {
+      "id": "b33-019",
+      "patternKey": "to-iu-imi",
+      "prompt": "Tulisan 'sedang digunakan' artinya semua orang sedang memakainya sekarang.",
+      "answer": "「使用中」はみんなが今使っているという意味です。",
+      "accepted": [
+        "「しようちゅう」はみんながいまつかっているといういみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 使用中 (しようちゅう) = sedang digunakan; 意味 (いみ) = arti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】N／kalimat + という意味です — Artinya ... / berarti .... Kata/ungkapan/tanda + は + [penjelasan] + という意味です。Untuk bertanya: これは／この言葉は + どういう意味ですか。Untuk menyebut arti larangan: 「～な」+ という意味です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "使用中",
+          "kana": "しようちゅう",
+          "meaning": "sedang digunakan"
+        },
+        {
+          "kanji": "意味",
+          "kana": "いみ",
+          "meaning": "arti"
+        }
+      ]
+    },
+    {
+      "id": "b33-020",
+      "patternKey": "to-iu-imi",
+      "prompt": "Tanda 'jalan pelan' artinya kendaraan berjalan pelan.",
+      "answer": "「徐行」は車がゆっくり走るという意味です。",
+      "accepted": [
+        "「じょこう」はくるまがゆっくりはしるといういみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 徐行 (じょこう) = jalan pelan; 車 (くるま) = kendaraan; 走ります (はしります) = berjalan/melaju."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】N／kalimat + という意味です — Artinya ... / berarti .... Kata/ungkapan/tanda + は + [penjelasan] + という意味です。Untuk bertanya: これは／この言葉は + どういう意味ですか。Untuk menyebut arti larangan: 「～な」+ という意味です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "徐行",
+          "kana": "じょこう",
+          "meaning": "jalan pelan"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "kendaraan"
+        },
+        {
+          "kanji": "走ります",
+          "kana": "はしります",
+          "meaning": "berjalan/melaju"
+        }
+      ]
+    },
+    {
+      "id": "b33-021",
+      "patternKey": "to-iu-imi",
+      "prompt": "Kata 'gratis' berarti tidak perlu membayar uang.",
+      "answer": "「無料」はお金を払わなくてもいいという意味です。",
+      "accepted": [
+        "「むりょう」はおかねをはらわなくてもいいといういみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 無料 (むりょう) = gratis; お金 (おかね) = uang; 払います (はらいます) = membayar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】N／kalimat + という意味です — Artinya ... / berarti .... Kata/ungkapan/tanda + は + [penjelasan] + という意味です。Untuk bertanya: これは／この言葉は + どういう意味ですか。Untuk menyebut arti larangan: 「～な」+ という意味です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "無料",
+          "kana": "むりょう",
+          "meaning": "gratis"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "払います",
+          "kana": "はらいます",
+          "meaning": "membayar"
+        }
+      ]
+    },
+    {
+      "id": "b33-022",
+      "patternKey": "to-iu-imi",
+      "prompt": "Tulisan 'diskon' berarti harganya lebih murah dari biasanya.",
+      "answer": "「割引」はいつもの値段より安いという意味です。",
+      "accepted": [
+        "「わりびき」はいつものねだんよりやすいといういみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 割引 (わりびき) = diskon; 値段 (ねだん) = harga; 安い (やすい) = murah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】N／kalimat + という意味です — Artinya ... / berarti .... Kata/ungkapan/tanda + は + [penjelasan] + という意味です。Untuk bertanya: これは／この言葉は + どういう意味ですか。Untuk menyebut arti larangan: 「～な」+ という意味です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "割引",
+          "kana": "わりびき",
+          "meaning": "diskon"
+        },
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "安い",
+          "kana": "やすい",
+          "meaning": "murah"
+        }
+      ]
+    },
+    {
+      "id": "b33-023",
+      "patternKey": "to-iu-imi",
+      "prompt": "Tanda 'sedang mencari peserta' artinya sekarang sedang menerima pendaftaran.",
+      "answer": "「募集中」は今申し込みを受け付けているという意味です。",
+      "accepted": [
+        "「ぼしゅうちゅう」はいまもうしこみをうけつけているといういみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 募集中 (ぼしゅうちゅう) = sedang mencari peserta; 申し込み (もうしこみ) = pendaftaran; 受け付けます (うけつけます) = menerima."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】N／kalimat + という意味です — Artinya ... / berarti .... Kata/ungkapan/tanda + は + [penjelasan] + という意味です。Untuk bertanya: これは／この言葉は + どういう意味ですか。Untuk menyebut arti larangan: 「～な」+ という意味です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "募集中",
+          "kana": "ぼしゅうちゅう",
+          "meaning": "sedang mencari peserta"
+        },
+        {
+          "kanji": "申し込み",
+          "kana": "もうしこみ",
+          "meaning": "pendaftaran"
+        },
+        {
+          "kanji": "受け付けます",
+          "kana": "うけつけます",
+          "meaning": "menerima"
+        }
+      ]
+    },
+    {
+      "id": "b33-024",
+      "patternKey": "to-iu-imi",
+      "prompt": "Tulisan 'minum sepuasnya' berarti minuman bisa diminum sebanyak yang diinginkan.",
+      "answer": "「飲み放題」は飲み物を好きなだけ飲めるという意味です。",
+      "accepted": [
+        "「のみほうだい」はのみものをすきなだけのめるといういみです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 飲み放題 (のみほうだい) = minum sepuasnya; 飲み物 (のみもの) = minuman; 飲めます (のめます) = bisa minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型4】N／kalimat + という意味です — Artinya ... / berarti .... Kata/ungkapan/tanda + は + [penjelasan] + という意味です。Untuk bertanya: これは／この言葉は + どういう意味ですか。Untuk menyebut arti larangan: 「～な」+ という意味です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "飲み放題",
+          "kana": "のみほうだい",
+          "meaning": "minum sepuasnya"
+        },
+        {
+          "kanji": "飲み物",
+          "kana": "のみもの",
+          "meaning": "minuman"
+        },
+        {
+          "kanji": "飲めます",
+          "kana": "のめます",
+          "meaning": "bisa minum"
+        }
+      ]
+    },
+    {
+      "id": "b33-025",
+      "patternKey": "to-itte-imashita",
+      "prompt": "Rina mengatakan bahwa kelas besok libur.",
+      "answer": "リナさんは明日の授業は休みだと言っていました。",
+      "accepted": [
+        "りなさんはあしたのじゅぎょうはやすみだといっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 授業 (じゅぎょう) = kelas/pelajaran; 休み (やすみ) = libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?. Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。Untuk kata benda/[KS-na] dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "授業",
+          "kana": "じゅぎょう",
+          "meaning": "kelas/pelajaran"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        }
+      ]
+    },
+    {
+      "id": "b33-026",
+      "patternKey": "to-itte-imashita",
+      "prompt": "Kakak laki-laki berkata bahwa dia akan pindah ke Fukuoka bulan depan.",
+      "answer": "兄は来月福岡へ引っ越すと言っていました。",
+      "accepted": [
+        "あにはらいげつふくおかへひっこすといっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 来月 (らいげつ) = bulan depan; 引っ越します (ひっこします) = pindah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?. Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。Untuk kata benda/[KS-na] dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "引っ越します",
+          "kana": "ひっこします",
+          "meaning": "pindah"
+        }
+      ]
+    },
+    {
+      "id": "b33-027",
+      "patternKey": "to-itte-imashita",
+      "prompt": "Manajer mengatakan bahwa proyek itu selesai minggu depan.",
+      "answer": "部長はそのプロジェクトが来週終わると言っていました。",
+      "accepted": [
+        "ぶちょうはそのぷろじぇくとがらいしゅうおわると いっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部長 (ぶちょう) = manajer; 来週 (らいしゅう) = minggu depan; 終わります (おわります) = selesai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?. Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。Untuk kata benda/[KS-na] dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "manajer"
+        },
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "終わります",
+          "kana": "おわります",
+          "meaning": "selesai"
+        }
+      ]
+    },
+    {
+      "id": "b33-028",
+      "patternKey": "to-itte-imashita",
+      "prompt": "Bisakah Anda menyampaikan kepada Pak Sato bahwa saya akan berangkat sekitar jam sembilan?",
+      "answer": "佐藤さんに、九時ごろ行くと伝えていただけませんか。",
+      "accepted": [
+        "さとうさんに、くじごろいくとつたえていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 九時 (くじ) = jam sembilan; 伝えます (つたえます) = menyampaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?. Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。Untuk kata benda/[KS-na] dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "九時",
+          "kana": "くじ",
+          "meaning": "jam sembilan"
+        },
+        {
+          "kanji": "伝えます",
+          "kana": "つたえます",
+          "meaning": "menyampaikan"
+        }
+      ]
+    },
+    {
+      "id": "b33-029",
+      "patternKey": "to-itte-imashita",
+      "prompt": "Bisakah Anda memberitahu istri saya bahwa saya akan pulang larut malam?",
+      "answer": "妻に、夜遅く帰ると伝えていただけませんか。",
+      "accepted": [
+        "つまに、よるおそくかえるとつたえていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妻 (つま) = istri; 夜遅く (よるおそく) = larut malam; 帰ります (かえります) = pulang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?. Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。Untuk kata benda/[KS-na] dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妻",
+          "kana": "つま",
+          "meaning": "istri"
+        },
+        {
+          "kanji": "夜遅く",
+          "kana": "よるおそく",
+          "meaning": "larut malam"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        }
+      ]
+    },
+    {
+      "id": "b33-030",
+      "patternKey": "to-itte-imashita",
+      "prompt": "Teman mengatakan bahwa rapat minggu depan dibatalkan.",
+      "answer": "友達は来週の会議が中止になったと言っていました。",
+      "accepted": [
+        "ともだちはらいしゅうのかいぎがちゅうしになったといっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 中止 (ちゅうし) = dibatalkan; 会議 (かいぎ) = rapat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?. Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。Untuk kata benda/[KS-na] dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "中止",
+          "kana": "ちゅうし",
+          "meaning": "dibatalkan"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1147 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 26,
+  "title": "Penjelasan dengan Nです／んです",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "n-desu": 5,
+      "nan-desu": 5,
+      "n-desu-ga": 5,
+      "dou-shita-n-desu-ka": 5,
+      "te-itadakemasen-ka": 5,
+      "tara-ii-desu-ka": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "n-desu",
+      "label": "普通形 + んです（kata kerja dan KS-i）",
+      "grammarIndex": 0,
+      "sourcePattern": "普通形 + んです（kata kerja dan [KS-i]） — Sebenarnya ... / soalnya ... / memang ..."
+    },
+    {
+      "key": "nan-desu",
+      "label": "KS-na／N + なんです",
+      "grammarIndex": 1,
+      "sourcePattern": "[KS-na]／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas)"
+    },
+    {
+      "key": "n-desu-ga",
+      "label": "～んですが、～（membuka topik）",
+      "grammarIndex": 2,
+      "sourcePattern": "～んですが、～（membuka topik／melunakkan permintaan） — Sebenarnya ..., tetapi ... / begini, ... (membuka topik dengan halus)"
+    },
+    {
+      "key": "dou-shita-n-desu-ka",
+      "label": "どうしたんですか",
+      "grammarIndex": 3,
+      "sourcePattern": "どうしたんですか（menanyakan keadaan／alasan） — Ada apa? / Apa yang terjadi?"
+    },
+    {
+      "key": "te-itadakemasen-ka",
+      "label": "Vて いただけませんか",
+      "grammarIndex": 4,
+      "sourcePattern": "Vて いただけませんか（permintaan sangat sopan） — Bisakah Anda berkenan ...? / Maukah Anda ...? (sangat sopan)"
+    },
+    {
+      "key": "tara-ii-desu-ka",
+      "label": "Kata tanya + Vたら いいですか",
+      "grammarIndex": 5,
+      "sourcePattern": "Kata tanya + Vたら いいですか（meminta saran） — Sebaiknya saya ... bagaimana? / Apa yang sebaiknya saya lakukan?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b26-001",
+      "patternKey": "n-desu",
+      "prompt": "Sebenarnya saya belum makan siang.",
+      "answer": "まだ昼ご飯を食べていないんです。",
+      "accepted": [
+        "まだひるごはんをたべていないんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昼ご飯 (ひるごはん) = makan siang; 食べます (たべます) = makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + んです（kata kerja dan [KS-i]） — Sebenarnya ... / soalnya ... / memang .... Kata kerja bentuk biasa + んです。• 行くんです／行かないんです／行ったんです／行かなかったんです。[KS-i] + んです。• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昼ご飯",
+          "kana": "ひるごはん",
+          "meaning": "makan siang"
+        },
+        {
+          "kanji": "食べます",
+          "kana": "たべます",
+          "meaning": "makan"
+        }
+      ]
+    },
+    {
+      "id": "b26-002",
+      "patternKey": "n-desu",
+      "prompt": "Soalnya minggu lalu setiap hari sangat dingin.",
+      "answer": "先週は毎日とても寒かったんです。",
+      "accepted": [
+        "せんしゅうはまいにちとてもさむかったんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; 毎日 (まいにち) = setiap hari; 寒い (さむい) = dingin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + んです（kata kerja dan [KS-i]） — Sebenarnya ... / soalnya ... / memang .... Kata kerja bentuk biasa + んです。• 行くんです／行かないんです／行ったんです／行かなかったんです。[KS-i] + んです。• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "寒い",
+          "kana": "さむい",
+          "meaning": "dingin"
+        }
+      ]
+    },
+    {
+      "id": "b26-003",
+      "patternKey": "n-desu",
+      "prompt": "Sebenarnya kemarin saya bertemu teman lama di department store.",
+      "answer": "昨日はデパートで昔の友達に会ったんです。",
+      "accepted": [
+        "きのうはでぱーとでむかしのともだちにあったんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昔 (むかし) = dahulu/lama; 友達 (ともだち) = teman; 会います (あいます) = bertemu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + んです（kata kerja dan [KS-i]） — Sebenarnya ... / soalnya ... / memang .... Kata kerja bentuk biasa + んです。• 行くんです／行かないんです／行ったんです／行かなかったんです。[KS-i] + んです。• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昔",
+          "kana": "むかし",
+          "meaning": "dahulu/lama"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "会います",
+          "kana": "あいます",
+          "meaning": "bertemu"
+        }
+      ]
+    },
+    {
+      "id": "b26-004",
+      "patternKey": "n-desu",
+      "prompt": "Sebenarnya ujian kemarin tidak sulit.",
+      "answer": "昨日の試験は難しくなかったんです。",
+      "accepted": [
+        "きのうのしけんはむずかしくなかったんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + んです（kata kerja dan [KS-i]） — Sebenarnya ... / soalnya ... / memang .... Kata kerja bentuk biasa + んです。• 行くんです／行かないんです／行ったんです／行かなかったんです。[KS-i] + んです。• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b26-005",
+      "patternKey": "n-desu",
+      "prompt": "Soalnya kue di toko ini sangat manis.",
+      "answer": "この店のケーキはとても甘いんです。",
+      "accepted": [
+        "このみせのけーきはとてもあまいんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; ケーキ = kue; 甘い (あまい) = manis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + んです（kata kerja dan [KS-i]） — Sebenarnya ... / soalnya ... / memang .... Kata kerja bentuk biasa + んです。• 行くんです／行かないんです／行ったんです／行かなかったんです。[KS-i] + んです。• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "甘い",
+          "kana": "あまい",
+          "meaning": "manis"
+        }
+      ]
+    },
+    {
+      "id": "b26-006",
+      "patternKey": "nan-desu",
+      "prompt": "Sebenarnya dia sangat pandai berbahasa Inggris.",
+      "answer": "彼は英語がとても上手なんです。",
+      "accepted": [
+        "かれはえいごがとてもじょうずなんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia (laki-laki); 英語 (えいご) = bahasa Inggris; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na]／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas). [KS-na]: positif 便利なんです／negatif 便利じゃないんです／lampau 便利だったんです／negatif lampau 便利じゃなかったんです。Kata benda: 学生なんです／学生じゃないんです／学生だったんです／学生じゃなかったんです。Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia (laki-laki)"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b26-007",
+      "patternKey": "nan-desu",
+      "prompt": "Sebenarnya kota ini tidak terlalu ramai.",
+      "answer": "この町はそんなににぎやかじゃないんです。",
+      "accepted": [
+        "このまちはそんなににぎやかじゃないんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; にぎやか = ramai; そんなに = tidak begitu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na]／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas). [KS-na]: positif 便利なんです／negatif 便利じゃないんです／lampau 便利だったんです／negatif lampau 便利じゃなかったんです。Kata benda: 学生なんです／学生じゃないんです／学生だったんです／学生じゃなかったんです。Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "ramai"
+        },
+        {
+          "kanji": "そんなに",
+          "kana": "そんなに",
+          "meaning": "tidak begitu"
+        }
+      ]
+    },
+    {
+      "id": "b26-008",
+      "patternKey": "nan-desu",
+      "prompt": "Soalnya dulu dia sangat pandai berenang.",
+      "answer": "昔は泳ぎがとても上手だったんです。",
+      "accepted": [
+        "むかしはおよぎがとてもじょうずだったんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昔 (むかし) = dahulu; 泳ぎ (およぎ) = renang; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na]／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas). [KS-na]: positif 便利なんです／negatif 便利じゃないんです／lampau 便利だったんです／negatif lampau 便利じゃなかったんです。Kata benda: 学生なんです／学生じゃないんです／学生だったんです／学生じゃなかったんです。Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昔",
+          "kana": "むかし",
+          "meaning": "dahulu"
+        },
+        {
+          "kanji": "泳ぎ",
+          "kana": "およぎ",
+          "meaning": "renang"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b26-009",
+      "patternKey": "nan-desu",
+      "prompt": "Sebenarnya kakak perempuan saya seorang perawat.",
+      "answer": "姉は看護師なんです。",
+      "accepted": [
+        "あねはかんごしなんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 看護師 (かんごし) = perawat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na]／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas). [KS-na]: positif 便利なんです／negatif 便利じゃないんです／lampau 便利だったんです／negatif lampau 便利じゃなかったんです。Kata benda: 学生なんです／学生じゃないんです／学生だったんです／学生じゃなかったんです。Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "看護師",
+          "kana": "かんごし",
+          "meaning": "perawat"
+        }
+      ]
+    },
+    {
+      "id": "b26-010",
+      "patternKey": "nan-desu",
+      "prompt": "Sebenarnya ayah saya bukan pegawai bank.",
+      "answer": "父は銀行員じゃないんです。",
+      "accepted": [
+        "ちちはぎんこういんじゃないんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 銀行員 (ぎんこういん) = pegawai bank."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-na]／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas). [KS-na]: positif 便利なんです／negatif 便利じゃないんです／lampau 便利だったんです／negatif lampau 便利じゃなかったんです。Kata benda: 学生なんです／学生じゃないんです／学生だったんです／学生じゃなかったんです。Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "銀行員",
+          "kana": "ぎんこういん",
+          "meaning": "pegawai bank"
+        }
+      ]
+    },
+    {
+      "id": "b26-011",
+      "patternKey": "n-desu-ga",
+      "prompt": "Saya ingin mengirim paket ke luar negeri. Berapa lama biasanya?",
+      "answer": "海外に荷物を送りたいんですが、どのくらいかかりますか。",
+      "accepted": [
+        "かいがいににもつをおくりたいんですが、どのくらいかかりますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 海外 (かいがい) = luar negeri; 荷物 (にもつ) = paket/barang; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～んですが、～（membuka topik／melunakkan permintaan） — Sebenarnya ..., tetapi ... / begini, ... (membuka topik dengan halus). Kondisi atau latar belakang + んですが、+ pertanyaan／permintaan／permintaan saran。Bagian sebelum んですが memberi konteks; bagian setelahnya menyampaikan maksud utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "paket/barang"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b26-012",
+      "patternKey": "n-desu-ga",
+      "prompt": "Saya sedang mencari kamar untuk disewa. Apakah ada yang dekat stasiun?",
+      "answer": "部屋を探しているんですが、駅の近くにありますか。",
+      "accepted": [
+        "へやをさがしているんですが、えきのちかくにありますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 探します (さがします) = mencari; 近く (ちかく) = dekat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～んですが、～（membuka topik／melunakkan permintaan） — Sebenarnya ..., tetapi ... / begini, ... (membuka topik dengan halus). Kondisi atau latar belakang + んですが、+ pertanyaan／permintaan／permintaan saran。Bagian sebelum んですが memberi konteks; bagian setelahnya menyampaikan maksud utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "探します",
+          "kana": "さがします",
+          "meaning": "mencari"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        }
+      ]
+    },
+    {
+      "id": "b26-013",
+      "patternKey": "n-desu-ga",
+      "prompt": "Nama saya salah tulis di formulir ini. Apakah bisa diperbaiki?",
+      "answer": "この用紙に名前を間違えて書いたんですが、直していただけますか。",
+      "accepted": [
+        "このようしになまえをまちがえてかいたんですが、なおしていただけますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 用紙 (ようし) = formulir/kertas; 名前 (なまえ) = nama; 間違えて (まちがえて) = salah/keliru; 直します (なおします) = memperbaiki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～んですが、～（membuka topik／melunakkan permintaan） — Sebenarnya ..., tetapi ... / begini, ... (membuka topik dengan halus). Kondisi atau latar belakang + んですが、+ pertanyaan／permintaan／permintaan saran。Bagian sebelum んですが memberi konteks; bagian setelahnya menyampaikan maksud utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "用紙",
+          "kana": "ようし",
+          "meaning": "formulir/kertas"
+        },
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        },
+        {
+          "kanji": "間違えて",
+          "kana": "まちがえて",
+          "meaning": "salah/keliru"
+        },
+        {
+          "kanji": "直します",
+          "kana": "なおします",
+          "meaning": "memperbaiki"
+        }
+      ]
+    },
+    {
+      "id": "b26-014",
+      "patternKey": "n-desu-ga",
+      "prompt": "Saya ingin menghadiri wisuda teman. Sebaiknya membawa apa?",
+      "answer": "友達の卒業式に行きたいんですが、何を持って行ったらいいですか。",
+      "accepted": [
+        "ともだちのそつぎょうしきにいきたいんですが、なにもっていったらいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 卒業式 (そつぎょうしき) = wisuda; 持ちます (もちます) = membawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～んですが、～（membuka topik／melunakkan permintaan） — Sebenarnya ..., tetapi ... / begini, ... (membuka topik dengan halus). Kondisi atau latar belakang + んですが、+ pertanyaan／permintaan／permintaan saran。Bagian sebelum んですが memberi konteks; bagian setelahnya menyampaikan maksud utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "卒業式",
+          "kana": "そつぎょうしき",
+          "meaning": "wisuda"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        }
+      ]
+    },
+    {
+      "id": "b26-015",
+      "patternKey": "n-desu-ga",
+      "prompt": "Saya ingin mendaftar kursus memasak. Kapan kelasnya dimulai?",
+      "answer": "料理教室に申し込みたいんですが、いつから始まりますか。",
+      "accepted": [
+        "りょうりきょうしつにもうしこみたいんですが、いつからはじまりますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料理教室 (りょうりきょうしつ) = kursus memasak; 申し込みます (もうしこみます) = mendaftar; 始まります (はじまります) = dimulai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～んですが、～（membuka topik／melunakkan permintaan） — Sebenarnya ..., tetapi ... / begini, ... (membuka topik dengan halus). Kondisi atau latar belakang + んですが、+ pertanyaan／permintaan／permintaan saran。Bagian sebelum んですが memberi konteks; bagian setelahnya menyampaikan maksud utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料理教室",
+          "kana": "りょうりきょうしつ",
+          "meaning": "kursus memasak"
+        },
+        {
+          "kanji": "申し込みます",
+          "kana": "もうしこみます",
+          "meaning": "mendaftar"
+        },
+        {
+          "kanji": "始まります",
+          "kana": "はじまります",
+          "meaning": "dimulai"
+        }
+      ]
+    },
+    {
+      "id": "b26-016",
+      "patternKey": "dou-shita-n-desu-ka",
+      "prompt": "Ada apa? Kamu berkeringat banyak.",
+      "answer": "どうしたんですか。汗をたくさんかいていますね。",
+      "accepted": [
+        "どうしたんですか。あせをたくさんかいていますね。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 汗 (あせ) = keringat; かきます = berkeringat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どうしたんですか（menanyakan keadaan／alasan） — Ada apa? / Apa yang terjadi?. どうした + んです + か。Jawaban dapat memakai 普通形 + んです atau N／[KS-na] + なんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "汗",
+          "kana": "あせ",
+          "meaning": "keringat"
+        },
+        {
+          "kanji": "かきます",
+          "kana": "かきます",
+          "meaning": "berkeringat"
+        }
+      ]
+    },
+    {
+      "id": "b26-017",
+      "patternKey": "dou-shita-n-desu-ka",
+      "prompt": "Ada apa? Kamu kedinginan?",
+      "answer": "どうしたんですか。寒そうですね。",
+      "accepted": [
+        "どうしたんですか。さむそうですね。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寒い (さむい) = dingin; そう = terlihat/sepertinya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どうしたんですか（menanyakan keadaan／alasan） — Ada apa? / Apa yang terjadi?. どうした + んです + か。Jawaban dapat memakai 普通形 + んです atau N／[KS-na] + なんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寒い",
+          "kana": "さむい",
+          "meaning": "dingin"
+        },
+        {
+          "kanji": "そう",
+          "kana": "そう",
+          "meaning": "terlihat/sepertinya"
+        }
+      ]
+    },
+    {
+      "id": "b26-018",
+      "patternKey": "dou-shita-n-desu-ka",
+      "prompt": "Ada apa? Wajahmu terlihat sangat mengantuk.",
+      "answer": "どうしたんですか。とても眠そうな顔をしていますね。",
+      "accepted": [
+        "どうしたんですか。とてもねむそうなかおをしていますね。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 眠い (ねむい) = mengantuk; 顔 (かお) = wajah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どうしたんですか（menanyakan keadaan／alasan） — Ada apa? / Apa yang terjadi?. どうした + んです + か。Jawaban dapat memakai 普通形 + んです atau N／[KS-na] + なんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "眠い",
+          "kana": "ねむい",
+          "meaning": "mengantuk"
+        },
+        {
+          "kanji": "顔",
+          "kana": "かお",
+          "meaning": "wajah"
+        }
+      ]
+    },
+    {
+      "id": "b26-019",
+      "patternKey": "dou-shita-n-desu-ka",
+      "prompt": "Ada apa? Semua orang panik.",
+      "answer": "どうしたんですか。みんなが慌てていますよ。",
+      "accepted": [
+        "どうしたんですか。みんながあわてていますよ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: みんな = semua orang; 慌てます (あわてます) = panik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どうしたんですか（menanyakan keadaan／alasan） — Ada apa? / Apa yang terjadi?. どうした + んです + か。Jawaban dapat memakai 普通形 + んです atau N／[KS-na] + なんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "みんな",
+          "kana": "みんな",
+          "meaning": "semua orang"
+        },
+        {
+          "kanji": "慌てます",
+          "kana": "あわてます",
+          "meaning": "panik"
+        }
+      ]
+    },
+    {
+      "id": "b26-020",
+      "patternKey": "dou-shita-n-desu-ka",
+      "prompt": "Ada apa? Apakah terjadi sesuatu di tempat kerja?",
+      "answer": "どうしたんですか。職場で何かあったんですか。",
+      "accepted": [
+        "どうしたんですか。しょくばでなにかあったんですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 職場 (しょくば) = tempat kerja; 何か (なにか) = sesuatu; あります = ada/terjadi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "どうしたんですか（menanyakan keadaan／alasan） — Ada apa? / Apa yang terjadi?. どうした + んです + か。Jawaban dapat memakai 普通形 + んです atau N／[KS-na] + なんです."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "職場",
+          "kana": "しょくば",
+          "meaning": "tempat kerja"
+        },
+        {
+          "kanji": "何か",
+          "kana": "なにか",
+          "meaning": "sesuatu"
+        },
+        {
+          "kanji": "あります",
+          "kana": "あります",
+          "meaning": "ada/terjadi"
+        }
+      ]
+    },
+    {
+      "id": "b26-021",
+      "patternKey": "te-itadakemasen-ka",
+      "prompt": "Permisi, bisakah Anda menunjukkan lokasi hotel ini di peta?",
+      "answer": "すみません、このホテルの場所を地図で教えていただけませんか。",
+      "accepted": [
+        "すみません、このほてるのばしょをちずでおしえていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ホテル = hotel; 場所 (ばしょ) = lokasi; 地図 (ちず) = peta; 教えます (おしえます) = menunjukkan/mengajari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて いただけませんか（permintaan sangat sopan） — Bisakah Anda berkenan ...? / Maukah Anda ...? (sangat sopan). Kata kerja bentuk て + いただけませんか。Langkah: ubah verba ke bentuk て → tambahkan いただけませんか. Bandingkan: Vてください (tolong V) → Vていただけませんか (bisakah Anda berkenan V?)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        },
+        {
+          "kanji": "場所",
+          "kana": "ばしょ",
+          "meaning": "lokasi"
+        },
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "menunjukkan/mengajari"
+        }
+      ]
+    },
+    {
+      "id": "b26-022",
+      "patternKey": "te-itadakemasen-ka",
+      "prompt": "Bisakah Anda mengambilkan garam itu?",
+      "answer": "あの塩を取っていただけませんか。",
+      "accepted": [
+        "あのしおをとっていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 塩 (しお) = garam; 取ります (とります) = mengambil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて いただけませんか（permintaan sangat sopan） — Bisakah Anda berkenan ...? / Maukah Anda ...? (sangat sopan). Kata kerja bentuk て + いただけませんか。Langkah: ubah verba ke bentuk て → tambahkan いただけませんか. Bandingkan: Vてください (tolong V) → Vていただけませんか (bisakah Anda berkenan V?)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "塩",
+          "kana": "しお",
+          "meaning": "garam"
+        },
+        {
+          "kanji": "取ります",
+          "kana": "とります",
+          "meaning": "mengambil"
+        }
+      ]
+    },
+    {
+      "id": "b26-023",
+      "patternKey": "te-itadakemasen-ka",
+      "prompt": "Bisakah Anda menunggu sebentar di sini?",
+      "answer": "ここで少し待っていただけませんか。",
+      "accepted": [
+        "ここですこしまっていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 少し (すこし) = sebentar/sedikit; 待ちます (まちます) = menunggu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて いただけませんか（permintaan sangat sopan） — Bisakah Anda berkenan ...? / Maukah Anda ...? (sangat sopan). Kata kerja bentuk て + いただけませんか。Langkah: ubah verba ke bentuk て → tambahkan いただけませんか. Bandingkan: Vてください (tolong V) → Vていただけませんか (bisakah Anda berkenan V?)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sebentar/sedikit"
+        },
+        {
+          "kanji": "待ちます",
+          "kana": "まちます",
+          "meaning": "menunggu"
+        }
+      ]
+    },
+    {
+      "id": "b26-024",
+      "patternKey": "te-itadakemasen-ka",
+      "prompt": "Bisakah Anda mengukur suhu badan saya?",
+      "answer": "熱を測っていただけませんか。",
+      "accepted": [
+        "ねつをはかっていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 熱 (ねつ) = demam/suhu badan; 測ります (はかります) = mengukur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて いただけませんか（permintaan sangat sopan） — Bisakah Anda berkenan ...? / Maukah Anda ...? (sangat sopan). Kata kerja bentuk て + いただけませんか。Langkah: ubah verba ke bentuk て → tambahkan いただけませんか. Bandingkan: Vてください (tolong V) → Vていただけませんか (bisakah Anda berkenan V?)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "熱",
+          "kana": "ねつ",
+          "meaning": "demam/suhu badan"
+        },
+        {
+          "kanji": "測ります",
+          "kana": "はかります",
+          "meaning": "mengukur"
+        }
+      ]
+    },
+    {
+      "id": "b26-025",
+      "patternKey": "te-itadakemasen-ka",
+      "prompt": "Bisakah Anda meminjamkan payung sebentar?",
+      "answer": "少し傘を貸していただけませんか。",
+      "accepted": [
+        "すこしかさをかしていただけませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 傘 (かさ) = payung; 貸します (かします) = meminjamkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて いただけませんか（permintaan sangat sopan） — Bisakah Anda berkenan ...? / Maukah Anda ...? (sangat sopan). Kata kerja bentuk て + いただけませんか。Langkah: ubah verba ke bentuk て → tambahkan いただけませんか. Bandingkan: Vてください (tolong V) → Vていただけませんか (bisakah Anda berkenan V?)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        },
+        {
+          "kanji": "貸します",
+          "kana": "かします",
+          "meaning": "meminjamkan"
+        }
+      ]
+    },
+    {
+      "id": "b26-026",
+      "patternKey": "tara-ii-desu-ka",
+      "prompt": "Jam berapa sebaiknya saya menelepon ke kantor?",
+      "answer": "何時に会社に電話したらいいですか。",
+      "accepted": [
+        "なんじにかいしゃにでんわしたらいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 何時 (なんじ) = jam berapa; 会社 (かいしゃ) = kantor; 電話 (でんわ) = telepon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata tanya + Vたら いいですか（meminta saran） — Sebaiknya saya ... bagaimana? / Apa yang sebaiknya saya lakukan?. Kata tanya (どこ／何／いつ／だれに／どう) + kata kerja bentuk た + ら + いいですか。Untuk membentuknya: ubah verba ke bentuk た → tambahkan ら → いいですか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "何時",
+          "kana": "なんじ",
+          "meaning": "jam berapa"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "kantor"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        }
+      ]
+    },
+    {
+      "id": "b26-027",
+      "patternKey": "tara-ii-desu-ka",
+      "prompt": "Hadiah ulang tahun untuk ibu sebaiknya apa?",
+      "answer": "母の誕生日に何をあげたらいいですか。",
+      "accepted": [
+        "ははのたんじょうびになにをあげたらいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 誕生日 (たんじょうび) = ulang tahun; あげます = memberi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata tanya + Vたら いいですか（meminta saran） — Sebaiknya saya ... bagaimana? / Apa yang sebaiknya saya lakukan?. Kata tanya (どこ／何／いつ／だれに／どう) + kata kerja bentuk た + ら + いいですか。Untuk membentuknya: ubah verba ke bentuk た → tambahkan ら → いいですか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "誕生日",
+          "kana": "たんじょうび",
+          "meaning": "ulang tahun"
+        },
+        {
+          "kanji": "あげます",
+          "kana": "あげます",
+          "meaning": "memberi"
+        }
+      ]
+    },
+    {
+      "id": "b26-028",
+      "patternKey": "tara-ii-desu-ka",
+      "prompt": "Untuk pergi ke kuil ini, sebaiknya turun di stasiun mana?",
+      "answer": "このお寺へ行くには、どの駅で降りたらいいですか。",
+      "accepted": [
+        "このおてらへいくには、どのえきでおりたらいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お寺 (おてら) = kuil; 駅 (えき) = stasiun; 降ります (おります) = turun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata tanya + Vたら いいですか（meminta saran） — Sebaiknya saya ... bagaimana? / Apa yang sebaiknya saya lakukan?. Kata tanya (どこ／何／いつ／だれに／どう) + kata kerja bentuk た + ら + いいですか。Untuk membentuknya: ubah verba ke bentuk た → tambahkan ら → いいですか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お寺",
+          "kana": "おてら",
+          "meaning": "kuil"
+        },
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "降ります",
+          "kana": "おります",
+          "meaning": "turun"
+        }
+      ]
+    },
+    {
+      "id": "b26-029",
+      "patternKey": "tara-ii-desu-ka",
+      "prompt": "Sebelum tidur sebaiknya saya minum apa?",
+      "answer": "寝る前に何を飲んだらいいですか。",
+      "accepted": [
+        "ねるまえになにをのんだらいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寝ます (ねます) = tidur; 前に (まえに) = sebelum; 飲みます (のみます) = minum."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata tanya + Vたら いいですか（meminta saran） — Sebaiknya saya ... bagaimana? / Apa yang sebaiknya saya lakukan?. Kata tanya (どこ／何／いつ／だれに／どう) + kata kerja bentuk た + ら + いいですか。Untuk membentuknya: ubah verba ke bentuk た → tambahkan ら → いいですか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        },
+        {
+          "kanji": "前に",
+          "kana": "まえに",
+          "meaning": "sebelum"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        }
+      ]
+    },
+    {
+      "id": "b26-030",
+      "patternKey": "tara-ii-desu-ka",
+      "prompt": "Formulir ini sebaiknya saya kirim kepada siapa?",
+      "answer": "この書類は誰に出したらいいですか。",
+      "accepted": [
+        "このしょるいはだれにだしたらいいですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 書類 (しょるい) = dokumen/formulir; 誰 (だれ) = siapa; 出します (だします) = mengirim/menyerahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata tanya + Vたら いいですか（meminta saran） — Sebaiknya saya ... bagaimana? / Apa yang sebaiknya saya lakukan?. Kata tanya (どこ／何／いつ／だれに／どう) + kata kerja bentuk た + ら + いいですか。Untuk membentuknya: ubah verba ke bentuk た → tambahkan ら → いいですか."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen/formulir"
+        },
+        {
+          "kanji": "誰",
+          "kana": "だれ",
+          "meaning": "siapa"
+        },
+        {
+          "kanji": "出します",
+          "kana": "だします",
+          "meaning": "mengirim/menyerahkan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 61,
+  "title": "Kosakata N3 3: Konsep, Masyarakat, dan Budaya",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Menjelaskan gagasan",
+      "grammarIndex": 0,
+      "sourcePattern": "Menjelaskan gagasan"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Budaya dan seni",
+      "grammarIndex": 1,
+      "sourcePattern": "Budaya dan seni"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Bahasa, gagasan, dan penjelasan",
+      "grammarIndex": 2,
+      "sourcePattern": "Bahasa, gagasan, dan penjelasan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Pembangunan, arsitektur, dan teknologi",
+      "grammarIndex": 3,
+      "sourcePattern": "Pembangunan, arsitektur, dan teknologi"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Negara, pemerintahan, dan kehidupan publik",
+      "grammarIndex": 4,
+      "sourcePattern": "Negara, pemerintahan, dan kehidupan publik"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Kelompok, organisasi, dan interaksi sosial",
+      "grammarIndex": 5,
+      "sourcePattern": "Kelompok, organisasi, dan interaksi sosial"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Alam, bahan, dan keadaan fisik",
+      "grammarIndex": 6,
+      "sourcePattern": "Alam, bahan, dan keadaan fisik"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Perasaan, keberuntungan, dan kesulitan",
+      "grammarIndex": 7,
+      "sourcePattern": "Perasaan, keberuntungan, dan kesulitan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b61-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dia membedakan dua cara itu dengan contoh yang konkret.",
+      "answer": "彼は具体的な例で二つの方法を区別した。",
+      "accepted": [
+        "かれはぐたいてきなれいでふたつのほうほうをくべつした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 具体 (ぐたい) = konkret; 区別する (くべつする) = membedakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + [Kata Benda (penerima penjelasan)] に + [Kata Benda (isi penjelasan)] を + 具体的（ぐたいてき／konkret）に + 説明する（せつめいする／menjelaskan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "具体",
+          "kana": "ぐたい",
+          "meaning": "konkret"
+        },
+        {
+          "kanji": "区別する",
+          "kana": "くべつする",
+          "meaning": "membedakan"
+        }
+      ]
+    },
+    {
+      "id": "b61-002",
+      "patternKey": "lesson-0",
+      "prompt": "Saya menghitung waktu sampai stasiun lalu membuat perkiraan.",
+      "answer": "駅までの時間を計算して、だいたいの見当をつけた。",
+      "accepted": [
+        "えきまでのじかんをけいさんして、だいたいのけんとうをつけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 計算する (けいさんする) = menghitung; 見当 (けんとう) = perkiraan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + [Kata Benda (penerima penjelasan)] に + [Kata Benda (isi penjelasan)] を + 具体的（ぐたいてき／konkret）に + 説明する（せつめいする／menjelaskan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "計算する",
+          "kana": "けいさんする",
+          "meaning": "menghitung"
+        },
+        {
+          "kanji": "見当",
+          "kana": "けんとう",
+          "meaning": "perkiraan"
+        }
+      ]
+    },
+    {
+      "id": "b61-003",
+      "patternKey": "lesson-1",
+      "prompt": "Di gedung pertunjukan itu kami menyaksikan seni yang baru.",
+      "answer": "あの劇場で新しい芸術に触れた。",
+      "accepted": [
+        "あのげきじょうであたらしいげいじゅつにふれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 劇場 (げきじょう) = gedung pertunjukan; 芸術 (げいじゅつ) = seni."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 講演（こうえん／ceramah）を + 聞く（きく／mendengarkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "劇場",
+          "kana": "げきじょう",
+          "meaning": "gedung pertunjukan"
+        },
+        {
+          "kanji": "芸術",
+          "kana": "げいじゅつ",
+          "meaning": "seni"
+        }
+      ]
+    },
+    {
+      "id": "b61-004",
+      "patternKey": "lesson-1",
+      "prompt": "Setelah drama selesai, sutradaranya memberikan ceramah.",
+      "answer": "劇の後で、監督が講演した。",
+      "accepted": [
+        "げきのあとで、かんとくがこうえんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 劇 (げき) = drama; 講演する (こうえんする) = memberikan ceramah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 講演（こうえん／ceramah）を + 聞く（きく／mendengarkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "劇",
+          "kana": "げき",
+          "meaning": "drama"
+        },
+        {
+          "kanji": "講演する",
+          "kana": "こうえんする",
+          "meaning": "memberikan ceramah"
+        }
+      ]
+    },
+    {
+      "id": "b61-005",
+      "patternKey": "lesson-2",
+      "prompt": "Dengan terus belajar ilmu bahasa, dia akhirnya bisa berbicara beberapa bahasa.",
+      "answer": "語学の勉強を続けて、いくつかの言語を話せるようになった。",
+      "accepted": [
+        "ごがくのべんきょうをつづけて、いくつかのげんごをはなせるようになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 語学 (ごがく) = studi bahasa; 言語 (げんご) = bahasa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 言語（げんご／bahasa）を + 学ぶ（まなぶ／mempelajari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "語学",
+          "kana": "ごがく",
+          "meaning": "studi bahasa"
+        },
+        {
+          "kanji": "言語",
+          "kana": "げんご",
+          "meaning": "bahasa"
+        }
+      ]
+    },
+    {
+      "id": "b61-006",
+      "patternKey": "lesson-2",
+      "prompt": "Dari dua kata itu, yang disebut belakangan berasal dari peribahasa lama.",
+      "answer": "二つの言葉のうち、後者は昔の諺から来た。",
+      "accepted": [
+        "ふたつのことばのうち、こうしゃはむかしのことわざからきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 後者 (こうしゃ) = yang disebut belakangan; 諺 (ことわざ) = peribahasa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku)] は + 言語（げんご／bahasa）を + 学ぶ（まなぶ／mempelajari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "後者",
+          "kana": "こうしゃ",
+          "meaning": "yang disebut belakangan"
+        },
+        {
+          "kanji": "諺",
+          "kana": "ことわざ",
+          "meaning": "peribahasa"
+        }
+      ]
+    },
+    {
+      "id": "b61-007",
+      "patternKey": "lesson-3",
+      "prompt": "Perusahaan besar sedang membangun jalan tol yang baru.",
+      "answer": "大会社が新しい高速道路を建設している。",
+      "accepted": [
+        "おおがいしゃがあたらしいこうそくどうろをけんせつしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高速 (こうそく) = kecepatan tinggi; 建設する (けんせつする) = membangun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku/lembaga)] は + 道路（どうろ／jalan raya）を + 建設する（けんせつする／membangun）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高速",
+          "kana": "こうそく",
+          "meaning": "kecepatan tinggi"
+        },
+        {
+          "kanji": "建設する",
+          "kana": "けんせつする",
+          "meaning": "membangun"
+        }
+      ]
+    },
+    {
+      "id": "b61-008",
+      "patternKey": "lesson-3",
+      "prompt": "Perusahaannya membangun jembatan dan mendirikan gedung dekat stasiun.",
+      "answer": "彼の会社は橋を建設し、駅の近くにビルを建築した。",
+      "accepted": [
+        "かれのかいしゃははしをけんせつし、えきのちかくにびるをけんちくした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 建設する (けんせつする) = membangun; 建築する (けんちくする) = membangun gedung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku/lembaga)] は + 道路（どうろ／jalan raya）を + 建設する（けんせつする／membangun）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "建設する",
+          "kana": "けんせつする",
+          "meaning": "membangun"
+        },
+        {
+          "kanji": "建築する",
+          "kana": "けんちくする",
+          "meaning": "membangun gedung"
+        }
+      ]
+    },
+    {
+      "id": "b61-009",
+      "patternKey": "lesson-4",
+      "prompt": "Parlemen menegaskan pentingnya konstitusi.",
+      "answer": "国会は憲法の大切さを確認した。",
+      "accepted": [
+        "こっかいはけんぽうのたいせつさをかくにんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 国会 (こっかい) = parlemen; 憲法 (けんぽう) = konstitusi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (anggota/pihak)] は + [Kata Benda (topik)] について + 国会（こっかい／parlemen）で + 話し合う（はなしあう／membahas bersama）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "国会",
+          "kana": "こっかい",
+          "meaning": "parlemen"
+        },
+        {
+          "kanji": "憲法",
+          "kana": "けんぽう",
+          "meaning": "konstitusi"
+        }
+      ]
+    },
+    {
+      "id": "b61-010",
+      "patternKey": "lesson-4",
+      "prompt": "Rakyat berharap negaranya berkembang.",
+      "answer": "国民は国家の発展を願っている。",
+      "accepted": [
+        "こくみんはこっかのはってんをねがっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 国民 (こくみん) = rakyat; 国家 (こっか) = negara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (anggota/pihak)] は + [Kata Benda (topik)] について + 国会（こっかい／parlemen）で + 話し合う（はなしあう／membahas bersama）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "国民",
+          "kana": "こくみん",
+          "meaning": "rakyat"
+        },
+        {
+          "kanji": "国家",
+          "kana": "こっか",
+          "meaning": "negara"
+        }
+      ]
+    },
+    {
+      "id": "b61-011",
+      "patternKey": "lesson-5",
+      "prompt": "Dia mengelola toko bersama anggota kelompoknya.",
+      "answer": "彼は同じ組のメンバーと店を経営する。",
+      "accepted": [
+        "かれはおなじくみのめんばーとみせをけいえいする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 組 (くみ) = kelompok; 経営する (けいえいする) = mengelola usaha."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku/kelompok)] は + グループ（kelompok）を + 組む（くむ／membentuk atau menyusun）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "組",
+          "kana": "くみ",
+          "meaning": "kelompok"
+        },
+        {
+          "kanji": "経営する",
+          "kana": "けいえいする",
+          "meaning": "mengelola usaha"
+        }
+      ]
+    },
+    {
+      "id": "b61-012",
+      "patternKey": "lesson-5",
+      "prompt": "Dia bekerja sama dengan temannya untuk mengelola pabrik kecil.",
+      "answer": "友人と組んで小さな工場を経営している。",
+      "accepted": [
+        "ゆうじんとくんでちいさなこうじょうをけいえいしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 組む (くむ) = membentuk kelompok; 経営する (けいえいする) = mengelola usaha."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (pelaku/kelompok)] は + グループ（kelompok）を + 組む（くむ／membentuk atau menyusun）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "組む",
+          "kana": "くむ",
+          "meaning": "membentuk kelompok"
+        },
+        {
+          "kanji": "経営する",
+          "kana": "けいえいする",
+          "meaning": "mengelola usaha"
+        }
+      ]
+    },
+    {
+      "id": "b61-013",
+      "patternKey": "lesson-6",
+      "prompt": "Pada pagi yang dingin, es terbentuk di kolam dan asap keluar dari cerobong.",
+      "answer": "寒い朝、池に氷が張り、煙突から煙が出た。",
+      "accepted": [
+        "さむいあさ、いけにこおりがはり、えんとつからけむりがでた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 氷 (こおり) = es; 煙 (けむり) = asap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (tempat/sumber)] から + 煙（けむり／asap）が + 出る（でる／keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "氷",
+          "kana": "こおり",
+          "meaning": "es"
+        },
+        {
+          "kanji": "煙",
+          "kana": "けむり",
+          "meaning": "asap"
+        }
+      ]
+    },
+    {
+      "id": "b61-014",
+      "patternKey": "lesson-6",
+      "prompt": "Karena udara dingin, ladang gandum membeku.",
+      "answer": "寒さで小麦の畑が凍ってしまった。",
+      "accepted": [
+        "さむさでこむぎのはたけがこおってしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 小麦 (こむぎ) = gandum; 凍る (こおる) = membeku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (tempat/sumber)] から + 煙（けむり／asap）が + 出る（でる／keluar）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "小麦",
+          "kana": "こむぎ",
+          "meaning": "gandum"
+        },
+        {
+          "kanji": "凍る",
+          "kana": "こおる",
+          "meaning": "membeku"
+        }
+      ]
+    },
+    {
+      "id": "b61-015",
+      "patternKey": "lesson-7",
+      "prompt": "Dia terus menanggung rasa sakit dan kesulitan.",
+      "answer": "彼は苦痛と困難に耐え続けた。",
+      "accepted": [
+        "かれはくつうとこんなんにたえつづけた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 苦痛 (くつう) = rasa sakit; 困難 (こんなん) = kesulitan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + 苦痛（くつう／penderitaan atau rasa sakit）を + 感じる（かんじる／merasakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "苦痛",
+          "kana": "くつう",
+          "meaning": "rasa sakit"
+        },
+        {
+          "kanji": "困難",
+          "kana": "こんなん",
+          "meaning": "kesulitan"
+        }
+      ]
+    },
+    {
+      "id": "b61-016",
+      "patternKey": "lesson-7",
+      "prompt": "Keberuntungan itu membawa kebahagiaan untuknya.",
+      "answer": "その幸運が彼に幸福をもたらした。",
+      "accepted": [
+        "そのこううんがかれにこうふくをもたらした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 幸運 (こううん) = keberuntungan; 幸福 (こうふく) = kebahagiaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Kata Benda (orang)] は + 苦痛（くつう／penderitaan atau rasa sakit）を + 感じる（かんじる／merasakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "幸運",
+          "kana": "こううん",
+          "meaning": "keberuntungan"
+        },
+        {
+          "kanji": "幸福",
+          "kana": "こうふく",
+          "meaning": "kebahagiaan"
+        }
+      ]
+    }
+  ]
+}

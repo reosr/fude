@@ -1,0 +1,1186 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 43,
+  "title": "Dugaan dari Pengamatan dan Pergi Melakukan Sesuatu",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "sou-iki": 10,
+      "sou-kesan": 10,
+      "te-kimasu": 10
+    }
+  },
+  "patterns": [
+    {
+      "key": "sou-iki",
+      "label": "Vます-stem + そうです (tanda segera terjadi)",
+      "grammarIndex": 0,
+      "sourcePattern": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V"
+    },
+    {
+      "key": "sou-kesan",
+      "label": "KS + そうです (kesan dari penampilan)",
+      "grammarIndex": 1,
+      "sourcePattern": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat ..."
+    },
+    {
+      "key": "te-kimasu",
+      "label": "Vて 来ます",
+      "grammarIndex": 2,
+      "sourcePattern": "Vて <ruby>来<rt>き</rt></ruby>ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b43-001",
+      "patternKey": "sou-iki",
+      "prompt": "Mobil itu sepertinya akan berhenti di depan sini.",
+      "answer": "あの車はこの前で止まりそうです。",
+      "accepted": [
+        "あのくるまはこのまえでとまりそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 車 (くるま) = mobil; 止まります (とまります) = berhenti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "止まります",
+          "kana": "とまります",
+          "meaning": "berhenti"
+        }
+      ]
+    },
+    {
+      "id": "b43-002",
+      "patternKey": "sou-iki",
+      "prompt": "Karena angin kencang, pohon di halaman sepertinya akan roboh.",
+      "answer": "庭の木が風で倒れそうです。",
+      "accepted": [
+        "にわのきがかぜでたおれそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 庭 (にわ) = halaman; 木 (き) = pohon; 風 (かぜ) = angin; 倒れます (たおれます) = roboh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "halaman"
+        },
+        {
+          "kanji": "木",
+          "kana": "き",
+          "meaning": "pohon"
+        },
+        {
+          "kanji": "風",
+          "kana": "かぜ",
+          "meaning": "angin"
+        },
+        {
+          "kanji": "倒れます",
+          "kana": "たおれます",
+          "meaning": "roboh"
+        }
+      ]
+    },
+    {
+      "id": "b43-003",
+      "patternKey": "sou-iki",
+      "prompt": "Adik perempuan saya sepertinya akan menangis karena mainannya rusak.",
+      "answer": "妹はおもちゃが壊れて泣きそうです。",
+      "accepted": [
+        "いもうとはおもちゃがこわれてなきそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 壊れます (こわれます) = rusak; 泣きます (なきます) = menangis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "壊れます",
+          "kana": "こわれます",
+          "meaning": "rusak"
+        },
+        {
+          "kanji": "泣きます",
+          "kana": "なきます",
+          "meaning": "menangis"
+        }
+      ]
+    },
+    {
+      "id": "b43-004",
+      "patternKey": "sou-iki",
+      "prompt": "Piring di meja hampir jatuh.",
+      "answer": "テーブルの皿が落ちそうです。",
+      "accepted": [
+        "てーぶるのさらがおちそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: テーブル = meja; 皿 (さら) = piring; 落ちます (おちます) = jatuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "テーブル",
+          "kana": "テーブル",
+          "meaning": "meja"
+        },
+        {
+          "kanji": "皿",
+          "kana": "さら",
+          "meaning": "piring"
+        },
+        {
+          "kanji": "落ちます",
+          "kana": "おちます",
+          "meaning": "jatuh"
+        }
+      ]
+    },
+    {
+      "id": "b43-005",
+      "patternKey": "sou-iki",
+      "prompt": "Karena langit cerah, sepertinya besok cuaca akan membaik.",
+      "answer": "空が晴れているので、明日はいい天気になりそうです。",
+      "accepted": [
+        "そらがはれているので、あしたはいいてんきになりそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 空 (そら) = langit; 晴れます (はれます) = cerah; 明日 (あした) = besok; 天気 (てんき) = cuaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "空",
+          "kana": "そら",
+          "meaning": "langit"
+        },
+        {
+          "kanji": "晴れます",
+          "kana": "はれます",
+          "meaning": "cerah"
+        },
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "天気",
+          "kana": "てんき",
+          "meaning": "cuaca"
+        }
+      ]
+    },
+    {
+      "id": "b43-006",
+      "patternKey": "sou-iki",
+      "prompt": "Bunga di pot sepertinya akan layu karena tidak disiram.",
+      "answer": "水をやらないので、鉢の花が枯れそうです。",
+      "accepted": [
+        "みずをやらないので、はちのはながかれそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水 (みず) = air; 鉢 (はち) = pot; 花 (はな) = bunga; 枯れます (かれます) = layu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        },
+        {
+          "kanji": "鉢",
+          "kana": "はち",
+          "meaning": "pot"
+        },
+        {
+          "kanji": "花",
+          "kana": "はな",
+          "meaning": "bunga"
+        },
+        {
+          "kanji": "枯れます",
+          "kana": "かれます",
+          "meaning": "layu"
+        }
+      ]
+    },
+    {
+      "id": "b43-007",
+      "patternKey": "sou-iki",
+      "prompt": "Kopi panas ini sepertinya akan tumpah.",
+      "answer": "この熱いコーヒーはこぼれそうです。",
+      "accepted": [
+        "このあついこーひーはこぼれそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 熱い (あつい) = panas; コーヒー = kopi; こぼれます = tumpah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "熱い",
+          "kana": "あつい",
+          "meaning": "panas"
+        },
+        {
+          "kanji": "コーヒー",
+          "kana": "コーヒー",
+          "meaning": "kopi"
+        },
+        {
+          "kanji": "こぼれます",
+          "kana": "こぼれます",
+          "meaning": "tumpah"
+        }
+      ]
+    },
+    {
+      "id": "b43-008",
+      "patternKey": "sou-iki",
+      "prompt": "Tas itu sepertinya akan sobek karena terlalu banyak isinya.",
+      "answer": "あの鞄は荷物が多すぎて、破れそうです。",
+      "accepted": [
+        "あのかばんはにもつがおおすぎて、やぶれそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鞄 (かばん) = tas; 荷物 (にもつ) = barang bawaan; 破れます (やぶれます) = sobek."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鞄",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang bawaan"
+        },
+        {
+          "kanji": "破れます",
+          "kana": "やぶれます",
+          "meaning": "sobek"
+        }
+      ]
+    },
+    {
+      "id": "b43-009",
+      "patternKey": "sou-iki",
+      "prompt": "Kereta sepertinya akan datang, jadi ayo cepat naik.",
+      "answer": "電車が来そうですから、早く乗りましょう。",
+      "accepted": [
+        "でんしゃがきそうだから、はやくのりましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電車 (でんしゃ) = kereta; 来ます (きます) = datang; 早く (はやく) = cepat; 乗ります (のります) = naik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "来ます",
+          "kana": "きます",
+          "meaning": "datang"
+        },
+        {
+          "kanji": "早く",
+          "kana": "はやく",
+          "meaning": "cepat"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "naik"
+        }
+      ]
+    },
+    {
+      "id": "b43-010",
+      "patternKey": "sou-iki",
+      "prompt": "Dia sepertinya akan lupa membawa kunci.",
+      "answer": "彼は鍵を持ってくるのを忘れそうです。",
+      "accepted": [
+        "かれはかぎをもってくるのをわすれそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 鍵 (かぎ) = kunci; 忘れます (わすれます) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V. Kata kerja bentuk ます → hilangkan ます → tambahkan そうです。Contoh perubahan: 降ります → 降りそうです、落ちます → 落ちそうです。Bentuk lampau: Vます-stem + そうでした。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b43-011",
+      "patternKey": "sou-kesan",
+      "prompt": "Kue buatan tangan ini kelihatannya manis sekali.",
+      "answer": "この手作りケーキは甘そうですね。",
+      "accepted": [
+        "このてづくりけーきはあまそうですね。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手作り (てづくり) = buatan tangan; ケーキ = kue; 甘い (あまい) = manis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手作り",
+          "kana": "てづくり",
+          "meaning": "buatan tangan"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "甘い",
+          "kana": "あまい",
+          "meaning": "manis"
+        }
+      ]
+    },
+    {
+      "id": "b43-012",
+      "patternKey": "sou-kesan",
+      "prompt": "Dia kelihatannya sangat mengantuk karena kurang tidur.",
+      "answer": "彼は寝不足でとても眠そうです。",
+      "accepted": [
+        "かれはねぶそくでとてもねむそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia laki-laki; 寝不足 (ねぶそく) = kurang tidur; 眠い (ねむい) = mengantuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia laki-laki"
+        },
+        {
+          "kanji": "寝不足",
+          "kana": "ねぶそく",
+          "meaning": "kurang tidur"
+        },
+        {
+          "kanji": "眠い",
+          "kana": "ねむい",
+          "meaning": "mengantuk"
+        }
+      ]
+    },
+    {
+      "id": "b43-013",
+      "patternKey": "sou-kesan",
+      "prompt": "Anak itu kelihatannya takut melihat ular.",
+      "answer": "あの子は蛇を見て怖そうです。",
+      "accepted": [
+        "あのこはへびをみてこわそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 子 (こ) = anak; 蛇 (へび) = ular; 怖い (こわい) = takut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "子",
+          "kana": "こ",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "蛇",
+          "kana": "へび",
+          "meaning": "ular"
+        },
+        {
+          "kanji": "怖い",
+          "kana": "こわい",
+          "meaning": "takut"
+        }
+      ]
+    },
+    {
+      "id": "b43-014",
+      "patternKey": "sou-kesan",
+      "prompt": "Buku ini kelihatannya membosankan.",
+      "answer": "この本はつまらなさそうです。",
+      "accepted": [
+        "このほんはつまらなさそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本 (ほん) = buku; つまらない = membosankan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "つまらない",
+          "kana": "つまらない",
+          "meaning": "membosankan"
+        }
+      ]
+    },
+    {
+      "id": "b43-015",
+      "patternKey": "sou-kesan",
+      "prompt": "Masakan restoran baru itu kelihatannya tidak enak.",
+      "answer": "新しいレストランの料理はまずそうです。",
+      "accepted": [
+        "あたらしいれすとらんのりょうりはまずそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 料理 (りょうり) = masakan; まずい = tidak enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "まずい",
+          "kana": "まずい",
+          "meaning": "tidak enak"
+        }
+      ]
+    },
+    {
+      "id": "b43-016",
+      "patternKey": "sou-kesan",
+      "prompt": "Karena jam kerjanya pendek, pekerjaan itu terlihat santai.",
+      "answer": "あの仕事は時間が短くて楽そうです。",
+      "accepted": [
+        "あのしごとはじかんがみじかくてらくそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 時間 (じかん) = waktu; 短い (みじかい) = pendek; 楽 (らく) = santai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "kanji": "短い",
+          "kana": "みじかい",
+          "meaning": "pendek"
+        },
+        {
+          "kanji": "楽",
+          "kana": "らく",
+          "meaning": "santai"
+        }
+      ]
+    },
+    {
+      "id": "b43-017",
+      "patternKey": "sou-kesan",
+      "prompt": "Karena harga barang impor naik, dia terlihat sedih.",
+      "answer": "輸入品の値段が上がって、彼は悲しそうです。",
+      "accepted": [
+        "ゆにゅうひんのねだんがあがって、かれはかなしそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 輸入品 (ゆにゅうひん) = barang impor; 値段 (ねだん) = harga; 上がります (あがります) = naik; 悲しい (かなしい) = sedih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "輸入品",
+          "kana": "ゆにゅうひん",
+          "meaning": "barang impor"
+        },
+        {
+          "kanji": "値段",
+          "kana": "ねだん",
+          "meaning": "harga"
+        },
+        {
+          "kanji": "上がります",
+          "kana": "あがります",
+          "meaning": "naik"
+        },
+        {
+          "kanji": "悲しい",
+          "kana": "かなしい",
+          "meaning": "sedih"
+        }
+      ]
+    },
+    {
+      "id": "b43-018",
+      "patternKey": "sou-kesan",
+      "prompt": "Anak-anak terlihat senang sekali mendengar rencana liburan.",
+      "answer": "子どもたちは旅行の話を聞いて、とてもうれしそうです。",
+      "accepted": [
+        "こどもたちはりょこうのはなしをきいて、とてもうれしそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = liburan; 聞きます (ききます) = mendengar; うれしい = senang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "liburan"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "mendengar"
+        },
+        {
+          "kanji": "うれしい",
+          "kana": "うれしい",
+          "meaning": "senang"
+        }
+      ]
+    },
+    {
+      "id": "b43-019",
+      "patternKey": "sou-kesan",
+      "prompt": "Karena sudah dingin, sup ini kelihatannya tidak enak.",
+      "answer": "冷めてしまって、このスープはおいしくなさそうです。",
+      "accepted": [
+        "さめてしまって、このすーぷはおいしくなさそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 冷めます (さめます) = dingin; スープ = sup; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "冷めます",
+          "kana": "さめます",
+          "meaning": "dingin"
+        },
+        {
+          "kanji": "スープ",
+          "kana": "スープ",
+          "meaning": "sup"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b43-020",
+      "patternKey": "sou-kesan",
+      "prompt": "Pasangan itu kelihatannya bahagia sekali.",
+      "answer": "あの夫婦はとても幸せそうです。",
+      "accepted": [
+        "あのふうふはとてもしあわせそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夫婦 (ふうふ) = pasangan suami istri; 幸せ (しあわせ) = bahagia."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat .... [KS-i]: hilangkan い terakhir + そうです。例: おいしい → おいしそうです。[KS-na]: langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。Pengecualian: いい → よさそうです; ない → なさそうです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夫婦",
+          "kana": "ふうふ",
+          "meaning": "pasangan suami istri"
+        },
+        {
+          "kanji": "幸せ",
+          "kana": "しあわせ",
+          "meaning": "bahagia"
+        }
+      ]
+    },
+    {
+      "id": "b43-021",
+      "patternKey": "te-kimasu",
+      "prompt": "Saya pergi ke toko buku untuk membeli kamus, lalu pulang.",
+      "answer": "本屋へ辞書を買いに行って来ます。",
+      "accepted": [
+        "ほんやへじしょをかいにいってきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本屋 (ほんや) = toko buku; 辞書 (じしょ) = kamus; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本屋",
+          "kana": "ほんや",
+          "meaning": "toko buku"
+        },
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b43-022",
+      "patternKey": "te-kimasu",
+      "prompt": "Tadi saya membeli roti di toko dekat stasiun.",
+      "answer": "駅の近くのパン屋でパンを買って来ました。",
+      "accepted": [
+        "えきのちかくのぱんやでぱんをかってきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 近く (ちかく) = dekat; パン屋 (ぱんや) = toko roti; パン = roti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "パン屋",
+          "kana": "ぱんや",
+          "meaning": "toko roti"
+        },
+        {
+          "kanji": "パン",
+          "kana": "パン",
+          "meaning": "roti"
+        }
+      ]
+    },
+    {
+      "id": "b43-023",
+      "patternKey": "te-kimasu",
+      "prompt": "Saya pergi ganti baju sebentar.",
+      "answer": "ちょっと着替えて来ます。",
+      "accepted": [
+        "ちょっときがえてきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ちょっと = sebentar; 着替えます (きがえます) = ganti baju."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ちょっと",
+          "kana": "ちょっと",
+          "meaning": "sebentar"
+        },
+        {
+          "kanji": "着替えます",
+          "kana": "きがえます",
+          "meaning": "ganti baju"
+        }
+      ]
+    },
+    {
+      "id": "b43-024",
+      "patternKey": "te-kimasu",
+      "prompt": "Tolong belikan obat di apotek.",
+      "answer": "薬局で薬を買って来てください。",
+      "accepted": [
+        "やっきょくでくすりをかってきてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬局 (やっきょく) = apotek; 薬 (くすり) = obat; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬局",
+          "kana": "やっきょく",
+          "meaning": "apotek"
+        },
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b43-025",
+      "patternKey": "te-kimasu",
+      "prompt": "Saya pergi ke stasiun mengambil payung yang tertinggal.",
+      "answer": "駅まで忘れ物の傘を取りに行って来ます。",
+      "accepted": [
+        "えきまでわすれもののかさをとりにいってきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 忘れ物 (わすれもの) = barang tertinggal; 傘 (かさ) = payung; 取ります (とります) = mengambil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "忘れ物",
+          "kana": "わすれもの",
+          "meaning": "barang tertinggal"
+        },
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        },
+        {
+          "kanji": "取ります",
+          "kana": "とります",
+          "meaning": "mengambil"
+        }
+      ]
+    },
+    {
+      "id": "b43-026",
+      "patternKey": "te-kimasu",
+      "prompt": "Saya akan pergi ke perpustakaan mengembalikan buku.",
+      "answer": "図書館へ本を返しに行って来ます。",
+      "accepted": [
+        "としょかんへほんをかえしにいってきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 本 (ほん) = buku; 返します (かえします) = mengembalikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "返します",
+          "kana": "かえします",
+          "meaning": "mengembalikan"
+        }
+      ]
+    },
+    {
+      "id": "b43-027",
+      "patternKey": "te-kimasu",
+      "prompt": "Tadi saya ke bank menukar uang.",
+      "answer": "銀行でお金を両替して来ました。",
+      "accepted": [
+        "ぎんこうでおかねをりょうがえしてきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 銀行 (ぎんこう) = bank; お金 (おかね) = uang; 両替 (りょうがえ) = tukar uang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "銀行",
+          "kana": "ぎんこう",
+          "meaning": "bank"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "両替",
+          "kana": "りょうがえ",
+          "meaning": "tukar uang"
+        }
+      ]
+    },
+    {
+      "id": "b43-028",
+      "patternKey": "te-kimasu",
+      "prompt": "Saya akan pergi membuang sampah sebentar.",
+      "answer": "ちょっとゴミを捨てて来ます。",
+      "accepted": [
+        "ちょっとごみをすててきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ゴミ = sampah; 捨てます (すてます) = membuang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ゴミ",
+          "kana": "ゴミ",
+          "meaning": "sampah"
+        },
+        {
+          "kanji": "捨てます",
+          "kana": "すてます",
+          "meaning": "membuang"
+        }
+      ]
+    },
+    {
+      "id": "b43-029",
+      "patternKey": "te-kimasu",
+      "prompt": "Tolong fotokopikan dokumen ini.",
+      "answer": "この書類をコピーして来てください。",
+      "accepted": [
+        "このしょるいをこぴーしてきてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 書類 (しょるい) = dokumen; コピー = fotokopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "コピー",
+          "kana": "コピー",
+          "meaning": "fotokopi"
+        }
+      ]
+    },
+    {
+      "id": "b43-030",
+      "patternKey": "te-kimasu",
+      "prompt": "Saya membeli tisu di toko obat sebentar.",
+      "answer": "ちょっとドラッグストアでティッシュを買って来ます。",
+      "accepted": [
+        "ちょっとどらっぐすとあでてぃっしゅをかってきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ドラッグストア = toko obat; ティッシュ = tisu; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて 来ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali. Tempat/arah (opsional) + kata kerja bentuk て + 来ます。Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.Lampau: Vて来ました。Negatif: Vて来ません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ドラッグストア",
+          "kana": "ドラッグストア",
+          "meaning": "toko obat"
+        },
+        {
+          "kanji": "ティッシュ",
+          "kana": "ティッシュ",
+          "meaning": "tisu"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    }
+  ]
+}

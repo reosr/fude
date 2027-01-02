@@ -1,0 +1,1275 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 22,
+  "title": "Klausa Penerang Kata Benda",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "kb-rentai-topik": 6,
+      "kb-rentai-wa": 6,
+      "kb-rentai-o": 6,
+      "kb-rentai-ga": 6,
+      "kb-rentai-jikan": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "kb-rentai-topik",
+      "label": "～は［文 + N］です",
+      "grammarIndex": 0,
+      "sourcePattern": "～は［文（普通形）+ N］です — N adalah ... yang ..."
+    },
+    {
+      "key": "kb-rentai-wa",
+      "label": "［文 + N］は ～です／Vます",
+      "grammarIndex": 1,
+      "sourcePattern": "［文（普通形）+ N］は ～です／Vます — N yang ... itu ..."
+    },
+    {
+      "key": "kb-rentai-o",
+      "label": "［文 + N］を Vます",
+      "grammarIndex": 2,
+      "sourcePattern": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang ..."
+    },
+    {
+      "key": "kb-rentai-ga",
+      "label": "［文 + N］が Aです／Vます",
+      "grammarIndex": 3,
+      "sourcePattern": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan ..."
+    },
+    {
+      "key": "kb-rentai-jikan",
+      "label": "V kamus + N が あります",
+      "grammarIndex": 4,
+      "sourcePattern": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b22-001",
+      "patternKey": "kb-rentai-topik",
+      "prompt": "Orang yang memakai topi merah itu adalah kakak laki-laki saya.",
+      "answer": "赤い帽子をかぶっている人は私の兄です。",
+      "accepted": [
+        "あかいぼうしをかぶっているひとはわたしのあにです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 赤い (あかい) = merah; 帽子 (ぼうし) = topi; かぶります = memakai (topi); 兄 (あに) = kakak laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～は［文（普通形）+ N］です — N adalah ... yang .... Topik + は + [klausa bentuk biasa + kata benda inti] + です。Klausa penerang: • Kata kerja: 買う／買った／買わない／買わなかった + N。• [KS-i]: 高い／高くない／高かった／高くなかった + N。• [KS-na]: 静かな／静かじゃない／静かだった／静かじゃなかった + N。• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "赤い",
+          "kana": "あかい",
+          "meaning": "merah"
+        },
+        {
+          "kanji": "帽子",
+          "kana": "ぼうし",
+          "meaning": "topi"
+        },
+        {
+          "kanji": "かぶります",
+          "kana": "かぶります",
+          "meaning": "memakai (topi)"
+        },
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b22-002",
+      "patternKey": "kb-rentai-topik",
+      "prompt": "Film yang saya tonton kemarin sangat menakutkan.",
+      "answer": "昨日見た映画はとても怖かったです。",
+      "accepted": [
+        "きのうみたえいがはとてもこわかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 昨日 (きのう) = kemarin; 見ます (みます) = menonton; 映画 (えいが) = film; 怖い (こわい) = menakutkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～は［文（普通形）+ N］です — N adalah ... yang .... Topik + は + [klausa bentuk biasa + kata benda inti] + です。Klausa penerang: • Kata kerja: 買う／買った／買わない／買わなかった + N。• [KS-i]: 高い／高くない／高かった／高くなかった + N。• [KS-na]: 静かな／静かじゃない／静かだった／静かじゃなかった + N。• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "怖い",
+          "kana": "こわい",
+          "meaning": "menakutkan"
+        }
+      ]
+    },
+    {
+      "id": "b22-003",
+      "patternKey": "kb-rentai-topik",
+      "prompt": "Orang yang lahir di luar negeri itu adalah teman saya.",
+      "answer": "外国で生まれた人は私の友達です。",
+      "accepted": [
+        "がいこくでうまれたひとはわたしのともだちです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 外国 (がいこく) = luar negeri; 生まれます (うまれます) = lahir; 友達 (ともだち) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～は［文（普通形）+ N］です — N adalah ... yang .... Topik + は + [klausa bentuk biasa + kata benda inti] + です。Klausa penerang: • Kata kerja: 買う／買った／買わない／買わなかった + N。• [KS-i]: 高い／高くない／高かった／高くなかった + N。• [KS-na]: 静かな／静かじゃない／静かだった／静かじゃなかった + N。• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "外国",
+          "kana": "がいこく",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "生まれます",
+          "kana": "うまれます",
+          "meaning": "lahir"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b22-004",
+      "patternKey": "kb-rentai-topik",
+      "prompt": "Pelajar yang tidak mengerjakan PR itu adalah Andi.",
+      "answer": "宿題をしない学生はアンディさんです。",
+      "accepted": [
+        "しゅくだいをしないがくせいはあんでぃさんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿題 (しゅくだい) = PR; 学生 (がくせい) = pelajar; します = mengerjakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～は［文（普通形）+ N］です — N adalah ... yang .... Topik + は + [klausa bentuk biasa + kata benda inti] + です。Klausa penerang: • Kata kerja: 買う／買った／買わない／買わなかった + N。• [KS-i]: 高い／高くない／高かった／高くなかった + N。• [KS-na]: 静かな／静かじゃない／静かだった／静かじゃなかった + N。• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "pelajar"
+        },
+        {
+          "kanji": "します",
+          "kana": "します",
+          "meaning": "mengerjakan"
+        }
+      ]
+    },
+    {
+      "id": "b22-005",
+      "patternKey": "kb-rentai-topik",
+      "prompt": "Mantel yang mahal itu milik ayah.",
+      "answer": "高かったコートは父のです。",
+      "accepted": [
+        "たかかったこーとはちちのです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高い (たかい) = mahal; コート = mantel; 父 (ちち) = ayah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～は［文（普通形）+ N］です — N adalah ... yang .... Topik + は + [klausa bentuk biasa + kata benda inti] + です。Klausa penerang: • Kata kerja: 買う／買った／買わない／買わなかった + N。• [KS-i]: 高い／高くない／高かった／高くなかった + N。• [KS-na]: 静かな／静かじゃない／静かだった／静かじゃなかった + N。• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "コート",
+          "kana": "コート",
+          "meaning": "mantel"
+        },
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        }
+      ]
+    },
+    {
+      "id": "b22-006",
+      "patternKey": "kb-rentai-topik",
+      "prompt": "Kota yang tidak ramai itu nyaman untuk ditinggali.",
+      "answer": "にぎやかじゃない町は住みやすいです。",
+      "accepted": [
+        "にぎやかじゃないまちはすみやすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: にぎやか = ramai; 町 (まち) = kota; 住みやすい (すみやすい) = nyaman untuk ditinggali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "～は［文（普通形）+ N］です — N adalah ... yang .... Topik + は + [klausa bentuk biasa + kata benda inti] + です。Klausa penerang: • Kata kerja: 買う／買った／買わない／買わなかった + N。• [KS-i]: 高い／高くない／高かった／高くなかった + N。• [KS-na]: 静かな／静かじゃない／静かだった／静かじゃなかった + N。• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "にぎやか",
+          "kana": "にぎやか",
+          "meaning": "ramai"
+        },
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "住みやすい",
+          "kana": "すみやすい",
+          "meaning": "nyaman untuk ditinggali"
+        }
+      ]
+    },
+    {
+      "id": "b22-007",
+      "patternKey": "kb-rentai-wa",
+      "prompt": "Anak yang sedang bermain di taman itu adalah adik laki-laki saya.",
+      "answer": "公園で遊んでいる子どもは私の弟です。",
+      "accepted": [
+        "こうえんであそんでいるこどもはわたしのおとうとです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; 遊びます (あそびます) = bermain; 子ども (こども) = anak; 弟 (おとうと) = adik laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "［文（普通形）+ N］は ～です／Vます — N yang ... itu .... [Klausa bentuk biasa + kata benda inti] + は + predikat kalimat utama。Frasa [文+N] bertindak sebagai topik; predikat sesudah は menjelaskan atau memberi informasi tentang kata benda tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "遊びます",
+          "kana": "あそびます",
+          "meaning": "bermain"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b22-008",
+      "patternKey": "kb-rentai-wa",
+      "prompt": "Kereta yang berangkat pukul tujuh itu adalah kereta ekspres.",
+      "answer": "七時に出る電車は急行です。",
+      "accepted": [
+        "しちじにでるでんしゃはきゅうこうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 七時 (しちじ) = pukul tujuh; 出ます (でます) = berangkat/keluar; 電車 (でんしゃ) = kereta; 急行 (きゅうこう) = kereta ekspres."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "［文（普通形）+ N］は ～です／Vます — N yang ... itu .... [Klausa bentuk biasa + kata benda inti] + は + predikat kalimat utama。Frasa [文+N] bertindak sebagai topik; predikat sesudah は menjelaskan atau memberi informasi tentang kata benda tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "七時",
+          "kana": "しちじ",
+          "meaning": "pukul tujuh"
+        },
+        {
+          "kanji": "出ます",
+          "kana": "でます",
+          "meaning": "berangkat/keluar"
+        },
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "急行",
+          "kana": "きゅうこう",
+          "meaning": "kereta ekspres"
+        }
+      ]
+    },
+    {
+      "id": "b22-009",
+      "patternKey": "kb-rentai-wa",
+      "prompt": "Buku yang dipinjam dari perpustakaan itu sangat tebal.",
+      "answer": "図書館で借りた本はとても厚いです。",
+      "accepted": [
+        "としょかんでかりたほんはとてもあついです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 借ります (かります) = meminjam; 本 (ほん) = buku; 厚い (あつい) = tebal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "［文（普通形）+ N］は ～です／Vます — N yang ... itu .... [Klausa bentuk biasa + kata benda inti] + は + predikat kalimat utama。Frasa [文+N] bertindak sebagai topik; predikat sesudah は menjelaskan atau memberi informasi tentang kata benda tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "借ります",
+          "kana": "かります",
+          "meaning": "meminjam"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "厚い",
+          "kana": "あつい",
+          "meaning": "tebal"
+        }
+      ]
+    },
+    {
+      "id": "b22-010",
+      "patternKey": "kb-rentai-wa",
+      "prompt": "Orang yang tinggal di sebelah rumah saya adalah guru piano.",
+      "answer": "私の家の隣に住んでいる人はピアノの先生です。",
+      "accepted": [
+        "わたしのいえのとなりにすんでいるひとはぴあののせんせいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 隣 (となり) = sebelah; 住みます (すみます) = tinggal; ピアノ = piano; 先生 (せんせい) = guru."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "［文（普通形）+ N］は ～です／Vます — N yang ... itu .... [Klausa bentuk biasa + kata benda inti] + は + predikat kalimat utama。Frasa [文+N] bertindak sebagai topik; predikat sesudah は menjelaskan atau memberi informasi tentang kata benda tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "隣",
+          "kana": "となり",
+          "meaning": "sebelah"
+        },
+        {
+          "kanji": "住みます",
+          "kana": "すみます",
+          "meaning": "tinggal"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        }
+      ]
+    },
+    {
+      "id": "b22-011",
+      "patternKey": "kb-rentai-wa",
+      "prompt": "Bunga yang ditanam ayah di taman sedang mekar dengan indah.",
+      "answer": "父が庭に植えた花は今きれいに咲いています。",
+      "accepted": [
+        "ちちがにわにうえたはなはいまきれいにさっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 庭 (にわ) = taman/halaman; 植えます (うえます) = menanam; 花 (はな) = bunga; 咲きます (さきます) = mekar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "［文（普通形）+ N］は ～です／Vます — N yang ... itu .... [Klausa bentuk biasa + kata benda inti] + は + predikat kalimat utama。Frasa [文+N] bertindak sebagai topik; predikat sesudah は menjelaskan atau memberi informasi tentang kata benda tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "taman/halaman"
+        },
+        {
+          "kanji": "植えます",
+          "kana": "うえます",
+          "meaning": "menanam"
+        },
+        {
+          "kanji": "花",
+          "kana": "はな",
+          "meaning": "bunga"
+        },
+        {
+          "kanji": "咲きます",
+          "kana": "さきます",
+          "meaning": "mekar"
+        }
+      ]
+    },
+    {
+      "id": "b22-012",
+      "patternKey": "kb-rentai-wa",
+      "prompt": "Kamera yang dibeli kakak laki-laki sangat ringan.",
+      "answer": "兄が買ったカメラはとても軽いです。",
+      "accepted": [
+        "あにがかったかめらはとてもかるいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 買います (かいます) = membeli; カメラ = kamera; 軽い (かるい) = ringan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "［文（普通形）+ N］は ～です／Vます — N yang ... itu .... [Klausa bentuk biasa + kata benda inti] + は + predikat kalimat utama。Frasa [文+N] bertindak sebagai topik; predikat sesudah は menjelaskan atau memberi informasi tentang kata benda tersebut."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        },
+        {
+          "kanji": "カメラ",
+          "kana": "カメラ",
+          "meaning": "kamera"
+        },
+        {
+          "kanji": "軽い",
+          "kana": "かるい",
+          "meaning": "ringan"
+        }
+      ]
+    },
+    {
+      "id": "b22-013",
+      "patternKey": "kb-rentai-o",
+      "prompt": "Tolong buang sampah yang ada di dapur.",
+      "answer": "台所にあるごみを出してください。",
+      "accepted": [
+        "だいどころにあるごみをだしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 台所 (だいどころ) = dapur; ごみ = sampah; 出します (だします) = membuang/mengeluarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang .... [Klausa penerang + kata benda] + を + kata kerja。を menandai frasa benda hasil modifikasi sebagai objek kalimat utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "ごみ",
+          "kana": "ごみ",
+          "meaning": "sampah"
+        },
+        {
+          "kanji": "出します",
+          "kana": "だします",
+          "meaning": "membuang/mengeluarkan"
+        }
+      ]
+    },
+    {
+      "id": "b22-014",
+      "patternKey": "kb-rentai-o",
+      "prompt": "Saya memakai sepatu yang dibeli ayah kemarin.",
+      "answer": "昨日父が買った靴を履きました。",
+      "accepted": [
+        "きのうちちがかったくつをはきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 靴 (くつ) = sepatu; はきます = memakai (sepatu)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang .... [Klausa penerang + kata benda] + を + kata kerja。を menandai frasa benda hasil modifikasi sebagai objek kalimat utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "はきます",
+          "kana": "はきます",
+          "meaning": "memakai (sepatu)"
+        }
+      ]
+    },
+    {
+      "id": "b22-015",
+      "patternKey": "kb-rentai-o",
+      "prompt": "Tolong bersihkan meja yang ada di ruang tamu.",
+      "answer": "居間にあるテーブルを拭いてください。",
+      "accepted": [
+        "いまにあるてーぶるをふいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 居間 (いま) = ruang tamu; テーブル = meja; 拭きます (ふきます) = menyeka/bersihkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang .... [Klausa penerang + kata benda] + を + kata kerja。を menandai frasa benda hasil modifikasi sebagai objek kalimat utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "居間",
+          "kana": "いま",
+          "meaning": "ruang tamu"
+        },
+        {
+          "kanji": "テーブル",
+          "kana": "テーブル",
+          "meaning": "meja"
+        },
+        {
+          "kanji": "拭きます",
+          "kana": "ふきます",
+          "meaning": "menyeka/bersihkan"
+        }
+      ]
+    },
+    {
+      "id": "b22-016",
+      "patternKey": "kb-rentai-o",
+      "prompt": "Saya akan menonton video yang direkam waktu perjalanan.",
+      "answer": "旅行のとき撮ったビデオを見ます。",
+      "accepted": [
+        "りょこうのときとったびでおをみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = perjalanan; 撮ります (とります) = merekam/memotret; ビデオ = video; 見ます (みます) = menonton."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang .... [Klausa penerang + kata benda] + を + kata kerja。を menandai frasa benda hasil modifikasi sebagai objek kalimat utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "撮ります",
+          "kana": "とります",
+          "meaning": "merekam/memotret"
+        },
+        {
+          "kanji": "ビデオ",
+          "kana": "ビデオ",
+          "meaning": "video"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        }
+      ]
+    },
+    {
+      "id": "b22-017",
+      "patternKey": "kb-rentai-o",
+      "prompt": "Saya sudah membaca email yang dikirim teman.",
+      "answer": "友達が送ってくれたメールを読みました。",
+      "accepted": [
+        "ともだちがおくってくれためーるをよみました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 送ります (おくります) = mengirim; メール = email; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang .... [Klausa penerang + kata benda] + を + kata kerja。を menandai frasa benda hasil modifikasi sebagai objek kalimat utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        },
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b22-018",
+      "patternKey": "kb-rentai-o",
+      "prompt": "Tolong rapikan kursi yang ada di beranda.",
+      "answer": "ベランダにある椅子を片づけてください。",
+      "accepted": [
+        "べらんだにあるいすをかたづけてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ベランダ = beranda; 椅子 (いす) = kursi; 片づけます (かたづけます) = merapikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］を Vます — Melakukan V terhadap N yang .... [Klausa penerang + kata benda] + を + kata kerja。を menandai frasa benda hasil modifikasi sebagai objek kalimat utama."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ベランダ",
+          "kana": "ベランダ",
+          "meaning": "beranda"
+        },
+        {
+          "kanji": "椅子",
+          "kana": "いす",
+          "meaning": "kursi"
+        },
+        {
+          "kanji": "片づけます",
+          "kana": "かたづけます",
+          "meaning": "merapikan"
+        }
+      ]
+    },
+    {
+      "id": "b22-019",
+      "patternKey": "kb-rentai-ga",
+      "prompt": "Orang yang mendaftar paling awal mendapat hadiah.",
+      "answer": "一番早く申し込んだ人がプレゼントをもらいます。",
+      "accepted": [
+        "いちばんはやくもうしこんだひとがぷれぜんとをもらいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一番 (いちばん) = paling; 早い (はやい) = cepat/awal; 申し込みます (もうしこみます) = mendaftar; プレゼント = hadiah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan .... [Klausa penerang + kata benda] + が + kata sifat／kata kerja。が menandai kata benda inti sebagai subjek atau fokus informasi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一番",
+          "kana": "いちばん",
+          "meaning": "paling"
+        },
+        {
+          "kanji": "早い",
+          "kana": "はやい",
+          "meaning": "cepat/awal"
+        },
+        {
+          "kanji": "申し込みます",
+          "kana": "もうしこみます",
+          "meaning": "mendaftar"
+        },
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "hadiah"
+        }
+      ]
+    },
+    {
+      "id": "b22-020",
+      "patternKey": "kb-rentai-ga",
+      "prompt": "Lagu yang dinyanyikan gadis itu sangat populer.",
+      "answer": "あの女の子が歌った歌がとても人気があります。",
+      "accepted": [
+        "あのおんなのこがうたったうたがとてもにんきがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 女の子 (おんなのこ) = anak perempuan; 歌います (うたいます) = menyanyi; 歌 (うた) = lagu; 人気 (にんき) = populer."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan .... [Klausa penerang + kata benda] + が + kata sifat／kata kerja。が menandai kata benda inti sebagai subjek atau fokus informasi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "女の子",
+          "kana": "おんなのこ",
+          "meaning": "anak perempuan"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "menyanyi"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "人気",
+          "kana": "にんき",
+          "meaning": "populer"
+        }
+      ]
+    },
+    {
+      "id": "b22-021",
+      "patternKey": "kb-rentai-ga",
+      "prompt": "Barang yang saya beli lewat internet belum sampai.",
+      "answer": "インターネットで買った商品がまだ届きません。",
+      "accepted": [
+        "いんたーねっとでかったしょうひんがまだとどきません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: インターネット = internet; 商品 (しょうひん) = barang/produk; 届きます (とどきます) = sampai/terkirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan .... [Klausa penerang + kata benda] + が + kata sifat／kata kerja。が menandai kata benda inti sebagai subjek atau fokus informasi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "インターネット",
+          "kana": "インターネット",
+          "meaning": "internet"
+        },
+        {
+          "kanji": "商品",
+          "kana": "しょうひん",
+          "meaning": "barang/produk"
+        },
+        {
+          "kanji": "届きます",
+          "kana": "とどきます",
+          "meaning": "sampai/terkirim"
+        }
+      ]
+    },
+    {
+      "id": "b22-022",
+      "patternKey": "kb-rentai-ga",
+      "prompt": "Orang yang duduk di depan saya pandai memasak.",
+      "answer": "前に座っている人が料理が上手です。",
+      "accepted": [
+        "まえにすわっているひとがりょうりがじょうずです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 前 (まえ) = depan; 座ります (すわります) = duduk; 料理 (りょうり) = masakan; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan .... [Klausa penerang + kata benda] + が + kata sifat／kata kerja。が menandai kata benda inti sebagai subjek atau fokus informasi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "depan"
+        },
+        {
+          "kanji": "座ります",
+          "kana": "すわります",
+          "meaning": "duduk"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b22-023",
+      "patternKey": "kb-rentai-ga",
+      "prompt": "Anjing yang dipelihara tetangga sangat jinak.",
+      "answer": "隣の人が飼っている犬がとてもおとなしいです。",
+      "accepted": [
+        "となりのひとがかっているいぬがとてもおとなしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 隣 (となり) = tetangga/sebelah; 飼います (かいます) = memelihara; 犬 (いぬ) = anjing; おとなしい = jinak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan .... [Klausa penerang + kata benda] + が + kata sifat／kata kerja。が menandai kata benda inti sebagai subjek atau fokus informasi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "隣",
+          "kana": "となり",
+          "meaning": "tetangga/sebelah"
+        },
+        {
+          "kanji": "飼います",
+          "kana": "かいます",
+          "meaning": "memelihara"
+        },
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "おとなしい",
+          "kana": "おとなしい",
+          "meaning": "jinak"
+        }
+      ]
+    },
+    {
+      "id": "b22-024",
+      "patternKey": "kb-rentai-ga",
+      "prompt": "Buku yang ditulis profesor itu sulit dipahami.",
+      "answer": "教授が書いた本が分かりにくいです。",
+      "accepted": [
+        "きょうじゅがかいたほんがわかりにくいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 教授 (きょうじゅ) = profesor; 書きます (かきます) = menulis; 本 (ほん) = buku; 分かりにくい (わかりにくい) = sulit dipahami."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan .... [Klausa penerang + kata benda] + が + kata sifat／kata kerja。が menandai kata benda inti sebagai subjek atau fokus informasi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "教授",
+          "kana": "きょうじゅ",
+          "meaning": "profesor"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "分かりにくい",
+          "kana": "わかりにくい",
+          "meaning": "sulit dipahami"
+        }
+      ]
+    },
+    {
+      "id": "b22-025",
+      "patternKey": "kb-rentai-jikan",
+      "prompt": "Minggu ini saya ada rencana pergi ke pantai bersama teman.",
+      "answer": "今週は友達と海へ行く予定があります。",
+      "accepted": [
+        "こんしゅうはともだちとうみへいくよていがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今週 (こんしゅう) = minggu ini; 海 (うみ) = pantai/laut; 予定 (よてい) = rencana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan. Kata kerja bentuk kamus + kata benda seperti 時間／約束／用事 + が + あります／ありません。Makna: ada waktu/kesempatan/urusan untuk melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今週",
+          "kana": "こんしゅう",
+          "meaning": "minggu ini"
+        },
+        {
+          "kanji": "海",
+          "kana": "うみ",
+          "meaning": "pantai/laut"
+        },
+        {
+          "kanji": "予定",
+          "kana": "よてい",
+          "meaning": "rencana"
+        }
+      ]
+    },
+    {
+      "id": "b22-026",
+      "patternKey": "kb-rentai-jikan",
+      "prompt": "Malam ini saya ada janji makan malam dengan senior.",
+      "answer": "今夜は先輩と晩ご飯を食べる約束があります。",
+      "accepted": [
+        "こんやはせんぱいとばんごはんをたべるやくそくがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今夜 (こんや) = malam ini; 先輩 (せんぱい) = senior; 晩ご飯 (ばんごはん) = makan malam; 約束 (やくそく) = janji."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan. Kata kerja bentuk kamus + kata benda seperti 時間／約束／用事 + が + あります／ありません。Makna: ada waktu/kesempatan/urusan untuk melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "晩ご飯",
+          "kana": "ばんごはん",
+          "meaning": "makan malam"
+        },
+        {
+          "kanji": "約束",
+          "kana": "やくそく",
+          "meaning": "janji"
+        }
+      ]
+    },
+    {
+      "id": "b22-027",
+      "patternKey": "kb-rentai-jikan",
+      "prompt": "Akhir-akhir ini saya tidak punya waktu untuk merapikan kamar.",
+      "answer": "このごろは部屋を片づける時間がありません。",
+      "accepted": [
+        "このごろはへやをかたづけるじかんがありません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: このごろ = akhir-akhir ini; 部屋 (へや) = kamar; 時間 (じかん) = waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan. Kata kerja bentuk kamus + kata benda seperti 時間／約束／用事 + が + あります／ありません。Makna: ada waktu/kesempatan/urusan untuk melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "このごろ",
+          "kana": "このごろ",
+          "meaning": "akhir-akhir ini"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        }
+      ]
+    },
+    {
+      "id": "b22-028",
+      "patternKey": "kb-rentai-jikan",
+      "prompt": "Saya ingin punya waktu untuk membaca banyak buku.",
+      "answer": "たくさん本を読む時間がほしいです。",
+      "accepted": [
+        "たくさんほんをよむじかんがほしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: たくさん = banyak; 読みます (よみます) = membaca; 時間 (じかん) = waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan. Kata kerja bentuk kamus + kata benda seperti 時間／約束／用事 + が + あります／ありません。Makna: ada waktu/kesempatan/urusan untuk melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "たくさん",
+          "kana": "たくさん",
+          "meaning": "banyak"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        }
+      ]
+    },
+    {
+      "id": "b22-029",
+      "patternKey": "kb-rentai-jikan",
+      "prompt": "Besok saya ada urusan untuk pergi ke bank.",
+      "answer": "明日は銀行へ行く用事があります。",
+      "accepted": [
+        "あしたはぎんこうへいくようじがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 明日 (あした) = besok; 銀行 (ぎんこう) = bank; 用事 (ようじ) = urusan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan. Kata kerja bentuk kamus + kata benda seperti 時間／約束／用事 + が + あります／ありません。Makna: ada waktu/kesempatan/urusan untuk melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "明日",
+          "kana": "あした",
+          "meaning": "besok"
+        },
+        {
+          "kanji": "銀行",
+          "kana": "ぎんこう",
+          "meaning": "bank"
+        },
+        {
+          "kanji": "用事",
+          "kana": "ようじ",
+          "meaning": "urusan"
+        }
+      ]
+    },
+    {
+      "id": "b22-030",
+      "patternKey": "kb-rentai-jikan",
+      "prompt": "Minggu depan ada janji pergi ke dokter gigi.",
+      "answer": "来週は歯医者に行く約束があります。",
+      "accepted": [
+        "らいしゅうははいしゃにいくやくそくがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 歯医者 (はいしゃ) = dokter gigi; 行きます (いきます) = pergi; 約束 (やくそく) = janji."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pola inti】V bentuk kamus + N が あります — Ada N untuk melakukan V / mempunyai sesuatu yang harus dilakukan. Kata kerja bentuk kamus + kata benda seperti 時間／約束／用事 + が + あります／ありません。Makna: ada waktu/kesempatan/urusan untuk melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "歯医者",
+          "kana": "はいしゃ",
+          "meaning": "dokter gigi"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        },
+        {
+          "kanji": "約束",
+          "kana": "やくそく",
+          "meaning": "janji"
+        }
+      ]
+    }
+  ]
+}

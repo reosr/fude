@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 70,
+  "title": "Kosakata N3 12: Tubuh, Keluarga, dan Kehidupan Sehari-hari",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 2,
+      "lesson-1": 2,
+      "lesson-2": 2,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 2,
+      "lesson-6": 2,
+      "lesson-7": 2
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Tubuh dan kondisi fisik",
+      "grammarIndex": 0,
+      "sourcePattern": "Tubuh dan kondisi fisik"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Keluarga dan hubungan sosial",
+      "grammarIndex": 1,
+      "sourcePattern": "Keluarga dan hubungan sosial"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Transportasi dan ruang publik",
+      "grammarIndex": 2,
+      "sourcePattern": "Transportasi dan ruang publik"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Bangunan dan fasilitas sehari-hari",
+      "grammarIndex": 3,
+      "sourcePattern": "Bangunan dan fasilitas sehari-hari"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Pekerjaan, kunjungan, dan interaksi sosial",
+      "grammarIndex": 4,
+      "sourcePattern": "Pekerjaan, kunjungan, dan interaksi sosial"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Sikap, jumlah, dan ketersediaan",
+      "grammarIndex": 5,
+      "sourcePattern": "Sikap, jumlah, dan ketersediaan"
+    },
+    {
+      "key": "lesson-6",
+      "label": "Bagian tubuh dan perawatan diri",
+      "grammarIndex": 6,
+      "sourcePattern": "Bagian tubuh dan perawatan diri"
+    },
+    {
+      "key": "lesson-7",
+      "label": "Rumah dan kehidupan sehari-hari",
+      "grammarIndex": 7,
+      "sourcePattern": "Rumah dan kehidupan sehari-hari"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b70-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dia memakai sabun yang cocok untuk kulitnya dan menjaga tubuhnya tetap bersih.",
+      "answer": "肌に合う石鹸を使い、身体を清潔に保つ。",
+      "accepted": [
+        "はだにあうせっけんをつかい、しんたいをせいけつにたもつ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 肌 (はだ) = kulit; 身体 (しんたい) = tubuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 身体（しんたい／tubuh）を + 動かす（うごかす／menggerakkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "肌",
+          "kana": "はだ",
+          "meaning": "kulit"
+        },
+        {
+          "kanji": "身体",
+          "kana": "しんたい",
+          "meaning": "tubuh"
+        }
+      ]
+    },
+    {
+      "id": "b70-002",
+      "patternKey": "lesson-0",
+      "prompt": "Di rumah sakit tinggi badan dan kondisi lututnya diperiksa.",
+      "answer": "病院で身長と膝の状態を調べてもらった。",
+      "accepted": [
+        "びょういんでしんちょうとひざのじょうたいをしらべてもらった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 身長 (しんちょう) = tinggi badan; 膝 (ひざ) = lutut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 身体（しんたい／tubuh）を + 動かす（うごかす／menggerakkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "身長",
+          "kana": "しんちょう",
+          "meaning": "tinggi badan"
+        },
+        {
+          "kanji": "膝",
+          "kana": "ひざ",
+          "meaning": "lutut"
+        }
+      ]
+    },
+    {
+      "id": "b70-003",
+      "patternKey": "lesson-1",
+      "prompt": "Anak itu belajar sopan santun dari ibunya.",
+      "answer": "その子は母親から礼儀を学んだ。",
+      "accepted": [
+        "そのこはははおやかられいぎをまなんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母親 (ははおや) = ibu; 礼儀 (れいぎ) = sopan santun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 母親（ははおや／ibu）に + [Masalah/topik] を + 相談する（そうだんする／berkonsultasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母親",
+          "kana": "ははおや",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "礼儀",
+          "kana": "れいぎ",
+          "meaning": "sopan santun"
+        }
+      ]
+    },
+    {
+      "id": "b70-004",
+      "patternKey": "lesson-1",
+      "prompt": "Setelah pasangan suami istri itu berdiskusi, mereka memberi jawaban kepada orang yang bersangkutan.",
+      "answer": "夫婦が相談したあと、本人に返事をした。",
+      "accepted": [
+        "ふうふがそうだんしたあと、ほんにんにへんじをした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夫婦 (ふうふ) = suami istri; 本人 (ほんにん) = orang yang bersangkutan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 母親（ははおや／ibu）に + [Masalah/topik] を + 相談する（そうだんする／berkonsultasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夫婦",
+          "kana": "ふうふ",
+          "meaning": "suami istri"
+        },
+        {
+          "kanji": "本人",
+          "kana": "ほんにん",
+          "meaning": "orang yang bersangkutan"
+        }
+      ]
+    },
+    {
+      "id": "b70-005",
+      "patternKey": "lesson-2",
+      "prompt": "Kereta api berhenti tepat di dekat trotoar.",
+      "answer": "列車は歩道のすぐそばで止まった。",
+      "accepted": [
+        "れっしゃはほどうのすぐそばでとまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 列車 (れっしゃ) = kereta api; 歩道 (ほどう) = trotoar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 道路（どうろ／jalan raya）を + 横切る（よこぎる／menyeberangi atau melintasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "列車",
+          "kana": "れっしゃ",
+          "meaning": "kereta api"
+        },
+        {
+          "kanji": "歩道",
+          "kana": "ほどう",
+          "meaning": "trotoar"
+        }
+      ]
+    },
+    {
+      "id": "b70-006",
+      "patternKey": "lesson-2",
+      "prompt": "Dia menyeberangi trotoar lalu berjalan ke arah yang berlawanan.",
+      "answer": "歩道を横切って、反対の方向へ進んだ。",
+      "accepted": [
+        "ほどうをよこぎって、はんたいのほうこうへすすんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 横切る (よこぎる) = menyeberangi; 方向 (ほうこう) = arah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 道路（どうろ／jalan raya）を + 横切る（よこぎる／menyeberangi atau melintasi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "横切る",
+          "kana": "よこぎる",
+          "meaning": "menyeberangi"
+        },
+        {
+          "kanji": "方向",
+          "kana": "ほうこう",
+          "meaning": "arah"
+        }
+      ]
+    },
+    {
+      "id": "b70-007",
+      "patternKey": "lesson-3",
+      "prompt": "Di dekat pagar tembok ada bangku panjang.",
+      "answer": "塀のそばにベンチが置いてある。",
+      "accepted": [
+        "へいのそばにべんちがおいてある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 塀 (へい) = pagar tembok; ベンチ = bangku panjang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 塀（へい／pagar tembok）を + 直す（なおす／memperbaiki）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "塀",
+          "kana": "へい",
+          "meaning": "pagar tembok"
+        },
+        {
+          "kanji": "ベンチ",
+          "kana": "ベンチ",
+          "meaning": "bangku panjang"
+        }
+      ]
+    },
+    {
+      "id": "b70-008",
+      "patternKey": "lesson-3",
+      "prompt": "Kucing berjalan di lantai lalu melompat ke atas pagar tembok.",
+      "answer": "猫が床を歩いて、塀の上に飛び乗った。",
+      "accepted": [
+        "ねこがゆかをあるいて、へいのうえにとびのった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 床 (ゆか) = lantai; 塀 (へい) = pagar tembok."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 塀（へい／pagar tembok）を + 直す（なおす／memperbaiki）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "床",
+          "kana": "ゆか",
+          "meaning": "lantai"
+        },
+        {
+          "kanji": "塀",
+          "kana": "へい",
+          "meaning": "pagar tembok"
+        }
+      ]
+    },
+    {
+      "id": "b70-009",
+      "patternKey": "lesson-4",
+      "prompt": "Saat pulang dari mengunjungi pabrik, dia mengantar kepergian temannya di bandara.",
+      "answer": "工場を訪問した帰りに、空港で友人の見送りをした。",
+      "accepted": [
+        "こうじょうをほうもんしたかえりに、くうこうでゆうじんのみおくりをした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 訪問する (ほうもんする) = mengunjungi; 見送り (みおくり) = mengantar kepergian."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 会社（かいしゃ／perusahaan）を + 訪問する（ほうもんする／mengunjungi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "訪問する",
+          "kana": "ほうもんする",
+          "meaning": "mengunjungi"
+        },
+        {
+          "kanji": "見送り",
+          "kana": "みおくり",
+          "meaning": "mengantar kepergian"
+        }
+      ]
+    },
+    {
+      "id": "b70-010",
+      "patternKey": "lesson-4",
+      "prompt": "Setelah bekerja bertahun-tahun, dia memutuskan menyerahkan pekerjaannya kepada orang yang lebih muda.",
+      "answer": "長年労働してきたが、彼は若い人に仕事を譲ることにした。",
+      "accepted": [
+        "ながねんろうどうしてきたが、かれはわかいひとにしごとをゆずることにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 労働する (ろうどうする) = bekerja; 譲る (ゆずる) = menyerahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + 会社（かいしゃ／perusahaan）を + 訪問する（ほうもんする／mengunjungi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "労働する",
+          "kana": "ろうどうする",
+          "meaning": "bekerja"
+        },
+        {
+          "kanji": "譲る",
+          "kana": "ゆずる",
+          "meaning": "menyerahkan"
+        }
+      ]
+    },
+    {
+      "id": "b70-011",
+      "patternKey": "lesson-5",
+      "prompt": "Dengan tenang dia menjelaskan perbedaan yang sangat kecil.",
+      "answer": "彼は冷静に、わずかな違いを説明した。",
+      "accepted": [
+        "かれはれいせいに、わずかなちがいをせつめいした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 冷静 (れいせい) = tenang; 僅か (わずか) = sedikit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/hal yang dibicarakan] は + [Sumber daya atau benda] が + 豊富（ほうふ／melimpah）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "冷静",
+          "kana": "れいせい",
+          "meaning": "tenang"
+        },
+        {
+          "kanji": "僅か",
+          "kana": "わずか",
+          "meaning": "sedikit"
+        }
+      ]
+    },
+    {
+      "id": "b70-012",
+      "patternKey": "lesson-5",
+      "prompt": "Tanah ini kaya akan sumber daya, tetapi penduduknya hanya sedikit.",
+      "answer": "この土地は資源が豊富だが、住民は僅かだ。",
+      "accepted": [
+        "このとちはしげんがほうふだが、じゅうみんはわずかだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 豊富 (ほうふ) = melimpah; 僅か (わずか) = sedikit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tempat/hal yang dibicarakan] は + [Sumber daya atau benda] が + 豊富（ほうふ／melimpah）だ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "豊富",
+          "kana": "ほうふ",
+          "meaning": "melimpah"
+        },
+        {
+          "kanji": "僅か",
+          "kana": "わずか",
+          "meaning": "sedikit"
+        }
+      ]
+    },
+    {
+      "id": "b70-013",
+      "patternKey": "lesson-6",
+      "prompt": "Setelah lama duduk, leher dan punggungnya terasa sakit.",
+      "answer": "長く座っていたら、首と背中が痛くなった。",
+      "accepted": [
+        "ながくすわっていたら、くびとせなかがいたくなった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 首 (くび) = leher; 背中 (せなか) = punggung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "首（くび／leher）が + 痛む（いたむ／terasa sakit）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "首",
+          "kana": "くび",
+          "meaning": "leher"
+        },
+        {
+          "kanji": "背中",
+          "kana": "せなか",
+          "meaning": "punggung"
+        }
+      ]
+    },
+    {
+      "id": "b70-014",
+      "patternKey": "lesson-6",
+      "prompt": "Dokter memeriksa tubuh dan tinggi badannya.",
+      "answer": "医者は彼の身体と身長を調べた。",
+      "accepted": [
+        "いしゃはかれのしんたいとしんちょうをしらべた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 身体 (しんたい) = tubuh; 身長 (しんちょう) = tinggi badan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "首（くび／leher）が + 痛む（いたむ／terasa sakit）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "身体",
+          "kana": "しんたい",
+          "meaning": "tubuh"
+        },
+        {
+          "kanji": "身長",
+          "kana": "しんちょう",
+          "meaning": "tinggi badan"
+        }
+      ]
+    },
+    {
+      "id": "b70-015",
+      "patternKey": "lesson-7",
+      "prompt": "Di kamar tidur ada rak untuk menyimpan barang kebutuhan sehari-hari.",
+      "answer": "寝室に日用品を入れる棚がある。",
+      "accepted": [
+        "しんしつににちようひんをいれるたながある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寝室 (しんしつ) = kamar tidur; 日用品 (にちようひん) = barang kebutuhan sehari-hari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Tempat] で + 日用品（にちようひん／barang kebutuhan sehari-hari）を + 買う（かう／membeli）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寝室",
+          "kana": "しんしつ",
+          "meaning": "kamar tidur"
+        },
+        {
+          "kanji": "日用品",
+          "kana": "にちようひん",
+          "meaning": "barang kebutuhan sehari-hari"
+        }
+      ]
+    },
+    {
+      "id": "b70-016",
+      "patternKey": "lesson-7",
+      "prompt": "Ibu membeli barang kebutuhan sehari-hari lalu menyimpannya di kamar tidur.",
+      "answer": "母は日用品を買って、寝室にしまった。",
+      "accepted": [
+        "はははにちようひんをかって、しんしつにしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日用品 (にちようひん) = barang kebutuhan sehari-hari; 寝室 (しんしつ) = kamar tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Tempat] で + 日用品（にちようひん／barang kebutuhan sehari-hari）を + 買う（かう／membeli）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日用品",
+          "kana": "にちようひん",
+          "meaning": "barang kebutuhan sehari-hari"
+        },
+        {
+          "kanji": "寝室",
+          "kana": "しんしつ",
+          "meaning": "kamar tidur"
+        }
+      ]
+    }
+  ]
+}

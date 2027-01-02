@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 76,
+  "title": "Kosakata N3 18: Konstruksi, Arsitektur, dan Properti",
+  "summary": {
+    "questionCount": 16,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 3,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Perencanaan bangunan dan area konstruksi",
+      "grammarIndex": 0,
+      "sourcePattern": "Perencanaan bangunan dan area konstruksi"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Struktur bangunan dan bahan konstruksi",
+      "grammarIndex": 1,
+      "sourcePattern": "Struktur bangunan dan bahan konstruksi"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Renovasi, perbaikan, dan pelaksanaan proyek",
+      "grammarIndex": 2,
+      "sourcePattern": "Renovasi, perbaikan, dan pelaksanaan proyek"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Properti sewaan dan pindah tempat tinggal",
+      "grammarIndex": 3,
+      "sourcePattern": "Properti sewaan dan pindah tempat tinggal"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Instalasi air dan perlindungan bangunan",
+      "grammarIndex": 4,
+      "sourcePattern": "Instalasi air dan perlindungan bangunan"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Ketahanan gempa dan perubahan bangunan",
+      "grammarIndex": 5,
+      "sourcePattern": "Ketahanan gempa dan perubahan bangunan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b76-001",
+      "patternKey": "lesson-0",
+      "prompt": "Arsitek berlisensi memeriksa gambar rancangan sebelum pekerjaan konstruksi.",
+      "answer": "建築士は工事の前に設計図を確かめた。",
+      "accepted": [
+        "けんちくしはこうじのまえにせっけいずをたしかめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 建築士 (けんちくし) = arsitek berlisensi; 設計図 (せっけいず) = gambar rancangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "建築（けんちく／pembangunan atau arsitektur）の + 計画（けいかく／rencana）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "建築士",
+          "kana": "けんちくし",
+          "meaning": "arsitek berlisensi"
+        },
+        {
+          "kanji": "設計図",
+          "kana": "せっけいず",
+          "meaning": "gambar rancangan"
+        }
+      ]
+    },
+    {
+      "id": "b76-002",
+      "patternKey": "lesson-0",
+      "prompt": "Lahan itu luas dan cocok untuk pembangunan gedung.",
+      "answer": "あの敷地は広く、建築に適している。",
+      "accepted": [
+        "あのしきちはひろく、けんちくにてきしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 敷地 (しきち) = lahan; 建築 (けんちく) = pembangunan gedung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "建築（けんちく／pembangunan atau arsitektur）の + 計画（けいかく／rencana）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "敷地",
+          "kana": "しきち",
+          "meaning": "lahan"
+        },
+        {
+          "kanji": "建築",
+          "kana": "けんちく",
+          "meaning": "pembangunan gedung"
+        }
+      ]
+    },
+    {
+      "id": "b76-003",
+      "patternKey": "lesson-0",
+      "prompt": "Pekerjaan konstruksi baru dimulai setelah lahan dirapikan.",
+      "answer": "敷地を整えてから、やっと工事を始めた。",
+      "accepted": [
+        "しきちをととのえてから、やっとこうじをはじめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 工事 (こうじ) = pekerjaan konstruksi; 敷地 (しきち) = lahan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "建築（けんちく／pembangunan atau arsitektur）の + 計画（けいかく／rencana）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "工事",
+          "kana": "こうじ",
+          "meaning": "pekerjaan konstruksi"
+        },
+        {
+          "kanji": "敷地",
+          "kana": "しきち",
+          "meaning": "lahan"
+        }
+      ]
+    },
+    {
+      "id": "b76-004",
+      "patternKey": "lesson-1",
+      "prompt": "Tiang yang tebal menopang balok penyangga yang berat.",
+      "answer": "太い柱が重い梁をしっかり支えている。",
+      "accepted": [
+        "ふといはしらがおもいはりをしっかりささえている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 柱 (はしら) = tiang; 梁 (はり) = balok penyangga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tiang/struktur penopang] は + 梁（はり／balok bangunan）を + 支える（ささえる／menopang）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "柱",
+          "kana": "はしら",
+          "meaning": "tiang"
+        },
+        {
+          "kanji": "梁",
+          "kana": "はり",
+          "meaning": "balok penyangga"
+        }
+      ]
+    },
+    {
+      "id": "b76-005",
+      "patternKey": "lesson-1",
+      "prompt": "Sebagai bahan bangunan, kayu dipilih karena efek isolasi panasnya tinggi.",
+      "answer": "建材として、断熱の効果が高い木が選ばれた。",
+      "accepted": [
+        "けんざいとして、だんねつのこうかがたかいきがえらばれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 建材 (けんざい) = bahan bangunan; 断熱 (だんねつ) = isolasi panas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tiang/struktur penopang] は + 梁（はり／balok bangunan）を + 支える（ささえる／menopang）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "建材",
+          "kana": "けんざい",
+          "meaning": "bahan bangunan"
+        },
+        {
+          "kanji": "断熱",
+          "kana": "だんねつ",
+          "meaning": "isolasi panas"
+        }
+      ]
+    },
+    {
+      "id": "b76-006",
+      "patternKey": "lesson-1",
+      "prompt": "Dinding kedap suara dibuat dari bahan bangunan khusus.",
+      "answer": "防音の壁は特別な建材で作られている。",
+      "accepted": [
+        "ぼうおんのかべはとくべつなけんざいでつくられている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 防音 (ぼうおん) = kedap suara; 建材 (けんざい) = bahan bangunan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Tiang/struktur penopang] は + 梁（はり／balok bangunan）を + 支える（ささえる／menopang）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "防音",
+          "kana": "ぼうおん",
+          "meaning": "kedap suara"
+        },
+        {
+          "kanji": "建材",
+          "kana": "けんざい",
+          "meaning": "bahan bangunan"
+        }
+      ]
+    },
+    {
+      "id": "b76-007",
+      "patternKey": "lesson-2",
+      "prompt": "Kami meminta kontraktor lokal untuk membangun ulang rumah lama itu.",
+      "answer": "古い家の改築を工務店に頼んだ。",
+      "accepted": [
+        "ふるいえのかいちくをこうむてんにたのんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 改築する (かいちくする) = membangun ulang; 工務店 (こうむてん) = kontraktor lokal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemilik/pihak pelaksana] は + 家（いえ／rumah）を + 改築する（かいちくする／membangun ulang atau mengubah struktur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "改築する",
+          "kana": "かいちくする",
+          "meaning": "membangun ulang"
+        },
+        {
+          "kanji": "工務店",
+          "kana": "こうむてん",
+          "meaning": "kontraktor lokal"
+        }
+      ]
+    },
+    {
+      "id": "b76-008",
+      "patternKey": "lesson-2",
+      "prompt": "Sambil merenovasi tampilan toko lama, dia memperbaiki bagian yang rusak.",
+      "answer": "古い店を改装しながら、壊れた部分を修繕した。",
+      "accepted": [
+        "ふるいみせをかいそうしながら、こわれたぶぶんをしゅうぜんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 改装する (かいそうする) = merenovasi; 修繕する (しゅうぜんする) = memperbaiki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemilik/pihak pelaksana] は + 家（いえ／rumah）を + 改築する（かいちくする／membangun ulang atau mengubah struktur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "改装する",
+          "kana": "かいそうする",
+          "meaning": "merenovasi"
+        },
+        {
+          "kanji": "修繕する",
+          "kana": "しゅうぜんする",
+          "meaning": "memperbaiki"
+        }
+      ]
+    },
+    {
+      "id": "b76-009",
+      "patternKey": "lesson-2",
+      "prompt": "Setelah renovasi selesai, kontraktor melaksanakan pekerjaan konstruksi sesuai rencana.",
+      "answer": "改装が終わったあと、工務店が計画どおり工事を施工した。",
+      "accepted": [
+        "かいそうがおわったあと、こうむてんがけいかくどおりこうじをせこうした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 施工する (せこうする) = melaksanakan pekerjaan konstruksi; 工務店 (こうむてん) = kontraktor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemilik/pihak pelaksana] は + 家（いえ／rumah）を + 改築する（かいちくする／membangun ulang atau mengubah struktur）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "施工する",
+          "kana": "せこうする",
+          "meaning": "melaksanakan pekerjaan konstruksi"
+        },
+        {
+          "kanji": "工務店",
+          "kana": "こうむてん",
+          "meaning": "kontraktor"
+        }
+      ]
+    },
+    {
+      "id": "b76-010",
+      "patternKey": "lesson-3",
+      "prompt": "Dia mengunjungi perusahaan properti untuk mencari rumah sewaan.",
+      "answer": "彼は賃貸の家を探すため、不動産の会社を訪ねた。",
+      "accepted": [
+        "かれはちんたいのいえをさがすため、ふどうさんのかいしゃをおとずれた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 賃貸 (ちんたい) = sewaan; 不動産 (ふどうさん) = properti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Lokasi] で + 不動産会社（ふどうさんがいしゃ／perusahaan properti）を + 探す（さがす／mencari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "賃貸",
+          "kana": "ちんたい",
+          "meaning": "sewaan"
+        },
+        {
+          "kanji": "不動産",
+          "kana": "ふどうさん",
+          "meaning": "properti"
+        }
+      ]
+    },
+    {
+      "id": "b76-011",
+      "patternKey": "lesson-3",
+      "prompt": "Sebelum pindah, dia membayar uang jaminan sewa kepada perusahaan pengelola.",
+      "answer": "引っ越す前に、管理会社に敷金を払った。",
+      "accepted": [
+        "ひっこすまえに、かんりがいしゃにしききんをはらった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引っ越す (ひっこす) = pindah rumah; 敷金 (しききん) = uang jaminan sewa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku] は + [Lokasi] で + 不動産会社（ふどうさんがいしゃ／perusahaan properti）を + 探す（さがす／mencari）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引っ越す",
+          "kana": "ひっこす",
+          "meaning": "pindah rumah"
+        },
+        {
+          "kanji": "敷金",
+          "kana": "しききん",
+          "meaning": "uang jaminan sewa"
+        }
+      ]
+    },
+    {
+      "id": "b76-012",
+      "patternKey": "lesson-4",
+      "prompt": "Karena ada kebocoran air, instalasi pipa di dapur diperiksa.",
+      "answer": "水漏れがあったので、台所の配管を調べてもらった。",
+      "accepted": [
+        "みずもれがあったので、だいどころのはいかをしらべてもらった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水漏れ (みずもれ) = kebocoran air; 配管 (はいかん) = instalasi pipa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 水道（すいどう／air leding atau saluran air）を + 使う（つかう／menggunakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水漏れ",
+          "kana": "みずもれ",
+          "meaning": "kebocoran air"
+        },
+        {
+          "kanji": "配管",
+          "kana": "はいかん",
+          "meaning": "instalasi pipa"
+        }
+      ]
+    },
+    {
+      "id": "b76-013",
+      "patternKey": "lesson-4",
+      "prompt": "Saluran pembuangan bermasalah, dan penyediaan air panas juga tidak bisa dipakai.",
+      "answer": "排水の調子が悪く、給湯も使えなかった。",
+      "accepted": [
+        "はいすいのちょうしがわるく、きゅうとうもつかえなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 排水 (はいすい) = saluran pembuangan; 給湯 (きゅうとう) = penyediaan air panas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pengguna] は + 水道（すいどう／air leding atau saluran air）を + 使う（つかう／menggunakan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "排水",
+          "kana": "はいすい",
+          "meaning": "saluran pembuangan"
+        },
+        {
+          "kanji": "給湯",
+          "kana": "きゅうとう",
+          "meaning": "penyediaan air panas"
+        }
+      ]
+    },
+    {
+      "id": "b76-014",
+      "patternKey": "lesson-5",
+      "prompt": "Bangunan tua itu tidak tahan gempa, jadi dikhawatirkan runtuh.",
+      "answer": "古い建物は耐震に問題があり、倒壊するおそれがある。",
+      "accepted": [
+        "ふるいたてものはたいしんにもんだいがあり、とうかいするおそれがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 耐震 (たいしん) = ketahanan gempa; 倒壊する (とうかいする) = runtuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/lembaga] は + 地震（じしん／gempa bumi）に + 備える（そなえる／bersiap menghadapi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "耐震",
+          "kana": "たいしん",
+          "meaning": "ketahanan gempa"
+        },
+        {
+          "kanji": "倒壊する",
+          "kana": "とうかいする",
+          "meaning": "runtuh"
+        }
+      ]
+    },
+    {
+      "id": "b76-015",
+      "patternKey": "lesson-5",
+      "prompt": "Setelah pekerjaan instalasi listrik selesai, mereka memperluas bangunan.",
+      "answer": "電気工事が終わってから、建物を増築することにした。",
+      "accepted": [
+        "でんきこうじがおわってから、たてものをぞうちくすることにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電気工事 (でんきこうじ) = pekerjaan instalasi listrik; 増築する (ぞうちくする) = memperluas bangunan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/lembaga] は + 地震（じしん／gempa bumi）に + 備える（そなえる／bersiap menghadapi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電気工事",
+          "kana": "でんきこうじ",
+          "meaning": "pekerjaan instalasi listrik"
+        },
+        {
+          "kanji": "増築する",
+          "kana": "ぞうちくする",
+          "meaning": "memperluas bangunan"
+        }
+      ]
+    },
+    {
+      "id": "b76-016",
+      "patternKey": "lesson-5",
+      "prompt": "Daripada memperluas, kami memilih membangun kembali dengan mengganti rumah lama.",
+      "answer": "増築するよりも、古い家を建て替えることにした。",
+      "accepted": [
+        "ぞうちくするよりも、ふるいえをたてかえることにした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 建て替える (たてかえる) = membangun kembali; 増築する (ぞうちくする) = memperluas bangunan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pelaku/lembaga] は + 地震（じしん／gempa bumi）に + 備える（そなえる／bersiap menghadapi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "建て替える",
+          "kana": "たてかえる",
+          "meaning": "membangun kembali"
+        },
+        {
+          "kanji": "増築する",
+          "kana": "ぞうちくする",
+          "meaning": "memperluas bangunan"
+        }
+      ]
+    }
+  ]
+}

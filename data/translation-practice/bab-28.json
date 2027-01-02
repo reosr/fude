@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 28,
+  "title": "Kegiatan Bersamaan, Kebiasaan, dan Alasan",
+  "summary": {
+    "questionCount": 31,
+    "byPattern": {
+      "nagara": 8,
+      "te-imasu-kebiasaan": 8,
+      "shi-shi": 8,
+      "noni": 7
+    }
+  },
+  "patterns": [
+    {
+      "key": "nagara",
+      "label": "Vます-stem + ながら",
+      "grammarIndex": 0,
+      "sourcePattern": "Vます-stem + ながら — Sambil melakukan V"
+    },
+    {
+      "key": "te-imasu-kebiasaan",
+      "label": "Vて います（kebiasaan／pekerjaan）",
+      "grammarIndex": 1,
+      "sourcePattern": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang"
+    },
+    {
+      "key": "shi-shi",
+      "label": "普通形 + し、普通形 + し",
+      "grammarIndex": 2,
+      "sourcePattern": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan ..."
+    },
+    {
+      "key": "noni",
+      "label": "普通形 + のに",
+      "grammarIndex": 3,
+      "sourcePattern": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b28-001",
+      "patternKey": "nagara",
+      "prompt": "Saya mendengarkan radio sambil menyetir mobil.",
+      "answer": "ラジオを聞きながら、車を運転します。",
+      "accepted": [
+        "らじおをききながら、くるまをうんてんします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ラジオ = radio; 車 (くるま) = mobil; 運転 (うんてん) = menyetir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ラジオ",
+          "kana": "ラジオ",
+          "meaning": "radio"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "運転",
+          "kana": "うんてん",
+          "meaning": "menyetir"
+        }
+      ]
+    },
+    {
+      "id": "b28-002",
+      "patternKey": "nagara",
+      "prompt": "Ibu memasak sambil menyanyi.",
+      "answer": "母は歌を歌いながら、料理を作っています。",
+      "accepted": [
+        "はははうたをうたいながら、りょうりをつくっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 歌 (うた) = lagu; 歌います (うたいます) = menyanyi; 料理 (りょうり) = masakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "menyanyi"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        }
+      ]
+    },
+    {
+      "id": "b28-003",
+      "patternKey": "nagara",
+      "prompt": "Dia berjalan di taman sambil menggandeng tangan anaknya.",
+      "answer": "彼は子どもの手を握りながら、公園を歩いています。",
+      "accepted": [
+        "かれはこどものてをにぎりながら、こうえんをあるいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手 (て) = tangan; 握ります (にぎります) = menggenggam; 歩きます (あるきます) = berjalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手",
+          "kana": "て",
+          "meaning": "tangan"
+        },
+        {
+          "kanji": "握ります",
+          "kana": "にぎります",
+          "meaning": "menggenggam"
+        },
+        {
+          "kanji": "歩きます",
+          "kana": "あるきます",
+          "meaning": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "b28-004",
+      "patternKey": "nagara",
+      "prompt": "Kami berbincang sambil menikmati pemandangan gunung.",
+      "answer": "私たちは山の景色を見ながら、話していました。",
+      "accepted": [
+        "わたしたちはやまのけしきをみながら、はなしていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 山 (やま) = gunung; 景色 (けしき) = pemandangan; 話します (はなします) = berbincang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "山",
+          "kana": "やま",
+          "meaning": "gunung"
+        },
+        {
+          "kanji": "景色",
+          "kana": "けしき",
+          "meaning": "pemandangan"
+        },
+        {
+          "kanji": "話します",
+          "kana": "はなします",
+          "meaning": "berbincang"
+        }
+      ]
+    },
+    {
+      "id": "b28-005",
+      "patternKey": "nagara",
+      "prompt": "Dia mengunyah permen karet sambil menonton drama.",
+      "answer": "彼はドラマを見ながら、ガムを噛んでいます。",
+      "accepted": [
+        "かれはどらまをみながら、がむをかんでいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ドラマ = drama; ガム = permen karet; 噛みます (かみます) = mengunyah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ドラマ",
+          "kana": "ドラマ",
+          "meaning": "drama"
+        },
+        {
+          "kanji": "ガム",
+          "kana": "ガム",
+          "meaning": "permen karet"
+        },
+        {
+          "kanji": "噛みます",
+          "kana": "かみます",
+          "meaning": "mengunyah"
+        }
+      ]
+    },
+    {
+      "id": "b28-006",
+      "patternKey": "nagara",
+      "prompt": "Saya mencatat nama sambil mendengarkan penjelasan guru.",
+      "answer": "先生の説明を聞きながら、名前をメモします。",
+      "accepted": [
+        "せんせいのせつめいをききながら、なまえをめもします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 説明 (せつめい) = penjelasan; 名前 (なまえ) = nama; メモします = mencatat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "説明",
+          "kana": "せつめい",
+          "meaning": "penjelasan"
+        },
+        {
+          "kanji": "名前",
+          "kana": "なまえ",
+          "meaning": "nama"
+        },
+        {
+          "kanji": "メモします",
+          "kana": "メモします",
+          "meaning": "mencatat"
+        }
+      ]
+    },
+    {
+      "id": "b28-007",
+      "patternKey": "nagara",
+      "prompt": "Tolong jangan mendengarkan musik sambil mengendarai sepeda.",
+      "answer": "自転車に乗りながら音楽を聞かないでください。",
+      "accepted": [
+        "じてんしゃにのりながらおんがくをきかないでください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 乗ります (のります) = mengendarai; 音楽 (おんがく) = musik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "mengendarai"
+        },
+        {
+          "kanji": "音楽",
+          "kana": "おんがく",
+          "meaning": "musik"
+        }
+      ]
+    },
+    {
+      "id": "b28-008",
+      "patternKey": "nagara",
+      "prompt": "Sambil beristirahat, kami mendiskusikan rencana liburan.",
+      "answer": "休みながら、旅行の計画について話し合いました。",
+      "accepted": [
+        "やすみながら、りょこうのけいかくについてはなしあいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休みます (やすみます) = beristirahat; 計画 (けいかく) = rencana; 話し合います (はなしあいます) = mendiskusikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ながら — Sambil melakukan V. Kata kerja bentuk ます: hilangkan ます + ながら + kata kerja utama。Contoh perubahan: 聞きます → 聞きながら; 飲みます → 飲みながら; 見ます → 見ながら; します → しながら。Subjek kedua tindakan umumnya sama. Tindakan utama berada setelah ながら."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休みます",
+          "kana": "やすみます",
+          "meaning": "beristirahat"
+        },
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        },
+        {
+          "kanji": "話し合います",
+          "kana": "はなしあいます",
+          "meaning": "mendiskusikan"
+        }
+      ]
+    },
+    {
+      "id": "b28-009",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Saya rutin berenang di kolam setiap akhir pekan.",
+      "answer": "週末はプールで泳いでいます。",
+      "accepted": [
+        "しゅうまつはぷーるでおよいでいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; プール = kolam renang; 泳ぎます (およぎます) = berenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "プール",
+          "kana": "プール",
+          "meaning": "kolam renang"
+        },
+        {
+          "kanji": "泳ぎます",
+          "kana": "およぎます",
+          "meaning": "berenang"
+        }
+      ]
+    },
+    {
+      "id": "b28-010",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Kakak laki-laki saya bekerja di kantor polisi.",
+      "answer": "兄は警察署で働いています。",
+      "accepted": [
+        "あにはけいさつしょではたらいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 警察署 (けいさつしょ) = kantor polisi; 働きます (はたらきます) = bekerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "警察署",
+          "kana": "けいさつしょ",
+          "meaning": "kantor polisi"
+        },
+        {
+          "kanji": "働きます",
+          "kana": "はたらきます",
+          "meaning": "bekerja"
+        }
+      ]
+    },
+    {
+      "id": "b28-011",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Adik perempuan saya les piano setiap hari Minggu.",
+      "answer": "妹は日曜日にピアノを習っています。",
+      "accepted": [
+        "いもうとはにちようびにぴあのをならっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 日曜日 (にちようび) = hari Minggu; 習います (ならいます) = les/belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "習います",
+          "kana": "ならいます",
+          "meaning": "les/belajar"
+        }
+      ]
+    },
+    {
+      "id": "b28-012",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Ibu mengajar bahasa Jepang di SMA.",
+      "answer": "母は高校で日本語を教えています。",
+      "accepted": [
+        "はははこうこうでにほんごをおしえています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高校 (こうこう) = SMA; 教えます (おしえます) = mengajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高校",
+          "kana": "こうこう",
+          "meaning": "SMA"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "mengajar"
+        }
+      ]
+    },
+    {
+      "id": "b28-013",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Akhir-akhir ini saya hampir tidak pernah bermain game.",
+      "answer": "この頃はほとんどゲームをしていません。",
+      "accepted": [
+        "このごろはほとんどげーむをしていません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: この頃 (このごろ) = akhir-akhir ini; ほとんど = hampir tidak; ゲーム = permainan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "この頃",
+          "kana": "このごろ",
+          "meaning": "akhir-akhir ini"
+        },
+        {
+          "kanji": "ほとんど",
+          "kana": "ほとんど",
+          "meaning": "hampir tidak"
+        },
+        {
+          "kanji": "ゲーム",
+          "kana": "ゲーム",
+          "meaning": "permainan"
+        }
+      ]
+    },
+    {
+      "id": "b28-014",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Kami sekeluarga rutin berbelanja ke supermarket setiap hari Minggu.",
+      "answer": "家族は日曜ごとにスーパーへ買い物に行っています。",
+      "accepted": [
+        "かぞくはにちようごとにすーぱーへかいものにいっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家族 (かぞく) = keluarga; スーパー = supermarket; 買い物 (かいもの) = berbelanja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "スーパー",
+          "kana": "スーパー",
+          "meaning": "supermarket"
+        },
+        {
+          "kanji": "買い物",
+          "kana": "かいもの",
+          "meaning": "berbelanja"
+        }
+      ]
+    },
+    {
+      "id": "b28-015",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Dia menulis novel setiap malam.",
+      "answer": "彼は毎晩小説を書いています。",
+      "accepted": [
+        "かれはまいばんしょうせつをかいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎晩 (まいばん) = setiap malam; 小説 (しょうせつ) = novel; 書きます (かきます) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎晩",
+          "kana": "まいばん",
+          "meaning": "setiap malam"
+        },
+        {
+          "kanji": "小説",
+          "kana": "しょうせつ",
+          "meaning": "novel"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b28-016",
+      "patternKey": "te-imasu-kebiasaan",
+      "prompt": "Saya belajar ekonomi di universitas.",
+      "answer": "大学で経済を勉強しています。",
+      "accepted": [
+        "だいがくでけいざいをべんきょうしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大学 (だいがく) = universitas; 経済 (けいざい) = ekonomi; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kebiasaan／pekerjaan yang berlangsung） — Rutin melakukan V / bekerja sebagai ... / sedang menjalani kegiatan berulang. Kata kerja bentuk て + います。Subjek + は + [kegiatan rutin/pekerjaan] + ています。Bentuk negatif: Vていません; lampau: Vていました／Vていませんでした."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "universitas"
+        },
+        {
+          "kanji": "経済",
+          "kana": "けいざい",
+          "meaning": "ekonomi"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b28-017",
+      "patternKey": "shi-shi",
+      "prompt": "Karena bukunya ringan dan bahasanya mudah, saya suka membacanya.",
+      "answer": "この本は軽いし、言葉もやさしいし、読むのが好きです。",
+      "accepted": [
+        "このほんはかるいし、ことばもやさしいし、よむのがすきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 軽い (かるい) = ringan; 言葉 (ことば) = bahasa/kata; やさしい = mudah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "軽い",
+          "kana": "かるい",
+          "meaning": "ringan"
+        },
+        {
+          "kanji": "言葉",
+          "kana": "ことば",
+          "meaning": "bahasa/kata"
+        },
+        {
+          "kanji": "やさしい",
+          "kana": "やさしい",
+          "meaning": "mudah"
+        }
+      ]
+    },
+    {
+      "id": "b28-018",
+      "patternKey": "shi-shi",
+      "prompt": "Pekerjaan ini menyenangkan dan gajinya juga tinggi.",
+      "answer": "この仕事は楽しいし、給料もいいです。",
+      "accepted": [
+        "このしごとはたのしいし、きゅうりょうもいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 仕事 (しごと) = pekerjaan; 楽しい (たのしい) = menyenangkan; 給料 (きゅうりょう) = gaji."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "楽しい",
+          "kana": "たのしい",
+          "meaning": "menyenangkan"
+        },
+        {
+          "kanji": "給料",
+          "kana": "きゅうりょう",
+          "meaning": "gaji"
+        }
+      ]
+    },
+    {
+      "id": "b28-019",
+      "patternKey": "shi-shi",
+      "prompt": "Karena dia rajin dan tekun, dia pasti berhasil.",
+      "answer": "彼はまじめだし、熱心だし、きっと成功します。",
+      "accepted": [
+        "かれはまじめだし、ねっしんだし、きっとせいこうします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: まじめ = rajin/serius; 熱心 (ねっしん) = tekun; 成功 (せいこう) = berhasil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "まじめ",
+          "kana": "まじめ",
+          "meaning": "rajin/serius"
+        },
+        {
+          "kanji": "熱心",
+          "kana": "ねっしん",
+          "meaning": "tekun"
+        },
+        {
+          "kanji": "成功",
+          "kana": "せいこう",
+          "meaning": "berhasil"
+        }
+      ]
+    },
+    {
+      "id": "b28-020",
+      "patternKey": "shi-shi",
+      "prompt": "Karena hari Minggu dan tidak ada PR, ayo menonton film.",
+      "answer": "日曜日だし、宿題もないし、映画を見ましょう。",
+      "accepted": [
+        "にちようびだし、しゅくだいもないし、えいがをみましょう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿題 (しゅくだい) = PR; 映画 (えいが) = film."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        },
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        }
+      ]
+    },
+    {
+      "id": "b28-021",
+      "patternKey": "shi-shi",
+      "prompt": "Karena harganya murah dan rasanya enak, kue ini laris.",
+      "answer": "このケーキは安いし、味もいいし、よく売れます。",
+      "accepted": [
+        "このけーきはやすいし、あじもいいし、よくうれます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 安い (やすい) = murah; 味 (あじ) = rasa; 売れます (うれます) = laris."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "安い",
+          "kana": "やすい",
+          "meaning": "murah"
+        },
+        {
+          "kanji": "味",
+          "kana": "あじ",
+          "meaning": "rasa"
+        },
+        {
+          "kanji": "売れます",
+          "kana": "うれます",
+          "meaning": "laris"
+        }
+      ]
+    },
+    {
+      "id": "b28-022",
+      "patternKey": "shi-shi",
+      "prompt": "Kamar ini luas dan terang, jadi tinggal pun nyaman.",
+      "answer": "この部屋は広いし、明るいし、住みやすいです。",
+      "accepted": [
+        "このへやはひろいし、あかるいし、すみやすいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 広い (ひろい) = luas; 明るい (あかるい) = terang; 住みやすい (すみやすい) = nyaman untuk ditinggali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "広い",
+          "kana": "ひろい",
+          "meaning": "luas"
+        },
+        {
+          "kanji": "明るい",
+          "kana": "あかるい",
+          "meaning": "terang"
+        },
+        {
+          "kanji": "住みやすい",
+          "kana": "すみやすい",
+          "meaning": "nyaman untuk ditinggali"
+        }
+      ]
+    },
+    {
+      "id": "b28-023",
+      "patternKey": "shi-shi",
+      "prompt": "Kota ini tenang dan udaranya bersih, jadi saya suka.",
+      "answer": "この町は静かだし、空気もきれいだし、好きです。",
+      "accepted": [
+        "このまちはしずかだし、くうきもきれいだし、すきです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 静か (しずか) = tenang; 空気 (くうき) = udara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        },
+        {
+          "kanji": "空気",
+          "kana": "くうき",
+          "meaning": "udara"
+        }
+      ]
+    },
+    {
+      "id": "b28-024",
+      "patternKey": "shi-shi",
+      "prompt": "Dia pandai memasak dan juga mengerti bahasa Inggris.",
+      "answer": "彼は料理が上手だし、英語も分かります。",
+      "accepted": [
+        "かれはりょうりがじょうずだし、えいごもわかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 上手 (じょうず) = pandai; 英語 (えいご) = bahasa Inggris."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan .... Kata kerja bentuk biasa + し。[KS-i] bentuk biasa + し。[KS-na] + だ + し。Kata benda + だ + し。Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        }
+      ]
+    },
+    {
+      "id": "b28-025",
+      "patternKey": "noni",
+      "prompt": "Padahal sudah memakai kacamata, tulisan itu tetap tidak terlihat.",
+      "answer": "眼鏡をかけているのに、あの字がまだ見えません。",
+      "accepted": [
+        "めがねをかけているのに、あのじがまだみえません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 眼鏡 (めがね) = kacamata; 字 (じ) = tulisan/huruf; 見えます (みえます) = terlihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata .... Kata kerja／[KS-i] bentuk biasa + のに。[KS-na] + な + のに。Kata benda + な + のに。Klausa kedua menyatakan hasil yang bertentangan dengan harapan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "眼鏡",
+          "kana": "めがね",
+          "meaning": "kacamata"
+        },
+        {
+          "kanji": "字",
+          "kana": "じ",
+          "meaning": "tulisan/huruf"
+        },
+        {
+          "kanji": "見えます",
+          "kana": "みえます",
+          "meaning": "terlihat"
+        }
+      ]
+    },
+    {
+      "id": "b28-026",
+      "patternKey": "noni",
+      "prompt": "Padahal sudah jam sebelas malam, adik masih menonton TV.",
+      "answer": "もう夜十一時なのに、弟はまだテレビを見ています。",
+      "accepted": [
+        "もうよるじゅういちじなのに、おとうとはまだてれびをみています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜 (よる) = malam; 十一時 (じゅういちじ) = jam sebelas; 弟 (おとうと) = adik laki-laki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata .... Kata kerja／[KS-i] bentuk biasa + のに。[KS-na] + な + のに。Kata benda + な + のに。Klausa kedua menyatakan hasil yang bertentangan dengan harapan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "十一時",
+          "kana": "じゅういちじ",
+          "meaning": "jam sebelas"
+        },
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        }
+      ]
+    },
+    {
+      "id": "b28-027",
+      "patternKey": "noni",
+      "prompt": "Padahal tiketnya mahal, konser itu langsung sold out.",
+      "answer": "チケットは高いのに、コンサートはすぐ売り切れました。",
+      "accepted": [
+        "ちけっとはたかいのに、こんさーとはすぐうりきれました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高い (たかい) = mahal; コンサート = konser; 売り切れます (うりきれます) = sold out/habis terjual."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata .... Kata kerja／[KS-i] bentuk biasa + のに。[KS-na] + な + のに。Kata benda + な + のに。Klausa kedua menyatakan hasil yang bertentangan dengan harapan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "コンサート",
+          "kana": "コンサート",
+          "meaning": "konser"
+        },
+        {
+          "kanji": "売り切れます",
+          "kana": "うりきれます",
+          "meaning": "sold out/habis terjual"
+        }
+      ]
+    },
+    {
+      "id": "b28-028",
+      "patternKey": "noni",
+      "prompt": "Padahal resepnya sederhana, hasil masakannya sangat enak.",
+      "answer": "レシピは簡単なのに、料理はとてもおいしくできました。",
+      "accepted": [
+        "れしぴはかんたんなのに、りょうりはとてもおいしくできました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レシピ = resep; 簡単 (かんたん) = sederhana; おいしい = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata .... Kata kerja／[KS-i] bentuk biasa + のに。[KS-na] + な + のに。Kata benda + な + のに。Klausa kedua menyatakan hasil yang bertentangan dengan harapan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レシピ",
+          "kana": "レシピ",
+          "meaning": "resep"
+        },
+        {
+          "kanji": "簡単",
+          "kana": "かんたん",
+          "meaning": "sederhana"
+        },
+        {
+          "kanji": "おいしい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b28-029",
+      "patternKey": "noni",
+      "prompt": "Padahal sudah minum banyak air, saya masih haus.",
+      "answer": "水をたくさん飲んだのに、まだ喉が渇いています。",
+      "accepted": [
+        "みずをたくさん のんだのに、まだのどがかわいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水 (みず) = air; 喉 (のど) = tenggorokan; 渇きます (かわきます) = haus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata .... Kata kerja／[KS-i] bentuk biasa + のに。[KS-na] + な + のに。Kata benda + な + のに。Klausa kedua menyatakan hasil yang bertentangan dengan harapan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水",
+          "kana": "みず",
+          "meaning": "air"
+        },
+        {
+          "kanji": "喉",
+          "kana": "のど",
+          "meaning": "tenggorokan"
+        },
+        {
+          "kanji": "渇きます",
+          "kana": "かわきます",
+          "meaning": "haus"
+        }
+      ]
+    },
+    {
+      "id": "b28-030",
+      "patternKey": "noni",
+      "prompt": "Padahal sudah janji datang pukul tujuh, dia datang pukul sembilan.",
+      "answer": "七時に来る約束をしたのに、彼は九時に来ました。",
+      "accepted": [
+        "しちじにくるやくそくをしたのに、かれはくじにきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 約束 (やくそく) = janji; 七時 (しちじ) = jam tujuh; 九時 (くじ) = jam sembilan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata .... Kata kerja／[KS-i] bentuk biasa + のに。[KS-na] + な + のに。Kata benda + な + のに。Klausa kedua menyatakan hasil yang bertentangan dengan harapan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "約束",
+          "kana": "やくそく",
+          "meaning": "janji"
+        },
+        {
+          "kanji": "七時",
+          "kana": "しちじ",
+          "meaning": "jam tujuh"
+        },
+        {
+          "kanji": "九時",
+          "kana": "くじ",
+          "meaning": "jam sembilan"
+        }
+      ]
+    },
+    {
+      "id": "b28-031",
+      "patternKey": "noni",
+      "prompt": "Padahal dia masih pelajar, dia sudah bekerja di kafe.",
+      "answer": "彼はまだ学生なのに、カフェで働いています。",
+      "accepted": [
+        "かれはまだがくせいなのに、かふぇではたらいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学生 (がくせい) = pelajar; カフェ = kafe."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata .... Kata kerja／[KS-i] bentuk biasa + のに。[KS-na] + な + のに。Kata benda + な + のに。Klausa kedua menyatakan hasil yang bertentangan dengan harapan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "pelajar"
+        },
+        {
+          "kanji": "カフェ",
+          "kana": "カフェ",
+          "meaning": "kafe"
+        }
+      ]
+    }
+  ]
+}

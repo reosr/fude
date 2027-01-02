@@ -1,0 +1,1107 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 14,
+  "title": "Bentuk Te: Permintaan dan Bantuan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "te-kei": 5,
+      "te-kudasai": 5,
+      "mashou-ka": 5,
+      "te-imasu-progress": 5,
+      "kata-cara": 5,
+      "te-kudasaimasenka": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "te-kei",
+      "label": "Bentuk て（て形）",
+      "grammarIndex": 0,
+      "sourcePattern": "Bentuk て（て形） — Fungsi dan pembentukan"
+    },
+    {
+      "key": "te-kudasai",
+      "label": "Vてください",
+      "grammarIndex": 1,
+      "sourcePattern": "Vてください — Tolong lakukan ..."
+    },
+    {
+      "key": "mashou-ka",
+      "label": "Vましょうか（menawarkan bantuan）",
+      "grammarIndex": 2,
+      "sourcePattern": "Vます-stem + ましょうか — Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan)"
+    },
+    {
+      "key": "te-imasu-progress",
+      "label": "Vています（sedang berlangsung）",
+      "grammarIndex": 3,
+      "sourcePattern": "Vて います（kegiatan yang sedang berlangsung） — Sedang melakukan sesuatu saat ini"
+    },
+    {
+      "key": "kata-cara",
+      "label": "Pengayaan: V方（かた）",
+      "grammarIndex": 4,
+      "sourcePattern": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu"
+    },
+    {
+      "key": "te-kudasaimasenka",
+      "label": "Pengayaan: Vてくださいませんか",
+      "grammarIndex": 5,
+      "sourcePattern": "Pengayaan: Vてくださいませんか — Bisakah Anda tolong melakukan ...? (lebih halus)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b14-001",
+      "patternKey": "te-kei",
+      "prompt": "Kalimat て dari 作ります (membuat).",
+      "answer": "作って。",
+      "accepted": [
+        "つくって。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 作ります (つくります) = membuat; 作って (つくって) = bentuk て dari 作ります."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bentuk て（て形） — Fungsi dan pembentukan. Vます-stem + て (Kelompok I: い・ち・り→って, み・び・に→んで, き→いて (kecuali 行く→行って), ぎ→いで, し→して; Kelompok II: hilangkan ます + て; Kelompok III: します→して, 来ます→来て)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        },
+        {
+          "kanji": "作って",
+          "kana": "つくって",
+          "meaning": "bentuk て dari 作ります"
+        }
+      ]
+    },
+    {
+      "id": "b14-002",
+      "patternKey": "te-kei",
+      "prompt": "Bentuk sambung て untuk 読みます (membaca).",
+      "answer": "読んで。",
+      "accepted": [
+        "よんで。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 読みます (よみます) = membaca; 読んで (よんで) = bentuk て dari 読みます."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bentuk て（て形） — Fungsi dan pembentukan. Vます-stem + て (Kelompok I: い・ち・り→って, み・び・に→んで, き→いて (kecuali 行く→行って), ぎ→いで, し→して; Kelompok II: hilangkan ます + て; Kelompok III: します→して, 来ます→来て)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        },
+        {
+          "kanji": "読んで",
+          "kana": "よんで",
+          "meaning": "bentuk て dari 読みます"
+        }
+      ]
+    },
+    {
+      "id": "b14-003",
+      "patternKey": "te-kei",
+      "prompt": "Tolong ubah 急ぎます (bergegas) ke て.",
+      "answer": "急いで。",
+      "accepted": [
+        "いそいで。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 急ぎます (いそぎます) = bergegas; 急いで (いそいで) = bentuk て dari 急ぎます."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bentuk て（て形） — Fungsi dan pembentukan. Vます-stem + て (Kelompok I: い・ち・り→って, み・び・に→んで, き→いて (kecuali 行く→行って), ぎ→いで, し→して; Kelompok II: hilangkan ます + て; Kelompok III: します→して, 来ます→来て)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "急ぎます",
+          "kana": "いそぎます",
+          "meaning": "bergegas"
+        },
+        {
+          "kanji": "急いで",
+          "kana": "いそいで",
+          "meaning": "bentuk て dari 急ぎます"
+        }
+      ]
+    },
+    {
+      "id": "b14-004",
+      "patternKey": "te-kei",
+      "prompt": "Bentuk て dari 消します (mematikan).",
+      "answer": "消して。",
+      "accepted": [
+        "けして。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 消します (けします) = mematikan; 消して (けして) = bentuk て dari 消します."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bentuk て（て形） — Fungsi dan pembentukan. Vます-stem + て (Kelompok I: い・ち・り→って, み・び・に→んで, き→いて (kecuali 行く→行って), ぎ→いで, し→して; Kelompok II: hilangkan ます + て; Kelompok III: します→して, 来ます→来て)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "消します",
+          "kana": "けします",
+          "meaning": "mematikan"
+        },
+        {
+          "kanji": "消して",
+          "kana": "けして",
+          "meaning": "bentuk て dari 消します"
+        }
+      ]
+    },
+    {
+      "id": "b14-005",
+      "patternKey": "te-kei",
+      "prompt": "Apa bentuk て dari 開けます (membuka)?",
+      "answer": "開けて。",
+      "accepted": [
+        "あけて。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 開けます (あけます) = membuka; 開けて (あけて) = bentuk て dari 開けます."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Bentuk て（て形） — Fungsi dan pembentukan. Vます-stem + て (Kelompok I: い・ち・り→って, み・び・に→んで, き→いて (kecuali 行く→行って), ぎ→いで, し→して; Kelompok II: hilangkan ます + て; Kelompok III: します→して, 来ます→来て)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "membuka"
+        },
+        {
+          "kanji": "開けて",
+          "kana": "あけて",
+          "meaning": "bentuk て dari 開けます"
+        }
+      ]
+    },
+    {
+      "id": "b14-006",
+      "patternKey": "te-kudasai",
+      "prompt": "Tolong buka kotak ini.",
+      "answer": "この箱を開けてください。",
+      "accepted": [
+        "このはこをあけてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 箱 (はこ) = kotak; 開けます (あけます) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてください — Tolong lakukan .... Kata kerja bentuk て + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "箱",
+          "kana": "はこ",
+          "meaning": "kotak"
+        },
+        {
+          "kanji": "開けます",
+          "kana": "あけます",
+          "meaning": "membuka"
+        }
+      ]
+    },
+    {
+      "id": "b14-007",
+      "patternKey": "te-kudasai",
+      "prompt": "Tolong tulis alamat dan nomor telepon di sini.",
+      "answer": "ここに住所と電話番号を書いてください。",
+      "accepted": [
+        "ここにじゅうしょとでんわばんごうをかいてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 住所 (じゅうしょ) = alamat; 電話番号 (でんわばんごう) = nomor telepon; 書きます (かきます) = menulis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてください — Tolong lakukan .... Kata kerja bentuk て + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "住所",
+          "kana": "じゅうしょ",
+          "meaning": "alamat"
+        },
+        {
+          "kanji": "電話番号",
+          "kana": "でんわばんごう",
+          "meaning": "nomor telepon"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        }
+      ]
+    },
+    {
+      "id": "b14-008",
+      "patternKey": "te-kudasai",
+      "prompt": "Tolong ambilkan garam.",
+      "answer": "塩を取ってください。",
+      "accepted": [
+        "しおをとってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 塩 (しお) = garam; 取ります (とります) = mengambil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてください — Tolong lakukan .... Kata kerja bentuk て + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "塩",
+          "kana": "しお",
+          "meaning": "garam"
+        },
+        {
+          "kanji": "取ります",
+          "kana": "とります",
+          "meaning": "mengambil"
+        }
+      ]
+    },
+    {
+      "id": "b14-009",
+      "patternKey": "te-kudasai",
+      "prompt": "Tolong tunggu sedikit lagi.",
+      "answer": "もう少し待ってください。",
+      "accepted": [
+        "もうすこしまってください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: もう少し (もうすこし) = sedikit lagi; 待ちます (まちます) = menunggu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてください — Tolong lakukan .... Kata kerja bentuk て + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "もう少し",
+          "kana": "もうすこし",
+          "meaning": "sedikit lagi"
+        },
+        {
+          "kanji": "待ちます",
+          "kana": "まちます",
+          "meaning": "menunggu"
+        }
+      ]
+    },
+    {
+      "id": "b14-010",
+      "patternKey": "te-kudasai",
+      "prompt": "Tolong matikan AC.",
+      "answer": "エアコンを消してください。",
+      "accepted": [
+        "えあこんをけしてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: エアコン = AC; 消します (けします) = mematikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vてください — Tolong lakukan .... Kata kerja bentuk て + ください。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "エアコン",
+          "kana": "エアコン",
+          "meaning": "AC"
+        },
+        {
+          "kanji": "消します",
+          "kana": "けします",
+          "meaning": "mematikan"
+        }
+      ]
+    },
+    {
+      "id": "b14-011",
+      "patternKey": "mashou-ka",
+      "prompt": "Mau saya cuci piringnya?",
+      "answer": "お皿を洗いましょうか。",
+      "accepted": [
+        "おさらをあらいましょうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お皿 (おさら) = piring; 洗います (あらいます) = mencuci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ましょうか — Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan). kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。Contoh: 持ちます → 持ちましょうか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お皿",
+          "kana": "おさら",
+          "meaning": "piring"
+        },
+        {
+          "kanji": "洗います",
+          "kana": "あらいます",
+          "meaning": "mencuci"
+        }
+      ]
+    },
+    {
+      "id": "b14-012",
+      "patternKey": "mashou-ka",
+      "prompt": "Mau saya fotokopi dokumen ini?",
+      "answer": "この書類をコピーしましょうか。",
+      "accepted": [
+        "このしょるいをこぴーしましょうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 書類 (しょるい) = dokumen; コピー = fotokopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ましょうか — Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan). kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。Contoh: 持ちます → 持ちましょうか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "コピー",
+          "kana": "コピー",
+          "meaning": "fotokopi"
+        }
+      ]
+    },
+    {
+      "id": "b14-013",
+      "patternKey": "mashou-ka",
+      "prompt": "Mau saya panggilkan taksi?",
+      "answer": "タクシーを呼びましょうか。",
+      "accepted": [
+        "たくしーをよびましょうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: タクシー = taksi; 呼びます (よびます) = memanggil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ましょうか — Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan). kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。Contoh: 持ちます → 持ちましょうか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "タクシー",
+          "kana": "タクシー",
+          "meaning": "taksi"
+        },
+        {
+          "kanji": "呼びます",
+          "kana": "よびます",
+          "meaning": "memanggil"
+        }
+      ]
+    },
+    {
+      "id": "b14-014",
+      "patternKey": "mashou-ka",
+      "prompt": "Mau saya fotokan?",
+      "answer": "写真を撮りましょうか。",
+      "accepted": [
+        "しゃしんをとりましょうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 写真 (しゃしん) = foto; 撮ります (とります) = memotret."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ましょうか — Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan). kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。Contoh: 持ちます → 持ちましょうか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        },
+        {
+          "kanji": "撮ります",
+          "kana": "とります",
+          "meaning": "memotret"
+        }
+      ]
+    },
+    {
+      "id": "b14-015",
+      "patternKey": "mashou-ka",
+      "prompt": "Mau saya siapkan teh?",
+      "answer": "お茶を用意しましょうか。",
+      "accepted": [
+        "おちゃをよういしましょうか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お茶 (おちゃ) = teh; 用意 (ようい) = persiapan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vます-stem + ましょうか — Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan). kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。Contoh: 持ちます → 持ちましょうか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お茶",
+          "kana": "おちゃ",
+          "meaning": "teh"
+        },
+        {
+          "kanji": "用意",
+          "kana": "ようい",
+          "meaning": "persiapan"
+        }
+      ]
+    },
+    {
+      "id": "b14-016",
+      "patternKey": "te-imasu-progress",
+      "prompt": "Ayah sekarang sedang mandi.",
+      "answer": "父は今、風呂に入っています。",
+      "accepted": [
+        "ちちはいま、ふろにはいっています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 今 (いま) = sekarang; 風呂 (ふろ) = bak mandi/mandi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kegiatan yang sedang berlangsung） — Sedang melakukan sesuatu saat ini. kata kerja bentuk て + います。Bentuk tanya: Vて + いますか。Jawaban negatif: Vて + いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "風呂",
+          "kana": "ふろ",
+          "meaning": "bak mandi/mandi"
+        }
+      ]
+    },
+    {
+      "id": "b14-017",
+      "patternKey": "te-imasu-progress",
+      "prompt": "Saya sedang mendengarkan musik di kamar.",
+      "answer": "私は部屋で音楽を聞いています。",
+      "accepted": [
+        "わたしはへやでおんがくをきいています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 音楽 (おんがく) = musik; 聞きます (ききます) = mendengarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kegiatan yang sedang berlangsung） — Sedang melakukan sesuatu saat ini. kata kerja bentuk て + います。Bentuk tanya: Vて + いますか。Jawaban negatif: Vて + いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "音楽",
+          "kana": "おんがく",
+          "meaning": "musik"
+        },
+        {
+          "kanji": "聞きます",
+          "kana": "ききます",
+          "meaning": "mendengarkan"
+        }
+      ]
+    },
+    {
+      "id": "b14-018",
+      "patternKey": "te-imasu-progress",
+      "prompt": "Adik perempuan saya sedang mengerjakan PR.",
+      "answer": "妹は宿題をしています。",
+      "accepted": [
+        "いもうとはしゅくだいをしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 宿題 (しゅくだい) = PR."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kegiatan yang sedang berlangsung） — Sedang melakukan sesuatu saat ini. kata kerja bentuk て + います。Bentuk tanya: Vて + いますか。Jawaban negatif: Vて + いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "PR"
+        }
+      ]
+    },
+    {
+      "id": "b14-019",
+      "patternKey": "te-imasu-progress",
+      "prompt": "Adik laki-laki saya sekarang sedang mandi.",
+      "answer": "弟は今シャワーを浴びています。",
+      "accepted": [
+        "おとうとはいましゃわーをあびています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; 今 (いま) = sekarang; シャワー = shower/mandi; 浴びます (あびます) = mandi/menyiram tubuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kegiatan yang sedang berlangsung） — Sedang melakukan sesuatu saat ini. kata kerja bentuk て + います。Bentuk tanya: Vて + いますか。Jawaban negatif: Vて + いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "今",
+          "kana": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "kanji": "シャワー",
+          "kana": "シャワー",
+          "meaning": "shower/mandi"
+        },
+        {
+          "kanji": "浴びます",
+          "kana": "あびます",
+          "meaning": "mandi/menyiram tubuh"
+        }
+      ]
+    },
+    {
+      "id": "b14-020",
+      "patternKey": "te-imasu-progress",
+      "prompt": "Dia sedang mengemudikan mobil.",
+      "answer": "彼は車を運転しています。",
+      "accepted": [
+        "かれはくるまをうんてんしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼 (かれ) = dia; 車 (くるま) = mobil; 運転 (うんてん) = mengemudi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vて います（kegiatan yang sedang berlangsung） — Sedang melakukan sesuatu saat ini. kata kerja bentuk て + います。Bentuk tanya: Vて + いますか。Jawaban negatif: Vて + いません。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼",
+          "kana": "かれ",
+          "meaning": "dia"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "運転",
+          "kana": "うんてん",
+          "meaning": "mengemudi"
+        }
+      ]
+    },
+    {
+      "id": "b14-021",
+      "patternKey": "kata-cara",
+      "prompt": "Saya ingin tahu cara memakai mesin ini.",
+      "answer": "この機械の使い方を教えてください。",
+      "accepted": [
+        "このきかいのつかいかたをおしえてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 機械 (きかい) = mesin; 使い方 (つかいかた) = cara menggunakan; 教えます (おしえます) = mengajarkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu. kata kerja bentuk ます → hilangkan ます + 方。読みます → 読み方; 使います → 使い方."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "機械",
+          "kana": "きかい",
+          "meaning": "mesin"
+        },
+        {
+          "kanji": "使い方",
+          "kana": "つかいかた",
+          "meaning": "cara menggunakan"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "mengajarkan"
+        }
+      ]
+    },
+    {
+      "id": "b14-022",
+      "patternKey": "kata-cara",
+      "prompt": "Apakah kamu tahu cara makan ikan ini?",
+      "answer": "この魚の食べ方を知っていますか。",
+      "accepted": [
+        "このさかなのたべかたをしっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 魚 (さかな) = ikan; 食べ方 (たべかた) = cara makan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu. kata kerja bentuk ます → hilangkan ます + 方。読みます → 読み方; 使います → 使い方."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "魚",
+          "kana": "さかな",
+          "meaning": "ikan"
+        },
+        {
+          "kanji": "食べ方",
+          "kana": "たべかた",
+          "meaning": "cara makan"
+        }
+      ]
+    },
+    {
+      "id": "b14-023",
+      "patternKey": "kata-cara",
+      "prompt": "Saya tidak tahu cara menghabiskan hari libur.",
+      "answer": "休みの日の過ごし方が分かりません。",
+      "accepted": [
+        "やすみのひのすごしかたがわかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 休みの日 (やすみのひ) = hari libur; 過ごし方 (すごしかた) = cara menghabiskan waktu; 分かります (わかります) = mengerti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu. kata kerja bentuk ます → hilangkan ます + 方。読みます → 読み方; 使います → 使い方."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "休みの日",
+          "kana": "やすみのひ",
+          "meaning": "hari libur"
+        },
+        {
+          "kanji": "過ごし方",
+          "kana": "すごしかた",
+          "meaning": "cara menghabiskan waktu"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "mengerti"
+        }
+      ]
+    },
+    {
+      "id": "b14-024",
+      "patternKey": "kata-cara",
+      "prompt": "Tolong ajari saya cara memesan di toko ini.",
+      "answer": "この店の予約の仕方を教えてください。",
+      "accepted": [
+        "このみせのよやくのしかたをおしえてください。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 予約 (よやく) = reservasi/pemesanan; 仕方 (しかた) = cara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu. kata kerja bentuk ます → hilangkan ます + 方。読みます → 読み方; 使います → 使い方."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "reservasi/pemesanan"
+        },
+        {
+          "kanji": "仕方",
+          "kana": "しかた",
+          "meaning": "cara"
+        }
+      ]
+    },
+    {
+      "id": "b14-025",
+      "patternKey": "kata-cara",
+      "prompt": "Saya tidak tahu cara menghafal kosakata baru.",
+      "answer": "新しい単語の覚え方が分かりません。",
+      "accepted": [
+        "あたらしいたんごのおぼえかたがわかりません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新しい (あたらしい) = baru; 単語 (たんご) = kosakata; 覚え方 (おぼえかた) = cara menghafal."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu. kata kerja bentuk ます → hilangkan ます + 方。読みます → 読み方; 使います → 使い方."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新しい",
+          "kana": "あたらしい",
+          "meaning": "baru"
+        },
+        {
+          "kanji": "単語",
+          "kana": "たんご",
+          "meaning": "kosakata"
+        },
+        {
+          "kanji": "覚え方",
+          "kana": "おぼえかた",
+          "meaning": "cara menghafal"
+        }
+      ]
+    },
+    {
+      "id": "b14-026",
+      "patternKey": "te-kudasaimasenka",
+      "prompt": "Bisakah Anda menerjemahkan kalimat ini ke bahasa Inggris?",
+      "answer": "この文を英語に訳してくださいませんか。",
+      "accepted": [
+        "このぶんをえいごにやくしてくださいませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 文 (ぶん) = kalimat; 英語 (えいご) = bahasa Inggris; 訳します (やくします) = menerjemahkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vてくださいませんか — Bisakah Anda tolong melakukan ...? (lebih halus). kata kerja bentuk て + くださいませんか。Bandingkan: Vてください (permintaan langsung dan sopan) → Vてくださいませんか (permintaan lebih halus)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "文",
+          "kana": "ぶん",
+          "meaning": "kalimat"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "訳します",
+          "kana": "やくします",
+          "meaning": "menerjemahkan"
+        }
+      ]
+    },
+    {
+      "id": "b14-027",
+      "patternKey": "te-kudasaimasenka",
+      "prompt": "Bisakah Anda memberitahukan arti kata ini?",
+      "answer": "この単語の意味を教えてくださいませんか。",
+      "accepted": [
+        "このたんごのいみをおしえてくださいませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 単語 (たんご) = kata/kosakata; 意味 (いみ) = arti; 教えます (おしえます) = memberitahukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vてくださいませんか — Bisakah Anda tolong melakukan ...? (lebih halus). kata kerja bentuk て + くださいませんか。Bandingkan: Vてください (permintaan langsung dan sopan) → Vてくださいませんか (permintaan lebih halus)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "単語",
+          "kana": "たんご",
+          "meaning": "kata/kosakata"
+        },
+        {
+          "kanji": "意味",
+          "kana": "いみ",
+          "meaning": "arti"
+        },
+        {
+          "kanji": "教えます",
+          "kana": "おしえます",
+          "meaning": "memberitahukan"
+        }
+      ]
+    },
+    {
+      "id": "b14-028",
+      "patternKey": "te-kudasaimasenka",
+      "prompt": "Bisakah Anda membawakan kotak ini?",
+      "answer": "この箱を持ってくださいませんか。",
+      "accepted": [
+        "このはこをもってくださいませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 箱 (はこ) = kotak; 持ちます (もちます) = membawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vてくださいませんか — Bisakah Anda tolong melakukan ...? (lebih halus). kata kerja bentuk て + くださいませんか。Bandingkan: Vてください (permintaan langsung dan sopan) → Vてくださいませんか (permintaan lebih halus)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "箱",
+          "kana": "はこ",
+          "meaning": "kotak"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        }
+      ]
+    },
+    {
+      "id": "b14-029",
+      "patternKey": "te-kudasaimasenka",
+      "prompt": "Bisakah Anda duduk di sini?",
+      "answer": "こちらに座ってくださいませんか。",
+      "accepted": [
+        "こちらにすわってくださいませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: こちら = sini (sopan); 座ります (すわります) = duduk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vてくださいませんか — Bisakah Anda tolong melakukan ...? (lebih halus). kata kerja bentuk て + くださいませんか。Bandingkan: Vてください (permintaan langsung dan sopan) → Vてくださいませんか (permintaan lebih halus)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "こちら",
+          "kana": "こちら",
+          "meaning": "sini (sopan)"
+        },
+        {
+          "kanji": "座ります",
+          "kana": "すわります",
+          "meaning": "duduk"
+        }
+      ]
+    },
+    {
+      "id": "b14-030",
+      "patternKey": "te-kudasaimasenka",
+      "prompt": "Bisakah Anda menggambarkan peta sampai toko ini?",
+      "answer": "この店までの地図を書いてくださいませんか。",
+      "accepted": [
+        "このみせまでのちずをかいてくださいませんか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 地図 (ちず) = peta; 書きます (かきます) = menulis/menggambar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Pengayaan: Vてくださいませんか — Bisakah Anda tolong melakukan ...? (lebih halus). kata kerja bentuk て + くださいませんか。Bandingkan: Vてください (permintaan langsung dan sopan) → Vてくださいませんか (permintaan lebih halus)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis/menggambar"
+        }
+      ]
+    }
+  ]
+}

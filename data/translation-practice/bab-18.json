@@ -1,0 +1,1173 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 18,
+  "title": "Bentuk Kamus dan Kemampuan",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "n-ga-dekimasu": 8,
+      "koto-ga-dekimasu-situasi": 8,
+      "shumi-wa-koto": 7,
+      "mae-ni": 7
+    }
+  },
+  "patterns": [
+    {
+      "key": "n-ga-dekimasu",
+      "label": "N ができます／V ことができます（kemampuan）",
+      "grammarIndex": 0,
+      "sourcePattern": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu"
+    },
+    {
+      "key": "koto-ga-dekimasu-situasi",
+      "label": "V ことができます（situasional）",
+      "grammarIndex": 1,
+      "sourcePattern": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu"
+    },
+    {
+      "key": "shumi-wa-koto",
+      "label": "趣味は N／V ことです",
+      "grammarIndex": 2,
+      "sourcePattern": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah ..."
+    },
+    {
+      "key": "mae-ni",
+      "label": "V 前に／N の 前に／durasi 前に",
+      "grammarIndex": 3,
+      "sourcePattern": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b18-001",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Kakak perempuan saya bisa berbahasa Prancis.",
+      "answer": "姉はフランス語ができます。",
+      "accepted": [
+        "あねはふらんすごができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; フランス語 (ふらんすご) = bahasa Prancis; できます = bisa/mampu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "フランス語",
+          "kana": "ふらんすご",
+          "meaning": "bahasa Prancis"
+        },
+        {
+          "kanji": "できます",
+          "kana": "できます",
+          "meaning": "bisa/mampu"
+        }
+      ]
+    },
+    {
+      "id": "b18-002",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Ayah bisa mengemudikan mobil.",
+      "answer": "父は車の運転ができます。",
+      "accepted": [
+        "ちちはくるまのうんてんができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; 車 (くるま) = mobil; 運転 (うんてん) = mengemudi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "運転",
+          "kana": "うんてん",
+          "meaning": "mengemudi"
+        }
+      ]
+    },
+    {
+      "id": "b18-003",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Saya bisa berenang.",
+      "answer": "私は水泳ができます。",
+      "accepted": [
+        "わたしはすいえいができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 水泳 (すいえい) = renang; できます = bisa/mampu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "水泳",
+          "kana": "すいえい",
+          "meaning": "renang"
+        },
+        {
+          "kanji": "できます",
+          "kana": "できます",
+          "meaning": "bisa/mampu"
+        }
+      ]
+    },
+    {
+      "id": "b18-004",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Kakak perempuan saya bisa bermain gitar.",
+      "answer": "姉はギターを弾くことができます。",
+      "accepted": [
+        "あねはぎたーをひくことができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; ギター = gitar; 弾きます (ひきます) = memainkan (alat musik)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "ギター",
+          "kana": "ギター",
+          "meaning": "gitar"
+        },
+        {
+          "kanji": "弾きます",
+          "kana": "ひきます",
+          "meaning": "memainkan (alat musik)"
+        }
+      ]
+    },
+    {
+      "id": "b18-005",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Saya bisa mengendarai sepeda.",
+      "answer": "私は自転車に乗ることができます。",
+      "accepted": [
+        "わたしはじてんしゃにのることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 乗ります (のります) = mengendarai/naik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "mengendarai/naik"
+        }
+      ]
+    },
+    {
+      "id": "b18-006",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Adik laki-laki saya bisa membuat kari yang enak.",
+      "answer": "弟はおいしいカレーを作ることができます。",
+      "accepted": [
+        "おとうとはおいしいかれーをつくることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; カレー = kari; 作ります (つくります) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "カレー",
+          "kana": "カレー",
+          "meaning": "kari"
+        },
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        }
+      ]
+    },
+    {
+      "id": "b18-007",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Dia (perempuan) bisa menyanyikan lagu Jepang.",
+      "answer": "彼女は日本の歌を歌うことができます。",
+      "accepted": [
+        "かのじょはにほんのうたをうたうことができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 彼女 (かのじょ) = dia (perempuan); 歌 (うた) = lagu; 歌います (うたいます) = bernyanyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "彼女",
+          "kana": "かのじょ",
+          "meaning": "dia (perempuan)"
+        },
+        {
+          "kanji": "歌",
+          "kana": "うた",
+          "meaning": "lagu"
+        },
+        {
+          "kanji": "歌います",
+          "kana": "うたいます",
+          "meaning": "bernyanyi"
+        }
+      ]
+    },
+    {
+      "id": "b18-008",
+      "patternKey": "n-ga-dekimasu",
+      "prompt": "Kakak laki-laki saya bisa menunggang kuda.",
+      "answer": "兄は馬に乗ることができます。",
+      "accepted": [
+        "あにはうまにのることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 馬 (うま) = kuda; 乗ります (のります) = menunggang/naik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu. Kemampuan berupa kata benda: (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。Kemampuan berupa tindakan: (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。Contoh susunan: 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。Mengubah ます形 ke bentuk kamus: kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.ます形 tidak diletakkan langsung sebelum ことができます."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "馬",
+          "kana": "うま",
+          "meaning": "kuda"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "menunggang/naik"
+        }
+      ]
+    },
+    {
+      "id": "b18-009",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di tempat parkir ini kita bisa memarkir mobil.",
+      "answer": "この駐車場で車を止めることができます。",
+      "accepted": [
+        "このちゅうしゃじょうでくるまをとめることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駐車場 (ちゅうしゃじょう) = tempat parkir; 車 (くるま) = mobil; 止めます (とめます) = menghentikan/memarkir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駐車場",
+          "kana": "ちゅうしゃじょう",
+          "meaning": "tempat parkir"
+        },
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "止めます",
+          "kana": "とめます",
+          "meaning": "menghentikan/memarkir"
+        }
+      ]
+    },
+    {
+      "id": "b18-010",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di taman itu kita bisa bermain tenis.",
+      "answer": "あの公園でテニスをすることができます。",
+      "accepted": [
+        "あのこうえんでてにすをすることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; テニス = tenis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "テニス",
+          "kana": "テニス",
+          "meaning": "tenis"
+        }
+      ]
+    },
+    {
+      "id": "b18-011",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di toko ini kita bisa membeli oleh-oleh.",
+      "answer": "この店でお土産を買うことができます。",
+      "accepted": [
+        "このみせでおみやげをかうことができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; お土産 (おみやげ) = oleh-oleh; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "お土産",
+          "kana": "おみやげ",
+          "meaning": "oleh-oleh"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b18-012",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di museum seni ini kita bisa memotret.",
+      "answer": "この美術館で写真を撮ることができます。",
+      "accepted": [
+        "このびじゅつかんでしゃしんをとることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 美術館 (びじゅつかん) = museum seni; 写真 (しゃしん) = foto; 撮ります (とります) = memotret."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "美術館",
+          "kana": "びじゅつかん",
+          "meaning": "museum seni"
+        },
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        },
+        {
+          "kanji": "撮ります",
+          "kana": "とります",
+          "meaning": "memotret"
+        }
+      ]
+    },
+    {
+      "id": "b18-013",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di perpustakaan kita tidak bisa berbicara dengan suara keras.",
+      "answer": "図書館では大きな声で話すことができません。",
+      "accepted": [
+        "としょかんではおおきなこえではなすことができません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 大きな (おおきな) = besar; 声 (こえ) = suara; 話します (はなします) = berbicara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "大きな",
+          "kana": "おおきな",
+          "meaning": "besar"
+        },
+        {
+          "kanji": "声",
+          "kana": "こえ",
+          "meaning": "suara"
+        },
+        {
+          "kanji": "話します",
+          "kana": "はなします",
+          "meaning": "berbicara"
+        }
+      ]
+    },
+    {
+      "id": "b18-014",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di kafe ini kita bisa menggunakan laptop.",
+      "answer": "このカフェでパソコンを使うことができます。",
+      "accepted": [
+        "このかふぇでぱそこんをつかうことができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カフェ = kafe; パソコン = laptop/komputer; 使います (つかいます) = menggunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カフェ",
+          "kana": "カフェ",
+          "meaning": "kafe"
+        },
+        {
+          "kanji": "パソコン",
+          "kana": "パソコン",
+          "meaning": "laptop/komputer"
+        },
+        {
+          "kanji": "使います",
+          "kana": "つかいます",
+          "meaning": "menggunakan"
+        }
+      ]
+    },
+    {
+      "id": "b18-015",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di dekat stasiun kita bisa menyewa sepeda.",
+      "answer": "駅の近くで自転車を借りることができます。",
+      "accepted": [
+        "えきのちかくでじてんしゃをかりることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 近く (ちかく) = dekat; 自転車 (じてんしゃ) = sepeda; 借ります (かります) = meminjam/menyewa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "借ります",
+          "kana": "かります",
+          "meaning": "meminjam/menyewa"
+        }
+      ]
+    },
+    {
+      "id": "b18-016",
+      "patternKey": "koto-ga-dekimasu-situasi",
+      "prompt": "Di universitas ini kita bisa belajar bahasa Jepang.",
+      "answer": "この大学で日本語を勉強することができます。",
+      "accepted": [
+        "このだいがくでにほんごをべんきょうすることができます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大学 (だいがく) = universitas; 日本語 (にほんご) = bahasa Jepang; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu. Kalimat positif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。Kalimat negatif: tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。Contoh susunan: この図書館で + 本を + 借りることが + できます。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "universitas"
+        },
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b18-017",
+      "patternKey": "shumi-wa-koto",
+      "prompt": "Hobi saya adalah membaca buku.",
+      "answer": "私の趣味は本を読むことです。",
+      "accepted": [
+        "わたしのしゅみはほんをよむことです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 趣味 (しゅみ) = hobi; 本 (ほん) = buku; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah .... Hobi berupa kata benda: (pemilik, jika disebut) + の + 趣味は + kata benda + です。Hobi berupa kegiatan: (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "趣味",
+          "kana": "しゅみ",
+          "meaning": "hobi"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b18-018",
+      "patternKey": "shumi-wa-koto",
+      "prompt": "Hobi kakak perempuan saya adalah belajar bahasa Inggris.",
+      "answer": "姉の趣味は英語を勉強することです。",
+      "accepted": [
+        "あねのしゅみはえいごをべんきょうすることです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 英語 (えいご) = bahasa Inggris; 勉強 (べんきょう) = belajar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah .... Hobi berupa kata benda: (pemilik, jika disebut) + の + 趣味は + kata benda + です。Hobi berupa kegiatan: (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "英語",
+          "kana": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "kanji": "勉強",
+          "kana": "べんきょう",
+          "meaning": "belajar"
+        }
+      ]
+    },
+    {
+      "id": "b18-019",
+      "patternKey": "shumi-wa-koto",
+      "prompt": "Hobi saya adalah menonton drama Jepang.",
+      "answer": "私の趣味は日本のドラマを見ることです。",
+      "accepted": [
+        "わたしのしゅみはにほんのどらまをみることです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本 (にほん) = Jepang; ドラマ = drama; 見ます (みます) = menonton."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah .... Hobi berupa kata benda: (pemilik, jika disebut) + の + 趣味は + kata benda + です。Hobi berupa kegiatan: (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本",
+          "kana": "にほん",
+          "meaning": "Jepang"
+        },
+        {
+          "kanji": "ドラマ",
+          "kana": "ドラマ",
+          "meaning": "drama"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        }
+      ]
+    },
+    {
+      "id": "b18-020",
+      "patternKey": "shumi-wa-koto",
+      "prompt": "Hobi ayah adalah membuat kue yang enak.",
+      "answer": "父の趣味はおいしいお菓子を作ることです。",
+      "accepted": [
+        "ちちのしゅみはおいしいおかしをつくることです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 父 (ちち) = ayah; お菓子 (おかし) = kue/makanan ringan; 作ります (つくります) = membuat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah .... Hobi berupa kata benda: (pemilik, jika disebut) + の + 趣味は + kata benda + です。Hobi berupa kegiatan: (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "父",
+          "kana": "ちち",
+          "meaning": "ayah"
+        },
+        {
+          "kanji": "お菓子",
+          "kana": "おかし",
+          "meaning": "kue/makanan ringan"
+        },
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        }
+      ]
+    },
+    {
+      "id": "b18-021",
+      "patternKey": "shumi-wa-koto",
+      "prompt": "Hobi adik laki-laki saya adalah bermain sepak bola.",
+      "answer": "弟の趣味はサッカーをすることです。",
+      "accepted": [
+        "おとうとのしゅみはさっかーをすることです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 弟 (おとうと) = adik laki-laki; サッカー = sepak bola."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah .... Hobi berupa kata benda: (pemilik, jika disebut) + の + 趣味は + kata benda + です。Hobi berupa kegiatan: (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "弟",
+          "kana": "おとうと",
+          "meaning": "adik laki-laki"
+        },
+        {
+          "kanji": "サッカー",
+          "kana": "サッカー",
+          "meaning": "sepak bola"
+        }
+      ]
+    },
+    {
+      "id": "b18-022",
+      "patternKey": "shumi-wa-koto",
+      "prompt": "Hobi saya adalah mencari restoran yang enak.",
+      "answer": "私の趣味はおいしいお店を探すことです。",
+      "accepted": [
+        "わたしのしゅみはおいしいおみせをさがすことです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お店 (おみせ) = toko/restoran; 探します (さがします) = mencari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah .... Hobi berupa kata benda: (pemilik, jika disebut) + の + 趣味は + kata benda + です。Hobi berupa kegiatan: (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お店",
+          "kana": "おみせ",
+          "meaning": "toko/restoran"
+        },
+        {
+          "kanji": "探します",
+          "kana": "さがします",
+          "meaning": "mencari"
+        }
+      ]
+    },
+    {
+      "id": "b18-023",
+      "patternKey": "shumi-wa-koto",
+      "prompt": "Hobi ibu adalah mengunjungi kuil-kuil.",
+      "answer": "母の趣味はお寺を回ることです。",
+      "accepted": [
+        "ははのしゅみはおてらをまわることです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; お寺 (おてら) = kuil Buddha; 回ります (まわります) = berkeliling/mengunjungi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah .... Hobi berupa kata benda: (pemilik, jika disebut) + の + 趣味は + kata benda + です。Hobi berupa kegiatan: (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "お寺",
+          "kana": "おてら",
+          "meaning": "kuil Buddha"
+        },
+        {
+          "kanji": "回ります",
+          "kana": "まわります",
+          "meaning": "berkeliling/mengunjungi"
+        }
+      ]
+    },
+    {
+      "id": "b18-024",
+      "patternKey": "mae-ni",
+      "prompt": "Sebelum tidur, saya membaca buku sebentar.",
+      "answer": "寝る前に、少し本を読みます。",
+      "accepted": [
+        "ねるまえに、すこしほんをよみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寝ます (ねます) = tidur; 少し (すこし) = sebentar/sedikit; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu. Sebelum melakukan kata kerja: kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。Sebelum kata benda/peristiwa: kata benda + の + 前に、+ tindakan utama。Waktu yang lalu: jumlah waktu + 前に + tindakan lampau。Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        },
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sebentar/sedikit"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b18-025",
+      "patternKey": "mae-ni",
+      "prompt": "Sebelum belanja, saya pergi ke bank.",
+      "answer": "買い物の前に、銀行へ行きます。",
+      "accepted": [
+        "かいもののまえに、ぎんこうへいきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 買い物 (かいもの) = belanja; 銀行 (ぎんこう) = bank; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu. Sebelum melakukan kata kerja: kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。Sebelum kata benda/peristiwa: kata benda + の + 前に、+ tindakan utama。Waktu yang lalu: jumlah waktu + 前に + tindakan lampau。Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "買い物",
+          "kana": "かいもの",
+          "meaning": "belanja"
+        },
+        {
+          "kanji": "銀行",
+          "kana": "ぎんこう",
+          "meaning": "bank"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b18-026",
+      "patternKey": "mae-ni",
+      "prompt": "Sebelum makan pagi, saya mencuci muka.",
+      "answer": "朝ご飯を食べる前に、顔を洗います。",
+      "accepted": [
+        "あさごはんをたべるまえに、かおをあらいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 朝ご飯 (あさごはん) = makan pagi; 顔 (かお) = muka/wajah; 洗います (あらいます) = mencuci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu. Sebelum melakukan kata kerja: kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。Sebelum kata benda/peristiwa: kata benda + の + 前に、+ tindakan utama。Waktu yang lalu: jumlah waktu + 前に + tindakan lampau。Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "朝ご飯",
+          "kana": "あさごはん",
+          "meaning": "makan pagi"
+        },
+        {
+          "kanji": "顔",
+          "kana": "かお",
+          "meaning": "muka/wajah"
+        },
+        {
+          "kanji": "洗います",
+          "kana": "あらいます",
+          "meaning": "mencuci"
+        }
+      ]
+    },
+    {
+      "id": "b18-027",
+      "patternKey": "mae-ni",
+      "prompt": "Satu jam yang lalu saya mengirim email ke teman.",
+      "answer": "一時間前に、友達にメールを送りました。",
+      "accepted": [
+        "いちじかんまえに、ともだちにめーるをおくりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 一時間前 (いちじかんまえ) = satu jam yang lalu; メール = email; 送ります (おくります) = mengirim."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu. Sebelum melakukan kata kerja: kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。Sebelum kata benda/peristiwa: kata benda + の + 前に、+ tindakan utama。Waktu yang lalu: jumlah waktu + 前に + tindakan lampau。Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "一時間前",
+          "kana": "いちじかんまえ",
+          "meaning": "satu jam yang lalu"
+        },
+        {
+          "kanji": "メール",
+          "kana": "メール",
+          "meaning": "email"
+        },
+        {
+          "kanji": "送ります",
+          "kana": "おくります",
+          "meaning": "mengirim"
+        }
+      ]
+    },
+    {
+      "id": "b18-028",
+      "patternKey": "mae-ni",
+      "prompt": "Sebelum ujian, saya bertanya kepada guru.",
+      "answer": "試験の前に、先生に質問しました。",
+      "accepted": [
+        "しけんのまえに、せんせいにしつもんしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 先生 (せんせい) = guru; 質問 (しつもん) = pertanyaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu. Sebelum melakukan kata kerja: kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。Sebelum kata benda/peristiwa: kata benda + の + 前に、+ tindakan utama。Waktu yang lalu: jumlah waktu + 前に + tindakan lampau。Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "質問",
+          "kana": "しつもん",
+          "meaning": "pertanyaan"
+        }
+      ]
+    },
+    {
+      "id": "b18-029",
+      "patternKey": "mae-ni",
+      "prompt": "Sebelum perjalanan, saya memesan hotel.",
+      "answer": "旅行の前に、ホテルを予約します。",
+      "accepted": [
+        "りょこうのまえに、ほてるをよやくします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = perjalanan; ホテル = hotel; 予約 (よやく) = reservasi/pemesanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu. Sebelum melakukan kata kerja: kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。Sebelum kata benda/peristiwa: kata benda + の + 前に、+ tindakan utama。Waktu yang lalu: jumlah waktu + 前に + tindakan lampau。Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "perjalanan"
+        },
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        },
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "reservasi/pemesanan"
+        }
+      ]
+    },
+    {
+      "id": "b18-030",
+      "patternKey": "mae-ni",
+      "prompt": "Sebelum menonton film, saya membeli oleh-oleh.",
+      "answer": "映画を見る前に、お土産を買いました。",
+      "accepted": [
+        "えいがをみるまえに、おみやげをかいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 映画 (えいが) = film; 見ます (みます) = menonton; お土産 (おみやげ) = oleh-oleh; 買います (かいます) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu. Sebelum melakukan kata kerja: kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。Sebelum kata benda/peristiwa: kata benda + の + 前に、+ tindakan utama。Waktu yang lalu: jumlah waktu + 前に + tindakan lampau。Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "映画",
+          "kana": "えいが",
+          "meaning": "film"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        },
+        {
+          "kanji": "お土産",
+          "kana": "おみやげ",
+          "meaning": "oleh-oleh"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        }
+      ]
+    }
+  ]
+}

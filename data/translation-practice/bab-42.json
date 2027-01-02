@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 42,
+  "title": "Tujuan, Kegunaan, Waktu, dan Jumlah",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "tame-ni": 5,
+      "you-ni": 5,
+      "no-ni-tsukaimasu": 5,
+      "no-ni-ii": 5,
+      "no-ni-kakarimasu": 5,
+      "suryou-wa-mo": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "tame-ni",
+      "label": "N の／Vる + ために",
+      "grammarIndex": 0,
+      "sourcePattern": "N のために／V辞書形 ために（tujuan） — Untuk/demi N atau untuk melakukan V"
+    },
+    {
+      "key": "you-ni",
+      "label": "Vる／Vない／V potensial + ように",
+      "grammarIndex": 1,
+      "sourcePattern": "Vる／Vない／V potensial + ように（pembanding tujuan） — Agar bisa ... / supaya tidak ..."
+    },
+    {
+      "key": "no-ni-tsukaimasu",
+      "label": "N に／Vる のに + 使います",
+      "grammarIndex": 2,
+      "sourcePattern": "N に 使います／V辞書形 のに 使います（kegunaan） — Digunakan untuk N / digunakan untuk melakukan V"
+    },
+    {
+      "key": "no-ni-ii",
+      "label": "N に／Vる のに + いい／便利です",
+      "grammarIndex": 3,
+      "sourcePattern": "N に いい／便利です・V辞書形 のに いい／便利です（penilaian kegunaan） — Baik/praktis/tidak praktis untuk N atau melakukan V"
+    },
+    {
+      "key": "no-ni-kakarimasu",
+      "label": "Vる のに + waktu／biaya + かかります",
+      "grammarIndex": 4,
+      "sourcePattern": "V辞書形 のに + waktu／biaya + が かかります — Membutuhkan waktu/biaya untuk melakukan V"
+    },
+    {
+      "key": "suryou-wa-mo",
+      "label": "数量 + は／も",
+      "grammarIndex": 5,
+      "sourcePattern": "数量 + は／も（jumlah yang ditekankan） — Setidaknya/sebanyak ...; bahkan sampai ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b42-001",
+      "patternKey": "tame-ni",
+      "prompt": "Demi impian, saya menabung sedikit demi sedikit.",
+      "answer": "夢のために、少しずつお金を貯めています。",
+      "accepted": [
+        "ゆめのために、すこしずつおかねをためています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夢 (ゆめ) = impian; 少しずつ (すこしずつ) = sedikit demi sedikit; お金 (おかね) = uang; 貯めます (ためます) = menabung."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のために／V辞書形 ために（tujuan） — Untuk/demi N atau untuk melakukan V. Kata benda: tujuan/hal yang diperjuangkan + のために + tindakan。Kata kerja: kata kerja bentuk kamus + ために + tindakan。Negatif: Vないために dapat digunakan untuk tujuan menghindari sesuatu, tetapi pola dasar pelajaran adalah Vるために。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夢",
+          "kana": "ゆめ",
+          "meaning": "impian"
+        },
+        {
+          "kanji": "少しずつ",
+          "kana": "すこしずつ",
+          "meaning": "sedikit demi sedikit"
+        },
+        {
+          "kanji": "お金",
+          "kana": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "kanji": "貯めます",
+          "kana": "ためます",
+          "meaning": "menabung"
+        }
+      ]
+    },
+    {
+      "id": "b42-002",
+      "patternKey": "tame-ni",
+      "prompt": "Untuk membeli sepeda baru, dia bekerja paruh waktu.",
+      "answer": "新しい自転車を買うために、アルバイトをしています。",
+      "accepted": [
+        "あたらしいじてんしゃをかうために、あるばいとをしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 自転車 (じてんしゃ) = sepeda; 買います (かいます) = membeli; アルバイト = kerja paruh waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のために／V辞書形 ために（tujuan） — Untuk/demi N atau untuk melakukan V. Kata benda: tujuan/hal yang diperjuangkan + のために + tindakan。Kata kerja: kata kerja bentuk kamus + ために + tindakan。Negatif: Vないために dapat digunakan untuk tujuan menghindari sesuatu, tetapi pola dasar pelajaran adalah Vるために。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        },
+        {
+          "kanji": "アルバイト",
+          "kana": "アルバイト",
+          "meaning": "kerja paruh waktu"
+        }
+      ]
+    },
+    {
+      "id": "b42-003",
+      "patternKey": "tame-ni",
+      "prompt": "Demi orang tua, saya ingin menjadi dokter.",
+      "answer": "両親のために、医者になりたいです。",
+      "accepted": [
+        "りょうしんのために、いしゃになりたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 両親 (りょうしん) = orang tua; 医者 (いしゃ) = dokter."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のために／V辞書形 ために（tujuan） — Untuk/demi N atau untuk melakukan V. Kata benda: tujuan/hal yang diperjuangkan + のために + tindakan。Kata kerja: kata kerja bentuk kamus + ために + tindakan。Negatif: Vないために dapat digunakan untuk tujuan menghindari sesuatu, tetapi pola dasar pelajaran adalah Vるために。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "両親",
+          "kana": "りょうしん",
+          "meaning": "orang tua"
+        },
+        {
+          "kanji": "医者",
+          "kana": "いしゃ",
+          "meaning": "dokter"
+        }
+      ]
+    },
+    {
+      "id": "b42-004",
+      "patternKey": "tame-ni",
+      "prompt": "Untuk lulus ujian, dia berlatih soal setiap hari.",
+      "answer": "試験に合格するために、毎日問題を解いています。",
+      "accepted": [
+        "しけんにごうかくするために、まいにちもんだいをといています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 合格 (ごうかく) = lulus; 問題 (もんだい) = soal; 解きます (ときます) = menyelesaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のために／V辞書形 ために（tujuan） — Untuk/demi N atau untuk melakukan V. Kata benda: tujuan/hal yang diperjuangkan + のために + tindakan。Kata kerja: kata kerja bentuk kamus + ために + tindakan。Negatif: Vないために dapat digunakan untuk tujuan menghindari sesuatu, tetapi pola dasar pelajaran adalah Vるために。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "合格",
+          "kana": "ごうかく",
+          "meaning": "lulus"
+        },
+        {
+          "kanji": "問題",
+          "kana": "もんだい",
+          "meaning": "soal"
+        },
+        {
+          "kanji": "解きます",
+          "kana": "ときます",
+          "meaning": "menyelesaikan"
+        }
+      ]
+    },
+    {
+      "id": "b42-005",
+      "patternKey": "tame-ni",
+      "prompt": "Demi perdamaian dunia, kami mengumpulkan sumbangan.",
+      "answer": "世界の平和のために、募金を集めています。",
+      "accepted": [
+        "せかいのへいわのために、ぼきんをあつめています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 世界 (せかい) = dunia; 平和 (へいわ) = perdamaian; 募金 (ぼきん) = sumbangan; 集めます (あつめます) = mengumpulkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のために／V辞書形 ために（tujuan） — Untuk/demi N atau untuk melakukan V. Kata benda: tujuan/hal yang diperjuangkan + のために + tindakan。Kata kerja: kata kerja bentuk kamus + ために + tindakan。Negatif: Vないために dapat digunakan untuk tujuan menghindari sesuatu, tetapi pola dasar pelajaran adalah Vるために。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "世界",
+          "kana": "せかい",
+          "meaning": "dunia"
+        },
+        {
+          "kanji": "平和",
+          "kana": "へいわ",
+          "meaning": "perdamaian"
+        },
+        {
+          "kanji": "募金",
+          "kana": "ぼきん",
+          "meaning": "sumbangan"
+        },
+        {
+          "kanji": "集めます",
+          "kana": "あつめます",
+          "meaning": "mengumpulkan"
+        }
+      ]
+    },
+    {
+      "id": "b42-006",
+      "patternKey": "you-ni",
+      "prompt": "Agar bisa berbahasa Jepang, saya menonton berita Jepang.",
+      "answer": "日本語が分かるように、日本のニュースを見ています。",
+      "accepted": [
+        "にほんごがわかるように、にほんのにゅーすをみています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日本語 (にほんご) = bahasa Jepang; 分かります (わかります) = memahami; ニュース = berita."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vる／Vない／V potensial + ように（pembanding tujuan） — Agar bisa ... / supaya tidak .... Tujuan berupa kemampuan/hasil: V bentuk potensial atau kata kerja yang menyatakan keadaan + ように + tindakan。Tujuan untuk mencegah sesuatu: Vない + ように + tindakan。Contoh: 日本語が話せるように練習します／忘れないようにメモします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日本語",
+          "kana": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "memahami"
+        },
+        {
+          "kanji": "ニュース",
+          "kana": "ニュース",
+          "meaning": "berita"
+        }
+      ]
+    },
+    {
+      "id": "b42-007",
+      "patternKey": "you-ni",
+      "prompt": "Agar tidak lupa, saya memasang pengingat di ponsel.",
+      "answer": "忘れないように、携帯にリマインダーを入れています。",
+      "accepted": [
+        "わすれないように、けいたいにりまいんだーをいれています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 忘れます (わすれます) = lupa; 携帯 (けいたい) = ponsel; 入れます (いれます) = memasukkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vる／Vない／V potensial + ように（pembanding tujuan） — Agar bisa ... / supaya tidak .... Tujuan berupa kemampuan/hasil: V bentuk potensial atau kata kerja yang menyatakan keadaan + ように + tindakan。Tujuan untuk mencegah sesuatu: Vない + ように + tindakan。Contoh: 日本語が話せるように練習します／忘れないようにメモします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "忘れます",
+          "kana": "わすれます",
+          "meaning": "lupa"
+        },
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "入れます",
+          "kana": "いれます",
+          "meaning": "memasukkan"
+        }
+      ]
+    },
+    {
+      "id": "b42-008",
+      "patternKey": "you-ni",
+      "prompt": "Agar bisa tidur lebih cepat, dia tidak melihat ponsel di malam hari.",
+      "answer": "早く眠れるように、夜は携帯を見ないようにしています。",
+      "accepted": [
+        "はやくねむれるように、よるはけいたいをみないようにしています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 早く (はやく) = cepat; 眠れます (ねむれます) = bisa tidur; 夜 (よる) = malam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vる／Vない／V potensial + ように（pembanding tujuan） — Agar bisa ... / supaya tidak .... Tujuan berupa kemampuan/hasil: V bentuk potensial atau kata kerja yang menyatakan keadaan + ように + tindakan。Tujuan untuk mencegah sesuatu: Vない + ように + tindakan。Contoh: 日本語が話せるように練習します／忘れないようにメモします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "早く",
+          "kana": "はやく",
+          "meaning": "cepat"
+        },
+        {
+          "kanji": "眠れます",
+          "kana": "ねむれます",
+          "meaning": "bisa tidur"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        }
+      ]
+    },
+    {
+      "id": "b42-009",
+      "patternKey": "you-ni",
+      "prompt": "Supaya anak bisa menyeberang jalan dengan aman, saya mengajarkan peraturan lalu lintas.",
+      "answer": "子どもが安全に道を渡れるように、交通ルールを教えています。",
+      "accepted": [
+        "こどもがあんぜんにみちをわたれるように、こうつうるーるをおしえています。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 安全 (あんぜん) = aman; 道 (みち) = jalan; 渡ります (わたります) = menyeberang; 交通 (こうつう) = lalu lintas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vる／Vない／V potensial + ように（pembanding tujuan） — Agar bisa ... / supaya tidak .... Tujuan berupa kemampuan/hasil: V bentuk potensial atau kata kerja yang menyatakan keadaan + ように + tindakan。Tujuan untuk mencegah sesuatu: Vない + ように + tindakan。Contoh: 日本語が話せるように練習します／忘れないようにメモします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "安全",
+          "kana": "あんぜん",
+          "meaning": "aman"
+        },
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "渡ります",
+          "kana": "わたります",
+          "meaning": "menyeberang"
+        },
+        {
+          "kanji": "交通",
+          "kana": "こうつう",
+          "meaning": "lalu lintas"
+        }
+      ]
+    },
+    {
+      "id": "b42-010",
+      "patternKey": "you-ni",
+      "prompt": "Agar tidak terlambat di hari ujian, saya menyiapkan jam weker.",
+      "answer": "試験の日に遅れないように、目覚ましをセットしました。",
+      "accepted": [
+        "しけんのひにおくれないように、めざましをせっとしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日 (ひ) = hari; 遅れます (おくれます) = terlambat; 目覚まし (めざまし) = jam weker."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Vる／Vない／V potensial + ように（pembanding tujuan） — Agar bisa ... / supaya tidak .... Tujuan berupa kemampuan/hasil: V bentuk potensial atau kata kerja yang menyatakan keadaan + ように + tindakan。Tujuan untuk mencegah sesuatu: Vない + ように + tindakan。Contoh: 日本語が話せるように練習します／忘れないようにメモします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日",
+          "kana": "ひ",
+          "meaning": "hari"
+        },
+        {
+          "kanji": "遅れます",
+          "kana": "おくれます",
+          "meaning": "terlambat"
+        },
+        {
+          "kanji": "目覚まし",
+          "kana": "めざまし",
+          "meaning": "jam weker"
+        }
+      ]
+    },
+    {
+      "id": "b42-011",
+      "patternKey": "no-ni-tsukaimasu",
+      "prompt": "Pisau ini digunakan untuk mengupas buah.",
+      "answer": "この包丁は果物の皮をむくのに使います。",
+      "accepted": [
+        "このほうちょうはくだもののかわをむくのにつかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 包丁 (ほうちょう) = pisau dapur; 果物 (くだもの) = buah; 皮 (かわ) = kulit; むきます = mengupas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に 使います／V辞書形 のに 使います（kegunaan） — Digunakan untuk N / digunakan untuk melakukan V. Dengan kata benda: alat/benda + は + tujuan penggunaan + に + 使います。Dengan kata kerja: alat/benda + は + V bentuk kamus + のに + 使います。Pertanyaan: N は何に使いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "包丁",
+          "kana": "ほうちょう",
+          "meaning": "pisau dapur"
+        },
+        {
+          "kanji": "果物",
+          "kana": "くだもの",
+          "meaning": "buah"
+        },
+        {
+          "kanji": "皮",
+          "kana": "かわ",
+          "meaning": "kulit"
+        },
+        {
+          "kanji": "むきます",
+          "kana": "むきます",
+          "meaning": "mengupas"
+        }
+      ]
+    },
+    {
+      "id": "b42-012",
+      "patternKey": "no-ni-tsukaimasu",
+      "prompt": "Termometer ini digunakan untuk mengukur panas tubuh anak.",
+      "answer": "この体温計は子どもの熱を測るのに使います。",
+      "accepted": [
+        "このたいおんけいはこどものねつをはかるのにつかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 体温計 (たいおんけい) = termometer; 子ども (こども) = anak; 熱 (ねつ) = panas tubuh; 測ります (はかります) = mengukur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に 使います／V辞書形 のに 使います（kegunaan） — Digunakan untuk N / digunakan untuk melakukan V. Dengan kata benda: alat/benda + は + tujuan penggunaan + に + 使います。Dengan kata kerja: alat/benda + は + V bentuk kamus + のに + 使います。Pertanyaan: N は何に使いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "体温計",
+          "kana": "たいおんけい",
+          "meaning": "termometer"
+        },
+        {
+          "kanji": "子ども",
+          "kana": "こども",
+          "meaning": "anak"
+        },
+        {
+          "kanji": "熱",
+          "kana": "ねつ",
+          "meaning": "panas tubuh"
+        },
+        {
+          "kanji": "測ります",
+          "kana": "はかります",
+          "meaning": "mengukur"
+        }
+      ]
+    },
+    {
+      "id": "b42-013",
+      "patternKey": "no-ni-tsukaimasu",
+      "prompt": "Kain ini digunakan untuk membungkus kado.",
+      "answer": "この布はプレゼントを包むのに使います。",
+      "accepted": [
+        "このぬのはぷれぜんとをつつむのにつかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 布 (ぬの) = kain; プレゼント = kado; 包みます (つつみます) = membungkus."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に 使います／V辞書形 のに 使います（kegunaan） — Digunakan untuk N / digunakan untuk melakukan V. Dengan kata benda: alat/benda + は + tujuan penggunaan + に + 使います。Dengan kata kerja: alat/benda + は + V bentuk kamus + のに + 使います。Pertanyaan: N は何に使いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "布",
+          "kana": "ぬの",
+          "meaning": "kain"
+        },
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "kado"
+        },
+        {
+          "kanji": "包みます",
+          "kana": "つつみます",
+          "meaning": "membungkus"
+        }
+      ]
+    },
+    {
+      "id": "b42-014",
+      "patternKey": "no-ni-tsukaimasu",
+      "prompt": "Kamar kecil ini dipakai untuk menyimpan barang.",
+      "answer": "この小さな部屋は荷物を置くのに使います。",
+      "accepted": [
+        "このちいさなへやはにもつをおくのにつかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 小さい (ちいさい) = kecil; 部屋 (へや) = kamar; 荷物 (にもつ) = barang; 置きます (おきます) = menaruh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に 使います／V辞書形 のに 使います（kegunaan） — Digunakan untuk N / digunakan untuk melakukan V. Dengan kata benda: alat/benda + は + tujuan penggunaan + に + 使います。Dengan kata kerja: alat/benda + は + V bentuk kamus + のに + 使います。Pertanyaan: N は何に使いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang"
+        },
+        {
+          "kanji": "置きます",
+          "kana": "おきます",
+          "meaning": "menaruh"
+        }
+      ]
+    },
+    {
+      "id": "b42-015",
+      "patternKey": "no-ni-tsukaimasu",
+      "prompt": "Mixer ini digunakan untuk mencampur bahan kue.",
+      "answer": "このミキサーはケーキの材料を混ぜるのに使います。",
+      "accepted": [
+        "このみきさーはけーきのざいりょうをまぜるのにつかいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ミキサー = mixer; ケーキ = kue; 材料 (ざいりょう) = bahan; 混ぜます (まぜます) = mencampur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に 使います／V辞書形 のに 使います（kegunaan） — Digunakan untuk N / digunakan untuk melakukan V. Dengan kata benda: alat/benda + は + tujuan penggunaan + に + 使います。Dengan kata kerja: alat/benda + は + V bentuk kamus + のに + 使います。Pertanyaan: N は何に使いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ミキサー",
+          "kana": "ミキサー",
+          "meaning": "mixer"
+        },
+        {
+          "kanji": "ケーキ",
+          "kana": "ケーキ",
+          "meaning": "kue"
+        },
+        {
+          "kanji": "材料",
+          "kana": "ざいりょう",
+          "meaning": "bahan"
+        },
+        {
+          "kanji": "混ぜます",
+          "kana": "まぜます",
+          "meaning": "mencampur"
+        }
+      ]
+    },
+    {
+      "id": "b42-016",
+      "patternKey": "no-ni-ii",
+      "prompt": "Sepatu bot ini bagus untuk musim dingin.",
+      "answer": "この長靴は冬にいいです。",
+      "accepted": [
+        "このながぐつはふゆにいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 長靴 (ながぐつ) = sepatu bot; 冬 (ふゆ) = musim dingin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に いい／便利です・V辞書形 のに いい／便利です（penilaian kegunaan） — Baik/praktis/tidak praktis untuk N atau melakukan V. Kata benda: N に いい／便利です。Kata kerja: V bentuk kamus + のに + いい／便利です。Untuk kekurangan: Vるのに不便です／大変です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "長靴",
+          "kana": "ながぐつ",
+          "meaning": "sepatu bot"
+        },
+        {
+          "kanji": "冬",
+          "kana": "ふゆ",
+          "meaning": "musim dingin"
+        }
+      ]
+    },
+    {
+      "id": "b42-017",
+      "patternKey": "no-ni-ii",
+      "prompt": "Kantong ini praktis untuk membawa bekal.",
+      "answer": "この袋はお弁当を運ぶのに便利です。",
+      "accepted": [
+        "このふくろはおべんとうをはこぶのにべんりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 袋 (ふくろ) = kantong; お弁当 (おべんとう) = bekal; 運びます (はこびます) = membawa; 便利 (べんり) = praktis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に いい／便利です・V辞書形 のに いい／便利です（penilaian kegunaan） — Baik/praktis/tidak praktis untuk N atau melakukan V. Kata benda: N に いい／便利です。Kata kerja: V bentuk kamus + のに + いい／便利です。Untuk kekurangan: Vるのに不便です／大変です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "袋",
+          "kana": "ふくろ",
+          "meaning": "kantong"
+        },
+        {
+          "kanji": "お弁当",
+          "kana": "おべんとう",
+          "meaning": "bekal"
+        },
+        {
+          "kanji": "運びます",
+          "kana": "はこびます",
+          "meaning": "membawa"
+        },
+        {
+          "kanji": "便利",
+          "kana": "べんり",
+          "meaning": "praktis"
+        }
+      ]
+    },
+    {
+      "id": "b42-018",
+      "patternKey": "no-ni-ii",
+      "prompt": "Kotak plastik itu tidak praktis untuk menyimpan makanan panas.",
+      "answer": "あのプラスチックの箱は熱い食べ物を入れるのに不便です。",
+      "accepted": [
+        "あのぷらすちっくのはこはあついたべものをいれるのにふべんです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 箱 (はこ) = kotak; 熱い (あつい) = panas; 食べ物 (たべもの) = makanan; 不便 (ふべん) = tidak praktis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に いい／便利です・V辞書形 のに いい／便利です（penilaian kegunaan） — Baik/praktis/tidak praktis untuk N atau melakukan V. Kata benda: N に いい／便利です。Kata kerja: V bentuk kamus + のに + いい／便利です。Untuk kekurangan: Vるのに不便です／大変です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "箱",
+          "kana": "はこ",
+          "meaning": "kotak"
+        },
+        {
+          "kanji": "熱い",
+          "kana": "あつい",
+          "meaning": "panas"
+        },
+        {
+          "kanji": "食べ物",
+          "kana": "たべもの",
+          "meaning": "makanan"
+        },
+        {
+          "kanji": "不便",
+          "kana": "ふべん",
+          "meaning": "tidak praktis"
+        }
+      ]
+    },
+    {
+      "id": "b42-019",
+      "patternKey": "no-ni-ii",
+      "prompt": "Kuas ini bagus untuk mengecat tembok.",
+      "answer": "この刷毛は壁を塗るのにいいです。",
+      "accepted": [
+        "このはけはかべをぬるのにいいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 刷毛 (はけ) = kuas; 壁 (かべ) = tembok; 塗ります (ぬります) = mengecat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に いい／便利です・V辞書形 のに いい／便利です（penilaian kegunaan） — Baik/praktis/tidak praktis untuk N atau melakukan V. Kata benda: N に いい／便利です。Kata kerja: V bentuk kamus + のに + いい／便利です。Untuk kekurangan: Vるのに不便です／大変です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "刷毛",
+          "kana": "はけ",
+          "meaning": "kuas"
+        },
+        {
+          "kanji": "壁",
+          "kana": "かべ",
+          "meaning": "tembok"
+        },
+        {
+          "kanji": "塗ります",
+          "kana": "ぬります",
+          "meaning": "mengecat"
+        }
+      ]
+    },
+    {
+      "id": "b42-020",
+      "patternKey": "no-ni-ii",
+      "prompt": "Lampu kecil ini praktis untuk membaca di malam hari.",
+      "answer": "この小さなライトは夜に本を読むのに便利です。",
+      "accepted": [
+        "このちいさならいとはよるにほんをよむのにべんりです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ライト = lampu; 夜 (よる) = malam; 本 (ほん) = buku; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N に いい／便利です・V辞書形 のに いい／便利です（penilaian kegunaan） — Baik/praktis/tidak praktis untuk N atau melakukan V. Kata benda: N に いい／便利です。Kata kerja: V bentuk kamus + のに + いい／便利です。Untuk kekurangan: Vるのに不便です／大変です。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ライト",
+          "kana": "ライト",
+          "meaning": "lampu"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b42-021",
+      "patternKey": "no-ni-kakarimasu",
+      "prompt": "Dibutuhkan dua jam untuk sampai ke Osaka dengan Shinkansen.",
+      "answer": "新幹線で大阪まで行くのに二時間かかります。",
+      "accepted": [
+        "しんかんせんでおおさかまでいくのににじかんかかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新幹線 (しんかんせん) = Shinkansen; 大阪 (おおさか) = Osaka; 二時間 (にじかん) = dua jam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形 のに + waktu／biaya + が かかります — Membutuhkan waktu/biaya untuk melakukan V. Kegiatan (kata kerja bentuk kamus + のに) + jumlah waktu／biaya + かかります。Dalam pola nominal, 時間／費用／お金 dapat ditandai が: 時間がかかります。Jika jumlah spesifik langsung disebutkan (10分・3万円), partikel が biasanya tidak diperlukan sebelum かかります。Pertanyaan waktu: Vるのにどのくらいかかりますか。Pertanyaan biaya: Vるのにいくらかかりますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新幹線",
+          "kana": "しんかんせん",
+          "meaning": "Shinkansen"
+        },
+        {
+          "kanji": "大阪",
+          "kana": "おおさか",
+          "meaning": "Osaka"
+        },
+        {
+          "kanji": "二時間",
+          "kana": "にじかん",
+          "meaning": "dua jam"
+        }
+      ]
+    },
+    {
+      "id": "b42-022",
+      "patternKey": "no-ni-kakarimasu",
+      "prompt": "Saya butuh tiga hari untuk menyelesaikan laporan ini.",
+      "answer": "このレポートを完成するのに三日かかりました。",
+      "accepted": [
+        "このれぽーとをかんせいするのにみっかかかりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レポート = laporan; 完成 (かんせい) = selesai; 三日 (みっか) = tiga hari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形 のに + waktu／biaya + が かかります — Membutuhkan waktu/biaya untuk melakukan V. Kegiatan (kata kerja bentuk kamus + のに) + jumlah waktu／biaya + かかります。Dalam pola nominal, 時間／費用／お金 dapat ditandai が: 時間がかかります。Jika jumlah spesifik langsung disebutkan (10分・3万円), partikel が biasanya tidak diperlukan sebelum かかります。Pertanyaan waktu: Vるのにどのくらいかかりますか。Pertanyaan biaya: Vるのにいくらかかりますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "完成",
+          "kana": "かんせい",
+          "meaning": "selesai"
+        },
+        {
+          "kanji": "三日",
+          "kana": "みっか",
+          "meaning": "tiga hari"
+        }
+      ]
+    },
+    {
+      "id": "b42-023",
+      "patternKey": "no-ni-kakarimasu",
+      "prompt": "Berapa lama waktu yang dibutuhkan untuk memasak kari?",
+      "answer": "カレーを作るのにどのくらいかかりますか。",
+      "accepted": [
+        "かれーをつくるのにどのくらいかかりますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: カレー = kari; 作ります (つくります) = membuat; どのくらい = berapa lama."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形 のに + waktu／biaya + が かかります — Membutuhkan waktu/biaya untuk melakukan V. Kegiatan (kata kerja bentuk kamus + のに) + jumlah waktu／biaya + かかります。Dalam pola nominal, 時間／費用／お金 dapat ditandai が: 時間がかかります。Jika jumlah spesifik langsung disebutkan (10分・3万円), partikel が biasanya tidak diperlukan sebelum かかります。Pertanyaan waktu: Vるのにどのくらいかかりますか。Pertanyaan biaya: Vるのにいくらかかりますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "カレー",
+          "kana": "カレー",
+          "meaning": "kari"
+        },
+        {
+          "kanji": "作ります",
+          "kana": "つくります",
+          "meaning": "membuat"
+        },
+        {
+          "kanji": "どのくらい",
+          "kana": "どのくらい",
+          "meaning": "berapa lama"
+        }
+      ]
+    },
+    {
+      "id": "b42-024",
+      "patternKey": "no-ni-kakarimasu",
+      "prompt": "Dibutuhkan sekitar lima ribu yen untuk membeli bahan-bahan.",
+      "answer": "材料を買うのに五千円ぐらいかかります。",
+      "accepted": [
+        "ざいりょうをかうのにごせんえんぐらいかかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 材料 (ざいりょう) = bahan; 買います (かいます) = membeli; 五千円 (ごせんえん) = lima ribu yen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形 のに + waktu／biaya + が かかります — Membutuhkan waktu/biaya untuk melakukan V. Kegiatan (kata kerja bentuk kamus + のに) + jumlah waktu／biaya + かかります。Dalam pola nominal, 時間／費用／お金 dapat ditandai が: 時間がかかります。Jika jumlah spesifik langsung disebutkan (10分・3万円), partikel が biasanya tidak diperlukan sebelum かかります。Pertanyaan waktu: Vるのにどのくらいかかりますか。Pertanyaan biaya: Vるのにいくらかかりますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "材料",
+          "kana": "ざいりょう",
+          "meaning": "bahan"
+        },
+        {
+          "kanji": "買います",
+          "kana": "かいます",
+          "meaning": "membeli"
+        },
+        {
+          "kanji": "五千円",
+          "kana": "ごせんえん",
+          "meaning": "lima ribu yen"
+        }
+      ]
+    },
+    {
+      "id": "b42-025",
+      "patternKey": "no-ni-kakarimasu",
+      "prompt": "Dibutuhkan sejam untuk berkeliling kebun binatang.",
+      "answer": "動物園の中を回るのに一時間かかります。",
+      "accepted": [
+        "どうぶつえんのなかをまわるのにいちじかんかかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 動物園 (どうぶつえん) = kebun binatang; 中 (なか) = dalam; 回ります (まわります) = berkeliling; 一時間 (いちじかん) = satu jam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V辞書形 のに + waktu／biaya + が かかります — Membutuhkan waktu/biaya untuk melakukan V. Kegiatan (kata kerja bentuk kamus + のに) + jumlah waktu／biaya + かかります。Dalam pola nominal, 時間／費用／お金 dapat ditandai が: 時間がかかります。Jika jumlah spesifik langsung disebutkan (10分・3万円), partikel が biasanya tidak diperlukan sebelum かかります。Pertanyaan waktu: Vるのにどのくらいかかりますか。Pertanyaan biaya: Vるのにいくらかかりますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "動物園",
+          "kana": "どうぶつえん",
+          "meaning": "kebun binatang"
+        },
+        {
+          "kanji": "中",
+          "kana": "なか",
+          "meaning": "dalam"
+        },
+        {
+          "kanji": "回ります",
+          "kana": "まわります",
+          "meaning": "berkeliling"
+        },
+        {
+          "kanji": "一時間",
+          "kana": "いちじかん",
+          "meaning": "satu jam"
+        }
+      ]
+    },
+    {
+      "id": "b42-026",
+      "patternKey": "suryou-wa-mo",
+      "prompt": "Menulis laporan ini butuh setidaknya dua jam.",
+      "answer": "このレポートを書くのに二時間はかかります。",
+      "accepted": [
+        "このれぽーとをかくのににじかんはかかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レポート = laporan; 書きます (かきます) = menulis; 二時間 (にじかん) = dua jam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "数量 + は／も（jumlah yang ditekankan） — Setidaknya/sebanyak ...; bahkan sampai .... Jumlah minimum/perkiraan besar: jumlah + は + durasi/jumlah + かかります。Jumlah yang terasa banyak: jumlah + も + kata kerja/predikat. Partikel は memberi batas/penekanan “setidaknya/sekitar sebanyak itu”; も menonjolkan “sebanyak itu juga/bahkan sampai”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レポート",
+          "kana": "レポート",
+          "meaning": "laporan"
+        },
+        {
+          "kanji": "書きます",
+          "kana": "かきます",
+          "meaning": "menulis"
+        },
+        {
+          "kanji": "二時間",
+          "kana": "にじかん",
+          "meaning": "dua jam"
+        }
+      ]
+    },
+    {
+      "id": "b42-027",
+      "patternKey": "suryou-wa-mo",
+      "prompt": "Sampai dua jam dia mengerjakan PR.",
+      "answer": "彼は宿題をするのに二時間もかかりました。",
+      "accepted": [
+        "かれはしゅくだいをするのににじかんもかかりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宿題 (しゅくだい) = pekerjaan rumah; 二時間 (にじかん) = dua jam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "数量 + は／も（jumlah yang ditekankan） — Setidaknya/sebanyak ...; bahkan sampai .... Jumlah minimum/perkiraan besar: jumlah + は + durasi/jumlah + かかります。Jumlah yang terasa banyak: jumlah + も + kata kerja/predikat. Partikel は memberi batas/penekanan “setidaknya/sekitar sebanyak itu”; も menonjolkan “sebanyak itu juga/bahkan sampai”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宿題",
+          "kana": "しゅくだい",
+          "meaning": "pekerjaan rumah"
+        },
+        {
+          "kanji": "二時間",
+          "kana": "にじかん",
+          "meaning": "dua jam"
+        }
+      ]
+    },
+    {
+      "id": "b42-028",
+      "patternKey": "suryou-wa-mo",
+      "prompt": "Sepatu itu harganya sampai tiga puluh ribu yen.",
+      "answer": "あの靴は三万円もしました。",
+      "accepted": [
+        "あのくつはさんまんえんもしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 靴 (くつ) = sepatu; 三万円 (さんまんえん) = tiga puluh ribu yen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "数量 + は／も（jumlah yang ditekankan） — Setidaknya/sebanyak ...; bahkan sampai .... Jumlah minimum/perkiraan besar: jumlah + は + durasi/jumlah + かかります。Jumlah yang terasa banyak: jumlah + も + kata kerja/predikat. Partikel は memberi batas/penekanan “setidaknya/sekitar sebanyak itu”; も menonjolkan “sebanyak itu juga/bahkan sampai”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        },
+        {
+          "kanji": "三万円",
+          "kana": "さんまんえん",
+          "meaning": "tiga puluh ribu yen"
+        }
+      ]
+    },
+    {
+      "id": "b42-029",
+      "patternKey": "suryou-wa-mo",
+      "prompt": "Sampai tiga ratus siswa berkumpul di lapangan.",
+      "answer": "グラウンドには学生が三百人も集まりました。",
+      "accepted": [
+        "ぐらうんどにはがくせいがさんびゃくにんもあつまりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: グラウンド = lapangan; 学生 (がくせい) = siswa; 三百人 (さんびゃくにん) = tiga ratus orang; 集まります (あつまります) = berkumpul."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "数量 + は／も（jumlah yang ditekankan） — Setidaknya/sebanyak ...; bahkan sampai .... Jumlah minimum/perkiraan besar: jumlah + は + durasi/jumlah + かかります。Jumlah yang terasa banyak: jumlah + も + kata kerja/predikat. Partikel は memberi batas/penekanan “setidaknya/sekitar sebanyak itu”; も menonjolkan “sebanyak itu juga/bahkan sampai”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "グラウンド",
+          "kana": "グラウンド",
+          "meaning": "lapangan"
+        },
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "siswa"
+        },
+        {
+          "kanji": "三百人",
+          "kana": "さんびゃくにん",
+          "meaning": "tiga ratus orang"
+        },
+        {
+          "kanji": "集まります",
+          "kana": "あつまります",
+          "meaning": "berkumpul"
+        }
+      ]
+    },
+    {
+      "id": "b42-030",
+      "patternKey": "suryou-wa-mo",
+      "prompt": "Setidaknya tiga jam untuk membersihkan seluruh rumah.",
+      "answer": "家全体を掃除するのに三時間はかかります。",
+      "accepted": [
+        "いえぜんたいをそうじするのにさんじかんはかかります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家 (いえ) = rumah; 全体 (ぜんたい) = seluruh; 掃除 (そうじ) = membersihkan; 三時間 (さんじかん) = tiga jam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "数量 + は／も（jumlah yang ditekankan） — Setidaknya/sebanyak ...; bahkan sampai .... Jumlah minimum/perkiraan besar: jumlah + は + durasi/jumlah + かかります。Jumlah yang terasa banyak: jumlah + も + kata kerja/predikat. Partikel は memberi batas/penekanan “setidaknya/sekitar sebanyak itu”; も menonjolkan “sebanyak itu juga/bahkan sampai”."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "全体",
+          "kana": "ぜんたい",
+          "meaning": "seluruh"
+        },
+        {
+          "kanji": "掃除",
+          "kana": "そうじ",
+          "meaning": "membersihkan"
+        },
+        {
+          "kanji": "三時間",
+          "kana": "さんじかん",
+          "meaning": "tiga jam"
+        }
+      ]
+    }
+  ]
+}

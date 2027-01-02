@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 83,
+  "title": "Kosakata N3 25: Administrasi Publik, Dokumen, dan Kependudukan",
+  "summary": {
+    "questionCount": 15,
+    "byPattern": {
+      "lesson-0": 3,
+      "lesson-1": 2,
+      "lesson-2": 3,
+      "lesson-3": 2,
+      "lesson-4": 2,
+      "lesson-5": 3
+    }
+  },
+  "patterns": [
+    {
+      "key": "lesson-0",
+      "label": "Instansi pemerintahan, urusan administrasi, dan loket",
+      "grammarIndex": 0,
+      "sourcePattern": "Instansi pemerintahan, urusan administrasi, dan loket"
+    },
+    {
+      "key": "lesson-1",
+      "label": "Dokumen kependudukan dan catatan keluarga",
+      "grammarIndex": 1,
+      "sourcePattern": "Dokumen kependudukan dan catatan keluarga"
+    },
+    {
+      "key": "lesson-2",
+      "label": "Verifikasi identitas dan dokumen permohonan",
+      "grammarIndex": 2,
+      "sourcePattern": "Verifikasi identitas dan dokumen permohonan"
+    },
+    {
+      "key": "lesson-3",
+      "label": "Wakil, cap pribadi, dan perubahan alamat",
+      "grammarIndex": 3,
+      "sourcePattern": "Wakil, cap pribadi, dan perubahan alamat"
+    },
+    {
+      "key": "lesson-4",
+      "label": "Laporan pindah dan pendaftaran penduduk",
+      "grammarIndex": 4,
+      "sourcePattern": "Laporan pindah dan pendaftaran penduduk"
+    },
+    {
+      "key": "lesson-5",
+      "label": "Penerbitan ulang, pembayaran, dan laporan resmi",
+      "grammarIndex": 5,
+      "sourcePattern": "Penerbitan ulang, pembayaran, dan laporan resmi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b83-001",
+      "patternKey": "lesson-0",
+      "prompt": "Dia menanyakan cara prosedurnya di loket kantor distrik.",
+      "answer": "区役所の窓口で手続きの方法を聞いた。",
+      "accepted": [
+        "くやくしょのまどぐちでてつづきのほうほうをきいた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 区役所 (くやくしょ) = kantor distrik; 窓口 (まどぐち) = loket pelayanan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 区役所（くやくしょ／kantor distrik）で + 手続き（てつづき／prosedur administrasi）を + する（mengurus）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "区役所",
+          "kana": "くやくしょ",
+          "meaning": "kantor distrik"
+        },
+        {
+          "kanji": "窓口",
+          "kana": "まどぐち",
+          "meaning": "loket pelayanan"
+        }
+      ]
+    },
+    {
+      "id": "b83-002",
+      "patternKey": "lesson-0",
+      "prompt": "Dia bekerja menangani urusan administrasi di instansi pemerintahan.",
+      "answer": "行政機関で事務の仕事をしている。",
+      "accepted": [
+        "ぎょうせいきかんでじむのしごとをしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 行政機関 (ぎょうせいきかん) = instansi pemerintahan; 事務 (じむ) = urusan administrasi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 区役所（くやくしょ／kantor distrik）で + 手続き（てつづき／prosedur administrasi）を + する（mengurus）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "行政機関",
+          "kana": "ぎょうせいきかん",
+          "meaning": "instansi pemerintahan"
+        },
+        {
+          "kanji": "事務",
+          "kana": "じむ",
+          "meaning": "urusan administrasi"
+        }
+      ]
+    },
+    {
+      "id": "b83-003",
+      "patternKey": "lesson-0",
+      "prompt": "Berkat loket khusus, prosedurnya selesai lebih cepat.",
+      "answer": "特別な窓口のおかげで、手続きが早く終わった。",
+      "accepted": [
+        "とくべつなまどぐちのおかげで、てつづきがはやくおわった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓口 (まどぐち) = loket pelayanan; 手続き (てつづき) = prosedur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 区役所（くやくしょ／kantor distrik）で + 手続き（てつづき／prosedur administrasi）を + する（mengurus）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓口",
+          "kana": "まどぐち",
+          "meaning": "loket pelayanan"
+        },
+        {
+          "kanji": "手続き",
+          "kana": "てつづき",
+          "meaning": "prosedur"
+        }
+      ]
+    },
+    {
+      "id": "b83-004",
+      "patternKey": "lesson-1",
+      "prompt": "Untuk melamar kerja, dia menyerahkan surat keterangan dan salinan catatan kependudukan.",
+      "answer": "就職の応募に、証明書と住民票を提出した。",
+      "accepted": [
+        "しゅうしょくのおうぼに、しょうめいしょとじゅうみんひょうをていしゅつした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 証明書 (しょうめいしょ) = surat keterangan; 住民票 (じゅうみんひょう) = catatan kependudukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 住民票（じゅうみんひょう／salinan catatan kependudukan）を + 取得する（しゅとくする／memperoleh secara resmi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "証明書",
+          "kana": "しょうめいしょ",
+          "meaning": "surat keterangan"
+        },
+        {
+          "kanji": "住民票",
+          "kana": "じゅうみんひょう",
+          "meaning": "catatan kependudukan"
+        }
+      ]
+    },
+    {
+      "id": "b83-005",
+      "patternKey": "lesson-1",
+      "prompt": "Dia menerima salinan catatan keluarga yang diperlukan untuk pendaftaran cap pribadi.",
+      "answer": "印鑑登録に必要な戸籍の写しを受け取った。",
+      "accepted": [
+        "いんかんとうろくにひつようなこせきのうつしをうけとった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 印鑑登録 (いんかんとうろく) = pendaftaran cap pribadi; 戸籍 (こせき) = catatan keluarga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 住民票（じゅうみんひょう／salinan catatan kependudukan）を + 取得する（しゅとくする／memperoleh secara resmi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "印鑑登録",
+          "kana": "いんかんとうろく",
+          "meaning": "pendaftaran cap pribadi"
+        },
+        {
+          "kanji": "戸籍",
+          "kana": "こせき",
+          "meaning": "catatan keluarga"
+        }
+      ]
+    },
+    {
+      "id": "b83-006",
+      "patternKey": "lesson-2",
+      "prompt": "Untuk verifikasi identitas, dia menunjukkan kartu identitas.",
+      "answer": "本人確認のため、身分証明書を見せた。",
+      "accepted": [
+        "ほんにんかくにんのため、みぶんしょうめいしょをみせた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 本人確認 (ほんにんかくにん) = verifikasi identitas; 身分証明書 (みぶんしょうめいしょ) = kartu identitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas] は + 身分証明書（みぶんしょうめいしょ／dokumen identitas）を + 確認する（かくにんする／memeriksa）。／[Pemohon] は + 申込書（もうしこみしょ／formulir permohonan）に + 記入する（きにゅうする／mengisi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "本人確認",
+          "kana": "ほんにんかくにん",
+          "meaning": "verifikasi identitas"
+        },
+        {
+          "kanji": "身分証明書",
+          "kana": "みぶんしょうめいしょ",
+          "meaning": "kartu identitas"
+        }
+      ]
+    },
+    {
+      "id": "b83-007",
+      "patternKey": "lesson-2",
+      "prompt": "Dia mengisi formulir permohonan lalu menyiapkan dokumen yang diperlukan.",
+      "answer": "申込書に記入してから、必要書類をそろえた。",
+      "accepted": [
+        "もうしこみしょにきにゅうしてから、ひつようしょるいをそろえた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 申込書 (もうしこみしょ) = formulir permohonan; 必要書類 (ひつようしょるい) = dokumen yang diperlukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas] は + 身分証明書（みぶんしょうめいしょ／dokumen identitas）を + 確認する（かくにんする／memeriksa）。／[Pemohon] は + 申込書（もうしこみしょ／formulir permohonan）に + 記入する（きにゅうする／mengisi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "申込書",
+          "kana": "もうしこみしょ",
+          "meaning": "formulir permohonan"
+        },
+        {
+          "kanji": "必要書類",
+          "kana": "ひつようしょるい",
+          "meaning": "dokumen yang diperlukan"
+        }
+      ]
+    },
+    {
+      "id": "b83-008",
+      "patternKey": "lesson-2",
+      "prompt": "Jika diwakilkan, surat kuasa dan verifikasi identitas diperlukan.",
+      "answer": "代理で申し込む場合、委任状と本人確認が必要だ。",
+      "accepted": [
+        "だいりでもうしこむばあい、いにんじょうとほんにんかくにんがひつようだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 委任状 (いにんじょう) = surat kuasa; 本人確認 (ほんにんかくにん) = verifikasi identitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Petugas] は + 身分証明書（みぶんしょうめいしょ／dokumen identitas）を + 確認する（かくにんする／memeriksa）。／[Pemohon] は + 申込書（もうしこみしょ／formulir permohonan）に + 記入する（きにゅうする／mengisi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "委任状",
+          "kana": "いにんじょう",
+          "meaning": "surat kuasa"
+        },
+        {
+          "kanji": "本人確認",
+          "kana": "ほんにんかくにん",
+          "meaning": "verifikasi identitas"
+        }
+      ]
+    },
+    {
+      "id": "b83-009",
+      "patternKey": "lesson-3",
+      "prompt": "Wakil itu membubuhkan cap pada dokumen permohonan.",
+      "answer": "代理人が申請書に捺印した。",
+      "accepted": [
+        "だいりにんがしんせいしょになついんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 代理人 (だいりにん) = wakil; 捺印する (なついんする) = membubuhkan cap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 書類（しょるい／dokumen）に + 実印（じついん／cap pribadi terdaftar）を + 捺印する（なついんする／membubuhkan cap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "代理人",
+          "kana": "だいりにん",
+          "meaning": "wakil"
+        },
+        {
+          "kanji": "捺印する",
+          "kana": "なついんする",
+          "meaning": "membubuhkan cap"
+        }
+      ]
+    },
+    {
+      "id": "b83-010",
+      "patternKey": "lesson-3",
+      "prompt": "Untuk laporan perubahan alamat, dia membubuhkan cap terdaftar, bukan cap biasa.",
+      "answer": "住所変更の届けには、認印ではなく実印を押した。",
+      "accepted": [
+        "じゅうしょへんこうのとどけには、みとめいんではなくじついんをおした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 実印 (じついん) = cap terdaftar; 認印 (みとめいん) = cap biasa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 書類（しょるい／dokumen）に + 実印（じついん／cap pribadi terdaftar）を + 捺印する（なついんする／membubuhkan cap）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "実印",
+          "kana": "じついん",
+          "meaning": "cap terdaftar"
+        },
+        {
+          "kanji": "認印",
+          "kana": "みとめいん",
+          "meaning": "cap biasa"
+        }
+      ]
+    },
+    {
+      "id": "b83-011",
+      "patternKey": "lesson-4",
+      "prompt": "Laporan pindah masuk itu diterima dan diproses di kantor distrik.",
+      "answer": "転入届は区役所で受理された。",
+      "accepted": [
+        "てんにゅうとどけはくやくしょでじゅりされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 転入届 (てんにゅうとどけ) = laporan pindah masuk; 受理する (じゅりする) = menerima dan memproses."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 転入届（てんにゅうとどけ／laporan pindah masuk）を + 区役所（しやくしょ／kantor pemerintahan kota）に + 提出する（ていしゅつする／menyerahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "転入届",
+          "kana": "てんにゅうとどけ",
+          "meaning": "laporan pindah masuk"
+        },
+        {
+          "kanji": "受理する",
+          "kana": "じゅりする",
+          "meaning": "menerima dan memproses"
+        }
+      ]
+    },
+    {
+      "id": "b83-012",
+      "patternKey": "lesson-4",
+      "prompt": "Saat mengajukan laporan pindah keluar, dia memeriksa masa berlaku pendaftaran kependudukannya.",
+      "answer": "転出届を出すとき、住民登録の有効期限を確認した。",
+      "accepted": [
+        "てんしゅつとどけをだすとき、じゅうみんとうろくのゆうこうきげんをかくにんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 転出届 (てんしゅつとどけ) = laporan pindah keluar; 有効期限 (ゆうこうきげん) = masa berlaku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 転入届（てんにゅうとどけ／laporan pindah masuk）を + 区役所（しやくしょ／kantor pemerintahan kota）に + 提出する（ていしゅつする／menyerahkan）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "転出届",
+          "kana": "てんしゅつとどけ",
+          "meaning": "laporan pindah keluar"
+        },
+        {
+          "kanji": "有効期限",
+          "kana": "ゆうこうきげん",
+          "meaning": "masa berlaku"
+        }
+      ]
+    },
+    {
+      "id": "b83-013",
+      "patternKey": "lesson-5",
+      "prompt": "Karena kartu identitasnya rusak, dia mengurus prosedur penerbitan ulang.",
+      "answer": "身分証明書が壊れたため、再発行の手続きをした。",
+      "accepted": [
+        "みぶんしょうめいしょがこわれたため、さいはっこうのてつづきをした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 再発行する (さいはっこうする) = menerbitkan kembali; 身分証明書 (みぶんしょうめいしょ) = kartu identitas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 証明書（しょうめいしょ／surat keterangan）を + 再発行する（さいはっこうする／menerbitkan kembali）。／[Wajib pajak] は + 税金（ぜいきん／pajak）を + 納付する（のうふする／membayar kewajiban resmi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "再発行する",
+          "kana": "さいはっこうする",
+          "meaning": "menerbitkan kembali"
+        },
+        {
+          "kanji": "身分証明書",
+          "kana": "みぶんしょうめいしょ",
+          "meaning": "kartu identitas"
+        }
+      ]
+    },
+    {
+      "id": "b83-014",
+      "patternKey": "lesson-5",
+      "prompt": "Setelah menulis formulir pernyataan, dia membayar pajak.",
+      "answer": "申告書を書いてから、税金を納付した。",
+      "accepted": [
+        "しんこくしょをかいてから、ぜいきんをのうふした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 申告書 (しんこくしょ) = formulir pernyataan; 納付する (のうふする) = membayar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 証明書（しょうめいしょ／surat keterangan）を + 再発行する（さいはっこうする／menerbitkan kembali）。／[Wajib pajak] は + 税金（ぜいきん／pajak）を + 納付する（のうふする／membayar kewajiban resmi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "申告書",
+          "kana": "しんこくしょ",
+          "meaning": "formulir pernyataan"
+        },
+        {
+          "kanji": "納付する",
+          "kana": "のうふする",
+          "meaning": "membayar"
+        }
+      ]
+    },
+    {
+      "id": "b83-015",
+      "patternKey": "lesson-5",
+      "prompt": "Dia menyerahkan formulir pernikahan dan laporan perubahan alamat sekaligus.",
+      "answer": "婚姻届と転居届を同時に提出した。",
+      "accepted": [
+        "こんいんとどけとてんきょとどけをどうじにていしゅつした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 婚姻届 (こんいんとどけ) = formulir pernikahan; 転居届 (てんきょとどけ) = laporan perubahan alamat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "[Pemohon] は + 証明書（しょうめいしょ／surat keterangan）を + 再発行する（さいはっこうする／menerbitkan kembali）。／[Wajib pajak] は + 税金（ぜいきん／pajak）を + 納付する（のうふする／membayar kewajiban resmi）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "婚姻届",
+          "kana": "こんいんとどけ",
+          "meaning": "formulir pernikahan"
+        },
+        {
+          "kanji": "転居届",
+          "kana": "てんきょとどけ",
+          "meaning": "laporan perubahan alamat"
+        }
+      ]
+    }
+  ]
+}

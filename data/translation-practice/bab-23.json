@@ -1,0 +1,1243 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 23,
+  "title": "Waktu dan Kondisi dengan とき／と",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "toki-kamusu-nai": 8,
+      "toki-kamusu-ta": 8,
+      "toki-meishi-ks": 7,
+      "to-jouken": 7
+    }
+  },
+  "patterns": [
+    {
+      "key": "toki-kamusu-nai",
+      "label": "V kamus／ない + とき",
+      "grammarIndex": 0,
+      "sourcePattern": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V"
+    },
+    {
+      "key": "toki-kamusu-ta",
+      "label": "V kamus／た + とき",
+      "grammarIndex": 1,
+      "sourcePattern": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V"
+    },
+    {
+      "key": "toki-meishi-ks",
+      "label": "N のとき／KS + とき",
+      "grammarIndex": 2,
+      "sourcePattern": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan ..."
+    },
+    {
+      "key": "to-jouken",
+      "label": "V kamus + と、～",
+      "grammarIndex": 3,
+      "sourcePattern": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b23-001",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika akan pergi keluar, saya menutup jendela.",
+      "answer": "出かけるとき、窓を閉めます。",
+      "accepted": [
+        "でかけるとき、まどをしめます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出かけます (でかけます) = pergi keluar; 窓 (まど) = jendela; 閉めます (しめます) = menutup."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "pergi keluar"
+        },
+        {
+          "kanji": "窓",
+          "kana": "まど",
+          "meaning": "jendela"
+        },
+        {
+          "kanji": "閉めます",
+          "kana": "しめます",
+          "meaning": "menutup"
+        }
+      ]
+    },
+    {
+      "id": "b23-002",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika akan mandi, saya menyiapkan handuk.",
+      "answer": "お風呂に入るとき、タオルを用意します。",
+      "accepted": [
+        "おふろにはいるとき、たおるをよういします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お風呂 (おふろ) = bak mandi; 入ります (はいります) = masuk; タオル = handuk; 用意 (ようい) = persiapan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お風呂",
+          "kana": "おふろ",
+          "meaning": "bak mandi"
+        },
+        {
+          "kanji": "入ります",
+          "kana": "はいります",
+          "meaning": "masuk"
+        },
+        {
+          "kanji": "タオル",
+          "kana": "タオル",
+          "meaning": "handuk"
+        },
+        {
+          "kanji": "用意",
+          "kana": "ようい",
+          "meaning": "persiapan"
+        }
+      ]
+    },
+    {
+      "id": "b23-003",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika tidak membawa payung, saya memakai jaket berkerudung.",
+      "answer": "傘を持たないときは、フード付きのコートを着ます。",
+      "accepted": [
+        "かさをもたないときは、ふーどつきのこーとをきます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 傘 (かさ) = payung; 持ちます (もちます) = membawa; コート = mantel; 着ます (きます) = memakai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "傘",
+          "kana": "かさ",
+          "meaning": "payung"
+        },
+        {
+          "kanji": "持ちます",
+          "kana": "もちます",
+          "meaning": "membawa"
+        },
+        {
+          "kanji": "コート",
+          "kana": "コート",
+          "meaning": "mantel"
+        },
+        {
+          "kanji": "着ます",
+          "kana": "きます",
+          "meaning": "memakai"
+        }
+      ]
+    },
+    {
+      "id": "b23-004",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika akan tidur, saya membaca buku sebentar.",
+      "answer": "寝るとき、少し本を読みます。",
+      "accepted": [
+        "ねるとき、すこしほんをよみます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 寝ます (ねます) = tidur; 少し (すこし) = sebentar/sedikit; 読みます (よみます) = membaca."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        },
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "sebentar/sedikit"
+        },
+        {
+          "kanji": "読みます",
+          "kana": "よみます",
+          "meaning": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "b23-005",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika tidak mengerti kata, saya membuka kamus.",
+      "answer": "言葉が分からないとき、辞書を調べます。",
+      "accepted": [
+        "ことばがわからないとき、じしょをしらべます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 言葉 (ことば) = kata; 分かります (わかります) = mengerti; 辞書 (じしょ) = kamus; 調べます (しらべます) = memeriksa/mencari."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "言葉",
+          "kana": "ことば",
+          "meaning": "kata"
+        },
+        {
+          "kanji": "分かります",
+          "kana": "わかります",
+          "meaning": "mengerti"
+        },
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "調べます",
+          "kana": "しらべます",
+          "meaning": "memeriksa/mencari"
+        }
+      ]
+    },
+    {
+      "id": "b23-006",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika akan menyeberang jalan, saya melihat lampu lalu lintas.",
+      "answer": "道を渡るとき、信号を確認します。",
+      "accepted": [
+        "みちをわたるとき、しんごうをかくにんします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 道 (みち) = jalan; 渡ります (わたります) = menyeberang; 信号 (しんごう) = lampu lalu lintas; 確認 (かくにん) = pemeriksaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "道",
+          "kana": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "kanji": "渡ります",
+          "kana": "わたります",
+          "meaning": "menyeberang"
+        },
+        {
+          "kanji": "信号",
+          "kana": "しんごう",
+          "meaning": "lampu lalu lintas"
+        },
+        {
+          "kanji": "確認",
+          "kana": "かくにん",
+          "meaning": "pemeriksaan"
+        }
+      ]
+    },
+    {
+      "id": "b23-007",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika tidak membawa ponsel, saya merasa cemas.",
+      "answer": "携帯を持たないときは、不安になります。",
+      "accepted": [
+        "けいたいをもたないときは、ふあんになります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 携帯 (けいたい) = ponsel; 不安 (ふあん) = cemas; なります = menjadi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "携帯",
+          "kana": "けいたい",
+          "meaning": "ponsel"
+        },
+        {
+          "kanji": "不安",
+          "kana": "ふあん",
+          "meaning": "cemas"
+        },
+        {
+          "kanji": "なります",
+          "kana": "なります",
+          "meaning": "menjadi"
+        }
+      ]
+    },
+    {
+      "id": "b23-008",
+      "patternKey": "toki-kamusu-nai",
+      "prompt": "Ketika akan masuk kamar, saya mengetuk pintu.",
+      "answer": "部屋に入るとき、ドアをノックします。",
+      "accepted": [
+        "へやにはいるとき、どあをのっくします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 入ります (はいります) = masuk; ノック = ketukan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／ない + とき — Ketika akan/saat tidak melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk ない + とき、+ klausa utama。「Vるとき」= ketika akan/sedang melakukan V; 「Vないとき」= ketika tidak melakukan V."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "入ります",
+          "kana": "はいります",
+          "meaning": "masuk"
+        },
+        {
+          "kanji": "ノック",
+          "kana": "ノック",
+          "meaning": "ketukan"
+        }
+      ]
+    },
+    {
+      "id": "b23-009",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika sudah selesai ujian, saya merasa lega.",
+      "answer": "試験が終わったとき、ほっとしました。",
+      "accepted": [
+        "しけんがおわったとき、ほっとしました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試験 (しけん) = ujian; 終わります (おわります) = selesai; ほっとします = merasa lega."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "終わります",
+          "kana": "おわります",
+          "meaning": "selesai"
+        },
+        {
+          "kanji": "ほっとします",
+          "kana": "ほっとします",
+          "meaning": "merasa lega"
+        }
+      ]
+    },
+    {
+      "id": "b23-010",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika hendak keluar, telepon berdering.",
+      "answer": "出かけるとき、電話が鳴りました。",
+      "accepted": [
+        "でかけるとき、でんわがなりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出かけます (でかけます) = pergi keluar; 電話 (でんわ) = telepon; 鳴ります (なります) = berbunyi/berdering."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出かけます",
+          "kana": "でかけます",
+          "meaning": "pergi keluar"
+        },
+        {
+          "kanji": "電話",
+          "kana": "でんわ",
+          "meaning": "telepon"
+        },
+        {
+          "kanji": "鳴ります",
+          "kana": "なります",
+          "meaning": "berbunyi/berdering"
+        }
+      ]
+    },
+    {
+      "id": "b23-011",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika akan naik kereta, saya bertemu teman.",
+      "answer": "電車に乗るとき、友達に会いました。",
+      "accepted": [
+        "でんしゃにのるとき、ともだちにあいました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電車 (でんしゃ) = kereta; 乗ります (のります) = naik; 友達 (ともだち) = teman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "乗ります",
+          "kana": "のります",
+          "meaning": "naik"
+        },
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        }
+      ]
+    },
+    {
+      "id": "b23-012",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika sudah tiba di hotel, saya langsung tidur.",
+      "answer": "ホテルに着いたとき、すぐに寝ました。",
+      "accepted": [
+        "ほてるについたとき、すぐにねました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ホテル = hotel; 着きます (つきます) = tiba; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ホテル",
+          "kana": "ホテル",
+          "meaning": "hotel"
+        },
+        {
+          "kanji": "着きます",
+          "kana": "つきます",
+          "meaning": "tiba"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b23-013",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika sedang menonton TV, lampu tiba-tiba padam.",
+      "answer": "テレビを見ているとき、電気が急に消えました。",
+      "accepted": [
+        "てれびをみているとき、でんきがきゅうにきえました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電気 (でんき) = lampu/listrik; 急に (きゅうに) = tiba-tiba; 消えます (きえます) = padam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電気",
+          "kana": "でんき",
+          "meaning": "lampu/listrik"
+        },
+        {
+          "kanji": "急に",
+          "kana": "きゅうに",
+          "meaning": "tiba-tiba"
+        },
+        {
+          "kanji": "消えます",
+          "kana": "きえます",
+          "meaning": "padam"
+        }
+      ]
+    },
+    {
+      "id": "b23-014",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika pulang ke kampung halaman, saya menikmati masakan ibu.",
+      "answer": "故郷に帰ったとき、母の料理を食べました。",
+      "accepted": [
+        "こきょうにかえったとき、ははのりょうりをたべました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 故郷 (こきょう) = kampung halaman; 帰ります (かえります) = pulang; 母 (はは) = ibu; 料理 (りょうり) = masakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "故郷",
+          "kana": "こきょう",
+          "meaning": "kampung halaman"
+        },
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        },
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        }
+      ]
+    },
+    {
+      "id": "b23-015",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika hendak pulang, hujan mulai turun.",
+      "answer": "帰るとき、雨が降り始めました。",
+      "accepted": [
+        "かえるとき、あめがふりはじめました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 帰ります (かえります) = pulang; 雨 (あめ) = hujan; 降り始めます (ふりはじめます) = mulai turun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "帰ります",
+          "kana": "かえります",
+          "meaning": "pulang"
+        },
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "降り始めます",
+          "kana": "ふりはじめます",
+          "meaning": "mulai turun"
+        }
+      ]
+    },
+    {
+      "id": "b23-016",
+      "patternKey": "toki-kamusu-ta",
+      "prompt": "Ketika bangun pagi, di luar sudah terang.",
+      "answer": "朝起きたとき、外はもう明るかったです。",
+      "accepted": [
+        "あさおきたとき、そとはもうあかるかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 朝 (あさ) = pagi; 起きます (おきます) = bangun; 外 (そと) = luar; 明るい (あかるい) = terang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus／た + とき — Ketika melakukan V / ketika sudah melakukan V. Kata kerja bentuk kamus + とき、+ klausa utama。Kata kerja bentuk た + とき、+ klausa utama。Perhatikan urutan waktunya: Vるとき (sebelum/ketika V) vs Vたとき (setelah V selesai/ketika sudah V)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "朝",
+          "kana": "あさ",
+          "meaning": "pagi"
+        },
+        {
+          "kanji": "起きます",
+          "kana": "おきます",
+          "meaning": "bangun"
+        },
+        {
+          "kanji": "外",
+          "kana": "そと",
+          "meaning": "luar"
+        },
+        {
+          "kanji": "明るい",
+          "kana": "あかるい",
+          "meaning": "terang"
+        }
+      ]
+    },
+    {
+      "id": "b23-017",
+      "patternKey": "toki-meishi-ks",
+      "prompt": "Ketika masih SMA, saya berlatih kendo.",
+      "answer": "高校生のとき、剣道を習っていました。",
+      "accepted": [
+        "こうこうせいのとき、けんどうをならっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高校生 (こうこうせい) = siswa SMA; 剣道 (けんどう) = kendo; 習います (ならいます) = belajar/berlatih."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan .... Kata benda + のとき。[KS-na] + なとき。[KS-i] + とき。Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高校生",
+          "kana": "こうこうせい",
+          "meaning": "siswa SMA"
+        },
+        {
+          "kanji": "剣道",
+          "kana": "けんどう",
+          "meaning": "kendo"
+        },
+        {
+          "kanji": "習います",
+          "kana": "ならいます",
+          "meaning": "belajar/berlatih"
+        }
+      ]
+    },
+    {
+      "id": "b23-018",
+      "patternKey": "toki-meishi-ks",
+      "prompt": "Ketika libur musim panas, saya sering pergi ke laut.",
+      "answer": "夏休みのとき、よく海へ行きました。",
+      "accepted": [
+        "なつやすみのとき、よくうみへいきました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夏休み (なつやすみ) = libur musim panas; 海 (うみ) = laut; 行きます (いきます) = pergi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan .... Kata benda + のとき。[KS-na] + なとき。[KS-i] + とき。Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夏休み",
+          "kana": "なつやすみ",
+          "meaning": "libur musim panas"
+        },
+        {
+          "kanji": "海",
+          "kana": "うみ",
+          "meaning": "laut"
+        },
+        {
+          "kanji": "行きます",
+          "kana": "いきます",
+          "meaning": "pergi"
+        }
+      ]
+    },
+    {
+      "id": "b23-019",
+      "patternKey": "toki-meishi-ks",
+      "prompt": "Ketika masih kecil, saya takut pada anjing.",
+      "answer": "小さいとき、犬が怖かったです。",
+      "accepted": [
+        "ちいさいとき、いぬがこわかったです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 小さい (ちいさい) = kecil; 犬 (いぬ) = anjing; 怖い (こわい) = takut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan .... Kata benda + のとき。[KS-na] + なとき。[KS-i] + とき。Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "怖い",
+          "kana": "こわい",
+          "meaning": "takut"
+        }
+      ]
+    },
+    {
+      "id": "b23-020",
+      "patternKey": "toki-meishi-ks",
+      "prompt": "Ketika sibuk, saya tidur hanya empat jam.",
+      "answer": "忙しいとき、四時間しか寝ません。",
+      "accepted": [
+        "いそがしいとき、よじかんしかねません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 忙しい (いそがしい) = sibuk; 四時間 (よじかん) = empat jam; 寝ます (ねます) = tidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan .... Kata benda + のとき。[KS-na] + なとき。[KS-i] + とき。Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "忙しい",
+          "kana": "いそがしい",
+          "meaning": "sibuk"
+        },
+        {
+          "kanji": "四時間",
+          "kana": "よじかん",
+          "meaning": "empat jam"
+        },
+        {
+          "kanji": "寝ます",
+          "kana": "ねます",
+          "meaning": "tidur"
+        }
+      ]
+    },
+    {
+      "id": "b23-021",
+      "patternKey": "toki-meishi-ks",
+      "prompt": "Ketika tidak senggang, saya tidak menonton drama.",
+      "answer": "暇じゃないとき、ドラマを見ません。",
+      "accepted": [
+        "ひまじゃないとき、どらまをみません。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 暇 (ひま) = senggang; ドラマ = drama; 見ます (みます) = menonton."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan .... Kata benda + のとき。[KS-na] + なとき。[KS-i] + とき。Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "暇",
+          "kana": "ひま",
+          "meaning": "senggang"
+        },
+        {
+          "kanji": "ドラマ",
+          "kana": "ドラマ",
+          "meaning": "drama"
+        },
+        {
+          "kanji": "見ます",
+          "kana": "みます",
+          "meaning": "menonton"
+        }
+      ]
+    },
+    {
+      "id": "b23-022",
+      "patternKey": "toki-meishi-ks",
+      "prompt": "Ketika dulu sehat, kakek sering mendaki gunung.",
+      "answer": "元気だったとき、祖父はよく山に登りました。",
+      "accepted": [
+        "げんきだったとき、そふはよくやまにのぼりました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 元気 (げんき) = sehat; 祖父 (そふ) = kakek; 山 (やま) = gunung; 登ります (のぼります) = mendaki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan .... Kata benda + のとき。[KS-na] + なとき。[KS-i] + とき。Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "元気",
+          "kana": "げんき",
+          "meaning": "sehat"
+        },
+        {
+          "kanji": "祖父",
+          "kana": "そふ",
+          "meaning": "kakek"
+        },
+        {
+          "kanji": "山",
+          "kana": "やま",
+          "meaning": "gunung"
+        },
+        {
+          "kanji": "登ります",
+          "kana": "のぼります",
+          "meaning": "mendaki"
+        }
+      ]
+    },
+    {
+      "id": "b23-023",
+      "patternKey": "toki-meishi-ks",
+      "prompt": "Ketika masih musim dingin, danau ini membeku.",
+      "answer": "冬だったとき、この湖は凍っていました。",
+      "accepted": [
+        "ふゆだったとき、このみずうみはこおっていました。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 冬 (ふゆ) = musim dingin; 湖 (みずうみ) = danau; 凍ります (こおります) = membeku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan .... Kata benda + のとき。[KS-na] + なとき。[KS-i] + とき。Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "冬",
+          "kana": "ふゆ",
+          "meaning": "musim dingin"
+        },
+        {
+          "kanji": "湖",
+          "kana": "みずうみ",
+          "meaning": "danau"
+        },
+        {
+          "kanji": "凍ります",
+          "kana": "こおります",
+          "meaning": "membeku"
+        }
+      ]
+    },
+    {
+      "id": "b23-024",
+      "patternKey": "to-jouken",
+      "prompt": "Jika sakelar dinyalakan, kipas angin berputar.",
+      "answer": "スイッチを入れると、扇風機が回ります。",
+      "accepted": [
+        "すいっちをいれると、せんぷうきがまわります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: スイッチ = sakelar; 入れます (いれます) = menyalakan/memasukkan; 扇風機 (せんぷうき) = kipas angin; 回ります (まわります) = berputar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka .... Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "スイッチ",
+          "kana": "スイッチ",
+          "meaning": "sakelar"
+        },
+        {
+          "kanji": "入れます",
+          "kana": "いれます",
+          "meaning": "menyalakan/memasukkan"
+        },
+        {
+          "kanji": "扇風機",
+          "kana": "せんぷうき",
+          "meaning": "kipas angin"
+        },
+        {
+          "kanji": "回ります",
+          "kana": "まわります",
+          "meaning": "berputar"
+        }
+      ]
+    },
+    {
+      "id": "b23-025",
+      "patternKey": "to-jouken",
+      "prompt": "Jika musim dingin tiba, di kota ini turun salju.",
+      "answer": "冬になると、この町では雪が降ります。",
+      "accepted": [
+        "ふゆになると、このまちではゆきがふります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 冬 (ふゆ) = musim dingin; 町 (まち) = kota; 雪 (ゆき) = salju; 降ります (ふります) = turun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka .... Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "冬",
+          "kana": "ふゆ",
+          "meaning": "musim dingin"
+        },
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "雪",
+          "kana": "ゆき",
+          "meaning": "salju"
+        },
+        {
+          "kanji": "降ります",
+          "kana": "ふります",
+          "meaning": "turun"
+        }
+      ]
+    },
+    {
+      "id": "b23-026",
+      "patternKey": "to-jouken",
+      "prompt": "Jika melewati jembatan itu, terlihat laut.",
+      "answer": "あの橋を渡ると、海が見えます。",
+      "accepted": [
+        "あのはしをわたると、うみがみえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 橋 (はし) = jembatan; 渡ります (わたります) = menyeberang/melewati; 海 (うみ) = laut; 見えます (みえます) = terlihat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka .... Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "橋",
+          "kana": "はし",
+          "meaning": "jembatan"
+        },
+        {
+          "kanji": "渡ります",
+          "kana": "わたります",
+          "meaning": "menyeberang/melewati"
+        },
+        {
+          "kanji": "海",
+          "kana": "うみ",
+          "meaning": "laut"
+        },
+        {
+          "kanji": "見えます",
+          "kana": "みえます",
+          "meaning": "terlihat"
+        }
+      ]
+    },
+    {
+      "id": "b23-027",
+      "patternKey": "to-jouken",
+      "prompt": "Jika cuaca bagus, suasana hati menjadi senang.",
+      "answer": "天気がいいと、気分がよくなります。",
+      "accepted": [
+        "てんきがいいと、きぶんがよくなります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 天気 (てんき) = cuaca; 気分 (きぶん) = suasana hati; よくなります = menjadi baik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka .... Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "天気",
+          "kana": "てんき",
+          "meaning": "cuaca"
+        },
+        {
+          "kanji": "気分",
+          "kana": "きぶん",
+          "meaning": "suasana hati"
+        },
+        {
+          "kanji": "よくなります",
+          "kana": "よくなります",
+          "meaning": "menjadi baik"
+        }
+      ]
+    },
+    {
+      "id": "b23-028",
+      "patternKey": "to-jouken",
+      "prompt": "Jika minum obat ini, sakit kepalanya hilang.",
+      "answer": "この薬を飲むと、頭の痛みが消えます。",
+      "accepted": [
+        "このくすりをのむと、あたまのいたみがきえます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬 (くすり) = obat; 飲みます (のみます) = minum; 頭 (あたま) = kepala; 痛み (いたみ) = rasa sakit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka .... Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬",
+          "kana": "くすり",
+          "meaning": "obat"
+        },
+        {
+          "kanji": "飲みます",
+          "kana": "のみます",
+          "meaning": "minum"
+        },
+        {
+          "kanji": "頭",
+          "kana": "あたま",
+          "meaning": "kepala"
+        },
+        {
+          "kanji": "痛み",
+          "kana": "いたみ",
+          "meaning": "rasa sakit"
+        }
+      ]
+    },
+    {
+      "id": "b23-029",
+      "patternKey": "to-jouken",
+      "prompt": "Jika kenop ini diputar ke kanan, suaranya membesar.",
+      "answer": "このつまみを右に回すと、音が大きくなります。",
+      "accepted": [
+        "このつまみをみぎにまわすと、おとがおおきくなります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: つまみ = kenop; 回します (まわします) = memutar; 音 (おと) = suara; 大きい (おおきい) = besar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka .... Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "つまみ",
+          "kana": "つまみ",
+          "meaning": "kenop"
+        },
+        {
+          "kanji": "回します",
+          "kana": "まわします",
+          "meaning": "memutar"
+        },
+        {
+          "kanji": "音",
+          "kana": "おと",
+          "meaning": "suara"
+        },
+        {
+          "kanji": "大きい",
+          "kana": "おおきい",
+          "meaning": "besar"
+        }
+      ]
+    },
+    {
+      "id": "b23-030",
+      "patternKey": "to-jouken",
+      "prompt": "Jika hari Minggu, tempat parkir itu selalu penuh.",
+      "answer": "日曜日になると、あの駐車場はいつもいっぱいです。",
+      "accepted": [
+        "にちようびになると、あのちゅうしゃじょうはいつもいっぱいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日曜日 (にちようび) = hari Minggu; 駐車場 (ちゅうしゃじょう) = tempat parkir; いっぱい = penuh."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "V bentuk kamus + と、～（kondisi otomatis／umum） — Jika/setiap kali V, maka .... Klausa kondisi: kata kerja bentuk kamus + と、+ hasil yang otomatis/berulang。Biasanya berlaku untuk petunjuk, mekanisme, kebiasaan, dan akibat alamiah."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日曜日",
+          "kana": "にちようび",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "駐車場",
+          "kana": "ちゅうしゃじょう",
+          "meaning": "tempat parkir"
+        },
+        {
+          "kanji": "いっぱい",
+          "kana": "いっぱい",
+          "meaning": "penuh"
+        }
+      ]
+    }
+  ]
+}

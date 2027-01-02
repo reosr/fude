@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 88,
+  "title": "N3 Bunpou 38: Ungkapan Lanjutan, Partikel, dan Adverbia",
+  "summary": {
+    "questionCount": 40,
+    "byPattern": {
+      "nado-nanka": 5,
+      "tokorode": 5,
+      "mottomo": 5,
+      "soretomo": 5,
+      "tsumari": 5,
+      "masaka": 5,
+      "marude": 5,
+      "tsui": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "nado-nanka",
+      "label": "～など／なんか／なんて",
+      "grammarIndex": 0,
+      "sourcePattern": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya"
+    },
+    {
+      "key": "tokorode",
+      "label": "ところで",
+      "grammarIndex": 1,
+      "sourcePattern": "ところで — omong-omong; ngomong-ngomong; bicara soal lain"
+    },
+    {
+      "key": "mottomo",
+      "label": "もっとも",
+      "grammarIndex": 2,
+      "sourcePattern": "もっとも — memang; walaupun begitu; namun (formal)"
+    },
+    {
+      "key": "soretomo",
+      "label": "それとも",
+      "grammarIndex": 3,
+      "sourcePattern": "それとも — atau; ataukah; ... atau ...?"
+    },
+    {
+      "key": "tsumari",
+      "label": "つまり",
+      "grammarIndex": 4,
+      "sourcePattern": "つまり — dengan kata lain; intinya; artinya"
+    },
+    {
+      "key": "masaka",
+      "label": "まさか",
+      "grammarIndex": 5,
+      "sourcePattern": "まさか — masa?; tidak mungkin; tidak menyangka"
+    },
+    {
+      "key": "marude",
+      "label": "まるで",
+      "grammarIndex": 6,
+      "sourcePattern": "まるで — seolah-olah; seperti; bagaikan"
+    },
+    {
+      "key": "tsui",
+      "label": "つい",
+      "grammarIndex": 7,
+      "sourcePattern": "つい — tanpa sengaja; tak terasa; baru saja"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b88-001",
+      "patternKey": "nado-nanka",
+      "prompt": "Akhir pekan saya menghabiskan waktu santai di rumah sambil membaca buku dan sebagainya.",
+      "answer": "週末は本など読みながら家でゆっくり過ごした。",
+      "accepted": [
+        "しゅうまつはほんなどよみながらいえでゆっくりすごした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 週末 (しゅうまつ) = akhir pekan; 過ごす (すごす) = menghabiskan waktu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya. [Kata Benda] + など／なんか／なんて。Varian: [Kata Kerja bentuk biasa] + など／なんか／なんて + [Kata Benda]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "週末",
+          "kana": "しゅうまつ",
+          "meaning": "akhir pekan"
+        },
+        {
+          "kanji": "過ごす",
+          "kana": "すごす",
+          "meaning": "menghabiskan waktu"
+        }
+      ]
+    },
+    {
+      "id": "b88-002",
+      "patternKey": "nado-nanka",
+      "prompt": "Barang semahal ini, saya tidak berniat membelinya.",
+      "answer": "こんな高いものなんか、買うつもりはない。",
+      "accepted": [
+        "こんなたかいものなんか、かうつもりはない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 高い (たかい) = mahal; 買う (かう) = membeli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya. [Kata Benda] + など／なんか／なんて。Varian: [Kata Kerja bentuk biasa] + など／なんか／なんて + [Kata Benda]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "高い",
+          "kana": "たかい",
+          "meaning": "mahal"
+        },
+        {
+          "kanji": "買う",
+          "kana": "かう",
+          "meaning": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "b88-003",
+      "patternKey": "nado-nanka",
+      "prompt": "Leluconnya sama sekali tidak lucu.",
+      "answer": "彼の冗談なんて全然おかしくない。",
+      "accepted": [
+        "かれのじょうだんなんてぜんぜんおかしくない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 冗談 (じょうだん) = lelucon; 全然 (ぜんぜん) = sama sekali."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya. [Kata Benda] + など／なんか／なんて。Varian: [Kata Kerja bentuk biasa] + など／なんか／なんて + [Kata Benda]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "冗談",
+          "kana": "じょうだん",
+          "meaning": "lelucon"
+        },
+        {
+          "kanji": "全然",
+          "kana": "ぜんぜん",
+          "meaning": "sama sekali"
+        }
+      ]
+    },
+    {
+      "id": "b88-004",
+      "patternKey": "nado-nanka",
+      "prompt": "Saya tidak menyangka akan salah pada soal sesederhana ini.",
+      "answer": "こんな簡単な問題、間違えるなどとは思わなかった。",
+      "accepted": [
+        "こんなかんたんなもんだい、まちがえるなどとはおもわなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 簡単 (かんたん) = sederhana; 間違える (まちがえる) = salah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya. [Kata Benda] + など／なんか／なんて。Varian: [Kata Kerja bentuk biasa] + など／なんか／なんて + [Kata Benda]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "簡単",
+          "kana": "かんたん",
+          "meaning": "sederhana"
+        },
+        {
+          "kanji": "間違える",
+          "kana": "まちがえる",
+          "meaning": "salah"
+        }
+      ]
+    },
+    {
+      "id": "b88-005",
+      "patternKey": "nado-nanka",
+      "prompt": "Liburan musim panas ini saya tidak pergi jalan-jalan, tapi berniat bekerja part-time.",
+      "answer": "夏休みは旅行なんか行かずに、アルバイトをするつもりだ。",
+      "accepted": [
+        "なつやすみはりょこうなんかいかずに、あるばいとをするつもりだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 旅行 (りょこう) = jalan-jalan; アルバイト = kerja part-time."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya. [Kata Benda] + など／なんか／なんて。Varian: [Kata Kerja bentuk biasa] + など／なんか／なんて + [Kata Benda]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "旅行",
+          "kana": "りょこう",
+          "meaning": "jalan-jalan"
+        },
+        {
+          "kanji": "アルバイト",
+          "kana": "アルバイト",
+          "meaning": "kerja part-time"
+        }
+      ]
+    },
+    {
+      "id": "b88-006",
+      "patternKey": "tokorode",
+      "prompt": "Omong-omong, bagaimana kelanjutan dokumen yang saya minta minggu lalu?",
+      "answer": "ところで、先週頼んだ書類はどうなりましたか。",
+      "accepted": [
+        "ところで、せんしゅうたのんだしょるいはどうなりましたか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; 書類 (しょるい) = dokumen."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ところで — omong-omong; ngomong-ngomong; bicara soal lain. ところで + [kalimat baru]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "書類",
+          "kana": "しょるい",
+          "meaning": "dokumen"
+        }
+      ]
+    },
+    {
+      "id": "b88-007",
+      "patternKey": "tokorode",
+      "prompt": "Ngomong-ngomong, apakah di dekat sini ada tempat parkir yang murah?",
+      "answer": "ところで、この近くに安い駐車場はありますか。",
+      "accepted": [
+        "ところで、このちかくにやすいちゅうしゃじょうはありますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 近く (ちかく) = dekat; 駐車場 (ちゅうしゃじょう) = tempat parkir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ところで — omong-omong; ngomong-ngomong; bicara soal lain. ところで + [kalimat baru]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "駐車場",
+          "kana": "ちゅうしゃじょう",
+          "meaning": "tempat parkir"
+        }
+      ]
+    },
+    {
+      "id": "b88-008",
+      "patternKey": "tokorode",
+      "prompt": "Omong-omong, apakah Anda tahu hasil pertandingan tempo hari?",
+      "answer": "ところで、先日の試合の結果、知っていますか。",
+      "accepted": [
+        "ところで、せんじつのしあいのけっか、しっていますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試合 (しあい) = pertandingan; 結果 (けっか) = hasil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ところで — omong-omong; ngomong-ngomong; bicara soal lain. ところで + [kalimat baru]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        },
+        {
+          "kanji": "結果",
+          "kana": "けっか",
+          "meaning": "hasil"
+        }
+      ]
+    },
+    {
+      "id": "b88-009",
+      "patternKey": "tokorode",
+      "prompt": "Ngomong-ngomong, bagaimana pekerjaan part-time barumu?",
+      "answer": "ところで、新しいアルバイトはどうですか。",
+      "accepted": [
+        "ところで、あたらしいあるばいとはどうですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 新しい (あたらしい) = baru; アルバイト = kerja part-time."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ところで — omong-omong; ngomong-ngomong; bicara soal lain. ところで + [kalimat baru]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "新しい",
+          "kana": "あたらしい",
+          "meaning": "baru"
+        },
+        {
+          "kanji": "アルバイト",
+          "kana": "アルバイト",
+          "meaning": "kerja part-time"
+        }
+      ]
+    },
+    {
+      "id": "b88-010",
+      "patternKey": "tokorode",
+      "prompt": "Omong-omong, apakah rencana hanami sudah diputuskan?",
+      "answer": "ところで、花見の計画はもう決まったんですか。",
+      "accepted": [
+        "ところで、はなみのけいかくはもうきまったんですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 花見 (はなみ) = hanami; 計画 (けいかく) = rencana."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "ところで — omong-omong; ngomong-ngomong; bicara soal lain. ところで + [kalimat baru]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "花見",
+          "kana": "はなみ",
+          "meaning": "hanami"
+        },
+        {
+          "kanji": "計画",
+          "kana": "けいかく",
+          "meaning": "rencana"
+        }
+      ]
+    },
+    {
+      "id": "b88-011",
+      "patternKey": "mottomo",
+      "prompt": "Saya akan menerima pekerjaan ini. Walaupun begitu, asalkan syaratnya cocok.",
+      "answer": "この仕事は引き受けます。もっとも、条件が合えばの話ですが。",
+      "accepted": [
+        "このしごとはひきうけます。もっとも、じょうけんがあえばのはなしですが。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引き受ける (ひきうける) = menerima; 条件 (じょうけん) = syarat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もっとも — memang; walaupun begitu; namun (formal). [Pernyataan]。もっとも、[Catatan／Pengecualian]。[Kata Benda／Kata Sifat-な] + もっともだ（wajar ...）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引き受ける",
+          "kana": "ひきうける",
+          "meaning": "menerima"
+        },
+        {
+          "kanji": "条件",
+          "kana": "じょうけん",
+          "meaning": "syarat"
+        }
+      ]
+    },
+    {
+      "id": "b88-012",
+      "patternKey": "mottomo",
+      "prompt": "Saya setuju dengan pendapat itu. Namun, saya ingin penjelasan yang lebih konkret.",
+      "answer": "その意見に賛成です。もっとも、もう少し具体的な説明がほしいですが。",
+      "accepted": [
+        "そのいけんにさんせいです。もっとも、もうすこしぐたいてきなせつめいがほしいですが。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 意見 (いけん) = pendapat; 具体的 (ぐたいてき) = konkret."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もっとも — memang; walaupun begitu; namun (formal). [Pernyataan]。もっとも、[Catatan／Pengecualian]。[Kata Benda／Kata Sifat-な] + もっともだ（wajar ...）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "意見",
+          "kana": "いけん",
+          "meaning": "pendapat"
+        },
+        {
+          "kanji": "具体的",
+          "kana": "ぐたいてき",
+          "meaning": "konkret"
+        }
+      ]
+    },
+    {
+      "id": "b88-013",
+      "patternKey": "mottomo",
+      "prompt": "Wajar saja kalau dia khawatir.",
+      "answer": "彼女が心配するのももっともだ。",
+      "accepted": [
+        "かのじょがしんぱいするのももっともだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 心配 (しんぱい) = khawatir; 彼女 (かのじょ) = dia (perempuan)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もっとも — memang; walaupun begitu; namun (formal). [Pernyataan]。もっとも、[Catatan／Pengecualian]。[Kata Benda／Kata Sifat-な] + もっともだ（wajar ...）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "心配",
+          "kana": "しんぱい",
+          "meaning": "khawatir"
+        },
+        {
+          "kanji": "彼女",
+          "kana": "かのじょ",
+          "meaning": "dia (perempuan)"
+        }
+      ]
+    },
+    {
+      "id": "b88-014",
+      "patternKey": "mottomo",
+      "prompt": "Aplikasi ini praktis. Walaupun begitu, banyak iklannya jadi kekurangan.",
+      "answer": "このアプリは便利だ。もっとも、広告が多いのが難点だが。",
+      "accepted": [
+        "このあぷりはべんりだ。もっとも、こうこくがおおいのがなんてんだが。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 便利 (べんり) = praktis; 広告 (こうこく) = iklan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もっとも — memang; walaupun begitu; namun (formal). [Pernyataan]。もっとも、[Catatan／Pengecualian]。[Kata Benda／Kata Sifat-な] + もっともだ（wajar ...）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "便利",
+          "kana": "べんり",
+          "meaning": "praktis"
+        },
+        {
+          "kanji": "広告",
+          "kana": "こうこく",
+          "meaning": "iklan"
+        }
+      ]
+    },
+    {
+      "id": "b88-015",
+      "patternKey": "mottomo",
+      "prompt": "Wajar saja marah karena ketinggalan kereta terakhir.",
+      "answer": "終電を逃して怒るのももっともだ。",
+      "accepted": [
+        "しゅうでんをのがしておこるのももっともだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 終電 (しゅうでん) = kereta terakhir; 怒る (おこる) = marah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "もっとも — memang; walaupun begitu; namun (formal). [Pernyataan]。もっとも、[Catatan／Pengecualian]。[Kata Benda／Kata Sifat-な] + もっともだ（wajar ...）。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "終電",
+          "kana": "しゅうでん",
+          "meaning": "kereta terakhir"
+        },
+        {
+          "kanji": "怒る",
+          "kana": "おこる",
+          "meaning": "marah"
+        }
+      ]
+    },
+    {
+      "id": "b88-016",
+      "patternKey": "soretomo",
+      "prompt": "Apakah dokumen ini dicetak, atau dikirim dalam bentuk data?",
+      "answer": "この資料は印刷しますか、それともデータで送りますか。",
+      "accepted": [
+        "このしりょうはいんさつしますか、それともでーたでおくりますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 資料 (しりょう) = dokumen; 印刷 (いんさつ) = mencetak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それとも — atau; ataukah; ... atau ...?. [Pilihan A] それとも [Pilihan B]？"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "資料",
+          "kana": "しりょう",
+          "meaning": "dokumen"
+        },
+        {
+          "kanji": "印刷",
+          "kana": "いんさつ",
+          "meaning": "mencetak"
+        }
+      ]
+    },
+    {
+      "id": "b88-017",
+      "patternKey": "soretomo",
+      "prompt": "Pesta besok mau makanan Jepang atau makanan Barat?",
+      "answer": "明日のパーティーは和食にしますか、それとも洋食にしますか。",
+      "accepted": [
+        "あしたのぱーてぃーはわしょくにしますか、それともようしょくにしますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 和食 (わしょく) = makanan Jepang; 洋食 (ようしょく) = makanan Barat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それとも — atau; ataukah; ... atau ...?. [Pilihan A] それとも [Pilihan B]？"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "和食",
+          "kana": "わしょく",
+          "meaning": "makanan Jepang"
+        },
+        {
+          "kanji": "洋食",
+          "kana": "ようしょく",
+          "meaning": "makanan Barat"
+        }
+      ]
+    },
+    {
+      "id": "b88-018",
+      "patternKey": "soretomo",
+      "prompt": "Kalau belajar ke luar negeri, mau ke Jepang atau negara lain?",
+      "answer": "留学するなら、日本に行きますか、それとも他の国にしますか。",
+      "accepted": [
+        "りゅうがくするなら、にほんにいきますか、それともほかのくににしますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 留学 (りゅうがく) = belajar di luar negeri; 他の (ほかの) = lain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それとも — atau; ataukah; ... atau ...?. [Pilihan A] それとも [Pilihan B]？"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "留学",
+          "kana": "りゅうがく",
+          "meaning": "belajar di luar negeri"
+        },
+        {
+          "kanji": "他の",
+          "kana": "ほかの",
+          "meaning": "lain"
+        }
+      ]
+    },
+    {
+      "id": "b88-019",
+      "patternKey": "soretomo",
+      "prompt": "Formulir diambil di loket atau diunduh lewat internet?",
+      "answer": "申込書は窓口で受け取りますか、それともネットでダウンロードしますか。",
+      "accepted": [
+        "もうしこみしょはまどぐちでうけとりますか、それともねっとでだうんろーどしますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 窓口 (まどぐち) = loket; 受け取る (うけとる) = menerima."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それとも — atau; ataukah; ... atau ...?. [Pilihan A] それとも [Pilihan B]？"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "窓口",
+          "kana": "まどぐち",
+          "meaning": "loket"
+        },
+        {
+          "kanji": "受け取る",
+          "kana": "うけとる",
+          "meaning": "menerima"
+        }
+      ]
+    },
+    {
+      "id": "b88-020",
+      "patternKey": "soretomo",
+      "prompt": "Tasnya mau hitam atau cokelat?",
+      "answer": "かばんは黒にしますか、それとも茶色にしますか。",
+      "accepted": [
+        "かばんはくろにしますか、それともちゃいろにしますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 黒 (くろ) = hitam; 茶色 (ちゃいろ) = cokelat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "それとも — atau; ataukah; ... atau ...?. [Pilihan A] それとも [Pilihan B]？"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "黒",
+          "kana": "くろ",
+          "meaning": "hitam"
+        },
+        {
+          "kanji": "茶色",
+          "kana": "ちゃいろ",
+          "meaning": "cokelat"
+        }
+      ]
+    },
+    {
+      "id": "b88-021",
+      "patternKey": "tsumari",
+      "prompt": "Jadi intinya, semua biaya ditanggung perusahaan?",
+      "answer": "つまり、費用は全部会社が出すということですか。",
+      "accepted": [
+        "つまり、ひようはぜんぶかいしゃがだすということですか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 費用 (ひよう) = biaya; 会社 (かいしゃ) = perusahaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つまり — dengan kata lain; intinya; artinya. つまり + [penjelasan ulang/kesimpulan]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "費用",
+          "kana": "ひよう",
+          "meaning": "biaya"
+        },
+        {
+          "kanji": "会社",
+          "kana": "かいしゃ",
+          "meaning": "perusahaan"
+        }
+      ]
+    },
+    {
+      "id": "b88-022",
+      "patternKey": "tsumari",
+      "prompt": "Dia masih sembilan belas tahun. Dengan kata lain, belum boleh minum alkohol.",
+      "answer": "彼はまだ十九歳だ。つまり、お酒は飲めないということだ。",
+      "accepted": [
+        "かれはまだじゅうきゅうさいだ。つまり、おさけはのめないということだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 十九歳 (じゅうきゅうさい) = sembilan belas tahun; お酒 (おさけ) = alkohol."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つまり — dengan kata lain; intinya; artinya. つまり + [penjelasan ulang/kesimpulan]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "十九歳",
+          "kana": "じゅうきゅうさい",
+          "meaning": "sembilan belas tahun"
+        },
+        {
+          "kanji": "お酒",
+          "kana": "おさけ",
+          "meaning": "alkohol"
+        }
+      ]
+    },
+    {
+      "id": "b88-023",
+      "patternKey": "tsumari",
+      "prompt": "Toko ini tutup hari Minggu. Dengan kata lain, hari ini tidak buka.",
+      "answer": "この店は日曜が休みだ。つまり、今日は開いていない。",
+      "accepted": [
+        "このみせはにちようがやすみだ。つまり、きょうはあいていない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 日曜 (にちよう) = hari Minggu; 休み (やすみ) = libur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つまり — dengan kata lain; intinya; artinya. つまり + [penjelasan ulang/kesimpulan]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "日曜",
+          "kana": "にちよう",
+          "meaning": "hari Minggu"
+        },
+        {
+          "kanji": "休み",
+          "kana": "やすみ",
+          "meaning": "libur"
+        }
+      ]
+    },
+    {
+      "id": "b88-024",
+      "patternKey": "tsumari",
+      "prompt": "Dengan kata lain, sejak awal memang salah paham saya.",
+      "answer": "つまり、最初から私の勘違いだったというわけだ。",
+      "accepted": [
+        "つまり、さいしょからわたしのかんちがいだったというわけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 最初 (さいしょ) = awal; 勘違い (かんちがい) = salah paham."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つまり — dengan kata lain; intinya; artinya. つまり + [penjelasan ulang/kesimpulan]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "最初",
+          "kana": "さいしょ",
+          "meaning": "awal"
+        },
+        {
+          "kanji": "勘違い",
+          "kana": "かんちがい",
+          "meaning": "salah paham"
+        }
+      ]
+    },
+    {
+      "id": "b88-025",
+      "patternKey": "tsumari",
+      "prompt": "Dia belajar bahasa Jepang tiga jam sehari. Intinya, dia cukup serius.",
+      "answer": "彼は毎日日本語を三時間勉強している。つまり、かなり真剣だ。",
+      "accepted": [
+        "かれはまいにちにほんごをさんじかんべんきょうしている。つまり、かなりしんけんだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 毎日 (まいにち) = setiap hari; 真剣 (しんけん) = serius."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つまり — dengan kata lain; intinya; artinya. つまり + [penjelasan ulang/kesimpulan]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "毎日",
+          "kana": "まいにち",
+          "meaning": "setiap hari"
+        },
+        {
+          "kanji": "真剣",
+          "kana": "しんけん",
+          "meaning": "serius"
+        }
+      ]
+    },
+    {
+      "id": "b88-026",
+      "patternKey": "masaka",
+      "prompt": "Tidak menyangka akan selesai secepat itu.",
+      "answer": "まさか、あんなに早く終わるとは思わなかった。",
+      "accepted": [
+        "まさか、あんなにはやくおわるとはおもわなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 早く (はやく) = cepat; 終わる (おわる) = selesai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まさか — masa?; tidak mungkin; tidak menyangka. まさか + [kalimat] (＋だろう／とは)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "早く",
+          "kana": "はやく",
+          "meaning": "cepat"
+        },
+        {
+          "kanji": "終わる",
+          "kana": "おわる",
+          "meaning": "selesai"
+        }
+      ]
+    },
+    {
+      "id": "b88-027",
+      "patternKey": "masaka",
+      "prompt": "Masa lotre menang, ya?",
+      "answer": "まさか、宝くじが当たるとはね。",
+      "accepted": [
+        "まさか、たからくじがあたるとはね。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 宝くじ (たからくじ) = lotre; 当たる (あたる) = menang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まさか — masa?; tidak mungkin; tidak menyangka. まさか + [kalimat] (＋だろう／とは)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "宝くじ",
+          "kana": "たからくじ",
+          "meaning": "lotre"
+        },
+        {
+          "kanji": "当たる",
+          "kana": "あたる",
+          "meaning": "menang"
+        }
+      ]
+    },
+    {
+      "id": "b88-028",
+      "patternKey": "masaka",
+      "prompt": "Masa akan turun salju sebanyak ini?",
+      "answer": "まさか、こんなに雪が降るとは。",
+      "accepted": [
+        "まさか、こんなにゆきがふるとは。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 雪 (ゆき) = salju; 降る (ふる) = turun."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まさか — masa?; tidak mungkin; tidak menyangka. まさか + [kalimat] (＋だろう／とは)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "雪",
+          "kana": "ゆき",
+          "meaning": "salju"
+        },
+        {
+          "kanji": "降る",
+          "kana": "ふる",
+          "meaning": "turun"
+        }
+      ]
+    },
+    {
+      "id": "b88-029",
+      "patternKey": "masaka",
+      "prompt": "Tidak menyangka saya meninggalkan dompet di rumah.",
+      "answer": "まさか、財布を家に忘れてくるとは。",
+      "accepted": [
+        "まさか、さいふをいえにわすれてくるとは。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 財布 (さいふ) = dompet; 忘れる (わすれる) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まさか — masa?; tidak mungkin; tidak menyangka. まさか + [kalimat] (＋だろう／とは)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "財布",
+          "kana": "さいふ",
+          "meaning": "dompet"
+        },
+        {
+          "kanji": "忘れる",
+          "kana": "わすれる",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b88-030",
+      "patternKey": "masaka",
+      "prompt": "Tidak menyangka hari ini tenggat.",
+      "answer": "まさか、今日が締め切りだとは思わなかった。",
+      "accepted": [
+        "まさか、きょうがしめきりだとはおもわなかった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今日 (きょう) = hari ini; 締め切り (しめきり) = tenggat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まさか — masa?; tidak mungkin; tidak menyangka. まさか + [kalimat] (＋だろう／とは)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今日",
+          "kana": "きょう",
+          "meaning": "hari ini"
+        },
+        {
+          "kanji": "締め切り",
+          "kana": "しめきり",
+          "meaning": "tenggat"
+        }
+      ]
+    },
+    {
+      "id": "b88-031",
+      "patternKey": "marude",
+      "prompt": "Suaranya seperti penyanyi.",
+      "answer": "彼女の声はまるで歌手のようだ。",
+      "accepted": [
+        "かのじょのこえはまるでかしゅのようだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 声 (こえ) = suara; 歌手 (かしゅ) = penyanyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まるで — seolah-olah; seperti; bagaikan. まるで + [Kata Benda／Kalimat] + のようだ／かのようだ／みたいだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "声",
+          "kana": "こえ",
+          "meaning": "suara"
+        },
+        {
+          "kanji": "歌手",
+          "kana": "かしゅ",
+          "meaning": "penyanyi"
+        }
+      ]
+    },
+    {
+      "id": "b88-032",
+      "patternKey": "marude",
+      "prompt": "Masakan ini seperti daging asli.",
+      "answer": "この料理はまるで本物の肉みたいだ。",
+      "accepted": [
+        "このりょうりはまるでほんもののにくみたいだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 料理 (りょうり) = masakan; 本物 (ほんもの) = asli."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まるで — seolah-olah; seperti; bagaikan. まるで + [Kata Benda／Kalimat] + のようだ／かのようだ／みたいだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "本物",
+          "kana": "ほんもの",
+          "meaning": "asli"
+        }
+      ]
+    },
+    {
+      "id": "b88-033",
+      "patternKey": "marude",
+      "prompt": "Dia bersikap seolah-olah tidak tahu apa-apa.",
+      "answer": "彼はまるで何も知らないかのように振る舞った。",
+      "accepted": [
+        "かれはまるでなにもしらないかのようにふるまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 知る (しる) = tahu; 振る舞う (ふるまう) = bersikap."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まるで — seolah-olah; seperti; bagaikan. まるで + [Kata Benda／Kalimat] + のようだ／かのようだ／みたいだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "知る",
+          "kana": "しる",
+          "meaning": "tahu"
+        },
+        {
+          "kanji": "振る舞う",
+          "kana": "ふるまう",
+          "meaning": "bersikap"
+        }
+      ]
+    },
+    {
+      "id": "b88-034",
+      "patternKey": "marude",
+      "prompt": "Turun salju, kota seperti dunia putih.",
+      "answer": "雪が降っていて、町はまるで白い世界のようだ。",
+      "accepted": [
+        "ゆきがふっていて、まちはまるでしろいせかいのようだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 町 (まち) = kota; 世界 (せかい) = dunia."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まるで — seolah-olah; seperti; bagaikan. まるで + [Kata Benda／Kalimat] + のようだ／かのようだ／みたいだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "町",
+          "kana": "まち",
+          "meaning": "kota"
+        },
+        {
+          "kanji": "世界",
+          "kana": "せかい",
+          "meaning": "dunia"
+        }
+      ]
+    },
+    {
+      "id": "b88-035",
+      "patternKey": "marude",
+      "prompt": "Seolah-olah waktu berhenti.",
+      "answer": "まるで時間が止まったかのようだった。",
+      "accepted": [
+        "まるでじかんがとまったかのようだった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 時間 (じかん) = waktu; 止まる (とまる) = berhenti."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "まるで — seolah-olah; seperti; bagaikan. まるで + [Kata Benda／Kalimat] + のようだ／かのようだ／みたいだ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "kanji": "止まる",
+          "kana": "とまる",
+          "meaning": "berhenti"
+        }
+      ]
+    },
+    {
+      "id": "b88-036",
+      "patternKey": "tsui",
+      "prompt": "Karena enak, tanpa sadar saya menambah makan.",
+      "answer": "美味しかったので、ついおかわりをしてしまった。",
+      "accepted": [
+        "おいしかったので、ついおかわりをしてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: おかわり = tambah makan; 美味しい (おいしい) = enak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つい — tanpa sengaja; tak terasa; baru saja. つい + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "おかわり",
+          "kana": "おかわり",
+          "meaning": "tambah makan"
+        },
+        {
+          "kanji": "美味しい",
+          "kana": "おいしい",
+          "meaning": "enak"
+        }
+      ]
+    },
+    {
+      "id": "b88-037",
+      "patternKey": "tsui",
+      "prompt": "Di dalam kereta tanpa sadar saya tertidur.",
+      "answer": "電車の中でつい居眠りをしてしまった。",
+      "accepted": [
+        "でんしゃのなかでついいねむりをしてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 電車 (でんしゃ) = kereta; 居眠り (いねむり) = tertidur."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つい — tanpa sengaja; tak terasa; baru saja. つい + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "電車",
+          "kana": "でんしゃ",
+          "meaning": "kereta"
+        },
+        {
+          "kanji": "居眠り",
+          "kana": "いねむり",
+          "meaning": "tertidur"
+        }
+      ]
+    },
+    {
+      "id": "b88-038",
+      "patternKey": "tsui",
+      "prompt": "Karena sibuk, tanpa sadar saya lupa membalas.",
+      "answer": "忙しくて、つい返事を忘れてしまった。",
+      "accepted": [
+        "いそがしくて、ついへんじをわすれてしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 返事 (へんじ) = balasan; 忘れる (わすれる) = lupa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つい — tanpa sengaja; tak terasa; baru saja. つい + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "返事",
+          "kana": "へんじ",
+          "meaning": "balasan"
+        },
+        {
+          "kanji": "忘れる",
+          "kana": "わすれる",
+          "meaning": "lupa"
+        }
+      ]
+    },
+    {
+      "id": "b88-039",
+      "patternKey": "tsui",
+      "prompt": "Karena lelah, tanpa sadar saya jadi emosional.",
+      "answer": "疲れていて、つい感情的になってしまった。",
+      "accepted": [
+        "つかれていて、ついかんじょうてきになってしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 疲れる (つかれる) = lelah; 感情的 (かんじょうてき) = emosional."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つい — tanpa sengaja; tak terasa; baru saja. つい + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "疲れる",
+          "kana": "つかれる",
+          "meaning": "lelah"
+        },
+        {
+          "kanji": "感情的",
+          "kana": "かんじょうてき",
+          "meaning": "emosional"
+        }
+      ]
+    },
+    {
+      "id": "b88-040",
+      "patternKey": "tsui",
+      "prompt": "Ceritanya lucu, tanpa sadar saya tertawa.",
+      "answer": "彼の話が面白くて、つい笑ってしまった。",
+      "accepted": [
+        "かれのはなしがおもしろくて、ついわらってしまった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 面白い (おもしろい) = lucu; 笑う (わらう) = tertawa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "つい — tanpa sengaja; tak terasa; baru saja. つい + [Kata Kerja bentuk biasa]."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "面白い",
+          "kana": "おもしろい",
+          "meaning": "lucu"
+        },
+        {
+          "kanji": "笑う",
+          "kana": "わらう",
+          "meaning": "tertawa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "schemaVersion": 1,
+  "level": "N5",
+  "bab": 10,
+  "title": "Keberadaan dan Lokasi",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "tempat-ni-benda-ga": 5,
+      "tempat-ni-orang-ga": 5,
+      "no-posisi-ni": 5,
+      "n-wa-lokasi-ni-arimasu": 5,
+      "n-wa-lokasi-ni-imasu": 5,
+      "ya-nado": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "tempat-ni-benda-ga",
+      "label": "Tempat に benda が あります",
+      "grammarIndex": 0,
+      "sourcePattern": "Tempat に benda が あります — Di tempat ada benda/tumbuhan"
+    },
+    {
+      "key": "tempat-ni-orang-ga",
+      "label": "Tempat に orang/hewan が います",
+      "grammarIndex": 1,
+      "sourcePattern": "Tempat に orang/hewan が います — Di tempat ada orang/hewan"
+    },
+    {
+      "key": "no-posisi-ni",
+      "label": "KB1 の posisi に KB2 が あります／います",
+      "grammarIndex": 2,
+      "sourcePattern": "KB1 の posisi に KB2 が あります／います — Di [posisi] KB1 ada KB2"
+    },
+    {
+      "key": "n-wa-lokasi-ni-arimasu",
+      "label": "N は lokasi に あります",
+      "grammarIndex": 3,
+      "sourcePattern": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?"
+    },
+    {
+      "key": "n-wa-lokasi-ni-imasu",
+      "label": "N は lokasi に います",
+      "grammarIndex": 4,
+      "sourcePattern": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?"
+    },
+    {
+      "key": "ya-nado",
+      "label": "KB1 や KB2 など",
+      "grammarIndex": 5,
+      "sourcePattern": "Ungkapan pendukung: KB1 や KB2 など — Ada KB1, KB2, dan sebagainya"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b10-001",
+      "patternKey": "tempat-ni-benda-ga",
+      "prompt": "Di rak ada majalah.",
+      "answer": "棚に雑誌があります。",
+      "accepted": [
+        "たなにざっしがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 棚 (たな) = rak; 雑誌 (ざっし) = majalah; あります = ada (benda)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に benda が あります — Di tempat ada benda/tumbuhan. [Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "棚",
+          "kana": "たな",
+          "meaning": "rak"
+        },
+        {
+          "kanji": "雑誌",
+          "kana": "ざっし",
+          "meaning": "majalah"
+        },
+        {
+          "kanji": "あります",
+          "kana": "あります",
+          "meaning": "ada (benda)"
+        }
+      ]
+    },
+    {
+      "id": "b10-002",
+      "patternKey": "tempat-ni-benda-ga",
+      "prompt": "Di dalam kotak ada baterai.",
+      "answer": "箱の中に電池があります。",
+      "accepted": [
+        "はこのなかにでんちがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 箱 (はこ) = kotak; 中 (なか) = dalam; 電池 (でんち) = baterai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に benda が あります — Di tempat ada benda/tumbuhan. [Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "箱",
+          "kana": "はこ",
+          "meaning": "kotak"
+        },
+        {
+          "kanji": "中",
+          "kana": "なか",
+          "meaning": "dalam"
+        },
+        {
+          "kanji": "電池",
+          "kana": "でんち",
+          "meaning": "baterai"
+        }
+      ]
+    },
+    {
+      "id": "b10-003",
+      "patternKey": "tempat-ni-benda-ga",
+      "prompt": "Apa yang ada di laci?",
+      "answer": "引き出しに何がありますか。",
+      "accepted": [
+        "ひきだしになにがありますか。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引き出し (ひきだし) = laci; 何 (なに) = apa; あります = ada (benda)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に benda が あります — Di tempat ada benda/tumbuhan. [Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引き出し",
+          "kana": "ひきだし",
+          "meaning": "laci"
+        },
+        {
+          "kanji": "何",
+          "kana": "なに",
+          "meaning": "apa"
+        },
+        {
+          "kanji": "あります",
+          "kana": "あります",
+          "meaning": "ada (benda)"
+        }
+      ]
+    },
+    {
+      "id": "b10-004",
+      "patternKey": "tempat-ni-benda-ga",
+      "prompt": "Di taman ada bangku.",
+      "answer": "公園にベンチがあります。",
+      "accepted": [
+        "こうえんにべんちがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; ベンチ = bangku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に benda が あります — Di tempat ada benda/tumbuhan. [Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "ベンチ",
+          "kana": "ベンチ",
+          "meaning": "bangku"
+        }
+      ]
+    },
+    {
+      "id": "b10-005",
+      "patternKey": "tempat-ni-benda-ga",
+      "prompt": "Di dekat stasiun ada toko buku.",
+      "answer": "駅の近くに本屋があります。",
+      "accepted": [
+        "えきのちかくにほんやがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 近く (ちかく) = dekat; 本屋 (ほんや) = toko buku."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に benda が あります — Di tempat ada benda/tumbuhan. [Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        },
+        {
+          "kanji": "本屋",
+          "kana": "ほんや",
+          "meaning": "toko buku"
+        }
+      ]
+    },
+    {
+      "id": "b10-006",
+      "patternKey": "tempat-ni-orang-ga",
+      "prompt": "Di halaman ada dua ekor panda.",
+      "answer": "庭にパンダが二匹います。",
+      "accepted": [
+        "にわにぱんだがにひきいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 庭 (にわ) = halaman; パンダ = panda; 二匹 (にひき) = dua ekor."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に orang/hewan が います — Di tempat ada orang/hewan. [Lokasi] + に + [orang/hewan yang ada] + が + います。Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "halaman"
+        },
+        {
+          "kanji": "パンダ",
+          "kana": "パンダ",
+          "meaning": "panda"
+        },
+        {
+          "kanji": "二匹",
+          "kana": "にひき",
+          "meaning": "dua ekor"
+        }
+      ]
+    },
+    {
+      "id": "b10-007",
+      "patternKey": "tempat-ni-orang-ga",
+      "prompt": "Di kebun binatang ada gajah.",
+      "answer": "動物園に象がいます。",
+      "accepted": [
+        "どうぶつえんにぞうがいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 動物園 (どうぶつえん) = kebun binatang; 象 (ぞう) = gajah; います = ada (makhluk hidup)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に orang/hewan が います — Di tempat ada orang/hewan. [Lokasi] + に + [orang/hewan yang ada] + が + います。Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "動物園",
+          "kana": "どうぶつえん",
+          "meaning": "kebun binatang"
+        },
+        {
+          "kanji": "象",
+          "kana": "ぞう",
+          "meaning": "gajah"
+        },
+        {
+          "kanji": "います",
+          "kana": "います",
+          "meaning": "ada (makhluk hidup)"
+        }
+      ]
+    },
+    {
+      "id": "b10-008",
+      "patternKey": "tempat-ni-orang-ga",
+      "prompt": "Di taman ada anak-anak.",
+      "answer": "公園に子供がいます。",
+      "accepted": [
+        "こうえんにこどもがいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; 子供 (こども) = anak-anak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に orang/hewan が います — Di tempat ada orang/hewan. [Lokasi] + に + [orang/hewan yang ada] + が + います。Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "子供",
+          "kana": "こども",
+          "meaning": "anak-anak"
+        }
+      ]
+    },
+    {
+      "id": "b10-009",
+      "patternKey": "tempat-ni-orang-ga",
+      "prompt": "Di toko ada pegawai.",
+      "answer": "店に店員がいます。",
+      "accepted": [
+        "みせにてんいんがいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 店員 (てんいん) = pegawai toko."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に orang/hewan が います — Di tempat ada orang/hewan. [Lokasi] + に + [orang/hewan yang ada] + が + います。Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "店員",
+          "kana": "てんいん",
+          "meaning": "pegawai toko"
+        }
+      ]
+    },
+    {
+      "id": "b10-010",
+      "patternKey": "tempat-ni-orang-ga",
+      "prompt": "Di kebun ada kelinci.",
+      "answer": "庭にうさぎがいます。",
+      "accepted": [
+        "にわにうさぎがいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 庭 (にわ) = kebun/halaman; うさぎ = kelinci."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Tempat に orang/hewan が います — Di tempat ada orang/hewan. [Lokasi] + に + [orang/hewan yang ada] + が + います。Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "kebun/halaman"
+        },
+        {
+          "kanji": "うさぎ",
+          "kana": "うさぎ",
+          "meaning": "kelinci"
+        }
+      ]
+    },
+    {
+      "id": "b10-011",
+      "patternKey": "no-posisi-ni",
+      "prompt": "Di samping rumah saya ada toko kecil.",
+      "answer": "私の家の隣に小さい店があります。",
+      "accepted": [
+        "わたしのいえのとなりにちいさいみせがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家 (いえ) = rumah; 隣 (となり) = sebelah/samping; 小さい (ちいさい) = kecil; 店 (みせ) = toko."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の posisi に KB2 が あります／います — Di [posisi] KB1 ada KB2. [Benda acuan] + の + [kata posisi] + に + [N yang berada di posisi tersebut] + が + あります／います。Untuk “di antara A dan B”: A + と + B + の + 間（あいだ）+ に。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家",
+          "kana": "いえ",
+          "meaning": "rumah"
+        },
+        {
+          "kanji": "隣",
+          "kana": "となり",
+          "meaning": "sebelah/samping"
+        },
+        {
+          "kanji": "小さい",
+          "kana": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        }
+      ]
+    },
+    {
+      "id": "b10-012",
+      "patternKey": "no-posisi-ni",
+      "prompt": "Di belakang gedung ada tempat parkir.",
+      "answer": "ビルの後ろに駐車場があります。",
+      "accepted": [
+        "びるのうしろにちゅうしゃじょうがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ビル = gedung; 後ろ (うしろ) = belakang; 駐車場 (ちゅうしゃじょう) = tempat parkir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の posisi に KB2 が あります／います — Di [posisi] KB1 ada KB2. [Benda acuan] + の + [kata posisi] + に + [N yang berada di posisi tersebut] + が + あります／います。Untuk “di antara A dan B”: A + と + B + の + 間（あいだ）+ に。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ビル",
+          "kana": "ビル",
+          "meaning": "gedung"
+        },
+        {
+          "kanji": "後ろ",
+          "kana": "うしろ",
+          "meaning": "belakang"
+        },
+        {
+          "kanji": "駐車場",
+          "kana": "ちゅうしゃじょう",
+          "meaning": "tempat parkir"
+        }
+      ]
+    },
+    {
+      "id": "b10-013",
+      "patternKey": "no-posisi-ni",
+      "prompt": "Di antara bank dan toko buku ada kedai kopi.",
+      "answer": "銀行と本屋の間に喫茶店があります。",
+      "accepted": [
+        "ぎんこうとほんやのあいだにきっさてんがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 銀行 (ぎんこう) = bank; 本屋 (ほんや) = toko buku; 間 (あいだ) = antara; 喫茶店 (きっさてん) = kedai kopi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の posisi に KB2 が あります／います — Di [posisi] KB1 ada KB2. [Benda acuan] + の + [kata posisi] + に + [N yang berada di posisi tersebut] + が + あります／います。Untuk “di antara A dan B”: A + と + B + の + 間（あいだ）+ に。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "銀行",
+          "kana": "ぎんこう",
+          "meaning": "bank"
+        },
+        {
+          "kanji": "本屋",
+          "kana": "ほんや",
+          "meaning": "toko buku"
+        },
+        {
+          "kanji": "間",
+          "kana": "あいだ",
+          "meaning": "antara"
+        },
+        {
+          "kanji": "喫茶店",
+          "kana": "きっさてん",
+          "meaning": "kedai kopi"
+        }
+      ]
+    },
+    {
+      "id": "b10-014",
+      "patternKey": "no-posisi-ni",
+      "prompt": "Di depan pintu ada sepatu.",
+      "answer": "ドアの前に靴があります。",
+      "accepted": [
+        "どあのまえにくつがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ドア = pintu; 前 (まえ) = depan; 靴 (くつ) = sepatu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の posisi に KB2 が あります／います — Di [posisi] KB1 ada KB2. [Benda acuan] + の + [kata posisi] + に + [N yang berada di posisi tersebut] + が + あります／います。Untuk “di antara A dan B”: A + と + B + の + 間（あいだ）+ に。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ドア",
+          "kana": "ドア",
+          "meaning": "pintu"
+        },
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "depan"
+        },
+        {
+          "kanji": "靴",
+          "kana": "くつ",
+          "meaning": "sepatu"
+        }
+      ]
+    },
+    {
+      "id": "b10-015",
+      "patternKey": "no-posisi-ni",
+      "prompt": "Di atas rak ada foto.",
+      "answer": "棚の上に写真があります。",
+      "accepted": [
+        "たなのうえにしゃしんがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 棚 (たな) = rak; 上 (うえ) = atas; 写真 (しゃしん) = foto."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "KB1 の posisi に KB2 が あります／います — Di [posisi] KB1 ada KB2. [Benda acuan] + の + [kata posisi] + に + [N yang berada di posisi tersebut] + が + あります／います。Untuk “di antara A dan B”: A + と + B + の + 間（あいだ）+ に。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "棚",
+          "kana": "たな",
+          "meaning": "rak"
+        },
+        {
+          "kanji": "上",
+          "kana": "うえ",
+          "meaning": "atas"
+        },
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        }
+      ]
+    },
+    {
+      "id": "b10-016",
+      "patternKey": "n-wa-lokasi-ni-arimasu",
+      "prompt": "Televisi ada di ruang keluarga.",
+      "answer": "テレビはリビングにあります。",
+      "accepted": [
+        "てれびはりびんぐにあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: テレビ = televisi; リビング = ruang keluarga; あります = ada/berada (benda)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?. [Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。Pertanyaan: [N] + は + どこ + に + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "テレビ",
+          "kana": "テレビ",
+          "meaning": "televisi"
+        },
+        {
+          "kanji": "リビング",
+          "kana": "リビング",
+          "meaning": "ruang keluarga"
+        },
+        {
+          "kanji": "あります",
+          "kana": "あります",
+          "meaning": "ada/berada (benda)"
+        }
+      ]
+    },
+    {
+      "id": "b10-017",
+      "patternKey": "n-wa-lokasi-ni-arimasu",
+      "prompt": "Kunci ada di dalam tas.",
+      "answer": "鍵はかばんの中にあります。",
+      "accepted": [
+        "かぎはかばんのなかにあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 鍵 (かぎ) = kunci; かばん = tas; 中 (なか) = dalam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?. [Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。Pertanyaan: [N] + は + どこ + に + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "鍵",
+          "kana": "かぎ",
+          "meaning": "kunci"
+        },
+        {
+          "kanji": "かばん",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "中",
+          "kana": "なか",
+          "meaning": "dalam"
+        }
+      ]
+    },
+    {
+      "id": "b10-018",
+      "patternKey": "n-wa-lokasi-ni-arimasu",
+      "prompt": "Apotek ada di dekat rumah sakit.",
+      "answer": "薬局は病院の近くにあります。",
+      "accepted": [
+        "やっきょくはびょういんのちかくにあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 薬局 (やっきょく) = apotek; 病院 (びょういん) = rumah sakit; 近く (ちかく) = dekat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?. [Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。Pertanyaan: [N] + は + どこ + に + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "薬局",
+          "kana": "やっきょく",
+          "meaning": "apotek"
+        },
+        {
+          "kanji": "病院",
+          "kana": "びょういん",
+          "meaning": "rumah sakit"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        }
+      ]
+    },
+    {
+      "id": "b10-019",
+      "patternKey": "n-wa-lokasi-ni-arimasu",
+      "prompt": "Stasiun ada di dekat taman.",
+      "answer": "駅は公園の近くにあります。",
+      "accepted": [
+        "えきはこうえんのちかくにあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 駅 (えき) = stasiun; 公園 (こうえん) = taman; 近く (ちかく) = dekat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?. [Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。Pertanyaan: [N] + は + どこ + に + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "駅",
+          "kana": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "近く",
+          "kana": "ちかく",
+          "meaning": "dekat"
+        }
+      ]
+    },
+    {
+      "id": "b10-020",
+      "patternKey": "n-wa-lokasi-ni-arimasu",
+      "prompt": "Kamus ada di rak paling bawah.",
+      "answer": "辞書は棚のいちばん下にあります。",
+      "accepted": [
+        "じしょはたなのいちばんしたにあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 辞書 (じしょ) = kamus; いちばん下 (いちばんした) = paling bawah; 棚 (たな) = rak."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?. [Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。Pertanyaan: [N] + は + どこ + に + ありますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "辞書",
+          "kana": "じしょ",
+          "meaning": "kamus"
+        },
+        {
+          "kanji": "いちばん下",
+          "kana": "いちばんした",
+          "meaning": "paling bawah"
+        },
+        {
+          "kanji": "棚",
+          "kana": "たな",
+          "meaning": "rak"
+        }
+      ]
+    },
+    {
+      "id": "b10-021",
+      "patternKey": "n-wa-lokasi-ni-imasu",
+      "prompt": "Ibu ada di dapur.",
+      "answer": "母は台所にいます。",
+      "accepted": [
+        "はははだいどころにいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 母 (はは) = ibu; 台所 (だいどころ) = dapur; います = ada/berada (orang)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?. [Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。Pertanyaan: [orang/hewan] + は + どこ + に + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "母",
+          "kana": "はは",
+          "meaning": "ibu"
+        },
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "います",
+          "kana": "います",
+          "meaning": "ada/berada (orang)"
+        }
+      ]
+    },
+    {
+      "id": "b10-022",
+      "patternKey": "n-wa-lokasi-ni-imasu",
+      "prompt": "Anjing ada di halaman.",
+      "answer": "犬は庭にいます。",
+      "accepted": [
+        "いぬはにわにいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 犬 (いぬ) = anjing; 庭 (にわ) = halaman."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?. [Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。Pertanyaan: [orang/hewan] + は + どこ + に + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "犬",
+          "kana": "いぬ",
+          "meaning": "anjing"
+        },
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "halaman"
+        }
+      ]
+    },
+    {
+      "id": "b10-023",
+      "patternKey": "n-wa-lokasi-ni-imasu",
+      "prompt": "Kakak perempuan saya ada di toko.",
+      "answer": "姉は店にいます。",
+      "accepted": [
+        "あねはみせにいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 姉 (あね) = kakak perempuan; 店 (みせ) = toko."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?. [Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。Pertanyaan: [orang/hewan] + は + どこ + に + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "姉",
+          "kana": "あね",
+          "meaning": "kakak perempuan"
+        },
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        }
+      ]
+    },
+    {
+      "id": "b10-024",
+      "patternKey": "n-wa-lokasi-ni-imasu",
+      "prompt": "Siswa-siswa ada di perpustakaan.",
+      "answer": "学生たちは図書館にいます。",
+      "accepted": [
+        "がくせいたちはとしょかんにいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 学生 (がくせい) = siswa; 図書館 (としょかん) = perpustakaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?. [Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。Pertanyaan: [orang/hewan] + は + どこ + に + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "学生",
+          "kana": "がくせい",
+          "meaning": "siswa"
+        },
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        }
+      ]
+    },
+    {
+      "id": "b10-025",
+      "patternKey": "n-wa-lokasi-ni-imasu",
+      "prompt": "Paman ada di pabrik.",
+      "answer": "叔父は工場にいます。",
+      "accepted": [
+        "おじはこうじょうにいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 叔父 (おじ) = paman; 工場 (こうじょう) = pabrik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?. [Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。Pertanyaan: [orang/hewan] + は + どこ + に + いますか。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "叔父",
+          "kana": "おじ",
+          "meaning": "paman"
+        },
+        {
+          "kanji": "工場",
+          "kana": "こうじょう",
+          "meaning": "pabrik"
+        }
+      ]
+    },
+    {
+      "id": "b10-026",
+      "patternKey": "ya-nado",
+      "prompt": "Di rak ada buku dan majalah dan sebagainya.",
+      "answer": "棚に本や雑誌などがあります。",
+      "accepted": [
+        "たなにほんやざっしなどがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 棚 (たな) = rak; 本 (ほん) = buku; 雑誌 (ざっし) = majalah; など = dan sebagainya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: KB1 や KB2 など — Ada KB1, KB2, dan sebagainya. [Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。や = beberapa contoh; など = dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "棚",
+          "kana": "たな",
+          "meaning": "rak"
+        },
+        {
+          "kanji": "本",
+          "kana": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "kanji": "雑誌",
+          "kana": "ざっし",
+          "meaning": "majalah"
+        },
+        {
+          "kanji": "など",
+          "kana": "など",
+          "meaning": "dan sebagainya"
+        }
+      ]
+    },
+    {
+      "id": "b10-027",
+      "patternKey": "ya-nado",
+      "prompt": "Di dalam kotak ada baterai dan kabel dan sebagainya.",
+      "answer": "箱の中に電池やコードなどがあります。",
+      "accepted": [
+        "はこのなかにでんちやこーどなどがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 箱 (はこ) = kotak; 電池 (でんち) = baterai; コード = kabel; など = dan sebagainya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: KB1 や KB2 など — Ada KB1, KB2, dan sebagainya. [Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。や = beberapa contoh; など = dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "箱",
+          "kana": "はこ",
+          "meaning": "kotak"
+        },
+        {
+          "kanji": "電池",
+          "kana": "でんち",
+          "meaning": "baterai"
+        },
+        {
+          "kanji": "コード",
+          "kana": "コード",
+          "meaning": "kabel"
+        },
+        {
+          "kanji": "など",
+          "kana": "など",
+          "meaning": "dan sebagainya"
+        }
+      ]
+    },
+    {
+      "id": "b10-028",
+      "patternKey": "ya-nado",
+      "prompt": "Di kebun binatang ada panda dan gajah dan sebagainya.",
+      "answer": "動物園にパンダや象などがいます。",
+      "accepted": [
+        "どうぶつえんにぱんだやぞうなどがいます。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 動物園 (どうぶつえん) = kebun binatang; パンダ = panda; 象 (ぞう) = gajah; など = dan sebagainya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: KB1 や KB2 など — Ada KB1, KB2, dan sebagainya. [Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。や = beberapa contoh; など = dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "動物園",
+          "kana": "どうぶつえん",
+          "meaning": "kebun binatang"
+        },
+        {
+          "kanji": "パンダ",
+          "kana": "パンダ",
+          "meaning": "panda"
+        },
+        {
+          "kanji": "象",
+          "kana": "ぞう",
+          "meaning": "gajah"
+        },
+        {
+          "kanji": "など",
+          "kana": "など",
+          "meaning": "dan sebagainya"
+        }
+      ]
+    },
+    {
+      "id": "b10-029",
+      "patternKey": "ya-nado",
+      "prompt": "Di kulkas ada telur dan sayur dan sebagainya.",
+      "answer": "冷蔵庫に卵や野菜などがあります。",
+      "accepted": [
+        "れいぞうこにたまごややさいなどがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 冷蔵庫 (れいぞうこ) = kulkas; 卵 (たまご) = telur; 野菜 (やさい) = sayur; など = dan sebagainya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: KB1 や KB2 など — Ada KB1, KB2, dan sebagainya. [Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。や = beberapa contoh; など = dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "冷蔵庫",
+          "kana": "れいぞうこ",
+          "meaning": "kulkas"
+        },
+        {
+          "kanji": "卵",
+          "kana": "たまご",
+          "meaning": "telur"
+        },
+        {
+          "kanji": "野菜",
+          "kana": "やさい",
+          "meaning": "sayur"
+        },
+        {
+          "kanji": "など",
+          "kana": "など",
+          "meaning": "dan sebagainya"
+        }
+      ]
+    },
+    {
+      "id": "b10-030",
+      "patternKey": "ya-nado",
+      "prompt": "Di toko ini ada buku dan alat tulis dan sebagainya.",
+      "answer": "この店には本や文房具などがあります。",
+      "accepted": [
+        "このみせにはほんやぶんぼうぐなどがあります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = toko; 文房具 (ぶんぼうぐ) = alat tulis; など = dan sebagainya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Ungkapan pendukung: KB1 や KB2 など — Ada KB1, KB2, dan sebagainya. [Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。や = beberapa contoh; など = dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "toko"
+        },
+        {
+          "kanji": "文房具",
+          "kana": "ぶんぼうぐ",
+          "meaning": "alat tulis"
+        },
+        {
+          "kanji": "など",
+          "kana": "など",
+          "meaning": "dan sebagainya"
+        }
+      ]
+    }
+  ]
+}

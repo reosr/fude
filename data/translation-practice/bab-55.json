@@ -1,0 +1,1735 @@
+{
+  "schemaVersion": 1,
+  "level": "N3",
+  "bab": 55,
+  "title": "N3 Bunpou 5: Penegasan, Pengecualian, dan Persiapan",
+  "summary": {
+    "questionCount": 50,
+    "byPattern": {
+      "koso": 5,
+      "kara-koso": 5,
+      "dake-de-naku": 5,
+      "tokato": 5,
+      "wa-mochiron": 5,
+      "wo-kikkake-ni": 5,
+      "dokoroka": 5,
+      "to-iu-yori": 5,
+      "kurai-nara": 5,
+      "ni-kagiru": 5
+    }
+  },
+  "patterns": [
+    {
+      "key": "koso",
+      "label": "～こそ",
+      "grammarIndex": 0,
+      "sourcePattern": "Kata Benda + こそ — justru ...; ...lah (penegasan)"
+    },
+    {
+      "key": "kara-koso",
+      "label": "～からこそ",
+      "grammarIndex": 1,
+      "sourcePattern": "Kalimat bentuk biasa + からこそ — justru karena ..."
+    },
+    {
+      "key": "dake-de-naku",
+      "label": "～だけでなく／～ばかりでなく",
+      "grammarIndex": 2,
+      "sourcePattern": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga ..."
+    },
+    {
+      "key": "tokato",
+      "label": "～とか～とか",
+      "grammarIndex": 3,
+      "sourcePattern": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh)"
+    },
+    {
+      "key": "wa-mochiron",
+      "label": "～はもちろん",
+      "grammarIndex": 5,
+      "sourcePattern": "Kata Benda + はもちろん — ..., tentu saja ... juga"
+    },
+    {
+      "key": "wo-kikkake-ni",
+      "label": "～をきっかけに",
+      "grammarIndex": 8,
+      "sourcePattern": "Kata Benda + をきっかけに — dengan ... sebagai pemicu/titik awal"
+    },
+    {
+      "key": "dokoroka",
+      "label": "～どころか",
+      "grammarIndex": 9,
+      "sourcePattern": "Kalimat bentuk biasa + どころか — bukan hanya tidak ..., bahkan ...; jauh dari ..."
+    },
+    {
+      "key": "to-iu-yori",
+      "label": "～というより",
+      "grammarIndex": 10,
+      "sourcePattern": "Kalimat biasa + というより — bukan ... melainkan lebih tepat ..."
+    },
+    {
+      "key": "kurai-nara",
+      "label": "～くらいなら",
+      "grammarIndex": 11,
+      "sourcePattern": "Kata Kerja bentuk kamus + くらいなら — daripada ..., lebih baik ..."
+    },
+    {
+      "key": "ni-kagiru",
+      "label": "～に限る",
+      "grammarIndex": 12,
+      "sourcePattern": "Kata Benda/Kata Kerja bentuk kamus + に限る — yang terbaik adalah ..."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b55-001",
+      "patternKey": "koso",
+      "prompt": "Justru keluarga yang paling berharga bagi saya.",
+      "answer": "私にとって、家族こそ一番大切だ。",
+      "accepted": [
+        "わたしにとって、かぞくこそいちばんたいせつだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 家族 (かぞく) = keluarga; 大切 (たいせつ) = berharga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + こそ — justru ...; ...lah (penegasan). [Kata Benda/topik yang ingin ditekankan] + こそ。Sering dipakai bersama 今度（こんど／lain kali / mendatang）・今年（ことし／tahun ini）・あなた・これ, dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "家族",
+          "kana": "かぞく",
+          "meaning": "keluarga"
+        },
+        {
+          "kanji": "大切",
+          "kana": "たいせつ",
+          "meaning": "berharga"
+        }
+      ]
+    },
+    {
+      "id": "b55-002",
+      "patternKey": "koso",
+      "prompt": "Tahun inilah saya ingin mencoba bermain ski.",
+      "answer": "今年こそ、スキーをやってみたい。",
+      "accepted": [
+        "ことしこそ、すきーをやってみたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今年 (ことし) = tahun ini; スキー = ski."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + こそ — justru ...; ...lah (penegasan). [Kata Benda/topik yang ingin ditekankan] + こそ。Sering dipakai bersama 今度（こんど／lain kali / mendatang）・今年（ことし／tahun ini）・あなた・これ, dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今年",
+          "kana": "ことし",
+          "meaning": "tahun ini"
+        },
+        {
+          "kanji": "スキー",
+          "kana": "スキー",
+          "meaning": "ski"
+        }
+      ]
+    },
+    {
+      "id": "b55-003",
+      "patternKey": "koso",
+      "prompt": "Justru kesabaran itulah yang dibutuhkan pekerjaan ini.",
+      "answer": "この仕事には、忍耐こそ必要だ。",
+      "accepted": [
+        "このしごとには、にんたいこそひつようだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 忍耐 (にんたい) = kesabaran; 必要 (ひつよう) = dibutuhkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + こそ — justru ...; ...lah (penegasan). [Kata Benda/topik yang ingin ditekankan] + こそ。Sering dipakai bersama 今度（こんど／lain kali / mendatang）・今年（ことし／tahun ini）・あなた・これ, dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "忍耐",
+          "kana": "にんたい",
+          "meaning": "kesabaran"
+        },
+        {
+          "kanji": "必要",
+          "kana": "ひつよう",
+          "meaning": "dibutuhkan"
+        }
+      ]
+    },
+    {
+      "id": "b55-004",
+      "patternKey": "koso",
+      "prompt": "Justru saat seperti inilah kita memahami kebaikan teman.",
+      "answer": "こんなときこそ、友達の優しさがわかる。",
+      "accepted": [
+        "こんなときこそ、ともだちのやさしさがわかる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 友達 (ともだち) = teman; 優しさ (やさしさ) = kebaikan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + こそ — justru ...; ...lah (penegasan). [Kata Benda/topik yang ingin ditekankan] + こそ。Sering dipakai bersama 今度（こんど／lain kali / mendatang）・今年（ことし／tahun ini）・あなた・これ, dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "友達",
+          "kana": "ともだち",
+          "meaning": "teman"
+        },
+        {
+          "kanji": "優しさ",
+          "kana": "やさしさ",
+          "meaning": "kebaikan"
+        }
+      ]
+    },
+    {
+      "id": "b55-005",
+      "patternKey": "koso",
+      "prompt": "Justru hadiah buatan tangan itulah yang paling membahagiakan saya.",
+      "answer": "手作りのプレゼントこそ、私を一番幸せにしてくれる。",
+      "accepted": [
+        "てづくりのぷれぜんとこそ、わたしをいちばんしあわせにしてくれる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 手作り (てづくり) = buatan tangan; プレゼント = hadiah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + こそ — justru ...; ...lah (penegasan). [Kata Benda/topik yang ingin ditekankan] + こそ。Sering dipakai bersama 今度（こんど／lain kali / mendatang）・今年（ことし／tahun ini）・あなた・これ, dan sebagainya."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "手作り",
+          "kana": "てづくり",
+          "meaning": "buatan tangan"
+        },
+        {
+          "kanji": "プレゼント",
+          "kana": "プレゼント",
+          "meaning": "hadiah"
+        }
+      ]
+    },
+    {
+      "id": "b55-006",
+      "patternKey": "kara-koso",
+      "prompt": "Justru karena tinggal di kota besar, saya bisa merasakan banyak budaya.",
+      "answer": "大都市に住んでいるからこそ、いろいろな文化に触れられる。",
+      "accepted": [
+        "だいとしにすんでいるからこそ、いろいろなぶんかにふれられる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大都市 (だいとし) = kota besar; 文化 (ぶんか) = budaya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + からこそ — justru karena .... [Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。[Kata Benda/KS-な] + だからこそ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大都市",
+          "kana": "だいとし",
+          "meaning": "kota besar"
+        },
+        {
+          "kanji": "文化",
+          "kana": "ぶんか",
+          "meaning": "budaya"
+        }
+      ]
+    },
+    {
+      "id": "b55-007",
+      "patternKey": "kara-koso",
+      "prompt": "Justru karena keluarga mendukung saya, saya bisa melanjutkan pekerjaan sekarang.",
+      "answer": "家族が支えてくれるからこそ、私は今の仕事を続けられる。",
+      "accepted": [
+        "かぞくがささえてくれるからこそ、わたしはいまのしごとをつづけられる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 支える (ささえる) = mendukung; 続ける (つづける) = melanjutkan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + からこそ — justru karena .... [Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。[Kata Benda/KS-な] + だからこそ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "支える",
+          "kana": "ささえる",
+          "meaning": "mendukung"
+        },
+        {
+          "kanji": "続ける",
+          "kana": "つづける",
+          "meaning": "melanjutkan"
+        }
+      ]
+    },
+    {
+      "id": "b55-008",
+      "patternKey": "kara-koso",
+      "prompt": "Justru karena pernah tinggal di luar negeri, saya menyadari pentingnya bahasa.",
+      "answer": "海外に住んだことがあるからこそ、言葉の大切さがわかる。",
+      "accepted": [
+        "かいがいにすんだことがあるからこそ、ことばのたいせつさがわかる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 海外 (かいがい) = luar negeri; 言葉 (ことば) = bahasa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + からこそ — justru karena .... [Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。[Kata Benda/KS-な] + だからこそ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "言葉",
+          "kana": "ことば",
+          "meaning": "bahasa"
+        }
+      ]
+    },
+    {
+      "id": "b55-009",
+      "patternKey": "kara-koso",
+      "prompt": "Justru karena masih muda, kita bisa mencoba banyak hal.",
+      "answer": "若いからこそ、いろいろなことに挑戦できる。",
+      "accepted": [
+        "わかいからこそ、いろいろなことにちょうせんできる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 若い (わかい) = muda; 挑戦 (ちょうせん) = mencoba."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + からこそ — justru karena .... [Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。[Kata Benda/KS-な] + だからこそ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "若い",
+          "kana": "わかい",
+          "meaning": "muda"
+        },
+        {
+          "kanji": "挑戦",
+          "kana": "ちょうせん",
+          "meaning": "mencoba"
+        }
+      ]
+    },
+    {
+      "id": "b55-010",
+      "patternKey": "kara-koso",
+      "prompt": "Justru karena setiap hari berlatih, dia bisa bermain biola dengan indah.",
+      "answer": "毎日練習を続けているからこそ、彼女は美しくバイオリンを弾ける。",
+      "accepted": [
+        "まいにちれんしゅうをつづけているからこそ、かのじょはうつくしくばいおりんをひける。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 美しい (うつくしい) = indah; 弾く (ひく) = bermain (alat musik)."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + からこそ — justru karena .... [Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。[Kata Benda/KS-な] + だからこそ。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "美しい",
+          "kana": "うつくしい",
+          "meaning": "indah"
+        },
+        {
+          "kanji": "弾く",
+          "kana": "ひく",
+          "meaning": "bermain (alat musik)"
+        }
+      ]
+    },
+    {
+      "id": "b55-011",
+      "patternKey": "dake-de-naku",
+      "prompt": "Pesta ini bukan hanya untuk siswa, tetapi guru juga diundang.",
+      "answer": "このパーティーは学生だけでなく、先生も招待された。",
+      "accepted": [
+        "このぱーてぃーはがくせいだけでなく、せんせいもしょうたいされた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 招待 (しょうたい) = undangan; パーティー = pesta."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga .... Kata Kerja/Kata Sifat-い bentuk biasa: [bentuk biasa] + だけでなく／ばかりでなく。KS-な: [bentuk な] + だけでなく／ばかりでなく。Kata Benda: [Kata Benda] + だけでなく／ばかりでなく。Bagian kedua sering diikuti も atau まで."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "招待",
+          "kana": "しょうたい",
+          "meaning": "undangan"
+        },
+        {
+          "kanji": "パーティー",
+          "kana": "パーティー",
+          "meaning": "pesta"
+        }
+      ]
+    },
+    {
+      "id": "b55-012",
+      "patternKey": "dake-de-naku",
+      "prompt": "Buku ini bukan hanya mudah dipahami, tetapi juga penuh gambar.",
+      "answer": "この本はわかりやすいばかりでなく、絵もたくさん使われている。",
+      "accepted": [
+        "このほんはわかりやすいばかりでなく、えもたくさんつかわれている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 絵 (え) = gambar; 使う (つかう) = menggunakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga .... Kata Kerja/Kata Sifat-い bentuk biasa: [bentuk biasa] + だけでなく／ばかりでなく。KS-な: [bentuk な] + だけでなく／ばかりでなく。Kata Benda: [Kata Benda] + だけでなく／ばかりでなく。Bagian kedua sering diikuti も atau まで."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "絵",
+          "kana": "え",
+          "meaning": "gambar"
+        },
+        {
+          "kanji": "使う",
+          "kana": "つかう",
+          "meaning": "menggunakan"
+        }
+      ]
+    },
+    {
+      "id": "b55-013",
+      "patternKey": "dake-de-naku",
+      "prompt": "Kebun ini bukan hanya luas, tetapi juga penuh bunga yang indah.",
+      "answer": "この庭は広いだけでなく、きれいな花もいっぱい咲いている。",
+      "accepted": [
+        "このにわはひろいだけでなく、きれいなはなもいっぱいさいている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 庭 (にわ) = kebun; 花 (はな) = bunga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga .... Kata Kerja/Kata Sifat-い bentuk biasa: [bentuk biasa] + だけでなく／ばかりでなく。KS-な: [bentuk な] + だけでなく／ばかりでなく。Kata Benda: [Kata Benda] + だけでなく／ばかりでなく。Bagian kedua sering diikuti も atau まで."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "庭",
+          "kana": "にわ",
+          "meaning": "kebun"
+        },
+        {
+          "kanji": "花",
+          "kana": "はな",
+          "meaning": "bunga"
+        }
+      ]
+    },
+    {
+      "id": "b55-014",
+      "patternKey": "dake-de-naku",
+      "prompt": "Dia bukan hanya teman sekantor, tetapi juga bisa saya ajak berdiskusi tentang keluarga.",
+      "answer": "彼は職場の同僚であるだけでなく、家族の悩みも相談できる相手だ。",
+      "accepted": [
+        "かれはしょくばのどうりょうであるだけでなく、かぞくのなやみもそうだんできるあいてだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 同僚 (どうりょう) = rekan kerja; 相談 (そうだん) = berdiskusi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga .... Kata Kerja/Kata Sifat-い bentuk biasa: [bentuk biasa] + だけでなく／ばかりでなく。KS-な: [bentuk な] + だけでなく／ばかりでなく。Kata Benda: [Kata Benda] + だけでなく／ばかりでなく。Bagian kedua sering diikuti も atau まで."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "同僚",
+          "kana": "どうりょう",
+          "meaning": "rekan kerja"
+        },
+        {
+          "kanji": "相談",
+          "kana": "そうだん",
+          "meaning": "berdiskusi"
+        }
+      ]
+    },
+    {
+      "id": "b55-015",
+      "patternKey": "dake-de-naku",
+      "prompt": "Pemandangan ini bukan hanya bagus di pagi hari, tetapi juga sangat indah saat matahari terbenam.",
+      "answer": "この景色は朝ばかりでなく、夕方もとても美しい。",
+      "accepted": [
+        "このけしきはあさばかりでなく、ゆうがたもとてもうつくしい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 景色 (けしき) = pemandangan; 夕方 (ゆうがた) = saat matahari terbenam."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga .... Kata Kerja/Kata Sifat-い bentuk biasa: [bentuk biasa] + だけでなく／ばかりでなく。KS-な: [bentuk な] + だけでなく／ばかりでなく。Kata Benda: [Kata Benda] + だけでなく／ばかりでなく。Bagian kedua sering diikuti も atau まで."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "景色",
+          "kana": "けしき",
+          "meaning": "pemandangan"
+        },
+        {
+          "kanji": "夕方",
+          "kana": "ゆうがた",
+          "meaning": "saat matahari terbenam"
+        }
+      ]
+    },
+    {
+      "id": "b55-016",
+      "patternKey": "tokato",
+      "prompt": "Setiap kali libur, saya pergi ke perpustakaan atau berenang di kolam renang.",
+      "answer": "休みの日は、図書館へ行くとか、プールで泳ぐとかしている。",
+      "accepted": [
+        "やすみのひは、としょかんへいくとか、ぷーるでおよぐとかしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 泳ぐ (およぐ) = berenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh). Kata Benda: [N1] + とか、[N2] + とか（を／が ...）。Kata Kerja: [V bentuk biasa] + とか、[V bentuk biasa] + とか（する）。Sering digunakan untuk menyebut beberapa contoh tanpa bermaksud membuat daftar lengkap."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "泳ぐ",
+          "kana": "およぐ",
+          "meaning": "berenang"
+        }
+      ]
+    },
+    {
+      "id": "b55-017",
+      "patternKey": "tokato",
+      "prompt": "Untuk kencan, kami sering makan di kafe atau menonton film.",
+      "answer": "デートのときは、カフェでお茶を飲むとか、映画を見に行くとかする。",
+      "accepted": [
+        "でーとのときは、かふぇでおちゃをのむとか、えいがをみにいくとかする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: デート = kencan; カフェ = kafe."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh). Kata Benda: [N1] + とか、[N2] + とか（を／が ...）。Kata Kerja: [V bentuk biasa] + とか、[V bentuk biasa] + とか（する）。Sering digunakan untuk menyebut beberapa contoh tanpa bermaksud membuat daftar lengkap."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "デート",
+          "kana": "デート",
+          "meaning": "kencan"
+        },
+        {
+          "kanji": "カフェ",
+          "kana": "カフェ",
+          "meaning": "kafe"
+        }
+      ]
+    },
+    {
+      "id": "b55-018",
+      "patternKey": "tokato",
+      "prompt": "Di dalam tas ada barang-barang seperti buku catatan dan pulpen.",
+      "answer": "かばんの中には、ノートとかペンとかが入っている。",
+      "accepted": [
+        "かばんのなかには、のーととかぺんとかがはいっている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: かばん = tas; ノート = buku catatan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh). Kata Benda: [N1] + とか、[N2] + とか（を／が ...）。Kata Kerja: [V bentuk biasa] + とか、[V bentuk biasa] + とか（する）。Sering digunakan untuk menyebut beberapa contoh tanpa bermaksud membuat daftar lengkap."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "かばん",
+          "kana": "かばん",
+          "meaning": "tas"
+        },
+        {
+          "kanji": "ノート",
+          "kana": "ノート",
+          "meaning": "buku catatan"
+        }
+      ]
+    },
+    {
+      "id": "b55-019",
+      "patternKey": "tokato",
+      "prompt": "Saya ingin mencoba olahraga seperti tenis atau yoga.",
+      "answer": "テニスとか、ヨガとか、いろいろな運動をしてみたい。",
+      "accepted": [
+        "てにすとか、よがとか、いろいろなうんどうをしてみたい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: テニス = tenis; ヨガ = yoga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh). Kata Benda: [N1] + とか、[N2] + とか（を／が ...）。Kata Kerja: [V bentuk biasa] + とか、[V bentuk biasa] + とか（する）。Sering digunakan untuk menyebut beberapa contoh tanpa bermaksud membuat daftar lengkap."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "テニス",
+          "kana": "テニス",
+          "meaning": "tenis"
+        },
+        {
+          "kanji": "ヨガ",
+          "kana": "ヨガ",
+          "meaning": "yoga"
+        }
+      ]
+    },
+    {
+      "id": "b55-020",
+      "patternKey": "tokato",
+      "prompt": "Saat berkumpul dengan teman, kami berbicara tentang pekerjaan atau berbagi cerita liburan.",
+      "answer": "友達と集まったときは、仕事の話をするとか、旅行の思い出を話すとかしている。",
+      "accepted": [
+        "ともだちとあつまったときは、しごとのはなしをするとか、りょこうのおもいでをはなすとかしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 集まる (あつまる) = berkumpul; 思い出 (おもいで) = cerita/kenangan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh). Kata Benda: [N1] + とか、[N2] + とか（を／が ...）。Kata Kerja: [V bentuk biasa] + とか、[V bentuk biasa] + とか（する）。Sering digunakan untuk menyebut beberapa contoh tanpa bermaksud membuat daftar lengkap."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "集まる",
+          "kana": "あつまる",
+          "meaning": "berkumpul"
+        },
+        {
+          "kanji": "思い出",
+          "kana": "おもいで",
+          "meaning": "cerita/kenangan"
+        }
+      ]
+    },
+    {
+      "id": "b55-021",
+      "patternKey": "wa-mochiron",
+      "prompt": "Di festival ini, tentu saja makanan Jepang, makanan Indonesia juga ada.",
+      "answer": "この祭りでは、日本の料理はもちろん、インドネシアの料理も味わえる。",
+      "accepted": [
+        "このまつりでは、にほんのりょうりはもちろん、いんどねしあのりょうりもあじわえる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 祭り (まつり) = festival; 味わう (あじわう) = menikmati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + はもちろん — ..., tentu saja ... juga. [Hal utama] + はもちろん、[hal tambahan] + も ...。Bagian pertama dianggap sudah sewajarnya, lalu pembicara menambahkan hal lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "祭り",
+          "kana": "まつり",
+          "meaning": "festival"
+        },
+        {
+          "kanji": "味わう",
+          "kana": "あじわう",
+          "meaning": "menikmati"
+        }
+      ]
+    },
+    {
+      "id": "b55-022",
+      "patternKey": "wa-mochiron",
+      "prompt": "Dia tentu saja mahir memasak, dan juga pandai memotret.",
+      "answer": "彼は料理はもちろん、写真を撮るのも得意だ。",
+      "accepted": [
+        "かれはりょうりはもちろん、しゃしんをとるのもとくいだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 写真 (しゃしん) = foto; 得意 (とくい) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + はもちろん — ..., tentu saja ... juga. [Hal utama] + はもちろん、[hal tambahan] + も ...。Bagian pertama dianggap sudah sewajarnya, lalu pembicara menambahkan hal lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "写真",
+          "kana": "しゃしん",
+          "meaning": "foto"
+        },
+        {
+          "kanji": "得意",
+          "kana": "とくい",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b55-023",
+      "patternKey": "wa-mochiron",
+      "prompt": "Kota ini tentu saja ramai di musim panas, tetapi di musim dingin juga banyak wisatawan.",
+      "answer": "この町は夏はもちろん、冬も観光客でにぎわう。",
+      "accepted": [
+        "このまちはなつはもちろん、ふゆもかんこうきゃくでにぎわう。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 観光客 (かんこうきゃく) = wisatawan; にぎわう = ramai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + はもちろん — ..., tentu saja ... juga. [Hal utama] + はもちろん、[hal tambahan] + も ...。Bagian pertama dianggap sudah sewajarnya, lalu pembicara menambahkan hal lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "観光客",
+          "kana": "かんこうきゃく",
+          "meaning": "wisatawan"
+        },
+        {
+          "kanji": "にぎわう",
+          "kana": "にぎわう",
+          "meaning": "ramai"
+        }
+      ]
+    },
+    {
+      "id": "b55-024",
+      "patternKey": "wa-mochiron",
+      "prompt": "Sekolah ini tentu saja punya perpustakaan, juga punya ruang musik.",
+      "answer": "この学校には図書館はもちろん、音楽室もある。",
+      "accepted": [
+        "このがっこうにはとしょかんはもちろん、おんがくしつもある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 図書館 (としょかん) = perpustakaan; 音楽室 (おんがくしつ) = ruang musik."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + はもちろん — ..., tentu saja ... juga. [Hal utama] + はもちろん、[hal tambahan] + も ...。Bagian pertama dianggap sudah sewajarnya, lalu pembicara menambahkan hal lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "図書館",
+          "kana": "としょかん",
+          "meaning": "perpustakaan"
+        },
+        {
+          "kanji": "音楽室",
+          "kana": "おんがくしつ",
+          "meaning": "ruang musik"
+        }
+      ]
+    },
+    {
+      "id": "b55-025",
+      "patternKey": "wa-mochiron",
+      "prompt": "Tentu saja anak-anak, orang dewasa juga menikmati animasi ini.",
+      "answer": "このアニメは子供はもちろん、大人にも人気がある。",
+      "accepted": [
+        "このあにめはこどもはもちろん、おとなにもにんきがある。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: アニメ = animasi; 人気 (にんき) = populer."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + はもちろん — ..., tentu saja ... juga. [Hal utama] + はもちろん、[hal tambahan] + も ...。Bagian pertama dianggap sudah sewajarnya, lalu pembicara menambahkan hal lain."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "アニメ",
+          "kana": "アニメ",
+          "meaning": "animasi"
+        },
+        {
+          "kanji": "人気",
+          "kana": "にんき",
+          "meaning": "populer"
+        }
+      ]
+    },
+    {
+      "id": "b55-026",
+      "patternKey": "wo-kikkake-ni",
+      "prompt": "Berawal dari membaca komik Jepang, saya jadi tertarik pada sejarah Jepang.",
+      "answer": "日本の漫画を読んだのをきっかけに、日本の歴史に興味を持った。",
+      "accepted": [
+        "にほんのまんがをよんだのをきっかけに、にほんのれきしにきょうみをもった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 漫画 (まんが) = komik; 歴史 (れきし) = sejarah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をきっかけに — dengan ... sebagai pemicu/titik awal. [Kata Benda] + をきっかけに（して）。[Kalimat bentuk biasa] + のをきっかけに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "漫画",
+          "kana": "まんが",
+          "meaning": "komik"
+        },
+        {
+          "kanji": "歴史",
+          "kana": "れきし",
+          "meaning": "sejarah"
+        }
+      ]
+    },
+    {
+      "id": "b55-027",
+      "patternKey": "wo-kikkake-ni",
+      "prompt": "Setelah mengikuti turnamen itu sebagai pemicu, saya berlatih lebih serius.",
+      "answer": "その大会に参加したのをきっかけに、もっと真剣に練習するようになった。",
+      "accepted": [
+        "そのたいかいにさんかしたのをきっかけに、もっとしんけんにれんしゅうするようになった。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 大会 (たいかい) = turnamen; 真剣 (しんけん) = serius."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をきっかけに — dengan ... sebagai pemicu/titik awal. [Kata Benda] + をきっかけに（して）。[Kalimat bentuk biasa] + のをきっかけに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "大会",
+          "kana": "たいかい",
+          "meaning": "turnamen"
+        },
+        {
+          "kanji": "真剣",
+          "kana": "しんけん",
+          "meaning": "serius"
+        }
+      ]
+    },
+    {
+      "id": "b55-028",
+      "patternKey": "wo-kikkake-ni",
+      "prompt": "Berawal dari perkenalan kerja, kami kemudian menikah.",
+      "answer": "仕事での出会いをきっかけに、私たちは結婚した。",
+      "accepted": [
+        "しごとでのであいをきっかけに、わたしたちはけっこんした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 出会い (であい) = perkenalan; 結婚 (けっこん) = menikah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をきっかけに — dengan ... sebagai pemicu/titik awal. [Kata Benda] + をきっかけに（して）。[Kalimat bentuk biasa] + のをきっかけに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "出会い",
+          "kana": "であい",
+          "meaning": "perkenalan"
+        },
+        {
+          "kanji": "結婚",
+          "kana": "けっこん",
+          "meaning": "menikah"
+        }
+      ]
+    },
+    {
+      "id": "b55-029",
+      "patternKey": "wo-kikkake-ni",
+      "prompt": "Setelah pindah rumah sebagai pemicu, saya mulai membuat taman.",
+      "answer": "引っ越しをきっかけに、庭で野菜を作り始めた。",
+      "accepted": [
+        "ひっこしをきっかけに、にわでやさいをつくりはじめた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 引っ越し (ひっこし) = pindah rumah; 野菜 (やさい) = sayuran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をきっかけに — dengan ... sebagai pemicu/titik awal. [Kata Benda] + をきっかけに（して）。[Kalimat bentuk biasa] + のをきっかけに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "引っ越し",
+          "kana": "ひっこし",
+          "meaning": "pindah rumah"
+        },
+        {
+          "kanji": "野菜",
+          "kana": "やさい",
+          "meaning": "sayuran"
+        }
+      ]
+    },
+    {
+      "id": "b55-030",
+      "patternKey": "wo-kikkake-ni",
+      "prompt": "Setelah melihat pertandingan sepak bola langsung, adik saya ingin menjadi pemain.",
+      "answer": "サッカーの試合を生で見たのをきっかけに、弟は選手になりたいと言い出した。",
+      "accepted": [
+        "さっかーのしあいをなまでみたのをきっかけに、おとうとはせんしゅになりたいといいだした。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 試合 (しあい) = pertandingan; 選手 (せんしゅ) = pemain."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda + をきっかけに — dengan ... sebagai pemicu/titik awal. [Kata Benda] + をきっかけに（して）。[Kalimat bentuk biasa] + のをきっかけに。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        },
+        {
+          "kanji": "選手",
+          "kana": "せんしゅ",
+          "meaning": "pemain"
+        }
+      ]
+    },
+    {
+      "id": "b55-031",
+      "patternKey": "dokoroka",
+      "prompt": "Bukannya berterima kasih, dia malah marah kepada saya.",
+      "answer": "彼はお礼を言うどころか、私に怒ってきた。",
+      "accepted": [
+        "かれはおれいをいうどころか、わたしにおこってきた。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: お礼 (おれい) = terima kasih; 怒る (おこる) = marah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + どころか — bukan hanya tidak ..., bahkan ...; jauh dari .... [Kata Kerja/Kata Sifat bentuk biasa] + どころか。[Kata Benda] + どころか。Bagian sesudahnya sering menunjukkan keadaan yang jauh berbeda atau lebih kuat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "お礼",
+          "kana": "おれい",
+          "meaning": "terima kasih"
+        },
+        {
+          "kanji": "怒る",
+          "kana": "おこる",
+          "meaning": "marah"
+        }
+      ]
+    },
+    {
+      "id": "b55-032",
+      "patternKey": "dokoroka",
+      "prompt": "Jangankan membeli mobil, sepeda pun saya tidak punya.",
+      "answer": "車どころか、自転車も持っていない。",
+      "accepted": [
+        "くるまどころか、じてんしゃももっていない。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 車 (くるま) = mobil; 自転車 (じてんしゃ) = sepeda."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + どころか — bukan hanya tidak ..., bahkan ...; jauh dari .... [Kata Kerja/Kata Sifat bentuk biasa] + どころか。[Kata Benda] + どころか。Bagian sesudahnya sering menunjukkan keadaan yang jauh berbeda atau lebih kuat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "車",
+          "kana": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "kanji": "自転車",
+          "kana": "じてんしゃ",
+          "meaning": "sepeda"
+        }
+      ]
+    },
+    {
+      "id": "b55-033",
+      "patternKey": "dokoroka",
+      "prompt": "Jangankan lancar berbahasa Jepang, mendengarkan pun masih sulit.",
+      "answer": "日本語が話せるどころか、聞き取るのもまだ難しい。",
+      "accepted": [
+        "にほんごがはなせるどころか、ききとるのもまだむずかしい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 聞き取る (ききとる) = mendengarkan; 話せる (はなせる) = bisa berbicara."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + どころか — bukan hanya tidak ..., bahkan ...; jauh dari .... [Kata Kerja/Kata Sifat bentuk biasa] + どころか。[Kata Benda] + どころか。Bagian sesudahnya sering menunjukkan keadaan yang jauh berbeda atau lebih kuat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "聞き取る",
+          "kana": "ききとる",
+          "meaning": "mendengarkan"
+        },
+        {
+          "kanji": "話せる",
+          "kana": "はなせる",
+          "meaning": "bisa berbicara"
+        }
+      ]
+    },
+    {
+      "id": "b55-034",
+      "patternKey": "dokoroka",
+      "prompt": "Bukannya bersih, kamar ini malah penuh barang.",
+      "answer": "部屋はきれいなどころか、荷物でいっぱいだ。",
+      "accepted": [
+        "へやはきれいなどころか、にもつでいっぱいだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 荷物 (にもつ) = barang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + どころか — bukan hanya tidak ..., bahkan ...; jauh dari .... [Kata Kerja/Kata Sifat bentuk biasa] + どころか。[Kata Benda] + どころか。Bagian sesudahnya sering menunjukkan keadaan yang jauh berbeda atau lebih kuat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "荷物",
+          "kana": "にもつ",
+          "meaning": "barang"
+        }
+      ]
+    },
+    {
+      "id": "b55-035",
+      "patternKey": "dokoroka",
+      "prompt": "Bukannya menolong, dia malah selalu mengganggu.",
+      "answer": "彼は手伝うどころか、邪魔ばかりしている。",
+      "accepted": [
+        "かれはてつだうどころか、じゃまばかりしている。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 邪魔 (じゃま) = mengganggu; 手伝う (てつだう) = menolong."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat bentuk biasa + どころか — bukan hanya tidak ..., bahkan ...; jauh dari .... [Kata Kerja/Kata Sifat bentuk biasa] + どころか。[Kata Benda] + どころか。Bagian sesudahnya sering menunjukkan keadaan yang jauh berbeda atau lebih kuat."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "邪魔",
+          "kana": "じゃま",
+          "meaning": "mengganggu"
+        },
+        {
+          "kanji": "手伝う",
+          "kana": "てつだう",
+          "meaning": "menolong"
+        }
+      ]
+    },
+    {
+      "id": "b55-036",
+      "patternKey": "to-iu-yori",
+      "prompt": "Pekerjaan ini lebih tepat disebut pekerjaan yang butuh kesabaran daripada sederhana.",
+      "answer": "この仕事は単純というより、根気が必要な作業だ。",
+      "accepted": [
+        "このしごとはたんじゅんというより、こんきがひつようなさぎょうだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 単純 (たんじゅん) = sederhana; 根気 (こんき) = kesabaran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat biasa + というより — bukan ... melainkan lebih tepat .... [Kata Benda/Kata Sifat/Kata Kerja] + というより + [ungkapan yang lebih tepat]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "単純",
+          "kana": "たんじゅん",
+          "meaning": "sederhana"
+        },
+        {
+          "kanji": "根気",
+          "kana": "こんき",
+          "meaning": "kesabaran"
+        }
+      ]
+    },
+    {
+      "id": "b55-037",
+      "patternKey": "to-iu-yori",
+      "prompt": "Dia lebih tepat disebut orang yang punya rasa keadilan kuat daripada galak.",
+      "answer": "彼は厳しいというより、正義感が強い人だ。",
+      "accepted": [
+        "かれはきびしいというより、せいぎかんがつよいひとだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 厳しい (きびしい) = galak; 正義感 (せいぎかん) = rasa keadilan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat biasa + というより — bukan ... melainkan lebih tepat .... [Kata Benda/Kata Sifat/Kata Kerja] + というより + [ungkapan yang lebih tepat]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "厳しい",
+          "kana": "きびしい",
+          "meaning": "galak"
+        },
+        {
+          "kanji": "正義感",
+          "kana": "せいぎかん",
+          "meaning": "rasa keadilan"
+        }
+      ]
+    },
+    {
+      "id": "b55-038",
+      "patternKey": "to-iu-yori",
+      "prompt": "Kue ini lebih tepat terasa agak asin daripada manis.",
+      "answer": "このケーキは甘いというより、少し塩辛い味がする。",
+      "accepted": [
+        "このけーきはあまいというより、すこししおからいあじがする。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 甘い (あまい) = manis; 塩辛い (しおからい) = asin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat biasa + というより — bukan ... melainkan lebih tepat .... [Kata Benda/Kata Sifat/Kata Kerja] + というより + [ungkapan yang lebih tepat]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "甘い",
+          "kana": "あまい",
+          "meaning": "manis"
+        },
+        {
+          "kanji": "塩辛い",
+          "kana": "しおからい",
+          "meaning": "asin"
+        }
+      ]
+    },
+    {
+      "id": "b55-039",
+      "patternKey": "to-iu-yori",
+      "prompt": "Dia lebih tepat disebut tidak pandai bicara daripada pendiam.",
+      "answer": "彼女は静かというより、話すのが苦手なだけだ。",
+      "accepted": [
+        "かのじょはしずかというより、はなすのがにがてなだけだ。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 静か (しずか) = pendiam; 苦手 (にがて) = tidak pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat biasa + というより — bukan ... melainkan lebih tepat .... [Kata Benda/Kata Sifat/Kata Kerja] + というより + [ungkapan yang lebih tepat]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "pendiam"
+        },
+        {
+          "kanji": "苦手",
+          "kana": "にがて",
+          "meaning": "tidak pandai"
+        }
+      ]
+    },
+    {
+      "id": "b55-040",
+      "patternKey": "to-iu-yori",
+      "prompt": "Film ini lebih tepat menyentuh dan bikin menangis daripada menakutkan.",
+      "answer": "この映画は怖いというより、切なくて泣ける。",
+      "accepted": [
+        "このえいがはこわいというより、せつなくてなける。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 怖い (こわい) = menakutkan; 切ない (せつない) = menyentuh hati."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kalimat biasa + というより — bukan ... melainkan lebih tepat .... [Kata Benda/Kata Sifat/Kata Kerja] + というより + [ungkapan yang lebih tepat]。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "怖い",
+          "kana": "こわい",
+          "meaning": "menakutkan"
+        },
+        {
+          "kanji": "切ない",
+          "kana": "せつない",
+          "meaning": "menyentuh hati"
+        }
+      ]
+    },
+    {
+      "id": "b55-041",
+      "patternKey": "kurai-nara",
+      "prompt": "Daripada setiap hari naik kereta penuh sesak, lebih baik bekerja di rumah.",
+      "answer": "毎日満員電車に乗るくらいなら、家で仕事をしたほうがいい。",
+      "accepted": [
+        "まいにちまんいんでんしゃにのるくらいなら、いえでしごとをしたほうがいい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 満員電車 (まんいんでんしゃ) = kereta penuh sesak; 仕事 (しごと) = pekerjaan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + くらいなら — daripada ..., lebih baik .... [Kata Kerja bentuk kamus] + くらいなら、[pilihan lain] + ほうがいい。Sering dipakai ketika pembicara menilai tindakan pertama sangat tidak diinginkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "満員電車",
+          "kana": "まんいんでんしゃ",
+          "meaning": "kereta penuh sesak"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        }
+      ]
+    },
+    {
+      "id": "b55-042",
+      "patternKey": "kurai-nara",
+      "prompt": "Daripada meminta bantuan padanya, saya lebih baik mengerjakan semuanya sendiri.",
+      "answer": "彼に頭を下げるくらいなら、自分で全部やります。",
+      "accepted": [
+        "かれにあたまをさげるくらいなら、じぶんでぜんぶやります。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 頭を下げる (あたまをさげる) = meminta bantuan; 全部 (ぜんぶ) = semuanya."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + くらいなら — daripada ..., lebih baik .... [Kata Kerja bentuk kamus] + くらいなら、[pilihan lain] + ほうがいい。Sering dipakai ketika pembicara menilai tindakan pertama sangat tidak diinginkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "頭を下げる",
+          "kana": "あたまをさげる",
+          "meaning": "meminta bantuan"
+        },
+        {
+          "kanji": "全部",
+          "kana": "ぜんぶ",
+          "meaning": "semuanya"
+        }
+      ]
+    },
+    {
+      "id": "b55-043",
+      "patternKey": "kurai-nara",
+      "prompt": "Daripada menjawab asal-asalan, lebih baik berpikir dengan tenang.",
+      "answer": "適当に返事をするくらいなら、時間をかけて考えたほうがいい。",
+      "accepted": [
+        "てきとうにへんじをするくらいなら、じかんをかけてかんがえたほうがいい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 適当 (てきとう) = asal-asalan; 返事 (へんじ) = jawaban."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + くらいなら — daripada ..., lebih baik .... [Kata Kerja bentuk kamus] + くらいなら、[pilihan lain] + ほうがいい。Sering dipakai ketika pembicara menilai tindakan pertama sangat tidak diinginkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "適当",
+          "kana": "てきとう",
+          "meaning": "asal-asalan"
+        },
+        {
+          "kanji": "返事",
+          "kana": "へんじ",
+          "meaning": "jawaban"
+        }
+      ]
+    },
+    {
+      "id": "b55-044",
+      "patternKey": "kurai-nara",
+      "prompt": "Daripada takut gagal, lebih baik tidak melakukan apa-apa sejak awal.",
+      "answer": "失敗を恐れるくらいなら、最初から何もしないほうがいい。",
+      "accepted": [
+        "しっぱいをおそれるくらいなら、さいしょからなにもしないほうがいい。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 失敗 (しっぱい) = kegagalan; 恐れる (おそれる) = takut."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + くらいなら — daripada ..., lebih baik .... [Kata Kerja bentuk kamus] + くらいなら、[pilihan lain] + ほうがいい。Sering dipakai ketika pembicara menilai tindakan pertama sangat tidak diinginkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "失敗",
+          "kana": "しっぱい",
+          "meaning": "kegagalan"
+        },
+        {
+          "kanji": "恐れる",
+          "kana": "おそれる",
+          "meaning": "takut"
+        }
+      ]
+    },
+    {
+      "id": "b55-045",
+      "patternKey": "kurai-nara",
+      "prompt": "Daripada makan makanan yang sama setiap hari, saya lebih baik memasak sendiri.",
+      "answer": "毎日同じ物を食べるくらいなら、自分で料理を作る。",
+      "accepted": [
+        "まいにちおなじものをたべるくらいなら、じぶんでりょうりをつくる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 同じ (おなじ) = sama; 料理 (りょうり) = masakan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Kerja bentuk kamus + くらいなら — daripada ..., lebih baik .... [Kata Kerja bentuk kamus] + くらいなら、[pilihan lain] + ほうがいい。Sering dipakai ketika pembicara menilai tindakan pertama sangat tidak diinginkan."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "同じ",
+          "kana": "おなじ",
+          "meaning": "sama"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        }
+      ]
+    },
+    {
+      "id": "b55-046",
+      "patternKey": "ni-kagiru",
+      "prompt": "Saat haus, yang terbaik adalah air soda dingin.",
+      "answer": "のどが渇いたときは、冷たい炭酸水に限る。",
+      "accepted": [
+        "のどがかわいたときは、つめたいたんさんすいにかぎる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 渇く (かわく) = haus; 炭酸水 (たんさんすい) = air soda."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda/Kata Kerja bentuk kamus + に限る — yang terbaik adalah .... [Kata Benda] + に限る（かぎる／membatasi; terbatas pada）。[Kata Kerja bentuk kamus] + に限る（かぎる／membatasi; terbatas pada）。Dalam penggunaan ini, pola menyatakan pilihan yang paling disukai atau dianggap paling baik."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "渇く",
+          "kana": "かわく",
+          "meaning": "haus"
+        },
+        {
+          "kanji": "炭酸水",
+          "kana": "たんさんすい",
+          "meaning": "air soda"
+        }
+      ]
+    },
+    {
+      "id": "b55-047",
+      "patternKey": "ni-kagiru",
+      "prompt": "Saat lelah, yang terbaik adalah berendam di onsen.",
+      "answer": "疲れたときは、温泉に入るに限る。",
+      "accepted": [
+        "つかれたときは、おんせんにはいるにかぎる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 温泉 (おんせん) = onsen; 疲れる (つかれる) = lelah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda/Kata Kerja bentuk kamus + に限る — yang terbaik adalah .... [Kata Benda] + に限る（かぎる／membatasi; terbatas pada）。[Kata Kerja bentuk kamus] + に限る（かぎる／membatasi; terbatas pada）。Dalam penggunaan ini, pola menyatakan pilihan yang paling disukai atau dianggap paling baik."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "温泉",
+          "kana": "おんせん",
+          "meaning": "onsen"
+        },
+        {
+          "kanji": "疲れる",
+          "kana": "つかれる",
+          "meaning": "lelah"
+        }
+      ]
+    },
+    {
+      "id": "b55-048",
+      "patternKey": "ni-kagiru",
+      "prompt": "Saat tersesat, yang terbaik adalah melihat peta.",
+      "answer": "道に迷ったときは、地図を見るに限る。",
+      "accepted": [
+        "みちにまよったときは、ちずをみるにかぎる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 地図 (ちず) = peta; 迷う (まよう) = tersesat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda/Kata Kerja bentuk kamus + に限る — yang terbaik adalah .... [Kata Benda] + に限る（かぎる／membatasi; terbatas pada）。[Kata Kerja bentuk kamus] + に限る（かぎる／membatasi; terbatas pada）。Dalam penggunaan ini, pola menyatakan pilihan yang paling disukai atau dianggap paling baik."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "地図",
+          "kana": "ちず",
+          "meaning": "peta"
+        },
+        {
+          "kanji": "迷う",
+          "kana": "まよう",
+          "meaning": "tersesat"
+        }
+      ]
+    },
+    {
+      "id": "b55-049",
+      "patternKey": "ni-kagiru",
+      "prompt": "Saat ingin makan yang manis, yang terbaik adalah cokelat.",
+      "answer": "甘い物が食べたいときは、チョコレートに限る。",
+      "accepted": [
+        "あまいものがたべたいときは、ちょこれーとにかぎる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: チョコレート = cokelat; 甘い (あまい) = manis."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda/Kata Kerja bentuk kamus + に限る — yang terbaik adalah .... [Kata Benda] + に限る（かぎる／membatasi; terbatas pada）。[Kata Kerja bentuk kamus] + に限る（かぎる／membatasi; terbatas pada）。Dalam penggunaan ini, pola menyatakan pilihan yang paling disukai atau dianggap paling baik."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "チョコレート",
+          "kana": "チョコレート",
+          "meaning": "cokelat"
+        },
+        {
+          "kanji": "甘い",
+          "kana": "あまい",
+          "meaning": "manis"
+        }
+      ]
+    },
+    {
+      "id": "b55-050",
+      "patternKey": "ni-kagiru",
+      "prompt": "Pagi musim dingin, yang terbaik adalah sup miso hangat.",
+      "answer": "冬の朝は、温かいみそ汁に限る。",
+      "accepted": [
+        "ふゆのあさは、あたたかいみそしるにかぎる。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: みそ汁 (みそしる) = sup miso; 冬 (ふゆ) = musim dingin."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "Kata Benda/Kata Kerja bentuk kamus + に限る — yang terbaik adalah .... [Kata Benda] + に限る（かぎる／membatasi; terbatas pada）。[Kata Kerja bentuk kamus] + に限る（かぎる／membatasi; terbatas pada）。Dalam penggunaan ini, pola menyatakan pilihan yang paling disukai atau dianggap paling baik."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "みそ汁",
+          "kana": "みそしる",
+          "meaning": "sup miso"
+        },
+        {
+          "kanji": "冬",
+          "kana": "ふゆ",
+          "meaning": "musim dingin"
+        }
+      ]
+    }
+  ]
+}

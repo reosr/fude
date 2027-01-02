@@ -1,0 +1,1235 @@
+{
+  "schemaVersion": 1,
+  "level": "N4",
+  "bab": 47,
+  "title": "Kabar, Dugaan, dan Kesan Pancaindra",
+  "summary": {
+    "questionCount": 30,
+    "byPattern": {
+      "souden": 6,
+      "you-desu": 6,
+      "ga-shimasu": 6,
+      "rashii": 6,
+      "mitai": 6
+    }
+  },
+  "patterns": [
+    {
+      "key": "souden",
+      "label": "普通形 + そうです (kabar)",
+      "grammarIndex": 0,
+      "sourcePattern": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi ..."
+    },
+    {
+      "key": "you-desu",
+      "label": "普通形 + ようです",
+      "grammarIndex": 1,
+      "sourcePattern": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan"
+    },
+    {
+      "key": "ga-shimasu",
+      "label": "N がします",
+      "grammarIndex": 2,
+      "sourcePattern": "N がします（suara, bau, rasa, dan sensasi） — Terdengar/tercium/terasa ..."
+    },
+    {
+      "key": "rashii",
+      "label": "N／普通形 + らしいです",
+      "grammarIndex": 3,
+      "sourcePattern": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui)"
+    },
+    {
+      "key": "mitai",
+      "label": "N／普通形 + みたいです",
+      "grammarIndex": 4,
+      "sourcePattern": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b47-001",
+      "patternKey": "souden",
+      "prompt": "Katanya minggu depan cabang baru akan dibuka.",
+      "answer": "来週、新しい支店が開くそうです。",
+      "accepted": [
+        "らいしゅう、あたらしいしてんがひらくそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 支店 (してん) = cabang; 開きます (ひらきます) = membuka."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi .... Kata kerja: bentuk biasa + そうです。[KS-i]: bentuk biasa + そうです。[KS-na]: bentuk biasa dengan だ + そうです。Kata benda: Nだ + そうです。Bisa didahului sumber informasi: ～によると／～の話では。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "支店",
+          "kana": "してん",
+          "meaning": "cabang"
+        },
+        {
+          "kanji": "開きます",
+          "kana": "ひらきます",
+          "meaning": "membuka"
+        }
+      ]
+    },
+    {
+      "id": "b47-002",
+      "patternKey": "souden",
+      "prompt": "Katanya tahun depan Yamada akan dipindahtugaskan ke luar negeri.",
+      "answer": "山田さんは来年海外へ転勤するそうです。",
+      "accepted": [
+        "やまださんはらいねんかいがいへてんきんするそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 山田 (やまだ) = Yamada; 来年 (らいねん) = tahun depan; 海外 (かいがい) = luar negeri; 転勤 (てんきん) = mutasi kerja."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi .... Kata kerja: bentuk biasa + そうです。[KS-i]: bentuk biasa + そうです。[KS-na]: bentuk biasa dengan だ + そうです。Kata benda: Nだ + そうです。Bisa didahului sumber informasi: ～によると／～の話では。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "山田",
+          "kana": "やまだ",
+          "meaning": "Yamada"
+        },
+        {
+          "kanji": "来年",
+          "kana": "らいねん",
+          "meaning": "tahun depan"
+        },
+        {
+          "kanji": "海外",
+          "kana": "かいがい",
+          "meaning": "luar negeri"
+        },
+        {
+          "kanji": "転勤",
+          "kana": "てんきん",
+          "meaning": "mutasi kerja"
+        }
+      ]
+    },
+    {
+      "id": "b47-003",
+      "patternKey": "souden",
+      "prompt": "Katanya taman itu juga ramai pada malam hari.",
+      "answer": "あの公園は夜も人気があるそうです。",
+      "accepted": [
+        "あのこうえんはよるもにんきがあるそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 公園 (こうえん) = taman; 夜 (よる) = malam; 人気 (にんき) = kepopuleran."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi .... Kata kerja: bentuk biasa + そうです。[KS-i]: bentuk biasa + そうです。[KS-na]: bentuk biasa dengan だ + そうです。Kata benda: Nだ + そうです。Bisa didahului sumber informasi: ～によると／～の話では。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "人気",
+          "kana": "にんき",
+          "meaning": "kepopuleran"
+        }
+      ]
+    },
+    {
+      "id": "b47-004",
+      "patternKey": "souden",
+      "prompt": "Menurut berita, musim panas tahun ini katanya panas.",
+      "answer": "ニュースによると、今年の夏は暑いそうです。",
+      "accepted": [
+        "にゅーすによると、ことしのなつはあついそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ニュース = berita; 今年 (ことし) = tahun ini; 夏 (なつ) = musim panas; 暑い (あつい) = panas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi .... Kata kerja: bentuk biasa + そうです。[KS-i]: bentuk biasa + そうです。[KS-na]: bentuk biasa dengan だ + そうです。Kata benda: Nだ + そうです。Bisa didahului sumber informasi: ～によると／～の話では。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ニュース",
+          "kana": "ニュース",
+          "meaning": "berita"
+        },
+        {
+          "kanji": "今年",
+          "kana": "ことし",
+          "meaning": "tahun ini"
+        },
+        {
+          "kanji": "夏",
+          "kana": "なつ",
+          "meaning": "musim panas"
+        },
+        {
+          "kanji": "暑い",
+          "kana": "あつい",
+          "meaning": "panas"
+        }
+      ]
+    },
+    {
+      "id": "b47-005",
+      "patternKey": "souden",
+      "prompt": "Menurut senior, katanya guru itu sangat ketat.",
+      "answer": "先輩の話では、あの先生はとても厳しいそうです。",
+      "accepted": [
+        "せんぱいのはなしでは、あのせんせいはとてもきびしいそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先輩 (せんぱい) = senior; 話 (はなし) = cerita; 先生 (せんせい) = guru; 厳しい (きびしい) = ketat."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi .... Kata kerja: bentuk biasa + そうです。[KS-i]: bentuk biasa + そうです。[KS-na]: bentuk biasa dengan だ + そうです。Kata benda: Nだ + そうです。Bisa didahului sumber informasi: ～によると／～の話では。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先輩",
+          "kana": "せんぱい",
+          "meaning": "senior"
+        },
+        {
+          "kanji": "話",
+          "kana": "はなし",
+          "meaning": "cerita"
+        },
+        {
+          "kanji": "先生",
+          "kana": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "kanji": "厳しい",
+          "kana": "きびしい",
+          "meaning": "ketat"
+        }
+      ]
+    },
+    {
+      "id": "b47-006",
+      "patternKey": "souden",
+      "prompt": "Katanya pertandingan minggu lalu dibatalkan karena hujan.",
+      "answer": "先週の試合は雨で中止になったそうです。",
+      "accepted": [
+        "せんしゅうのしあいはあめでちゅうしになったそうです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 先週 (せんしゅう) = minggu lalu; 試合 (しあい) = pertandingan; 雨 (あめ) = hujan; 中止 (ちゅうし) = pembatalan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi .... Kata kerja: bentuk biasa + そうです。[KS-i]: bentuk biasa + そうです。[KS-na]: bentuk biasa dengan だ + そうです。Kata benda: Nだ + そうです。Bisa didahului sumber informasi: ～によると／～の話では。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "先週",
+          "kana": "せんしゅう",
+          "meaning": "minggu lalu"
+        },
+        {
+          "kanji": "試合",
+          "kana": "しあい",
+          "meaning": "pertandingan"
+        },
+        {
+          "kanji": "雨",
+          "kana": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "kanji": "中止",
+          "kana": "ちゅうし",
+          "meaning": "pembatalan"
+        }
+      ]
+    },
+    {
+      "id": "b47-007",
+      "patternKey": "you-desu",
+      "prompt": "Sepertinya di luar salju sudah menumpuk.",
+      "answer": "外は雪が積もっているようです。",
+      "accepted": [
+        "そとはゆきがつもっているようです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 外 (そと) = di luar; 雪 (ゆき) = salju; 積もります (つもります) = menumpuk."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan. Kata kerja: bentuk biasa + ようです。[KS-i]: bentuk biasa + ようです。[KS-na]: な + ようです。Kata benda: の + ようです。Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "外",
+          "kana": "そと",
+          "meaning": "di luar"
+        },
+        {
+          "kanji": "雪",
+          "kana": "ゆき",
+          "meaning": "salju"
+        },
+        {
+          "kanji": "積もります",
+          "kana": "つもります",
+          "meaning": "menumpuk"
+        }
+      ]
+    },
+    {
+      "id": "b47-008",
+      "patternKey": "you-desu",
+      "prompt": "Sepertinya lampu kamar menyala.",
+      "answer": "部屋の電気がついているようです。",
+      "accepted": [
+        "へやのでんきがついているようです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 部屋 (へや) = kamar; 電気 (でんき) = lampu listrik; つきます = menyala."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan. Kata kerja: bentuk biasa + ようです。[KS-i]: bentuk biasa + ようです。[KS-na]: な + ようです。Kata benda: の + ようです。Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "部屋",
+          "kana": "へや",
+          "meaning": "kamar"
+        },
+        {
+          "kanji": "電気",
+          "kana": "でんき",
+          "meaning": "lampu listrik"
+        },
+        {
+          "kanji": "つきます",
+          "kana": "つきます",
+          "meaning": "menyala"
+        }
+      ]
+    },
+    {
+      "id": "b47-009",
+      "patternKey": "you-desu",
+      "prompt": "Sepertinya Yamashita tidak hadir dalam rapat kemarin.",
+      "answer": "山下さんは昨日の会議を休んだようです。",
+      "accepted": [
+        "やましたさんはきのうのかいぎをやすんだようです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 山下 (やました) = Yamashita; 昨日 (きのう) = kemarin; 会議 (かいぎ) = rapat; 休みます (やすみます) = tidak hadir."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan. Kata kerja: bentuk biasa + ようです。[KS-i]: bentuk biasa + ようです。[KS-na]: な + ようです。Kata benda: の + ようです。Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "山下",
+          "kana": "やました",
+          "meaning": "Yamashita"
+        },
+        {
+          "kanji": "昨日",
+          "kana": "きのう",
+          "meaning": "kemarin"
+        },
+        {
+          "kanji": "会議",
+          "kana": "かいぎ",
+          "meaning": "rapat"
+        },
+        {
+          "kanji": "休みます",
+          "kana": "やすみます",
+          "meaning": "tidak hadir"
+        }
+      ]
+    },
+    {
+      "id": "b47-010",
+      "patternKey": "you-desu",
+      "prompt": "Sepertinya karyawan baru belum terbiasa dengan pekerjaan.",
+      "answer": "新しい社員は仕事に慣れていないようです。",
+      "accepted": [
+        "あたらしいしゃいんはしごとになれていないようです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 社員 (しゃいん) = karyawan; 仕事 (しごと) = pekerjaan; 慣れます (なれます) = terbiasa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan. Kata kerja: bentuk biasa + ようです。[KS-i]: bentuk biasa + ようです。[KS-na]: な + ようです。Kata benda: の + ようです。Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "社員",
+          "kana": "しゃいん",
+          "meaning": "karyawan"
+        },
+        {
+          "kanji": "仕事",
+          "kana": "しごと",
+          "meaning": "pekerjaan"
+        },
+        {
+          "kanji": "慣れます",
+          "kana": "なれます",
+          "meaning": "terbiasa"
+        }
+      ]
+    },
+    {
+      "id": "b47-011",
+      "patternKey": "you-desu",
+      "prompt": "Sepertinya masakan restoran ini ternyata tidak pedas.",
+      "answer": "この店の料理は意外と辛くないようです。",
+      "accepted": [
+        "このみせのりょうりはいがいとからくないようです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 店 (みせ) = restoran; 料理 (りょうり) = masakan; 意外 (いがい) = ternyata; 辛い (からい) = pedas."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan. Kata kerja: bentuk biasa + ようです。[KS-i]: bentuk biasa + ようです。[KS-na]: な + ようです。Kata benda: の + ようです。Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "店",
+          "kana": "みせ",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "意外",
+          "kana": "いがい",
+          "meaning": "ternyata"
+        },
+        {
+          "kanji": "辛い",
+          "kana": "からい",
+          "meaning": "pedas"
+        }
+      ]
+    },
+    {
+      "id": "b47-012",
+      "patternKey": "you-desu",
+      "prompt": "Sepertinya mereka berdua akan pindah bulan depan.",
+      "answer": "あの二人は来月引っ越すようです。",
+      "accepted": [
+        "あのふたりはらいげつひっこすようです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 二人 (ふたり) = mereka berdua; 来月 (らいげつ) = bulan depan; 引っ越します (ひっこします) = pindah."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan. Kata kerja: bentuk biasa + ようです。[KS-i]: bentuk biasa + ようです。[KS-na]: な + ようです。Kata benda: の + ようです。Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "二人",
+          "kana": "ふたり",
+          "meaning": "mereka berdua"
+        },
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "引っ越します",
+          "kana": "ひっこします",
+          "meaning": "pindah"
+        }
+      ]
+    },
+    {
+      "id": "b47-013",
+      "patternKey": "ga-shimasu",
+      "prompt": "Dari dapur tercium bau kari.",
+      "answer": "台所からカレーの匂いがします。",
+      "accepted": [
+        "だいどころからかれーのにおいがします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 台所 (だいどころ) = dapur; カレー = kari; 匂い (におい) = bau."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N がします（suara, bau, rasa, dan sensasi） — Terdengar/tercium/terasa .... Dari lokasi/sumber: lokasi atau sumber + から + 音／声／におい など + が + します。Mengenai benda/topik: N + は + におい／味／感じ など + が + します。Contoh: 隣の部屋から音がします／この花はいいにおいがします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "台所",
+          "kana": "だいどころ",
+          "meaning": "dapur"
+        },
+        {
+          "kanji": "カレー",
+          "kana": "カレー",
+          "meaning": "kari"
+        },
+        {
+          "kanji": "匂い",
+          "kana": "におい",
+          "meaning": "bau"
+        }
+      ]
+    },
+    {
+      "id": "b47-014",
+      "patternKey": "ga-shimasu",
+      "prompt": "Dari ruang kelas sebelah terdengar bunyi piano.",
+      "answer": "隣の教室からピアノの音がします。",
+      "accepted": [
+        "となりのきょうしつからぴあののおとがします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 隣 (となり) = sebelah; 教室 (きょうしつ) = ruang kelas; ピアノ = piano; 音 (おと) = bunyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N がします（suara, bau, rasa, dan sensasi） — Terdengar/tercium/terasa .... Dari lokasi/sumber: lokasi atau sumber + から + 音／声／におい など + が + します。Mengenai benda/topik: N + は + におい／味／感じ など + が + します。Contoh: 隣の部屋から音がします／この花はいいにおいがします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "隣",
+          "kana": "となり",
+          "meaning": "sebelah"
+        },
+        {
+          "kanji": "教室",
+          "kana": "きょうしつ",
+          "meaning": "ruang kelas"
+        },
+        {
+          "kanji": "ピアノ",
+          "kana": "ピアノ",
+          "meaning": "piano"
+        },
+        {
+          "kanji": "音",
+          "kana": "おと",
+          "meaning": "bunyi"
+        }
+      ]
+    },
+    {
+      "id": "b47-015",
+      "patternKey": "ga-shimasu",
+      "prompt": "Di koridor terdengar suara langkah kaki seseorang.",
+      "answer": "廊下で誰かの足音がします。",
+      "accepted": [
+        "ろうかでだれかのあしおとがします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 廊下 (ろうか) = koridor; 誰か (だれか) = seseorang; 足音 (あしおと) = langkah kaki."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N がします（suara, bau, rasa, dan sensasi） — Terdengar/tercium/terasa .... Dari lokasi/sumber: lokasi atau sumber + から + 音／声／におい など + が + します。Mengenai benda/topik: N + は + におい／味／感じ など + が + します。Contoh: 隣の部屋から音がします／この花はいいにおいがします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "廊下",
+          "kana": "ろうか",
+          "meaning": "koridor"
+        },
+        {
+          "kanji": "誰か",
+          "kana": "だれか",
+          "meaning": "seseorang"
+        },
+        {
+          "kanji": "足音",
+          "kana": "あしおと",
+          "meaning": "langkah kaki"
+        }
+      ]
+    },
+    {
+      "id": "b47-016",
+      "patternKey": "ga-shimasu",
+      "prompt": "Sup ini terasa agak asam.",
+      "answer": "このスープは少し酸っぱい味がします。",
+      "accepted": [
+        "このすーぷはすこしすっぱいあじがします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: スープ = sup; 少し (すこし) = agak; 酸っぱい (すっぱい) = asam; 味 (あじ) = rasa."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N がします（suara, bau, rasa, dan sensasi） — Terdengar/tercium/terasa .... Dari lokasi/sumber: lokasi atau sumber + から + 音／声／におい など + が + します。Mengenai benda/topik: N + は + におい／味／感じ など + が + します。Contoh: 隣の部屋から音がします／この花はいいにおいがします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "スープ",
+          "kana": "スープ",
+          "meaning": "sup"
+        },
+        {
+          "kanji": "少し",
+          "kana": "すこし",
+          "meaning": "agak"
+        },
+        {
+          "kanji": "酸っぱい",
+          "kana": "すっぱい",
+          "meaning": "asam"
+        },
+        {
+          "kanji": "味",
+          "kana": "あじ",
+          "meaning": "rasa"
+        }
+      ]
+    },
+    {
+      "id": "b47-017",
+      "patternKey": "ga-shimasu",
+      "prompt": "Ranjang ini terasa keras.",
+      "answer": "このベッドは固い感じがします。",
+      "accepted": [
+        "このべっどはかたいかんじがします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: ベッド = ranjang; 固い (かたい) = keras; 感じ (かんじ) = kesan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N がします（suara, bau, rasa, dan sensasi） — Terdengar/tercium/terasa .... Dari lokasi/sumber: lokasi atau sumber + から + 音／声／におい など + が + します。Mengenai benda/topik: N + は + におい／味／感じ など + が + します。Contoh: 隣の部屋から音がします／この花はいいにおいがします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "ベッド",
+          "kana": "ベッド",
+          "meaning": "ranjang"
+        },
+        {
+          "kanji": "固い",
+          "kana": "かたい",
+          "meaning": "keras"
+        },
+        {
+          "kanji": "感じ",
+          "kana": "かんじ",
+          "meaning": "kesan"
+        }
+      ]
+    },
+    {
+      "id": "b47-018",
+      "patternKey": "ga-shimasu",
+      "prompt": "Di depan toko bunga tercium bau bunga.",
+      "answer": "花屋の前で花の匂いがします。",
+      "accepted": [
+        "はなやのまえではなのにおいがします。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 花屋 (はなや) = toko bunga; 前 (まえ) = depan; 花 (はな) = bunga."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N がします（suara, bau, rasa, dan sensasi） — Terdengar/tercium/terasa .... Dari lokasi/sumber: lokasi atau sumber + から + 音／声／におい など + が + します。Mengenai benda/topik: N + は + におい／味／感じ など + が + します。Contoh: 隣の部屋から音がします／この花はいいにおいがします。"
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "花屋",
+          "kana": "はなや",
+          "meaning": "toko bunga"
+        },
+        {
+          "kanji": "前",
+          "kana": "まえ",
+          "meaning": "depan"
+        },
+        {
+          "kanji": "花",
+          "kana": "はな",
+          "meaning": "bunga"
+        }
+      ]
+    },
+    {
+      "id": "b47-019",
+      "patternKey": "rashii",
+      "prompt": "Katanya kakak laki-laki saya akan lulus universitas tahun depan.",
+      "answer": "兄は来年大学を卒業するらしいです。",
+      "accepted": [
+        "あにはらいねんだいがくをそつぎょうするらしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 兄 (あに) = kakak laki-laki; 来年 (らいねん) = tahun depan; 大学 (だいがく) = universitas; 卒業 (そつぎょう) = kelulusan."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui). Kata benda: N + らしいです。Kata kerja/[KS-i]: bentuk biasa + らしいです。[KS-na]: [KS-na] + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "兄",
+          "kana": "あに",
+          "meaning": "kakak laki-laki"
+        },
+        {
+          "kanji": "来年",
+          "kana": "らいねん",
+          "meaning": "tahun depan"
+        },
+        {
+          "kanji": "大学",
+          "kana": "だいがく",
+          "meaning": "universitas"
+        },
+        {
+          "kanji": "卒業",
+          "kana": "そつぎょう",
+          "meaning": "kelulusan"
+        }
+      ]
+    },
+    {
+      "id": "b47-020",
+      "patternKey": "rashii",
+      "prompt": "Katanya restoran itu perlu reservasi.",
+      "answer": "あのレストランは予約が必要らしいです。",
+      "accepted": [
+        "あのれすとらんはよやくがひつようらしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: レストラン = restoran; 予約 (よやく) = reservasi; 必要 (ひつよう) = perlu."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui). Kata benda: N + らしいです。Kata kerja/[KS-i]: bentuk biasa + らしいです。[KS-na]: [KS-na] + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "レストラン",
+          "kana": "レストラン",
+          "meaning": "restoran"
+        },
+        {
+          "kanji": "予約",
+          "kana": "よやく",
+          "meaning": "reservasi"
+        },
+        {
+          "kanji": "必要",
+          "kana": "ひつよう",
+          "meaning": "perlu"
+        }
+      ]
+    },
+    {
+      "id": "b47-021",
+      "patternKey": "rashii",
+      "prompt": "Katanya adik perempuan saya akhir-akhir ini pandai memasak.",
+      "answer": "妹は最近料理が上手らしいです。",
+      "accepted": [
+        "いもうとはさいきんりょうりがじょうずらしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 妹 (いもうと) = adik perempuan; 最近 (さいきん) = akhir-akhir ini; 料理 (りょうり) = masakan; 上手 (じょうず) = pandai."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui). Kata benda: N + らしいです。Kata kerja/[KS-i]: bentuk biasa + らしいです。[KS-na]: [KS-na] + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "妹",
+          "kana": "いもうと",
+          "meaning": "adik perempuan"
+        },
+        {
+          "kanji": "最近",
+          "kana": "さいきん",
+          "meaning": "akhir-akhir ini"
+        },
+        {
+          "kanji": "料理",
+          "kana": "りょうり",
+          "meaning": "masakan"
+        },
+        {
+          "kanji": "上手",
+          "kana": "じょうず",
+          "meaning": "pandai"
+        }
+      ]
+    },
+    {
+      "id": "b47-022",
+      "patternKey": "rashii",
+      "prompt": "Katanya ujian minggu depan sulit.",
+      "answer": "来週の試験は難しいらしいです。",
+      "accepted": [
+        "らいしゅうのしけんはむずかしいらしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来週 (らいしゅう) = minggu depan; 試験 (しけん) = ujian; 難しい (むずかしい) = sulit."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui). Kata benda: N + らしいです。Kata kerja/[KS-i]: bentuk biasa + らしいです。[KS-na]: [KS-na] + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来週",
+          "kana": "らいしゅう",
+          "meaning": "minggu depan"
+        },
+        {
+          "kanji": "試験",
+          "kana": "しけん",
+          "meaning": "ujian"
+        },
+        {
+          "kanji": "難しい",
+          "kana": "むずかしい",
+          "meaning": "sulit"
+        }
+      ]
+    },
+    {
+      "id": "b47-023",
+      "patternKey": "rashii",
+      "prompt": "Katanya kepala bagian yang baru datang bulan depan masih muda.",
+      "answer": "来月来る部長は若いらしいです。",
+      "accepted": [
+        "らいげつくるぶちょうはわかいらしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 来月 (らいげつ) = bulan depan; 部長 (ぶちょう) = kepala bagian; 若い (わかい) = muda."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui). Kata benda: N + らしいです。Kata kerja/[KS-i]: bentuk biasa + らしいです。[KS-na]: [KS-na] + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "来月",
+          "kana": "らいげつ",
+          "meaning": "bulan depan"
+        },
+        {
+          "kanji": "部長",
+          "kana": "ぶちょう",
+          "meaning": "kepala bagian"
+        },
+        {
+          "kanji": "若い",
+          "kana": "わかい",
+          "meaning": "muda"
+        }
+      ]
+    },
+    {
+      "id": "b47-024",
+      "patternKey": "rashii",
+      "prompt": "Katanya cerita itu tidak benar.",
+      "answer": "その話は本当ではないらしいです。",
+      "accepted": [
+        "そのはなしはほんとうではないらしいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 話 (はなし) = cerita; 本当 (ほんとう) = benar."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui). Kata benda: N + らしいです。Kata kerja/[KS-i]: bentuk biasa + らしいです。[KS-na]: [KS-na] + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです)."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "話",
+          "kana": "はなし",
+          "meaning": "cerita"
+        },
+        {
+          "kanji": "本当",
+          "kana": "ほんとう",
+          "meaning": "benar"
+        }
+      ]
+    },
+    {
+      "id": "b47-025",
+      "patternKey": "mitai",
+      "prompt": "Sepertinya bulan malam ini sangat terang.",
+      "answer": "今夜は月がとても明るいみたいです。",
+      "accepted": [
+        "こんやはつきがとてもあかるいみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 今夜 (こんや) = malam ini; 月 (つき) = bulan; 明るい (あかるい) = terang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual). Kata benda: N + みたいです。Kata kerja/[KS-i]: bentuk biasa + みたいです。[KS-na]: [KS-na] + みたいです (atau みたいだ dalam bentuk biasa).Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "今夜",
+          "kana": "こんや",
+          "meaning": "malam ini"
+        },
+        {
+          "kanji": "月",
+          "kana": "つき",
+          "meaning": "bulan"
+        },
+        {
+          "kanji": "明るい",
+          "kana": "あかるい",
+          "meaning": "terang"
+        }
+      ]
+    },
+    {
+      "id": "b47-026",
+      "patternKey": "mitai",
+      "prompt": "Bangunan itu seperti kastil tua.",
+      "answer": "あの建物は古いお城みたいです。",
+      "accepted": [
+        "あのたてものはふるいおしろみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 建物 (たてもの) = bangunan; 古い (ふるい) = tua; お城 (おしろ) = kastil."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual). Kata benda: N + みたいです。Kata kerja/[KS-i]: bentuk biasa + みたいです。[KS-na]: [KS-na] + みたいです (atau みたいだ dalam bentuk biasa).Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "建物",
+          "kana": "たてもの",
+          "meaning": "bangunan"
+        },
+        {
+          "kanji": "古い",
+          "kana": "ふるい",
+          "meaning": "tua"
+        },
+        {
+          "kanji": "お城",
+          "kana": "おしろ",
+          "meaning": "kastil"
+        }
+      ]
+    },
+    {
+      "id": "b47-027",
+      "patternKey": "mitai",
+      "prompt": "Sepertinya taman pada malam hari sangat tenang.",
+      "answer": "夜の公園はとても静かみたいです。",
+      "accepted": [
+        "よるのこうえんはとてもしずかみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 夜 (よる) = malam; 公園 (こうえん) = taman; 静か (しずか) = tenang."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual). Kata benda: N + みたいです。Kata kerja/[KS-i]: bentuk biasa + みたいです。[KS-na]: [KS-na] + みたいです (atau みたいだ dalam bentuk biasa).Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "夜",
+          "kana": "よる",
+          "meaning": "malam"
+        },
+        {
+          "kanji": "公園",
+          "kana": "こうえん",
+          "meaning": "taman"
+        },
+        {
+          "kanji": "静か",
+          "kana": "しずか",
+          "meaning": "tenang"
+        }
+      ]
+    },
+    {
+      "id": "b47-028",
+      "patternKey": "mitai",
+      "prompt": "Cerita Tanaka seperti lelucon.",
+      "answer": "田中さんの話は冗談みたいです。",
+      "accepted": [
+        "たなかさんのはなしはじょうだんみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 田中 (たなか) = Tanaka; 話 (はなし) = cerita; 冗談 (じょうだん) = lelucon."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual). Kata benda: N + みたいです。Kata kerja/[KS-i]: bentuk biasa + みたいです。[KS-na]: [KS-na] + みたいです (atau みたいだ dalam bentuk biasa).Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "田中",
+          "kana": "たなか",
+          "meaning": "Tanaka"
+        },
+        {
+          "kanji": "話",
+          "kana": "はなし",
+          "meaning": "cerita"
+        },
+        {
+          "kanji": "冗談",
+          "kana": "じょうだん",
+          "meaning": "lelucon"
+        }
+      ]
+    },
+    {
+      "id": "b47-029",
+      "patternKey": "mitai",
+      "prompt": "Kue kering ini keras seperti batu.",
+      "answer": "このクッキーは石みたいに硬いです。",
+      "accepted": [
+        "このくっきーはいしみたいにかたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: クッキー = kue kering; 石 (いし) = batu; 硬い (かたい) = keras."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual). Kata benda: N + みたいです。Kata kerja/[KS-i]: bentuk biasa + みたいです。[KS-na]: [KS-na] + みたいです (atau みたいだ dalam bentuk biasa).Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "クッキー",
+          "kana": "クッキー",
+          "meaning": "kue kering"
+        },
+        {
+          "kanji": "石",
+          "kana": "いし",
+          "meaning": "batu"
+        },
+        {
+          "kanji": "硬い",
+          "kana": "かたい",
+          "meaning": "keras"
+        }
+      ]
+    },
+    {
+      "id": "b47-030",
+      "patternKey": "mitai",
+      "prompt": "Sato seperti penyanyi profesional.",
+      "answer": "佐藤さんはプロの歌手みたいです。",
+      "accepted": [
+        "さとうさんはぷろのかしゅみたいです。"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "vocabulary",
+          "text": "Kata kunci: 佐藤 (さとう) = Sato; プロ = profesional; 歌手 (かしゅ) = penyanyi."
+        },
+        {
+          "level": 2,
+          "kind": "pattern",
+          "text": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual). Kata benda: N + みたいです。Kata kerja/[KS-i]: bentuk biasa + みたいです。[KS-na]: [KS-na] + みたいです (atau みたいだ dalam bentuk biasa).Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj."
+        }
+      ],
+      "keyVocab": [
+        {
+          "kanji": "佐藤",
+          "kana": "さとう",
+          "meaning": "Sato"
+        },
+        {
+          "kanji": "プロ",
+          "kana": "プロ",
+          "meaning": "profesional"
+        },
+        {
+          "kanji": "歌手",
+          "kana": "かしゅ",
+          "meaning": "penyanyi"
+        }
+      ]
+    }
+  ]
+}
