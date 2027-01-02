@@ -2956,3 +2956,8 @@ a img {
     display: none;
   }
 }
+
+/* Sembunyikan badge "Powered by Netlify" yang menimpa bottom nav. */
+iframe#nl-badge-frame {
+  display: none !important;
+}
